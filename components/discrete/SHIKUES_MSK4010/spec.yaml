@@ -1,0 +1,85 @@
+schema_version: 1
+part_id: SHIKUES_MSK4010
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MSK4010
+  description: 40 V 1 A Schottky barrier diode, SOD-523
+  manufacturer: Shikues
+  mpn: MSK4010
+  datasheet_file: Datasheet/Discrete_Passive/MSK4010_Shikues.pdf
+  datasheet_revision: REV.08
+  datasheet_text_mode: visual_cad
+  package_variant: SOD-523
+sources:
+- item: visual review of identity and revision
+  page: 1
+  table_or_figure: Header, Marking KX and footer
+  note: Reviewed at 275 DPI. Shikues MSK4010, marking KX, REV.08.
+- item: visual review of mechanical package
+  page: 3
+  table_or_figure: SOD-523 Package Dimensions
+  note: Reviewed at 275 DPI. E/D/A/L define mold X/Y, seated height and standoff. A1=0.60 nominal mold-only height,
+    A=0.64. E1=1.66 within 1.50–1.70; the 0.24 mm CAD seating flat includes the nominal 0.23 mm protrusion, in agreement
+    with E2=0.20 REF. The drafted mold uses the drawn 7° reference and the tabs have the illustrated inboard heel
+    ramps.
+- item: recommended copper
+  page: 3
+  table_or_figure: Two-pad diagram below SOD-523 outline
+  note: Use 0.60 mm along X, 0.70 mm along Y and 1.42 mm center-to-center. Both copper lands share the dimensioned
+    nominal envelope.
+symbol:
+  name: SHIKUES_MSK4010
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD523_SHIKUES_MSK4010
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 3
+    table_or_figure: Package Dimensions top view
+    note: The minus sign identifies the banded cathode. The top drawing is rotated 180° for PCB Pin 1 left. Library
+      numbering assigns 1=K and 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.1, nom: 1.2, max: 1.3}
+    body_width: {min: 0.75, nom: 0.8, max: 0.85}
+    body_height: {min: 0.51, nom: 0.64, max: 0.77}
+    standoff: {min: 0.01, nom: 0.04, max: 0.07}
+    lead_span_x: {min: 1.5, nom: 1.66, max: 1.7}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_length: {nom: 0.24}
+    lead_thickness: {min: 0.08, nom: 0.115, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.71, y_mm: 0, width_mm: 0.6, height_mm: 0.7, shape: rect}
+    - {designator: '2', x_mm: 0.71, y_mm: 0, width_mm: 0.6, height_mm: 0.7, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -0.46
+      - -0.29
+      - 0.625
+      size_mm:
+      - 0.14
+      - 0.58
+      - 0.015

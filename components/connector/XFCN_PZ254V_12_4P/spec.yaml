@@ -1,0 +1,82 @@
+# PCB top view in millimetres. The simplified STEP uses the same datum.
+schema_version: 1
+part_id: XFCN_PZ254V_12_4P
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 2x2 / 2.54 mm
+  description: 2x2 2.54 mm vertical through-hole male pin header
+  manufacturer: XFCN
+  mpn: PZ254V-12-4P
+  datasheet_file: Datasheet/Connector_Electromechanical/PZ254V-12-4P_XFCN.pdf
+  datasheet_revision: A1
+  datasheet_text_mode: hybrid_cad
+  package_variant: PZ254V-12-XX
+sources:
+  - item: Package dimensions and visual review of drawing identity
+    page: 1
+    table_or_figure: XFCN Rev A1 2024.06.04 title block, 2x02 table and ordering code
+    note: Drawing series PZ254V-12-XX gives the 2x2 ordering suffix 04P. The supplied file uses 4P. Body 5.08 by 5.00 by 2.50 mm, top pin
+      6.00 mm and tail 3.00 mm.
+  - item: Recommended finished hole and connector numbering
+    page: 1
+    table_or_figure: P.C.B Hole Layout and numbered connector view
+    note: Drawing drill is 1.02 +/-0.05 mm. Copper diameter is a 1.70 mm library choice. Insertion verification uses the requested 0.64 +/-0.02
+      mm pin stock assumption, giving maximum diagonal 0.93338 mm. The drawing prints 0.64 square and lists a general .XX tolerance; the
+      pin-stock tolerance needs supplier confirmation.
+symbol:
+  name: XFCN_PZ254V_12_4P
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: HDR_M_254_2X2_V_XFCN_PZ254V
+  family: pin_header
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1 and PCB top-view datum
+    page: 1
+    table_or_figure: P.C.B Hole Layout and numbered connector view
+    note: The numbered view places 1 and 3 on the lower row and 2 and 4 above them, from left to right.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.73, nom: 5.08, max: 5.43}
+    body_width: {nom: 5}
+    body_height: {nom: 2.5}
+    pitch: {min: 2.49, nom: 2.54, max: 2.59}
+    pin_count: 4
+    rows: 2
+    cols: 2
+    tht_pin_tail_length: {min: 2.8, nom: 3, max: 3.2}
+    tht_pin_above_body_length: {min: 5.8, nom: 6, max: 6.2}
+    tht_lead_diameter: {min: 0.87681241, nom: 0.90509668, max: 0.93338095}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -1.27, y_mm: -1.27, width_mm: 1.7, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.04, hole_mm: 1.02,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: '2', x_mm: -1.27, y_mm: 1.27, width_mm: 1.7, height_mm: 1.7, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 1.02,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: '3', x_mm: 1.27, y_mm: -1.27, width_mm: 1.7, height_mm: 1.7, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 1.02,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: '4', x_mm: 1.27, y_mm: 1.27, width_mm: 1.7, height_mm: 1.7, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 1.02,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+  model3d:
+    generator: freecad_parametric
+    body_color:
+      - 0.19
+      - 0.19
+      - 0.21

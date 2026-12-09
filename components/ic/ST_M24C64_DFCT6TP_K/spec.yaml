@@ -1,0 +1,81 @@
+schema_version: 1
+part_id: ST_M24C64_DFCT6TP_K
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 64Kbit 1.7–5.5V I2C
+  comment: M24C64-DFCT6TP/K
+  description: 64-Kbit I2C EEPROM with lockable identification page, CT thin WLCSP
+  manufacturer: STMicroelectronics
+  mpn: M24C64-DFCT6TP/K
+  datasheet_file: Datasheet/Memory_Clock/M24C64-DFCT6TP-K_ST.pdf
+  datasheet_revision: DS6638 Rev 36
+  datasheet_text_mode: text
+  package_variant: WLCSP8 thin
+  datasheet_manufacturer_match: www.st.com
+  datasheet_url: https://www.st.com/en/memories/m24c64-df.html
+sources:
+- {item: Order code and bump functions, page: 8, table_or_figure: Figure 6 and Table 4, note: 'Use the marking-side view. A1=WC (overbar), A3=VCC,
+    A5=E1, B2=SDA, B4=E0, C1=SCL, C3=VSS, C5=E2. The nonpopulated grid positions have no pads.'}
+- {item: Package outline and orientation reference, page: 45, table_or_figure: 'Figure 29, CT WLCSP8 thin', note: Use wafer back side as PCB top
+    view. The orientation dot is on the upper centerline toward A3. Z=0 is the bump crown seating plane.}
+- {item: Package dimensions and PCB copper lands, page: 46, table_or_figure: Table 28 and Figure 30, note: 'D=1.073 mm in X (max 1.093), E=0.959
+    mm in Y (max 0.979). A1=0.115 mm and A2=0.200 mm. A/C rows are at Y=±0.3465 mm and X=-0.400,0,+0.400 mm. The diagonal 0.400 mm pitch puts
+    B2 and B4 at X=±0.200 mm. Use Ø0.160 mm PCB lands and a 0.025 mm per-side mask opening allowance.'}
+- {item: CT ordering option, page: 47, table_or_figure: 'Table 29, ordering information', note: 'CT is the thin 8-bump WLCSP. /K is the manufacturing
+    technology code. Exact order listing: https://www.st.com/en/memories/m24c64-df.html.'}
+symbol:
+  name: ST_M24C64_DFCT6TP_K
+  style: ic_box
+  pins:
+  - {designator: A1, name: W\C\, electrical_type: input, side: left, group: control, source_page: 8}
+  - {designator: A3, name: VCC, electrical_type: power, side: top, group: supply, source_page: 8}
+  - {designator: A5, name: E1, electrical_type: input, side: left, group: address, source_page: 8}
+  - {designator: B2, name: SDA, electrical_type: io, side: right, group: i2c, source_page: 8}
+  - {designator: B4, name: E0, electrical_type: input, side: left, group: address, source_page: 8}
+  - {designator: C1, name: SCL, electrical_type: input, side: right, group: i2c, source_page: 8}
+  - {designator: C3, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 8}
+  - {designator: C5, name: E2, electrical_type: input, side: left, group: address, source_page: 8}
+package:
+  footprint_name: WLCSP8_107X096_ST_CT
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference: {item: A1 position and orientation dot, page: 8, table_or_figure: 'Figure 6, marking side', note: A1 is upper left. The top
+      model index is within 0.005 mm of the drawn centerline on the A1 side.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 1.073}
+    body_width: {nom: 0.959}
+    body_height: {min: 0.3, nom: 0.315, max: 0.33}
+    standoff: {nom: 0.115}
+    lead_width: {nom: 0.16}
+    pitch: {nom: 0.4}
+    pin_count: 8
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 46
+    pads:
+    - {designator: A1, x_mm: -0.4, y_mm: 0.3465, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A3, x_mm: 0.0, y_mm: 0.3465, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A5, x_mm: 0.4, y_mm: 0.3465, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B2, x_mm: -0.2, y_mm: 0.0, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B4, x_mm: 0.2, y_mm: 0.0, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C1, x_mm: -0.4, y_mm: -0.3465, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C3, x_mm: 0.0, y_mm: -0.3465, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C5, x_mm: 0.4, y_mm: -0.3465, width_mm: 0.16, height_mm: 0.16, shape: round, solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.15
+    - 0.16
+    - 0.19
+    lead_color:
+    - 0.74
+    - 0.76
+    - 0.78

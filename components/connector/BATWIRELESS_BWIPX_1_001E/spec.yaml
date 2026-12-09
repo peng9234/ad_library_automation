@@ -1,0 +1,78 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: BATWIRELESS_BWIPX_1_001E
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: RF coax receptacle
+  description: IPEX Gen-1 SMT micro coaxial receptacle
+  manufacturer: BATWireless
+  mpn: BWIPX-1-001E
+  datasheet_file: Datasheet/Connector_Electromechanical/BWIPX-1-001E_BATWireless.pdf
+  datasheet_revision: '7'
+  datasheet_text_mode: visual_cad
+  package_variant: 20279-001E-01 MHF receptacle
+sources:
+  - item: Ordering code and document identity
+    page: 1
+    table_or_figure: Cover identification
+    note: BAT Wireless BWIPX-1-001E datasheet.
+  - item: Package outline and dimensions
+    page: 2
+    table_or_figure: Drawing 20279, assembly drawing and section X-X
+    note: Molded housing 2.60 × 2.60, shifted +0.25 in Y to center the 3.10 envelope. Ground tab span 3.00, top height 1.25, sleeve Ø2.00 and center contact Ø0.50. Collar and center contact are simplified
+      solids.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 2
+    table_or_figure: Drawing 20279, Recommended Footprint Pattern
+    note: Visual review of the embedded scanned drawing on p2 confirms 20279 revision 7. The ground lands are centered at ±1.475 in X. Signal land inner edge is 1.00 from the ground-land centerline. All Y coordinates include the +0.25 datum shift. Copper exclusion around the feed is shown as hatched in the source.
+symbol:
+  name: BATWIRELESS_BWIPX_1_001E
+  style: connector
+  pins:
+    - {designator: '1', name: RF_SIG, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '2', name: GND, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '3', name: GND, electrical_type: passive, side: left, group: contacts, source_page: 2}
+package:
+  footprint_name: RF_IPEX_GEN1_BATWIRELESS_BWIPX_1_001E
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 2
+    table_or_figure: Drawing 20279, Recommended Footprint Pattern
+    note: RF signal is pad 1 on the short outward tab below the center, with two ground terminations either side. The model dot is just left of the RF tab.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 2.6}
+    body_width: {nom: 3.1}
+    body_height: {nom: 1.25}
+    pin_count: 3
+    rows: 1
+    cols: 3
+    standoff: {nom: 0.2}
+    lead_span_x: {nom: 3.0}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 2
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: 0.0, y_mm: -1.275, width_mm: 1.0, height_mm: 1.05, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -1.475, y_mm: 0.25, width_mm: 1.05, height_mm: 2.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 1.475, y_mm: 0.25, width_mm: 1.05, height_mm: 2.2, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

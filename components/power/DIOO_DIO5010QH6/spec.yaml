@@ -1,0 +1,91 @@
+schema_version: 1
+part_id: DIOO_DIO5010QH6
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: DIO5010QH6
+  description: Bidirectional USB 2.0 switch with overvoltage protection, DFN-6 1.5 x 1.0 x 0.55 mm
+  manufacturer: DIOO
+  mpn: DIO5010QH6
+  datasheet_file: Datasheet/Power/DIO5010_DIOO.pdf
+  datasheet_revision: Version 1.1
+  datasheet_text_mode: text
+  package_variant: DFN1.5*1*0.55-6
+sources:
+  - item: Order number, package height and document revision
+    page: 2
+    table_or_figure: Ordering Information and page header
+    note: Version 1.1, January 2026.
+  - item: Pin numbering and bidirectional data paths
+    page: 4
+    table_or_figure: Figure 1 and pin function table
+  - item: Mechanical package and keyed Pin 1 dimensions
+    page: 11
+    table_or_figure: Section 9.2, DFN1.5*1*0.55-6
+    note: Use D for X, E for Y, A for overall height, A1 for standoff, A3 for leadframe thickness and L for
+      regular terminals. Pin 1 length L1 is 0.375–0.475 mm (0.425 mm nominal), with the 0.10 mm H reference
+      chamfer on its inner upper corner in PCB top view. The STEP approximates the undimensioned tip corner
+      relief and visible end-face leadframe features.
+  - item: IPC nominal calculation
+    page: 11
+    table_or_figure: IPC-7351B Table 3-16, Density B
+    note: Use drawing b 0.15–0.25, D 0.95–1.05, L 0.30–0.40 and L1 0.375–0.475 mm. With F 0.10 and P 0.05 mm,
+      the regular-row RSS inner gap is 0.12984 mm. Relieve heels to ±0.085 mm and shorten toes to x = ±0.655
+      mm (regular) or −0.575 mm (Pin 1) to preserve terminal overlap and 0.17 mm opposing copper clearance.
+      Round calculated transverse X = 0.22 mm. Use 0.035 mm mask expansion and keep all six apertures enabled.
+symbol:
+  name: DIOO_DIO5010QH6
+  style: ic_box
+  pins:
+    - {designator: '1', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}
+    - {designator: '6', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+    - {designator: '2', name: DSN, electrical_type: io, side: left, group: system_usb, source_page: 4}
+    - {designator: '3', name: DSP, electrical_type: io, side: left, group: system_usb, source_page: 4}
+    - {designator: '5', name: DN, electrical_type: io, side: right, group: connector_usb, source_page: 4}
+    - {designator: '4', name: DP, electrical_type: io, side: right, group: connector_usb, source_page: 4}
+package:
+  footprint_name: DFN6_1X1P5_DIO5010QH6
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Laser dot at upper-left Pin 1, with keyed metal terminal
+    page: 11
+    table_or_figure: Section 9.2, DFN1.5*1*0.55-6
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 0.95, nom: 1, max: 1.05}
+    body_width: {min: 1.45, nom: 1.5, max: 1.55}
+    body_height: {min: 0.5, nom: 0.55, max: 0.6}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {min: 0.45, nom: 0.5, max: 0.55}
+    lead_length: {min: 0.3, nom: 0.35, max: 0.4}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {nom: 0.127}
+    pin_count: 6
+  land_pattern:
+    include_reference_outline: false
+    source: ipc_nominal
+    ipc_density: B
+    courtyard_excess_mm: 0.2501
+    no_recommended_pattern_reason: The manufacturer package drawing has no PCB land pattern. Apply IPC-7351B
+      Table 3-16 Density B with 0.10 mm fabrication and 0.05 mm placement allowances. Use individually dimensioned
+      lands for the keyed terminal and the 0.17 mm opposing copper gap.
+    source_page: 11
+    pads:
+      - {designator: '1', x_mm: -0.33, y_mm: 0.5, width_mm: 0.49, height_mm: 0.22, shape: rounded_rect, solder_mask_expansion_mm: 0.035}
+      - {designator: '2', x_mm: -0.37, y_mm: 0, width_mm: 0.57, height_mm: 0.22, shape: rounded_rect, solder_mask_expansion_mm: 0.035}
+      - {designator: '3', x_mm: -0.37, y_mm: -0.5, width_mm: 0.57, height_mm: 0.22, shape: rounded_rect, solder_mask_expansion_mm: 0.035}
+      - {designator: '4', x_mm: 0.37, y_mm: -0.5, width_mm: 0.57, height_mm: 0.22, shape: rounded_rect, solder_mask_expansion_mm: 0.035}
+      - {designator: '5', x_mm: 0.37, y_mm: 0, width_mm: 0.57, height_mm: 0.22, shape: rounded_rect, solder_mask_expansion_mm: 0.035}
+      - {designator: '6', x_mm: 0.37, y_mm: 0.5, width_mm: 0.57, height_mm: 0.22, shape: rounded_rect, solder_mask_expansion_mm: 0.035}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

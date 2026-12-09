@@ -1,0 +1,75 @@
+schema_version: 1
+part_id: ONSEMI_MMBT5551LT1G
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:三极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MMBT5551LT1G
+  description: 160 V 600 mA NPN transistor
+  manufacturer: onsemi
+  mpn: MMBT5551LT1G
+  datasheet_file: Datasheet/Discrete_Passive/MMBT5551LT1G_onsemi.pdf
+  datasheet_revision: Rev. 12
+  datasheet_text_mode: text
+  package_variant: SOT-23 (TO-236)
+  datasheet_manufacturer_match: ON Semiconductor
+sources:
+- item: identity and ordering
+  page: 1
+  table_or_figure: Ordering Information and marking diagram
+  note: MMBT5550LT1/D, October 2016, Rev. 12. Use the MMBT5551LT1G row, excluding the automotive S prefix.
+- item: mechanical package and terminal functions
+  page: 6
+  table_or_figure: SOT-23 CASE 318-08 ISSUE AR, STYLE 6
+  note: 1=B, 2=E, 3=C. Rotate top view clockwise. E and D align with PCB X and Y, HE gives span X, e is the spacing
+    between the two pins on the same row. L is the seating foot length.
+- item: recommended copper
+  page: 6
+  table_or_figure: Recommended Soldering Footprint
+  note: 0.90 × 0.80 in the rotated view, outside X span 2.90, centers ±1.00 mm and pair pitch 0.95 mm.
+symbol:
+  name: ONSEMI_MMBT5551LT1G
+  style: discrete
+  graphic_template: bjt_npn
+  pins:
+  - {designator: '1', name: B, electrical_type: input, side: left, group: base, source_page: 6}
+  - {designator: '2', name: E, electrical_type: passive, side: bottom, group: emitter, source_page: 6}
+  - {designator: '3', name: C, electrical_type: passive, side: top, group: collector, source_page: 6}
+package:
+  footprint_name: SOT23_3_ONSEMI_MMBT5551LT1G
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 6
+    table_or_figure: Top View (Style 6)
+    note: Base 1 upper-left in the rotated PCB view.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.2, nom: 1.3, max: 1.4}
+    body_width: {min: 2.8, nom: 2.9, max: 3.04}
+    body_height: {min: 0.89, nom: 1.0, max: 1.11}
+    standoff: {min: 0.01, nom: 0.06, max: 0.1}
+    pitch: {min: 1.78, nom: 1.9, max: 2.04}
+    lead_span_x: {min: 2.1, nom: 2.4, max: 2.64}
+    lead_width: {min: 0.37, nom: 0.44, max: 0.5}
+    lead_length: {min: 0.3, nom: 0.43, max: 0.55}
+    lead_thickness: {min: 0.08, nom: 0.14, max: 0.2}
+    pin_count: 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 6
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.0, y_mm: 0.95, width_mm: 0.9, height_mm: 0.8, shape: rect}
+    - {designator: '2', x_mm: -1.0, y_mm: -0.95, width_mm: 0.9, height_mm: 0.8, shape: rect}
+    - {designator: '3', x_mm: 1.0, y_mm: 0.0, width_mm: 0.9, height_mm: 0.8, shape: rect}
+  model3d:
+    generator: freecad_parametric

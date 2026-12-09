@@ -1,0 +1,97 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: SMSWITCH_SMQP_04B_TP
+category: switch
+metadata:
+  designator_prefix: S
+  component_type: S:开关
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 4-position DIP switch
+  description: 4-position piano through-hole DIP switch
+  manufacturer: SMSwitch
+  mpn: SMQP-04B-TP
+  datasheet_file: Datasheet/Connector_Electromechanical/SMQP-04B-TP_SMSwitch.pdf
+  datasheet_revision: '2023-04-14'
+  datasheet_text_mode: visual_cad
+  package_variant: SMQP-04 B (straight pin, blue), TP (tube)
+sources:
+  - item: Ordering and document identity
+    page: 2
+    table_or_figure: SMQP type selection table
+    note: The document cover (PDF p1) identifies SM SWITCH. Position 04, color/pin B (blue straight), TP tube. No printed
+      revision in this copy. The PDF modification date is 2023-04-14.
+  - item: Package dimensions and land pattern, visual review
+    page: 3
+    table_or_figure: SMQP-04 outline, schematic and P.C.B. LAYOUT
+    note: 11.58 × 9.90 molded package, seated height 8.90, tail 3.70, leads 0.56 × 0.18 nominal. Pusher extends toward
+      −Y, so pin rows are shifted +0.74 relative to the complete 11.38 envelope. The indicated 1.5 projection is rounded.
+      Ø1.00 finished on a 2.54 × 7.62 grid, with library 1.65 OD. The four switch pairs use same-column terminals.
+symbol:
+  name: SMSWITCH_SMQP_04B_TP
+  style: ic_box
+  graphic_template: switch_dip_4p
+  pins:
+    - {designator: '1', name: SW1_A, electrical_type: passive, side: left, group: switch_contacts, source_page: 3}
+    - {designator: '2', name: SW2_A, electrical_type: passive, side: left, group: switch_contacts, source_page: 3}
+    - {designator: '3', name: SW3_A, electrical_type: passive, side: left, group: switch_contacts, source_page: 3}
+    - {designator: '4', name: SW4_A, electrical_type: passive, side: left, group: switch_contacts, source_page: 3}
+    - {designator: '8', name: SW1_B, electrical_type: passive, side: right, group: switch_contacts, source_page: 3}
+    - {designator: '7', name: SW2_B, electrical_type: passive, side: right, group: switch_contacts, source_page: 3}
+    - {designator: '6', name: SW3_B, electrical_type: passive, side: right, group: switch_contacts, source_page: 3}
+    - {designator: '5', name: SW4_B, electrical_type: passive, side: right, group: switch_contacts, source_page: 3}
+package:
+  footprint_name: SW_DIP_4P_254_THT_SMSWITCH_SMQP_04B
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 3
+    table_or_figure: SMQP-04 outline, schematic and P.C.B. LAYOUT
+    note: Position 1 is leftmost. Use the library DIP numbering with pin 1 at lower left and successive pairs across
+      the 7.62 mm rows.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 11.43, nom: 11.58, max: 11.73}
+    body_width: {min: 11.23, nom: 11.38, max: 11.53}
+    body_height: {min: 8.75, nom: 8.9, max: 9.05}
+    pitch: {nom: 2.54}
+    pin_count: 8
+    rows: 2
+    cols: 4
+    tht_pin_tail_length: {min: 3.55, nom: 3.7, max: 3.85}
+    tht_lead_diameter: {nom: 0.588218}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -3.81, y_mm: -3.07, width_mm: 1.65, height_mm: 1.65, shape: rect, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '2', x_mm: -1.27, y_mm: -3.07, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '3', x_mm: 1.27, y_mm: -3.07, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '4', x_mm: 3.81, y_mm: -3.07, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '8', x_mm: -3.81, y_mm: 4.55, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '7', x_mm: -1.27, y_mm: 4.55, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '6', x_mm: 1.27, y_mm: 4.55, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '5', x_mm: 3.81, y_mm: 4.55, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.12
+      - 0.32
+      - 0.69

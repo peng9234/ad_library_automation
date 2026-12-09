@@ -1,0 +1,141 @@
+schema_version: 1
+part_id: GIGADEVICE_GD30BM2016CTTR_I02
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: GD30BM2016CTTR-I02
+  description: 3- to 16-cell battery monitor and protector, TQFP-48, factory I2C, CRC enabled, REG1 3.3 V
+  manufacturer: GigaDevice
+  mpn: GD30BM2016CTTR-I02
+  datasheet_file: Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice.pdf
+  datasheet_revision: Rev1.5
+  datasheet_text_mode: text
+  package_variant: TQFP-48
+sources:
+  - item: Package top view and pin labels
+    page: 5
+    table_or_figure: Section 4.1 TQFP-48 Top View
+  - item: Electrical pins 1–6
+    page: 5
+    table_or_figure: Section 4.2
+  - item: Electrical pins 7–32
+    page: 6
+    table_or_figure: Section 4.2
+    note: I/O type is retained for multiplexed pins. On SPI symbols, pins 26, 27 and 29 also show their factory
+      SPI functions. On I2C symbols, ADDR identifies the documented alternate I2C address function of pin 28.
+  - item: Electrical pins 33–48
+    page: 7
+    table_or_figure: Section 4.2
+  - item: No-connect instructions
+    page: 44
+    table_or_figure: Section 17.3
+    note: Leave both NC pins open. Pin 19 is reserved for OTP programming.
+  - item: Mechanical package and gull-wing profile
+    page: 45
+    table_or_figure: Section 18.1 TQFP-48 outline and Detail F
+  - item: Mechanical nominal dimensions and tolerances
+    page: 46
+    table_or_figure: Table 8
+    note: A nominal and lower limit use A1 + A2, giving 1.50 and 1.40 mm. A max is 1.60 mm. Use plated lead
+      b and c, lead foot L, pitch e, D/E for overall span and D1/E1 for body.
+  - item: Factory interface, CRC and REG1 LDO defaults
+    page: 47
+    table_or_figure: Section 19
+    note: GD30BM2016CTTR-I02 defaults to I2C, CRC enabled, REG1 3.3 V.
+  - item: Tape and Reel order number and revision
+    page: 48
+    table_or_figure: Section 20 and footer
+    note: Rev1.5 dated December 15, 2025. This is the CTTR order code with 3000 parts per reel.
+symbol:
+  name: GIGADEVICE_GD30BM2016CTTR_I02
+  style: ic_box
+  pins:
+    - {designator: '26', name: SCL, electrical_type: io, side: right, group: serial_port, source_page: 6}
+    - {designator: '27', name: SDA, electrical_type: io, side: right, group: serial_port, source_page: 6}
+    - {designator: '28', name: SPI_MOSI/ADDR, electrical_type: io, side: right, group: serial_port, source_page: 6}
+    - {designator: '29', name: CFETOFF, electrical_type: io, side: right, group: fet_control, source_page: 6}
+    - {designator: '48', name: VC16, electrical_type: input, side: left, group: cell_voltage, source_page: 7}
+    - {designator: '1', name: VC15, electrical_type: input, side: left, group: cell_voltage, source_page: 5}
+    - {designator: '2', name: VC14, electrical_type: input, side: left, group: cell_voltage, source_page: 5}
+    - {designator: '3', name: VC13, electrical_type: input, side: left, group: cell_voltage, source_page: 5}
+    - {designator: '4', name: VC12, electrical_type: input, side: left, group: cell_voltage, source_page: 5}
+    - {designator: '5', name: VC11, electrical_type: input, side: left, group: cell_voltage, source_page: 5}
+    - {designator: '6', name: VC10, electrical_type: input, side: left, group: cell_voltage, source_page: 5}
+    - {designator: '7', name: VC9, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '8', name: VC8, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '9', name: VC7, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '10', name: VC6, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '11', name: VC5, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '12', name: VC4, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '13', name: VC3, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '14', name: VC2, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '15', name: VC1, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '16', name: VC0, electrical_type: input, side: left, group: cell_voltage, source_page: 6}
+    - {designator: '18', name: SRP, electrical_type: input, side: left, group: current_sense, source_page: 6}
+    - {designator: '20', name: SRN, electrical_type: input, side: left, group: current_sense, source_page: 6}
+    - {designator: '21', name: TS1, electrical_type: io, side: left, group: temperature, source_page: 6}
+    - {designator: '22', name: TS2, electrical_type: io, side: left, group: temperature, source_page: 6}
+    - {designator: '23', name: TS3, electrical_type: io, side: left, group: temperature, source_page: 6}
+    - {designator: '33', name: RST_SHUT, electrical_type: input, side: left, group: reset, source_page: 7}
+    - {designator: '47', name: BAT, electrical_type: input, side: top, group: supply, source_page: 7}
+    - {designator: '36', name: REGIN, electrical_type: input, side: top, group: supply, source_page: 7}
+    - {designator: '24', name: REG18, electrical_type: output, side: top, group: regulators, source_page: 6}
+    - {designator: '35', name: REG1, electrical_type: output, side: top, group: regulators, source_page: 7}
+    - {designator: '34', name: REG2, electrical_type: output, side: top, group: regulators, source_page: 7}
+    - {designator: '37', name: BREG, electrical_type: output, side: top, group: regulators, source_page: 7}
+    - {designator: '46', name: CP1, electrical_type: io, side: top, group: charge_pump, source_page: 7}
+    - {designator: '17', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 6}
+    - {designator: '19', name: NC, electrical_type: nc, side: bottom, group: no_connect, source_page: 6}
+    - {designator: '44', name: NC, electrical_type: nc, side: bottom, group: no_connect, source_page: 7}
+    - {designator: '25', name: ALERT, electrical_type: io, side: right, group: alert, source_page: 6}
+    - {designator: '31', name: DCHG, electrical_type: io, side: right, group: fet_control, source_page: 6}
+    - {designator: '32', name: DDSG, electrical_type: io, side: right, group: fet_control, source_page: 6}
+    - {designator: '30', name: DFETOFF, electrical_type: io, side: right, group: fet_control, source_page: 6}
+    - {designator: '45', name: CHG, electrical_type: output, side: right, group: fet_drivers, source_page: 7}
+    - {designator: '43', name: DSG, electrical_type: output, side: right, group: fet_drivers, source_page: 7}
+    - {designator: '40', name: PCHG, electrical_type: output, side: right, group: fet_drivers, source_page: 7}
+    - {designator: '39', name: PDSG, electrical_type: output, side: right, group: fet_drivers, source_page: 7}
+    - {designator: '38', name: FUSE, electrical_type: io, side: right, group: pack_monitor, source_page: 7}
+    - {designator: '42', name: PACK, electrical_type: input, side: right, group: pack_monitor, source_page: 7}
+    - {designator: '41', name: LD, electrical_type: io, side: right, group: pack_monitor, source_page: 7}
+package:
+  footprint_name: TQFP48_7X7_GD30BM2016CTTR_I02
+  family: qfp
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 is the uppermost lead of the left row in the electrical top view
+    page: 5
+    table_or_figure: Section 4.1 TQFP-48 Top View
+    note: Rotate the page 45 package outline clockwise by 90 degrees to match the electrical top view.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 6.95, nom: 7, max: 7.05}
+    body_width: {min: 6.95, nom: 7, max: 7.05}
+    body_height: {min: 1.4, nom: 1.5, max: 1.6}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    pitch: {nom: 0.5}
+    lead_span_x: {min: 8.9, nom: 9, max: 9.1}
+    lead_span_y: {min: 8.9, nom: 9, max: 9.1}
+    lead_length: {min: 0.45, nom: 0.6, max: 0.75}
+    lead_width: {min: 0.17, nom: 0.22, max: 0.27}
+    lead_thickness: {min: 0.09, nom: 0.15, max: 0.2}
+    pin_count: 48
+    rows: 12
+    cols: 12
+  land_pattern:
+    include_reference_outline: false
+    source: ipc_nominal
+    ipc_density: B
+    courtyard_excess_mm: 0.2501
+    no_recommended_pattern_reason: The manufacturer package drawing has no PCB land pattern. Apply IPC-7351B
+      Table 3-3 Density B with 0.10 mm fabrication and 0.05 mm placement allowances.
+  model3d:
+    generator: freecad_parametric

@@ -1,0 +1,75 @@
+schema_version: 1
+part_id: RO_SS8550
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:三极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SS8550
+  description: 25 V 1.5 A PNP bipolar transistor, SOT-23
+  manufacturer: R+O
+  mpn: SS8550
+  datasheet_file: Datasheet/Discrete_Passive/SS8550_RO.pdf
+  datasheet_revision: Rev:2.0
+  package_variant: SOT-23
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: part identity, pinout and visible revision
+  page: 1
+  table_or_figure: Function Diagram and Maximum Ratings
+  note: Marking Y2. Visible Rev:2.0 supersedes the hidden Rev:1.1 PDF text.
+- item: ordering and gain classification
+  page: 2
+  table_or_figure: Ordering Information; Classification Of hFE
+- item: mechanical package
+  page: 3
+  table_or_figure: Package Outline Dimensions (SOT-23)
+  note: Rotate the top view clockwise by 90 degrees. E is PCB X, D is PCB Y, E1 is terminal span X, L1 is the flat contact
+    length and e1 is the two-lead pitch. A=1.025 mm and A1=0.05 mm.
+- item: recommended copper
+  page: 3
+  table_or_figure: Suggested Pad Layout
+  note: K x J = 0.90 x 0.80 mm; M=2.00 mm and N=1.90 mm.
+symbol:
+  name: RO_SS8550
+  style: discrete
+  graphic_template: bjt_pnp
+  pins:
+  - {designator: '1', name: B, electrical_type: input, side: left, group: base, source_page: 1}
+  - {designator: '2', name: E, electrical_type: passive, side: bottom, group: emitter, source_page: 1}
+  - {designator: '3', name: C, electrical_type: passive, side: top, group: collector, source_page: 1}
+package:
+  footprint_name: SOT23_3_RO_SS8550
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.2, nom: 1.3, max: 1.4}
+    body_width: {min: 2.8, nom: 2.9, max: 3.0}
+    body_height: {min: 0.9, nom: 1.025, max: 1.15}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {min: 1.8, nom: 1.9, max: 2}
+    lead_span_x: {min: 2.25, nom: 2.4, max: 2.55}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.2}
+    pin_count: 3
+  land_pattern:
+    source: datasheet_recommended
+    include_reference_outline: false
+    source_page: 3
+    pads:
+    - {designator: '1', x_mm: -1, y_mm: 0.95, width_mm: 0.9, height_mm: 0.8, shape: rect}
+    - {designator: '2', x_mm: -1, y_mm: -0.95, width_mm: 0.9, height_mm: 0.8, shape: rect}
+    - {designator: '3', x_mm: 1, y_mm: 0, width_mm: 0.9, height_mm: 0.8, shape: rect}
+  model3d:
+    generator: freecad_parametric
+  pin1_reference:
+    item: Pin 1 reference
+    page: 1
+    table_or_figure: Function Diagram
+    note: Base 1 is upper-left after clockwise rotation.

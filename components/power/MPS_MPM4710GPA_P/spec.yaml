@@ -1,0 +1,94 @@
+schema_version: 1
+part_id: MPS_MPM4710GPA_P
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MPM4710GPA-P
+  description: 6 V, 1 A, 2 MHz synchronous buck-boost power module
+  manufacturer: Monolithic Power Systems
+  mpn: MPM4710GPA-P
+  datasheet_file: Datasheet/Power/MPM4710GPA-P_MPS.pdf
+  datasheet_revision: Rev. 1.0
+  package_variant: ECLGA-14
+  datasheet_manufacturer_match: MonolithicPower.com
+  datasheet_mpn_match: MPM4710GPA
+  datasheet_url: https://www.monolithicpower.com/en/products/mpm4710.html
+sources:
+- item: Orderable MPN
+  page: 2
+  table_or_figure: Ordering Information and MPS product order listing
+  note: The sheet lists MPM4710GPA and -Z reel information. The filename specifies -P, which MPS lists as the same package in another reel size.
+- item: Pin functions
+  page: 3
+  table_or_figure: Pin Functions and page 2 Package Reference
+  note: AGND on page 2 is the name used in the functional description for pin 6; the table label ANGD is a transposition. SW1 and SW2 are test
+    points and may float.
+- item: Mechanical dimensions and recommended lands
+  page: 16
+  table_or_figure: ECLGA-14 package drawing, JEDEC MO-303
+  note: Reflect the bottom view in X. Outer side and top/bottom row center distances are 1.85 mm; use the 1.00 mm length for PGND pin 12. Native
+    Pin 1 copper is rectangular within the guide envelope; the STEP contact has the 0.15 mm chamfer. Modeled package stack uses the 0.26 mm substrate
+    and 1.21 mm total height range midpoints.
+symbol:
+  name: MPS_MPM4710GPA_P
+  style: ic_box
+  pins:
+  - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '14', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '5', name: VCC, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '6', name: AGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '12', name: PGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '2', name: EN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '3', name: MODE/SYNC, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '7', name: NC, electrical_type: no_connect, side: left, group: unused, source_page: 3}
+  - {designator: '9', name: VOUT, electrical_type: output, side: right, group: output, source_page: 3}
+  - {designator: '10', name: VOUT, electrical_type: output, side: right, group: output, source_page: 3}
+  - {designator: '8', name: FB, electrical_type: input, side: right, group: output, source_page: 3}
+  - {designator: '4', name: PG, electrical_type: output, side: right, group: output, source_page: 3}
+  - {designator: '13', name: SW1, electrical_type: passive, side: right, group: switch-test, source_page: 3}
+  - {designator: '11', name: SW2, electrical_type: passive, side: right, group: switch-test, source_page: 3}
+package:
+  footprint_name: ECLGA_14_2P5X2P5_MPS_MPM4710GPA_P
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 16
+    table_or_figure: Package drawing top view and underside chamfer
+  dimensions:
+    body_length: {min: 2.4, nom: 2.5, max: 2.6}
+    body_width: {min: 2.4, nom: 2.5, max: 2.6}
+    body_height: {min: 1.11, nom: 1.21, max: 1.31}
+    standoff: {nom: 0}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.4, nom: 0.45, max: 0.5}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    pin_count: 14
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 16
+    pads:
+    - {designator: '1', x_mm: -0.925, y_mm: 0.25, width_mm: 0.45, height_mm: 0.25}
+    - {designator: '2', x_mm: -0.925, y_mm: -0.25, width_mm: 0.45, height_mm: 0.25}
+    - {designator: '3', x_mm: -1.0, y_mm: -0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '4', x_mm: -0.5, y_mm: -0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '5', x_mm: 0.0, y_mm: -0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '6', x_mm: 0.5, y_mm: -0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '7', x_mm: 1.0, y_mm: -0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '8', x_mm: 0.925, y_mm: -0.25, width_mm: 0.45, height_mm: 0.25}
+    - {designator: '9', x_mm: 0.925, y_mm: 0.25, width_mm: 0.45, height_mm: 0.25}
+    - {designator: '10', x_mm: 1.0, y_mm: 0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '11', x_mm: 0.5, y_mm: 0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '12', x_mm: 0, y_mm: 0.65, width_mm: 0.25, height_mm: 1}
+    - {designator: '13', x_mm: -0.5, y_mm: 0.925, width_mm: 0.25, height_mm: 0.45}
+    - {designator: '14', x_mm: -1.0, y_mm: 0.925, width_mm: 0.25, height_mm: 0.45}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

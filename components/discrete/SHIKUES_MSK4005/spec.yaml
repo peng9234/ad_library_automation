@@ -1,0 +1,89 @@
+schema_version: 1
+part_id: SHIKUES_MSK4005
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MSK4005
+  description: 40 V 0.5 A Schottky barrier diode, SOD-523
+  manufacturer: Shikues
+  mpn: MSK4005
+  datasheet_file: Datasheet/Discrete_Passive/MSK4005_Shikues.pdf
+  datasheet_revision: REV.08
+  datasheet_text_mode: visual_cad
+  package_variant: SOD-523
+sources:
+- item: visual review of identity and polarity
+  page: 1
+  table_or_figure: Header, package isometric, symbol and footer
+  note: Reviewed at 275 DPI. Shikues MSK4005 is marked KV. The gray top band is at the cathode end.
+- item: visual review of mechanical package
+  page: 3
+  table_or_figure: SOD-523 Package Outline
+  note: Reviewed at 275 DPI. E/B/A/A1 are body X/Y, seated Z and standoff. HE/bp/C are the lead span, width and thickness.
+    The drawn flat tabs extend (HE-E)/2 outside the mold. The resulting 0.125–0.275 mm interval is used for the IPC
+    input. The representative CAD section uses E=1.24, HE=1.68 and a 0.22 mm seating flat. The shallow heel ramp and
+    body edge radii are modeled from the drawing.
+- item: IPC nominal calculation
+  page: 3
+  table_or_figure: IPC-7351B Table 3-2, Density B flat ribbon with short-lead exception
+  note: HE=1.50–1.70, terminal length=0.125–0.275 and width=0.25–0.40 mm. Inner gap limits S=1.50-2(0.275)=0.95 and
+    1.70-2(0.125)=1.45. Project F=0.10, P=0.05. Toe 0.35, short heel 0.15, side 0.03 mm. Z=1.50+0.70+RSS(0.20,F,P)=2.4291;
+    G=1.45-0.30-RSS(0.50,F,P)=0.6377; X=0.25+0.06+RSS(0.15,F,P)=0.4971 mm. Land length=(Z-G)/2 and centers=±(Z+G)/4.
+    Courtyard excess 0.25 mm.
+symbol:
+  name: SHIKUES_MSK4005
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD523_SHIKUES_MSK4005
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 1
+    table_or_figure: Top isometric and circuit symbol
+    note: Band and circuit bar are left. Library numbering assigns 1=K, 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.15, nom: 1.24, max: 1.25}
+    body_width: {min: 0.7, nom: 0.8, max: 0.9}
+    body_height: {min: 0.6, nom: 0.65, max: 0.7}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    lead_span_x: {min: 1.5, nom: 1.68, max: 1.7}
+    lead_width: {min: 0.25, nom: 0.325, max: 0.4}
+    lead_length: {min: 0.125, nom: 0.22, max: 0.275}
+    lead_thickness: {min: 0.09, nom: 0.12, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: ipc_nominal
+    source_page: 3
+    include_reference_outline: false
+    ipc_density: B
+    no_recommended_pattern_reason: Pages 1–2 give package identity and characteristics. Page 3 gives the SOD-523 outline
+      only.
+    pads:
+    - {designator: '1', x_mm: -0.7667, y_mm: 0, width_mm: 0.8957, height_mm: 0.4971, shape: rect}
+    - {designator: '2', x_mm: 0.7667, y_mm: 0, width_mm: 0.8957, height_mm: 0.4971, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -0.49
+      - -0.29
+      - 0.635
+      size_mm:
+      - 0.14
+      - 0.58
+      - 0.015

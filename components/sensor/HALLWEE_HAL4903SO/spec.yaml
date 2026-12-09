@@ -1,0 +1,85 @@
+schema_version: 1
+part_id: HALLWEE_HAL4903SO
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: Linear Hall, 2.5–6.5 V, 3.9 mV/Gs typ.
+  comment: HAL4903SO
+  description: Ratiometric linear Hall sensor with analog output
+  manufacturer: Hallwee
+  mpn: HAL4903SO
+  datasheet_file: components/sensor/HALLWEE_HAL4903SO/Hallwee_HAL4903_V3.3.pdf
+  datasheet_revision: V3.3
+  package_variant: SOT-23-3L
+  datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/0e0c52da3d322bef658b307ba71e03a5.pdf
+sources:
+- item: Exact SO order option and sensitivity
+  page: 3
+  table_or_figure: Sections 9 and 11
+  note: V3.3 prints HAL4903 SO as an independent 3000-piece SOT-23-3L order line. Typical sensitivity is 3.9 mV/Gs at 3.3 V.
+    The supplied HAL4903SO_Hallwee.pdf V2.3, PDF p. 5, gives the SO suffix in an abbreviated family order row.
+- item: Pin functions and electrical supply
+  page: 1
+  table_or_figure: Sections 5 and 7 (supply on PDF p. 2)
+  note: 1=VDD, 2=Gnd, 3=Out. Both V3.3 and the supplied Hallwee V2.3 PDF pp. 2 and 6 agree on the pin names and package ordering.
+- item: Package outline and numbered top view
+  page: 4
+  table_or_figure: Section 12, SOT-23 SO
+  note: In the drawn top view, the two leads on the bottom edge are 1 then 3 from left to right, and 2 is the sole upper lead.
+    Rotate the physical top view 90° clockwise on the PCB, putting 1 at upper left, 3 at lower left, and 2 at right center.
+    Mold length 2.92 mm in Y, width 1.60 mm in X, lead span 2.80 mm in X and pitch 0.95 mm along Y.
+- item: IPC nominal calculation
+  page: 4
+  table_or_figure: IPC-7351B Table 3-2, gull-wing coarse, density B
+  note: Span 2.65–2.95 mm, terminal length 0.30–0.60 mm, terminal width 0.30–0.50 mm. With fabrication 0.10 mm,
+    placement 0.05 mm, toe and heel goals 0.35 mm each, and side goal 0.03 mm, RSS gives outer span Z=3.670156 mm,
+    inner gap G=0.743082 mm, pad width 0.589129 mm, and pad-center X=±1.103310 mm. Rounded PCB copper
+    is 1.4636 × 0.5892 mm, centered at ±1.1033 mm. Terminal foot in the 3D model is a representative 0.52 mm
+    within the drawing range, and the body index is a CAD orientation aid. The production body carries the 493XX text.
+symbol:
+  name: HALLWEE_HAL4903SO
+  style: ic_box
+  pins:
+  - {designator: '1', name: VDD, electrical_type: power, side: top, group: supply, source_page: 1}
+  - {designator: '2', name: Gnd, electrical_type: ground, side: bottom, group: ground, source_page: 1}
+  - {designator: '3', name: Out, electrical_type: output, side: right, group: analog, source_page: 1}
+package:
+  footprint_name: SOT23_3_SO_HALLWEE_HAL4903
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 top-view orientation
+    page: 4
+    table_or_figure: Section 12, SOT-23 SO
+    note: Pin 1 is the upper-left land in the rotated PCB view and shares its terminal row with Pin 3.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 1.60, min: 1.50, max: 1.70}
+    body_width: {nom: 2.92, min: 2.82, max: 3.02}
+    body_height: {nom: 1.10, min: 1.05, max: 1.15}
+    standoff: {nom: 0.05, min: 0.00, max: 0.10}
+    pitch: {nom: 0.95, min: 0.90, max: 1.00}
+    lead_span_x: {nom: 2.80, min: 2.65, max: 2.95}
+    lead_width: {nom: 0.40, min: 0.30, max: 0.50}
+    lead_length: {nom: 0.52, min: 0.30, max: 0.60}
+    lead_thickness: {nom: 0.15, min: 0.10, max: 0.20}
+    pin_count: 3
+  land_pattern:
+    source: ipc_nominal
+    source_page: 4
+    ipc_density: B
+    no_recommended_pattern_reason: The Hallwee family and exact-device datasheets only show physical terminals for the SO option.
+    pads:
+    - {designator: '1', x_mm: -1.1033, y_mm: 0.95, width_mm: 1.4636, height_mm: 0.5892, shape: rect, solder_mask_expansion_mm: 0.04}
+    - {designator: '2', x_mm: 1.1033, y_mm: 0.0, width_mm: 1.4636, height_mm: 0.5892, shape: rect, solder_mask_expansion_mm: 0.04}
+    - {designator: '3', x_mm: -1.1033, y_mm: -0.95, width_mm: 1.4636, height_mm: 0.5892, shape: rect, solder_mask_expansion_mm: 0.04}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.14, 0.15, 0.16]
+    lead_color: [0.75, 0.77, 0.80]

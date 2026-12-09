@@ -1,0 +1,62 @@
+schema_version: 1
+part_id: KUU_PESD5V0S1BB
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PESD5V0S1BB
+  description: 5 V bidirectional ESD protection diode
+  manufacturer: KUU
+  mpn: PESD5V0S1BB
+  datasheet_file: Datasheet/Protection_ESD/PESD5V0S1BB_KUU.pdf
+  datasheet_revision: Rev.-2.0
+  datasheet_text_mode: text
+  package_variant: SOD-523
+  datasheet_manufacturer_match: Yongyutai
+sources:
+- {item: identity and pinout, page: 1, table_or_figure: Title and Marking Information, note: 'KUU mark and exact part
+    number, bidirectional circuit; marking 5C and two interchangeable terminals.'}
+- {item: mechanical dimensions and recommended copper, page: 5, table_or_figure: Package mechanical data and Suggested
+    Land Pattern, note: 'E and D are body X and Y; E1 total span, A/A1 package height/standoff and L/b/c lead geometry.
+    Use midpoints where the table lacks nominal. Copper 0.60 x 0.70 mm and pitch 1.42 mm.'}
+symbol:
+  name: KUU_PESD5V0S1BB
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: IO1, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: IO2, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD523_KUU_PESD5V0S1BB
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: Title and Marking Information, note: Symmetric
+      terminals; local convention numbers the left contact 1.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 1.1, nom: 1.225, max: 1.35}
+    body_width: {min: 0.68, nom: 0.815, max: 0.95}
+    body_height: {min: 0.5, nom: 0.625, max: 0.75}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    lead_span_x: {min: 1.5, nom: 1.65, max: 1.8}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_length: {min: 0.13, nom: 0.215, max: 0.3}
+    lead_thickness: {min: 0.08, nom: 0.115, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.71, y_mm: 0, width_mm: 0.6, height_mm: 0.7, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+    - {designator: '2', x_mm: 0.71, y_mm: 0, width_mm: 0.6, height_mm: 0.7, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

@@ -1,0 +1,257 @@
+schema_version: 1
+part_id: TI_TUSB501DRFR
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TUSB501DRFR
+  description: Single-channel 5 Gbps USB 3.0 redriver, WSON-8
+  manufacturer: Texas Instruments
+  mpn: TUSB501DRFR
+  datasheet_file: Datasheet/Interface_Comm/TUSB501DRFR_TI.pdf
+  datasheet_revision: ZHCSBD9A
+  package_variant: WSON (DRF)
+sources:
+- item: orderable identity
+  page: 11
+  table_or_figure: Package Option Addendum
+  note: TUSB501DRFR uses WSON (DRF); document revision August 2013.
+- item: pin functions
+  page: 2
+  table_or_figure: DRF top view and Pin Functions
+  note: The thermal contact is ground, assigned logical pin 9 as the original drawing leaves it unnumbered.
+- item: visual review of package outline
+  page: 15
+  table_or_figure: 4205287/E
+  note: Rotate to put pins 1–4 down the left in PCB top view. Nominal lead toes are flush with the package and the
+    inner ends are semicircles.
+- item: visual review of exposed contact
+  page: 16
+  table_or_figure: 4206840/H
+  note: The 1.80 × 0.30 mm metal bar and central 0.50 × 0.50 mm boss share a center. The optional Pin 1 notch radius
+    is approximated from the drawing.
+- item: visual review of recommended land and stencil
+  page: 17
+  table_or_figure: 4209166/C
+  note: The exposed ground land is a 1.80 × 0.30 mm bar with a 0.50 × 0.50 mm central boss. The numbered lands have
+    square toes and R0.14 heels, sampled at uniform angles for the polygon contours. Use 0.065 mm NSMD expansion
+    for 0.09 mm nominal web. The optional via is omitted. The retained 0.25 × 0.80 mm split stencil windows give
+    62.5% coverage on Pin 9.
+symbol:
+  name: TI_TUSB501DRFR
+  style: ic_box
+  pins:
+  - {designator: '1', name: VCC, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '9', name: GND, electrical_type: ground, side: bottom, group: thermal_ground, source_page: 2}
+  - {designator: '2', name: RXP, electrical_type: input, side: left, group: receiver, source_page: 2}
+  - {designator: '3', name: RXN, electrical_type: input, side: left, group: receiver, source_page: 2}
+  - {designator: '5', name: EQ, electrical_type: input, side: left, group: equalization, source_page: 2}
+  - {designator: '8', name: DE, electrical_type: input, side: left, group: equalization, source_page: 2}
+  - {designator: '4', name: OS, electrical_type: input, side: left, group: equalization, source_page: 2}
+  - {designator: '7', name: TXP, electrical_type: output, side: right, group: transmitter, source_page: 2}
+  - {designator: '6', name: TXN, electrical_type: output, side: right, group: transmitter, source_page: 2}
+package:
+  footprint_name: WSON50P200X200X80-9N_TUSB501DRFR
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  units: mm
+  mounting_plane_z_mm: 0
+  polarity_mark_required: true
+  pin1_reference:
+    item: visual review of Pin 1 index
+    page: 15
+    table_or_figure: 4205287/E
+    note: Use functional top-view orientation from page 2.
+  dimensions:
+    body_length: {min: 1.9, nom: 2, max: 2.1}
+    body_width: {min: 1.9, nom: 2, max: 2.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_width: {min: 0.18, nom: 0.24, max: 0.3}
+    lead_thickness: {nom: 0.2}
+    pin_count: 8
+    rows: 4
+    thermal_pad: {designator: '9', length: 0.5, width: 1.8, paste_coverage: 62.5, paste_grid: [2, 1]}
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.8, y_mm: 0.75, width_mm: 0.4, height_mm: 0.24}
+      '2': {x_mm: -0.8, y_mm: 0.25, width_mm: 0.4, height_mm: 0.24}
+      '3': {x_mm: -0.8, y_mm: -0.25, width_mm: 0.4, height_mm: 0.24}
+      '4': {x_mm: -0.8, y_mm: -0.75, width_mm: 0.4, height_mm: 0.24}
+      '5': {x_mm: 0.8, y_mm: -0.75, width_mm: 0.4, height_mm: 0.24}
+      '6': {x_mm: 0.8, y_mm: -0.25, width_mm: 0.4, height_mm: 0.24}
+      '7': {x_mm: 0.8, y_mm: 0.25, width_mm: 0.4, height_mm: 0.24}
+      '8': {x_mm: 0.8, y_mm: 0.75, width_mm: 0.4, height_mm: 0.24}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 17
+    include_reference_outline: false
+    pads:
+    - designator: '1'
+      x_mm: -0.975
+      y_mm: 0.75
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [-1.4, 0.61], [-0.69, 0.61], [-0.679, 0.6104], [-0.6681, 0.6117], [-0.6573, 0.6139],
+        [-0.6467, 0.6169], [-0.6364, 0.6207], [-0.6264, 0.6253], [-0.6169, 0.6306], [-0.6077, 0.6367],
+        [-0.5991, 0.6435], [-0.591, 0.651], [-0.5835, 0.6591], [-0.5767, 0.6677], [-0.5706, 0.6769],
+        [-0.5653, 0.6864], [-0.5607, 0.6964], [-0.5569, 0.7067], [-0.5539, 0.7173], [-0.5517, 0.7281],
+        [-0.5504, 0.739], [-0.55, 0.75], [-0.5504, 0.761], [-0.5517, 0.7719], [-0.5539, 0.7827],
+        [-0.5569, 0.7933], [-0.5607, 0.8036], [-0.5653, 0.8136], [-0.5706, 0.8231], [-0.5767, 0.8323],
+        [-0.5835, 0.8409], [-0.591, 0.849], [-0.5991, 0.8565], [-0.6077, 0.8633], [-0.6169, 0.8694],
+        [-0.6264, 0.8747], [-0.6364, 0.8793], [-0.6467, 0.8831], [-0.6573, 0.8861], [-0.6681, 0.8883],
+        [-0.679, 0.8896], [-0.69, 0.89], [-1.4, 0.89]]
+    - designator: '2'
+      x_mm: -0.975
+      y_mm: 0.25
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [-1.4, 0.11], [-0.69, 0.11], [-0.679, 0.1104], [-0.6681, 0.1117], [-0.6573, 0.1139],
+        [-0.6467, 0.1169], [-0.6364, 0.1207], [-0.6264, 0.1253], [-0.6169, 0.1306], [-0.6077, 0.1367],
+        [-0.5991, 0.1435], [-0.591, 0.151], [-0.5835, 0.1591], [-0.5767, 0.1677], [-0.5706, 0.1769],
+        [-0.5653, 0.1864], [-0.5607, 0.1964], [-0.5569, 0.2067], [-0.5539, 0.2173], [-0.5517, 0.2281],
+        [-0.5504, 0.239], [-0.55, 0.25], [-0.5504, 0.261], [-0.5517, 0.2719], [-0.5539, 0.2827],
+        [-0.5569, 0.2933], [-0.5607, 0.3036], [-0.5653, 0.3136], [-0.5706, 0.3231], [-0.5767, 0.3323],
+        [-0.5835, 0.3409], [-0.591, 0.349], [-0.5991, 0.3565], [-0.6077, 0.3633], [-0.6169, 0.3694],
+        [-0.6264, 0.3747], [-0.6364, 0.3793], [-0.6467, 0.3831], [-0.6573, 0.3861], [-0.6681, 0.3883],
+        [-0.679, 0.3896], [-0.69, 0.39], [-1.4, 0.39]]
+    - designator: '3'
+      x_mm: -0.975
+      y_mm: -0.25
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [-1.4, -0.39], [-0.69, -0.39], [-0.679, -0.3896], [-0.6681, -0.3883], [-0.6573, -0.3861],
+        [-0.6467, -0.3831], [-0.6364, -0.3793], [-0.6264, -0.3747], [-0.6169, -0.3694], [-0.6077, -0.3633],
+        [-0.5991, -0.3565], [-0.591, -0.349], [-0.5835, -0.3409], [-0.5767, -0.3323], [-0.5706, -0.3231],
+        [-0.5653, -0.3136], [-0.5607, -0.3036], [-0.5569, -0.2933], [-0.5539, -0.2827], [-0.5517, -0.2719],
+        [-0.5504, -0.261], [-0.55, -0.25], [-0.5504, -0.239], [-0.5517, -0.2281], [-0.5539, -0.2173],
+        [-0.5569, -0.2067], [-0.5607, -0.1964], [-0.5653, -0.1864], [-0.5706, -0.1769], [-0.5767, -0.1677],
+        [-0.5835, -0.1591], [-0.591, -0.151], [-0.5991, -0.1435], [-0.6077, -0.1367], [-0.6169, -0.1306],
+        [-0.6264, -0.1253], [-0.6364, -0.1207], [-0.6467, -0.1169], [-0.6573, -0.1139], [-0.6681, -0.1117],
+        [-0.679, -0.1104], [-0.69, -0.11], [-1.4, -0.11]]
+    - designator: '4'
+      x_mm: -0.975
+      y_mm: -0.75
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [-1.4, -0.89], [-0.69, -0.89], [-0.679, -0.8896], [-0.6681, -0.8883], [-0.6573, -0.8861],
+        [-0.6467, -0.8831], [-0.6364, -0.8793], [-0.6264, -0.8747], [-0.6169, -0.8694], [-0.6077, -0.8633],
+        [-0.5991, -0.8565], [-0.591, -0.849], [-0.5835, -0.8409], [-0.5767, -0.8323], [-0.5706, -0.8231],
+        [-0.5653, -0.8136], [-0.5607, -0.8036], [-0.5569, -0.7933], [-0.5539, -0.7827], [-0.5517, -0.7719],
+        [-0.5504, -0.761], [-0.55, -0.75], [-0.5504, -0.739], [-0.5517, -0.7281], [-0.5539, -0.7173],
+        [-0.5569, -0.7067], [-0.5607, -0.6964], [-0.5653, -0.6864], [-0.5706, -0.6769], [-0.5767, -0.6677],
+        [-0.5835, -0.6591], [-0.591, -0.651], [-0.5991, -0.6435], [-0.6077, -0.6367], [-0.6169, -0.6306],
+        [-0.6264, -0.6253], [-0.6364, -0.6207], [-0.6467, -0.6169], [-0.6573, -0.6139], [-0.6681, -0.6117],
+        [-0.679, -0.6104], [-0.69, -0.61], [-1.4, -0.61]]
+    - designator: '5'
+      x_mm: 0.975
+      y_mm: -0.75
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [0.55, -0.75], [0.5504, -0.761], [0.5517, -0.7719], [0.5539, -0.7827], [0.5569, -0.7933],
+        [0.5607, -0.8036], [0.5653, -0.8136], [0.5706, -0.8231], [0.5767, -0.8323], [0.5835, -0.8409],
+        [0.591, -0.849], [0.5991, -0.8565], [0.6077, -0.8633], [0.6169, -0.8694], [0.6264, -0.8747],
+        [0.6364, -0.8793], [0.6467, -0.8831], [0.6573, -0.8861], [0.6681, -0.8883], [0.679, -0.8896],
+        [0.69, -0.89], [1.4, -0.89], [1.4, -0.61], [0.69, -0.61], [0.679, -0.6104],
+        [0.6681, -0.6117], [0.6573, -0.6139], [0.6467, -0.6169], [0.6364, -0.6207], [0.6264, -0.6253],
+        [0.6169, -0.6306], [0.6077, -0.6367], [0.5991, -0.6435], [0.591, -0.651], [0.5835, -0.6591],
+        [0.5767, -0.6677], [0.5706, -0.6769], [0.5653, -0.6864], [0.5607, -0.6964], [0.5569, -0.7067],
+        [0.5539, -0.7173], [0.5517, -0.7281], [0.5504, -0.739]]
+    - designator: '6'
+      x_mm: 0.975
+      y_mm: -0.25
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [0.55, -0.25], [0.5504, -0.261], [0.5517, -0.2719], [0.5539, -0.2827], [0.5569, -0.2933],
+        [0.5607, -0.3036], [0.5653, -0.3136], [0.5706, -0.3231], [0.5767, -0.3323], [0.5835, -0.3409],
+        [0.591, -0.349], [0.5991, -0.3565], [0.6077, -0.3633], [0.6169, -0.3694], [0.6264, -0.3747],
+        [0.6364, -0.3793], [0.6467, -0.3831], [0.6573, -0.3861], [0.6681, -0.3883], [0.679, -0.3896],
+        [0.69, -0.39], [1.4, -0.39], [1.4, -0.11], [0.69, -0.11], [0.679, -0.1104],
+        [0.6681, -0.1117], [0.6573, -0.1139], [0.6467, -0.1169], [0.6364, -0.1207], [0.6264, -0.1253],
+        [0.6169, -0.1306], [0.6077, -0.1367], [0.5991, -0.1435], [0.591, -0.151], [0.5835, -0.1591],
+        [0.5767, -0.1677], [0.5706, -0.1769], [0.5653, -0.1864], [0.5607, -0.1964], [0.5569, -0.2067],
+        [0.5539, -0.2173], [0.5517, -0.2281], [0.5504, -0.239]]
+    - designator: '7'
+      x_mm: 0.975
+      y_mm: 0.25
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [0.55, 0.25], [0.5504, 0.239], [0.5517, 0.2281], [0.5539, 0.2173], [0.5569, 0.2067],
+        [0.5607, 0.1964], [0.5653, 0.1864], [0.5706, 0.1769], [0.5767, 0.1677], [0.5835, 0.1591],
+        [0.591, 0.151], [0.5991, 0.1435], [0.6077, 0.1367], [0.6169, 0.1306], [0.6264, 0.1253],
+        [0.6364, 0.1207], [0.6467, 0.1169], [0.6573, 0.1139], [0.6681, 0.1117], [0.679, 0.1104],
+        [0.69, 0.11], [1.4, 0.11], [1.4, 0.39], [0.69, 0.39], [0.679, 0.3896],
+        [0.6681, 0.3883], [0.6573, 0.3861], [0.6467, 0.3831], [0.6364, 0.3793], [0.6264, 0.3747],
+        [0.6169, 0.3694], [0.6077, 0.3633], [0.5991, 0.3565], [0.591, 0.349], [0.5835, 0.3409],
+        [0.5767, 0.3323], [0.5706, 0.3231], [0.5653, 0.3136], [0.5607, 0.3036], [0.5569, 0.2933],
+        [0.5539, 0.2827], [0.5517, 0.2719], [0.5504, 0.261]]
+    - designator: '8'
+      x_mm: 0.975
+      y_mm: 0.75
+      width_mm: 0.45
+      height_mm: 0.19
+      solder_mask_expansion_mm: 0.065
+      paste_mask_expansion_mm: -0.025
+      custom_outline_mm: [
+        [0.55, 0.75], [0.5504, 0.739], [0.5517, 0.7281], [0.5539, 0.7173], [0.5569, 0.7067],
+        [0.5607, 0.6964], [0.5653, 0.6864], [0.5706, 0.6769], [0.5767, 0.6677], [0.5835, 0.6591],
+        [0.591, 0.651], [0.5991, 0.6435], [0.6077, 0.6367], [0.6169, 0.6306], [0.6264, 0.6253],
+        [0.6364, 0.6207], [0.6467, 0.6169], [0.6573, 0.6139], [0.6681, 0.6117], [0.679, 0.6104],
+        [0.69, 0.61], [1.4, 0.61], [1.4, 0.89], [0.69, 0.89], [0.679, 0.8896],
+        [0.6681, 0.8883], [0.6573, 0.8861], [0.6467, 0.8831], [0.6364, 0.8793], [0.6264, 0.8747],
+        [0.6169, 0.8694], [0.6077, 0.8633], [0.5991, 0.8565], [0.591, 0.849], [0.5835, 0.8409],
+        [0.5767, 0.8323], [0.5706, 0.8231], [0.5653, 0.8136], [0.5607, 0.8036], [0.5569, 0.7933],
+        [0.5539, 0.7827], [0.5517, 0.7719], [0.5504, 0.761]]
+    - designator: '9'
+      x_mm: 0.0
+      y_mm: 0.0
+      width_mm: 0.4
+      height_mm: 0.4
+      solder_mask_expansion_mm: 0.065
+      custom_outline_mm:
+      - [-0.25, -0.25]
+      - [-0.15, -0.25]
+      - [-0.15, -0.9]
+      - [0.15, -0.9]
+      - [0.15, -0.25]
+      - [0.25, -0.25]
+      - [0.25, 0.25]
+      - [0.15, 0.25]
+      - [0.15, 0.9]
+      - [-0.15, 0.9]
+      - [-0.15, 0.25]
+      - [-0.25, 0.25]
+      paste_polygons_mm:
+      - [[-0.125, -0.85], [0.125, -0.85], [0.125, -0.05], [-0.125, -0.05]]
+      - [[-0.125, 0.05], [0.125, 0.05], [0.125, 0.85], [-0.125, 0.85]]
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

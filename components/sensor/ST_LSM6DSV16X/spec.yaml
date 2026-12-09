@@ -1,0 +1,108 @@
+schema_version: 1
+part_id: ST_LSM6DSV16X
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: ±16 g, ±4000 °/s, I²C/I3C/SPI
+  comment: LSM6DSV16X
+  description: Six-axis IMU with embedded sensor fusion, Qvar and auxiliary SPI
+  manufacturer: STMicroelectronics
+  mpn: LSM6DSV16X
+  datasheet_file: Datasheet/Sensor/LSM6DSV16X_ST.pdf
+  datasheet_revision: DS13510 - Rev 4
+  package_variant: LGA-14L
+  datasheet_url: https://estore.st.com/en/products/mems-and-sensors/inemo-inertial-modules/lsm6dsv16x.html
+sources:
+- item: Exact order code and package height
+  page: 1
+  table_or_figure: Product summary
+  note: Tray order code LSM6DSV16X. LSM6DSV16XTR is a separate reel code. H=0.830 mm typical.
+- item: Pin functions across three modes
+  page: 11
+  table_or_figure: Table 2
+  note: Pins 2 and 3 are mode-dependent auxiliary/AH/Qvar terminals. Pin 9 also supports DEN or MDRDY depending on interface
+    mode.
+- item: Recommended PCB lands
+  page: 174
+  table_or_figure: Referenced ST TN0018 Rev 8 p. 12 Figure 13
+  note: With 0.250 mm nominal terminal gap along each 0.500 mm pitch row, use the vendor +0.100 mm length and width recommendation
+    (0.575 × 0.350 mm). For this copper gap of 0.150 mm, use +0.035 mm mask expansion per edge, giving 0.080 mm mask
+    web. The guideline’s generic +0.050 mm per edge yields 0.050 mm and conflicts with the 0.075 mm workspace minimum.
+    https://www.st.com/resource/en/technical_note/tn0018-surface-mounting-guidelines-for-mems-sensors-in-an-lga-package-stmicroelectronics.pdf#page=12
+- item: Package outline and coordinates
+  page: 175
+  table_or_figure: Figure 33
+  note: In top view, X=3.000 mm and Y=2.500 mm with H max 0.860. Package contacts 0.475 × 0.250 mm. The 0.100 mm edge
+    setbacks give x=±1.1625 mm and y=±0.9125 mm contact row centers. Local laminate and finish thicknesses are illustrative.
+symbol:
+  name: ST_LSM6DSV16X
+  style: ic_box
+  pins:
+  - {designator: '1', name: SDO/SA0, electrical_type: io, side: left, group: host, source_page: 11}
+  - {designator: '2', name: SDx/AH1/Qvar1, electrical_type: io, side: right, group: auxiliary, source_page: 11}
+  - {designator: '3', name: SCx/AH2/Qvar2, electrical_type: io, side: right, group: auxiliary, source_page: 11}
+  - {designator: '4', name: INT1, electrical_type: output, side: right, group: interrupt, source_page: 11}
+  - {designator: '5', name: Vdd_IO, electrical_type: power, side: top, group: supply, source_page: 11}
+  - {designator: '6', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 11}
+  - {designator: '7', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 11}
+  - {designator: '8', name: Vdd, electrical_type: power, side: top, group: supply, source_page: 11}
+  - {designator: '9', name: INT2, electrical_type: io, side: right, group: interrupt, source_page: 11}
+  - {designator: '10', name: OCS_Aux, electrical_type: input, side: right, group: auxiliary, source_page: 11}
+  - {designator: '11', name: SDO_Aux, electrical_type: output, side: right, group: auxiliary, source_page: 11}
+  - {designator: '12', name: CS, electrical_type: input, side: left, group: host, source_page: 11}
+  - {designator: '13', name: SCL, electrical_type: input, side: left, group: host, source_page: 11}
+  - {designator: '14', name: SDA, electrical_type: io, side: left, group: host, source_page: 11}
+package:
+  footprint_name: LGA14_300X250_P050_ST_LSM6DSV16X
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 3}
+    body_width: {nom: 2.5}
+    body_height: {nom: 0.83}
+    pin_count: 14
+    lead_length: {nom: 0.475, min: 0.425, max: 0.525}
+    lead_width: {nom: 0.25, min: 0.2, max: 0.3}
+    pitch: {nom: 0.5}
+    rows: 4
+    cols: 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 174
+    pads:
+    - {designator: '1', x_mm: -1.1625, y_mm: 0.75, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '2', x_mm: -1.1625, y_mm: 0.25, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '3', x_mm: -1.1625, y_mm: -0.25, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '4', x_mm: -1.1625, y_mm: -0.75, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '5', x_mm: -0.5, y_mm: -0.9125, width_mm: 0.35, height_mm: 0.575, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '6', x_mm: 0, y_mm: -0.9125, width_mm: 0.35, height_mm: 0.575, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '7', x_mm: 0.5, y_mm: -0.9125, width_mm: 0.35, height_mm: 0.575, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '8', x_mm: 1.1625, y_mm: -0.75, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '9', x_mm: 1.1625, y_mm: -0.25, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '10', x_mm: 1.1625, y_mm: 0.25, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '11', x_mm: 1.1625, y_mm: 0.75, width_mm: 0.575, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '12', x_mm: 0.5, y_mm: 0.9125, width_mm: 0.35, height_mm: 0.575, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '13', x_mm: 0, y_mm: 0.9125, width_mm: 0.35, height_mm: 0.575, shape: rect, solder_mask_expansion_mm: 0.035}
+    - {designator: '14', x_mm: -0.5, y_mm: 0.9125, width_mm: 0.35, height_mm: 0.575, shape: rect, solder_mask_expansion_mm: 0.035}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.13
+    - 0.14
+    - 0.16
+    lead_color:
+    - 0.76
+    - 0.62
+    - 0.31
+  pin1_reference:
+    item: Pin 1 index
+    page: 175
+    table_or_figure: Figure 33 top and bottom views
+    note: Pin 1 is the uppermost pad at negative X in the PCB top view.

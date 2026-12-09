@@ -1,0 +1,142 @@
+# PCB top view in mm, with the nominal main shield centered at (0, 0).
+schema_version: 1
+part_id: HCTL_HC_RJ45_055_7
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  parameter_detail: ''
+  comment: 8P8C Mid-Mount RJ45
+  description: 8P8C shielded mid-mount sunken RJ45 modular jack (2.70 mm board cutout)
+  manufacturer: HCTL
+  mpn: HC-RJ45-055-7
+  datasheet_file: Datasheet/Connector_Electromechanical/HC-RJ45-055-7_HCTL.pdf
+  datasheet_revision: A
+  datasheet_text_mode: hybrid_cad
+  datasheet_manufacturer_match: 深圳市华灿天禄电子有限公司
+  package_variant: HC-RJ45-055-7
+sources:
+  - item: Manufacturer, order code and revision
+    page: 1
+    table_or_figure: HC-RJ45-055-7 title block
+    note: Visual review confirms the HCTL manufacturer name, PART NO. HC-RJ45-055-7 and Rev. A in the title block.
+      The PDF text extracts the revision value A separately from the column heading.
+  - item: Package outline and PCB seating plane
+    page: 1
+    table_or_figure: Front elevation, side elevation and SECTION A-A
+    note: The main shield measures 14.30 ±0.20 wide by 12.80 ±0.20 deep. SECTION A-A sets the model limits at
+      Z=+8.60 and Z=-2.70 from the PCB mounting plane. Their sum of 11.30 is within the 11.50 ±0.20
+      total height on the side elevation. The mounting ears span 17.60 in X. The modeled Y span is 14.40
+      from the mating face at -6.40 to the signal land rear edge at +8.00.
+  - item: Signal contacts and shield connections
+    page: 1
+    table_or_figure: Front elevation, PAD AREA (TOP VIEW), underside view and material notes 1.2–1.3
+    note: PCB top view numbers 1 through 8 from left to right at 1.02 pitch. The underside gives 0.45
+      contact width and note 1.2 gives 0.30 contact stock thickness. S1 and S2 are library designators
+      for the two stainless-steel shield stakes and are available for chassis grounding.
+  - item: Shield stake insertion cross section
+    page: 1
+    table_or_figure: Side elevation, front elevation and material note 1.3
+    note: In rotated-page PDF coordinates, the parallel side-elevation stake edges are at X=331.24
+      and 334.96 pt. The dimension arrow tips at 298.00 and 377.56 pt span 12.80 mm, giving 6.215625
+      pt/mm and an estimated stake width of 0.5985 mm. The front elevation gives 1.20 pt across the
+      stake against 109.44 pt for 17.60 mm, consistent with the printed T=0.20 mm shield stock.
+      The rounded 0.60 by 0.20 mm section gives a 0.63246 mm nominal insertion diagonal and
+      0.36754 mm nominal diameter clearance in the recommended Ø1.00 mm finished hole.
+      The drawing gives no dedicated stake width tolerance or maximum insertion section.
+  - item: Recommended PCB land pattern and locating features
+    page: 1
+    table_or_figure: PAD AREA (TOP VIEW) and side elevation
+    note: The locating posts sit 12.30 behind the mating face (5.65 + 6.65), at Y=+5.90.
+      The 11.90-spaced Ø1.60 posts use Ø1.80 NPTH. The Ø1.00 shield holes are 17.00 apart and 6.65
+      forward of the posts, at Y=-0.75, with 2.40 by 4.30 copper lands. The eight signal lands
+      are 0.70 by 3.00 at Y=+6.50, from +5.00 to +8.00, at 1.02 pitch.
+  - item: User-approved PCB board-edge cutout and clearance reference
+    page: 1
+    table_or_figure: PAD AREA (TOP VIEW), dashed clearance frame and SECTION A-A
+    note: The U-slot back wall is 1.90 forward of the post axis, at Y=+4.00.
+      The 14.50 slot width takes the maximum main shield width. Depth is 10.40 from the
+      Y=-6.40 board edge. The dashed clearance reference spans X=±10.16 and Y=-6.40 to +8.80.
+  - item: CadQuery multi-color STEP construction
+    page: 1
+    table_or_figure: Front and side elevations, underside view, oblique view and SECTION A-A
+    note: model3d.py includes an open keyed 8P8C cavity, a chamfered EMI shield, sunken housing, mounting ears,
+      bent signal tails centered on their lands, mating springs, shield stakes and rear locating posts.
+      The Pin 1 recess is a library orientation mark located from the PCB top-view numbering.
+symbol:
+  name: HCTL_HC_RJ45_055_7
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '6', name: P6, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '7', name: P7, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '8', name: P8, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: S1, name: SHIELD1, electrical_type: passive, side: bottom, group: shield, source_page: 1}
+    - {designator: S2, name: SHIELD2, electrical_type: passive, side: bottom, group: shield, source_page: 1}
+package:
+  footprint_name: RJ45_8P8C_MID_HCTL_055_7
+  family: custom
+  mount_type: mixed
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  component_center_mm: [0.0, 0.80]
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view orientation
+    page: 1
+    table_or_figure: PAD AREA (TOP VIEW)
+    note: Circuit 1 is the leftmost signal land along the +Y edge of the connector.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 14.10, nom: 14.30, max: 14.50}
+    body_width: {min: 12.60, nom: 12.80, max: 13.00}
+    body_height: {nom: 8.60}
+    tht_pin_tail_length: {nom: 2.70}  # Sunken body sets the overall lower Z limit.
+    tht_lead_diameter: {nom: 0.63246}
+    lead_span_x: {nom: 17.60}
+    lead_span_y: {nom: 14.40}
+    pitch: {nom: 1.02}
+    pin_count: 10
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: true
+    reference_outline_reason: >-
+      User approved the Mechanical 1 layout reference for the 2.70 mm sunken body.
+      Use a 14.50 mm slot for the maximum shield width and 10.40 mm slot depth from
+      the front edge at Y=-6.40 to the rear wall at Y=+4.00. Include board-edge
+      alignment segments and the manufacturer's dashed clearance reference at
+      X=±10.16 mm and Y=-6.40 to +8.80 mm (Rev. A, page 1).
+    reference_outline_segments:
+      - {start_mm: [-7.25, -6.40], end_mm: [-7.25, 4.00], width_mm: 0.15}
+      - {start_mm: [-7.25, 4.00], end_mm: [7.25, 4.00], width_mm: 0.15}
+      - {start_mm: [7.25, 4.00], end_mm: [7.25, -6.40], width_mm: 0.15}
+      - {start_mm: [-10.16, -6.40], end_mm: [-7.25, -6.40], width_mm: 0.15}
+      - {start_mm: [7.25, -6.40], end_mm: [10.16, -6.40], width_mm: 0.15}
+      - {start_mm: [-10.16, -6.40], end_mm: [-10.16, 8.80], width_mm: 0.15}
+      - {start_mm: [-10.16, 8.80], end_mm: [10.16, 8.80], width_mm: 0.15}
+      - {start_mm: [10.16, 8.80], end_mm: [10.16, -6.40], width_mm: 0.15}
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MH1, pad_designators: [MH1], reason: Non-electrical housing locating post}
+      - {kind: mechanical, designator: MH2, pad_designators: [MH2], reason: Non-electrical housing locating post}
+    pads:
+      - {designator: '1', x_mm: -3.57, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '2', x_mm: -2.55, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '3', x_mm: -1.53, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '4', x_mm: -0.51, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '5', x_mm: 0.51, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '6', x_mm: 1.53, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '7', x_mm: 2.55, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: '8', x_mm: 3.57, y_mm: 6.50, width_mm: 0.70, height_mm: 3.00, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+      - {designator: S1, x_mm: -8.50, y_mm: -0.75, width_mm: 2.40, height_mm: 4.30, shape: rect, hole_mm: 1.00, plated: true, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: S2, x_mm: 8.50, y_mm: -0.75, width_mm: 2.40, height_mm: 4.30, shape: rect, hole_mm: 1.00, plated: true, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: MH1, x_mm: -5.95, y_mm: 5.90, width_mm: 1.80, height_mm: 1.80, shape: round, hole_mm: 1.80, plated: false, solder_mask_enabled: true, solder_mask_expansion_mm: 0.0, paste_mask_enabled: false}
+      - {designator: MH2, x_mm: 5.95, y_mm: 5.90, width_mm: 1.80, height_mm: 1.80, shape: round, hole_mm: 1.80, plated: false, solder_mask_enabled: true, solder_mask_expansion_mm: 0.0, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.66, 0.68, 0.70]

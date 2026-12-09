@@ -1,0 +1,104 @@
+schema_version: 1
+part_id: BORN_RCLAMP0524P_N
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: RCLAMP0524P-N
+  description: Four-line 5 V ESD protection diode array
+  manufacturer: BORN
+  mpn: RCLAMP0524P-N
+  datasheet_file: Datasheet/Protection_ESD/RCLAMP0524P-N_BORN.pdf
+  datasheet_revision: Revision 2018
+  datasheet_text_mode: text
+  package_variant: DFN10L(2.5mmx1.0mm)
+sources:
+- {item: identity and pinout, page: 1, table_or_figure: Schematic & PIN Configuration, note: 'Pins 1,2,4,5 are four
+    protected I/O; pins 3/8 connect to the lower diode rail; pins 6/7/9/10 have no internal connection. Bottom row 1
+    through 5 left to right in PCB top view, corroborated by the page 4 marking.'}
+- {item: mechanical dimensions, page: 4, table_or_figure: Outline Drawing and Ordering information, note: 'Exact MPN
+    and package. D/E/A body, e=0.50 pitch, L length, b width, D1=0.40 nominal middle width, A1/A3 lower section. Terminal
+    1 clipped corner, other end contacts rounded, differentiated central ground pads and top mark 5R2P.'}
+- {item: IPC nominal calculation, page: 4, table_or_figure: 'IPC-7351B Table 3-16, Density B', note: 'Edge-terminated
+    DFN. Use E=0.95..1.05, L=0.35..0.45, outer b=0.15..0.25 and middle D1=0.35..0.45 mm. Use F=0.10, P=0.05, toe 0.30,
+    heel 0, side -0.04 mm. Z=1.70; RSS gap=0.02984 mm raised to 0.15 mm for board process. Pad centers +/-0.4625, row-normal
+    length 0.775; widths 0.22 and 0.42. At pitch 0.50, same-row minimum gap is 0.18 mm. Mask expansion 0.025 gives a
+    minimum 0.10 mm mask web. Contacts sit centered on the separate registration geometry at +/-0.30 mm.'}
+symbol:
+  name: BORN_RCLAMP0524P_N
+  style: ic_box
+  pins:
+  - {designator: '1', name: IO1, electrical_type: passive, side: left, group: protected lines, source_page: 1}
+  - {designator: '2', name: IO2, electrical_type: passive, side: left, group: protected lines, source_page: 1}
+  - {designator: '3', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 1}
+  - {designator: '4', name: IO3, electrical_type: passive, side: right, group: protected lines, source_page: 1}
+  - {designator: '5', name: IO4, electrical_type: passive, side: right, group: protected lines, source_page: 1}
+  - {designator: '6', name: NC, electrical_type: no_connect, side: top, group: no connect, source_page: 1}
+  - {designator: '7', name: NC, electrical_type: no_connect, side: top, group: no connect, source_page: 1}
+  - {designator: '8', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 1}
+  - {designator: '9', name: NC, electrical_type: no_connect, side: top, group: no connect, source_page: 1}
+  - {designator: '10', name: NC, electrical_type: no_connect, side: top, group: no connect, source_page: 1}
+package:
+  footprint_name: DFN2510_10_BORN_RCLAMP0524P_N
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: Schematic & PIN Configuration, note: Page
+      1 transparent top view and page 4 dot mark place Pin 1 at lower left.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.45, nom: 2.5, max: 2.55}
+    body_width: {min: 0.95, nom: 1, max: 1.05}
+    body_height: {min: 0.45, nom: 0.5, max: 0.55}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.2}
+    pin_count: 10
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.0, y_mm: -0.3, width_mm: 0.2, height_mm: 0.4}
+      '2': {x_mm: -0.5, y_mm: -0.3, width_mm: 0.2, height_mm: 0.4}
+      '3': {x_mm: 0.0, y_mm: -0.3, width_mm: 0.4, height_mm: 0.4}
+      '4': {x_mm: 0.5, y_mm: -0.3, width_mm: 0.2, height_mm: 0.4}
+      '5': {x_mm: 1.0, y_mm: -0.3, width_mm: 0.2, height_mm: 0.4}
+      '6': {x_mm: 1.0, y_mm: 0.3, width_mm: 0.2, height_mm: 0.4}
+      '7': {x_mm: 0.5, y_mm: 0.3, width_mm: 0.2, height_mm: 0.4}
+      '8': {x_mm: 0.0, y_mm: 0.3, width_mm: 0.4, height_mm: 0.4}
+      '9': {x_mm: -0.5, y_mm: 0.3, width_mm: 0.2, height_mm: 0.4}
+      '10': {x_mm: -1.0, y_mm: 0.3, width_mm: 0.2, height_mm: 0.4}
+  land_pattern:
+    source: ipc_nominal
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.0, y_mm: -0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect,
+      solder_mask_expansion_mm: 0.025, paste_mask_enabled: true}
+    - {designator: '2', x_mm: -0.5, y_mm: -0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '3', x_mm: 0.0, y_mm: -0.4625, width_mm: 0.42, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '4', x_mm: 0.5, y_mm: -0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '5', x_mm: 1.0, y_mm: -0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '6', x_mm: 1.0, y_mm: 0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '7', x_mm: 0.5, y_mm: 0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '8', x_mm: 0.0, y_mm: 0.4625, width_mm: 0.42, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '9', x_mm: -0.5, y_mm: 0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    - {designator: '10', x_mm: -1.0, y_mm: 0.4625, width_mm: 0.22, height_mm: 0.775, shape: rect, solder_mask_expansion_mm: 0.025,
+      paste_mask_enabled: true}
+    no_recommended_pattern_reason: The four-page BORN Revision 2018 PDF contains a package outline but no recommended
+      lands.
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

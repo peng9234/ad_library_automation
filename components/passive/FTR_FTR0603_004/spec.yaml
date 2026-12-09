@@ -1,0 +1,54 @@
+schema_version: 1
+part_id: FTR_FTR0603_004
+category: passive
+metadata:
+  designator_prefix: F
+  component_type: F:保险丝
+  part_code: ''
+  parameter_detail: 40mA 24V 自恢复
+  do_not_populate: 否
+  comment: FTR0603-004
+  description: 40 mA hold, 24 V resettable polymer PTC fuse
+  manufacturer: FTR
+  mpn: FTR0603-004
+  datasheet_file: Datasheet/Protection_ESD/FTR0603-004_FTR.pdf
+  datasheet_revision: 10-Aug-23
+  datasheet_text_mode: text
+  package_variant: '0603'
+sources:
+- {item: orderable part and electrical ratings, page: 1, table_or_figure: Description and Electrical Characteristics,
+  note: 'Exact row gives Ihold 0.04 A, Itrip 0.12 A, and Vmax 24 V. Resettable two-terminal PTC; terminals interchangeable.'}
+- {item: mechanical dimensions and recommended copper, page: 2, table_or_figure: Dimensions and PAD Size, note: A/B/C
+    and D give body and end termination. Nominals are midpoints of specified ranges. Two 1.00 mm square lands separated
+    by 0.80 mm. The unquantified part identification relief is outside the stock chip model.}
+symbol:
+  name: FTR_FTR0603_004
+  style: two_pin_passive
+  graphic_template: fuse_ptc
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: FUSE0603_FTR_FTR0603_004
+  family: chip
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: Description and Electrical Characteristics,
+    note: 'Interchangeable ends, numbered left to right for PCB and symbol.'}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 1.4, nom: 1.6, max: 1.8}
+    body_width: {min: 0.6, nom: 0.8, max: 1}
+    body_height: {min: 0.4, nom: 0.7, max: 1}
+    lead_length: {min: 0.15, nom: 0.325, max: 0.5}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 2
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.9, y_mm: 0, width_mm: 1, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+    - {designator: '2', x_mm: 0.9, y_mm: 0, width_mm: 1, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+  model3d:
+    generator: freecad_parametric

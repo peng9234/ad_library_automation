@@ -1,0 +1,145 @@
+schema_version: 1
+part_id: SOUTHCHIP_SC88040QDGR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SC88040QDGR
+  description: 40 V synchronous bidirectional buck-boost charger controller with I2C and MPPT
+  manufacturer: Southchip Semiconductor
+  mpn: SC88040QDGR
+  datasheet_file: Datasheet/Power/SC8808/SC88040_Southchip.pdf
+  datasheet_revision: PRELIMINARY DATASHEET DRAFT
+  package_variant: QFN 5x6-36
+sources:
+- {item: order number, page: 1, table_or_figure: Device Information, note: The draft lists a single 36-pin QFN order
+    number. Page 1 quotes 0.75 mm height; the mechanical table controls the model.}
+- {item: terminal configuration and pin functions, page: 3, table_or_figure: Terminal Configuration and Functions,
+  note: NTC pin 4 is described as a thermistor input; the I/O column lists O. The input type follows the described
+    function.}
+- {item: terminal functions 8–32, page: 4, table_or_figure: Terminal Configuration and Functions (continued)}
+- {item: terminal functions 33–37, page: 5, table_or_figure: Terminal Configuration and Functions (continued), note: 37
+    is the exposed AGND land; connect it to PGND as directed by the manufacturer.}
+- {item: mechanical package dimensions, page: 55, table_or_figure: Mechanical Data / QFN 5x6-36, note: '2024 draft.
+    A=0.85/0.90/0.95 mm, A1=0/0.02/0.05 mm. The local terminal and exposed-pad reliefs are simplified in the standard
+    parametric STEP.'}
+- {item: recommended lands, page: 56, table_or_figure: Recommended Footprint, note: 'Centered 5.40 × 6.40 mm pad envelope,
+    4.20 × 5.20 mm inner gap, 0.25 mm land width at 0.50 mm pitch; 3.60 × 4.60 mm AGND. The pad writer uses rectangular
+    lands within the dimensioned envelopes. Vendor corner reliefs are omitted; orthogonal copper gaps are at least
+    0.25 mm.'}
+symbol:
+  name: SOUTHCHIP_SC88040QDGR
+  style: ic_box
+  pins:
+  - {designator: '1', name: SDA, electrical_type: bidirectional, side: left, group: i2c, source_page: 3}
+  - {designator: '2', name: FREQ, electrical_type: input, side: left, group: timing, source_page: 3}
+  - {designator: '3', name: STAT, electrical_type: open_drain, side: right, group: monitor, source_page: 3}
+  - {designator: '4', name: NTC, electrical_type: input, side: left, group: sense, source_page: 3}
+  - {designator: '5', name: IBUS_MON, electrical_type: output, side: right, group: monitor, source_page: 3}
+  - {designator: '6', name: VBUS_FB, electrical_type: input, side: right, group: feedback, source_page: 3}
+  - {designator: '7', name: COMP, electrical_type: output, side: right, group: feedback, source_page: 3}
+  - {designator: '8', name: SS, electrical_type: output, side: left, group: timing, source_page: 4}
+  - {designator: '9', name: IBUS_SET, electrical_type: input, side: left, group: current_limit, source_page: 4}
+  - {designator: '10', name: IBAT_SET, electrical_type: input, side: left, group: current_limit, source_page: 4}
+  - {designator: '11', name: RDT, electrical_type: output, side: left, group: timing, source_page: 4}
+  - {designator: '12', name: IBAT_MON, electrical_type: output, side: right, group: monitor, source_page: 4}
+  - {designator: '13', name: VBAT_FB, electrical_type: input, side: right, group: feedback, source_page: 4}
+  - {designator: '14', name: VBAT, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '15', name: SNS2N, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '16', name: SNS2P, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '17', name: CSP, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '18', name: CSN, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '19', name: SW2, electrical_type: passive, side: right, group: bridge_2, source_page: 4}
+  - {designator: '20', name: HD2, electrical_type: output, side: right, group: bridge_2, source_page: 4}
+  - {designator: '21', name: BT2, electrical_type: power, side: top, group: bootstrap, source_page: 4}
+  - {designator: '22', name: LD2, electrical_type: output, side: right, group: bridge_2, source_page: 4}
+  - {designator: '23', name: PGND, electrical_type: power, side: bottom, group: return, source_page: 4}
+  - {designator: '24', name: EXT_VDRV, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '25', name: LD1, electrical_type: output, side: right, group: bridge_1, source_page: 4}
+  - {designator: '26', name: BT1, electrical_type: power, side: top, group: bootstrap, source_page: 4}
+  - {designator: '27', name: HD1, electrical_type: output, side: right, group: bridge_1, source_page: 4}
+  - {designator: '28', name: SW1, electrical_type: passive, side: right, group: bridge_1, source_page: 4}
+  - {designator: '29', name: SNS1N, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '30', name: SNS1P, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '31', name: VBUS, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '32', name: /CE, electrical_type: input, side: left, group: control, source_page: 4}
+  - {designator: '33', name: VCC, electrical_type: power, side: top, group: bias, source_page: 5}
+  - {designator: '34', name: VDD, electrical_type: power, side: top, group: bias, source_page: 5}
+  - {designator: '35', name: SYNC, electrical_type: input, side: left, group: timing, source_page: 5}
+  - {designator: '36', name: SCL, electrical_type: input, side: left, group: i2c, source_page: 5}
+  - {designator: '37', name: AGND, electrical_type: power, side: bottom, group: return, source_page: 5}
+package:
+  footprint_name: QFN50P500X600X95_36EP_SC88040
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 at upper left, page: 3, table_or_figure: Terminal Configuration and Functions / Top
+      View}
+  dimensions:
+    body_length: {min: 4.9, nom: 5, max: 5.1}
+    body_width: {min: 5.9, nom: 6, max: 6.1}
+    body_height: {min: 0.85, nom: 0.9, max: 0.95}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.203}
+    pin_count: 36
+    rows: 10
+    cols: 8
+    thermal_pad:
+      designator: '37'
+      length: {min: 3.5, nom: 3.6, max: 3.7}
+      width: {min: 4.5, nom: 4.6, max: 4.7}
+      paste_coverage: 60
+      paste_grid:
+      - 3
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 56
+    pads:
+    - {designator: '1', x_mm: -2.4, y_mm: 2.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '2', x_mm: -2.4, y_mm: 1.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '3', x_mm: -2.4, y_mm: 1.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '4', x_mm: -2.4, y_mm: 0.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '5', x_mm: -2.4, y_mm: 0.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '6', x_mm: -2.4, y_mm: -0.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '7', x_mm: -2.4, y_mm: -0.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '8', x_mm: -2.4, y_mm: -1.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '9', x_mm: -2.4, y_mm: -1.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '10', x_mm: -2.4, y_mm: -2.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '11', x_mm: -1.75, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '12', x_mm: -1.25, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '13', x_mm: -0.75, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '14', x_mm: -0.25, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '15', x_mm: 0.25, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '16', x_mm: 0.75, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '17', x_mm: 1.25, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '18', x_mm: 1.75, y_mm: -2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '19', x_mm: 2.4, y_mm: -2.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '20', x_mm: 2.4, y_mm: -1.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '21', x_mm: 2.4, y_mm: -1.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '22', x_mm: 2.4, y_mm: -0.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '23', x_mm: 2.4, y_mm: -0.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '24', x_mm: 2.4, y_mm: 0.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '25', x_mm: 2.4, y_mm: 0.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '26', x_mm: 2.4, y_mm: 1.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '27', x_mm: 2.4, y_mm: 1.75, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '28', x_mm: 2.4, y_mm: 2.25, width_mm: 0.6, height_mm: 0.25, shape: rect, solder_mask_enabled: true}
+    - {designator: '29', x_mm: 1.75, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '30', x_mm: 1.25, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '31', x_mm: 0.75, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '32', x_mm: 0.25, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '33', x_mm: -0.25, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '34', x_mm: -0.75, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '35', x_mm: -1.25, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '36', x_mm: -1.75, y_mm: 2.9, width_mm: 0.25, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '37', x_mm: 0, y_mm: 0, width_mm: 3.6, height_mm: 4.6, shape: rect, solder_mask_enabled: true}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

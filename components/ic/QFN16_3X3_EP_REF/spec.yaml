@@ -1,0 +1,90 @@
+schema_version: 1
+part_id: QFN16_3X3_EP_REF
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: "U:集成电路"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: QFN16_3X3_EP_REF
+  description: General-purpose QFN-16 reference IC with exposed ground pad
+  manufacturer: Common Library Reference
+  mpn: QFN16_3X3_EP_REF
+  datasheet_file: datasheets/ic/QFN16_3X3_EP_REF_Standard.pdf
+  datasheet_revision: "1.0"
+  package_variant: QFN-16 3.0 x 3.0 x 0.8 mm with EP
+sources:
+  - {item: reference identity and ordering code, page: 1, table_or_figure: Table 1}
+  - {item: pin definitions and signal groups, page: 2, table_or_figure: Table 2}
+  - {item: mechanical package outline and exposed pad, page: 3, table_or_figure: "Figure 1 and Table 3"}
+  - {item: recommended land pattern and stencil, page: 4, table_or_figure: "Figure 2 and Table 4"}
+symbol:
+  name: QFN16_3X3_EP_REF
+  style: ic_box
+  body_width_mil: 800
+  pins:
+    - {designator: "1", name: IN1, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "2", name: IN2, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "3", name: IN3, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "4", name: IN4, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "5", name: IN5, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "6", name: IN6, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "7", name: IN7, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "8", name: IN8, electrical_type: input, side: left, group: inputs, source_page: 2}
+    - {designator: "9", name: OUT1, electrical_type: output, side: right, group: outputs, source_page: 2}
+    - {designator: "10", name: OUT2, electrical_type: output, side: right, group: outputs, source_page: 2}
+    - {designator: "11", name: OUT3, electrical_type: output, side: right, group: outputs, source_page: 2}
+    - {designator: "12", name: OUT4, electrical_type: output, side: right, group: outputs, source_page: 2}
+    - {designator: "13", name: VDD1, electrical_type: power, side: top, group: supply, source_page: 2}
+    - {designator: "14", name: VDD2, electrical_type: power, side: top, group: supply, source_page: 2}
+    - {designator: "15", name: VSS1, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+    - {designator: "16", name: VSS2, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+    - {designator: "17", name: EP, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+package:
+  footprint_name: QFN50P300X300X80-17N
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: upper-left terminal in top view, page: 3, table_or_figure: Figure 1}
+  dimensions:
+    body_length: {min: 2.95, nom: 3.00, max: 3.05}
+    body_width: {min: 2.95, nom: 3.00, max: 3.05}
+    body_height: {min: 0.75, nom: 0.80, max: 0.85}
+    standoff: {min: 0.02, nom: 0.05, max: 0.08}
+    pitch: {nom: 0.50}
+    lead_length: {min: 0.30, nom: 0.35, max: 0.40}
+    lead_width: {min: 0.19, nom: 0.23, max: 0.27}
+    pin_count: 16
+    rows: 4
+    cols: 4
+    thermal_pad:
+      designator: "17"
+      length: {min: 1.60, nom: 1.65, max: 1.70}
+      width: {min: 1.60, nom: 1.65, max: 1.70}
+      paste_coverage: 60
+      paste_grid: [2, 2]
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    pads:
+      - {designator: "1", x_mm: -1.43, y_mm: 0.75, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "2", x_mm: -1.43, y_mm: 0.25, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "3", x_mm: -1.43, y_mm: -0.25, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "4", x_mm: -1.43, y_mm: -0.75, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "5", x_mm: -0.75, y_mm: -1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "6", x_mm: -0.25, y_mm: -1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "7", x_mm: 0.25, y_mm: -1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "8", x_mm: 0.75, y_mm: -1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "9", x_mm: 1.43, y_mm: -0.75, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "10", x_mm: 1.43, y_mm: -0.25, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "11", x_mm: 1.43, y_mm: 0.25, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "12", x_mm: 1.43, y_mm: 0.75, width_mm: 0.74, height_mm: 0.24}
+      - {designator: "13", x_mm: 0.75, y_mm: 1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "14", x_mm: 0.25, y_mm: 1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "15", x_mm: -0.25, y_mm: 1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "16", x_mm: -0.75, y_mm: 1.43, width_mm: 0.24, height_mm: 0.74}
+      - {designator: "17", x_mm: 0, y_mm: 0, width_mm: 1.65, height_mm: 1.65, paste_mask_enabled: false}
+  model3d:
+    generator: freecad_parametric

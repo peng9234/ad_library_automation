@@ -1,0 +1,56 @@
+schema_version: 1
+part_id: "XINGLIGHT_XL_2020RGBC_2812B"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "XL-2020RGBC-2812B"
+  description: "Addressable RGB surface-mount LED, 2020"
+  manufacturer: "XINGLIGHT"
+  mpn: "XL-2020RGBC-2812B"
+  datasheet_file: "Datasheet/Connector_Electromechanical/XL-2020RGBC-2812B_XINGLIGHT.pdf"
+  datasheet_revision: "2025-09-08"
+  datasheet_text_mode: "text"
+  datasheet_manufacturer_logo: {page: 1, sha256: "be1877a20f66812b27c21ca2c3e379d8e3031d9084fa972c5b492aeaa12bc315"}
+  datasheet_mpn_match: "XL-2020RGBC-WS2812B"
+  package_variant: "2020"
+sources:
+  - {item: "orderable part, manufacturer and document date", page: 1, table_or_figure: "Technical Data Sheet and XINGLIGHT logo", note: "Visual review confirms the raster XINGLIGHT logo on physical pages 1 and 11. The title carries the PDF part number; no printed revision was found. The exact PDF CreationDate and ModDate are 2025-09-08."}
+  - {item: "mechanical dimensions and pinout", page: 11, table_or_figure: "Outline Dimension and pin function table", note: "Outline 2.00 x 2.00 x 0.65 mm. Optical stack subdivision is an undimensioned CAD choice. The PDF designates this part XL-2020RGBC-WS2812B."}
+  - {item: "recommended copper", page: 11, table_or_figure: "Recommended Soldering Pattern", note: "0.85 x 0.75 mm pads with 0.50 mm X and Y gaps give center offsets of 0.675 mm X and 0.625 mm Y."}
+symbol:
+  name: "XINGLIGHT_XL_2020RGBC_2812B"
+  style: "discrete"
+  pins:
+    - {designator: "1", name: "DO", electrical_type: "output", side: "right", group: "data", source_page: 11}
+    - {designator: "2", name: "GND", electrical_type: "power", side: "bottom", group: "supply", source_page: 11}
+    - {designator: "3", name: "DI", electrical_type: "input", side: "left", group: "data", source_page: 11}
+    - {designator: "4", name: "VDD", electrical_type: "power", side: "top", group: "supply", source_page: 11}
+package:
+  footprint_name: "LED_RGB_2020_XINGLIGHT_2812B"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "bottom_right"
+  pin1_reference: {item: "Pin 1 and package polarity", page: 11, table_or_figure: "Outline Dimension and pin function diagram", note: "The top-view circular dot marks Pin 1 DO at lower right. Represented by a flush circular inlay."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 2.0}
+    body_width: {nom: 2.0}
+    body_height: {nom: 0.65}
+    pin_count: 4
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 11
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: 0.675, y_mm: -0.625, width_mm: 0.85, height_mm: 0.75, shape: "rect"}
+      - {designator: "2", x_mm: 0.675, y_mm: 0.625, width_mm: 0.85, height_mm: 0.75, shape: "rect"}
+      - {designator: "3", x_mm: -0.675, y_mm: 0.625, width_mm: 0.85, height_mm: 0.75, shape: "rect"}
+      - {designator: "4", x_mm: -0.675, y_mm: -0.625, width_mm: 0.85, height_mm: 0.75, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

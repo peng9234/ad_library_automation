@@ -1,0 +1,120 @@
+schema_version: 1
+part_id: JSCJ_CJAC70P06
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: CJAC70P06
+  description: -60 V -70 A P-channel power MOSFET
+  manufacturer: JSCJ
+  mpn: CJAC70P06
+  datasheet_file: Datasheet/Discrete_Passive/CJAC70P06_JSCJ.pdf
+  datasheet_revision: Rev. - 2.1
+  datasheet_text_mode: text
+  package_variant: PDFNWB5×6-8L
+  datasheet_manufacturer_match: JIANGSU CHANGJING ELECTRONICS TECHNOLOGY CO., LTD
+sources:
+- item: identity and physical pinout
+  page: 1
+  table_or_figure: Marking and Equivalent Circuit
+  note: 1–3 source, 4 gate, 5–8 common drain. Mold index is distinguished from the centered ejector witness.
+- item: mechanical package
+  page: 5
+  table_or_figure: PDFNWB5x6-8L Package Outline Dimensions
+  note: D2/E2 define mold X/Y, D/E include tie bars and contact tips. Nominal A3=0.254, D1=4.01, E1=3.475, k=1.29,
+    H=0.65 and L1=0.50. The STEP locates the rectangular drain from the signal heels using k. The tie-bar and crimp
+    contours follow the outline diagram where undimensioned.
+- item: recommended copper and paste implementation
+  page: 5
+  table_or_figure: PDFNWB5x6-8L Suggested Pad Layout
+  note: Centered on the 6.40 overall land span. Drain width 4.60 and total length 4.50, fingers 0.80 × 0.85 on 1.27
+    pitch. Row gap 0.90. Signal lands 0.80 × 1.00. The outer drain fingers align to the dimensioned 4.60 mm width.
+    No stencil is given. Eight retained apertures give about 60% coverage.
+symbol:
+  name: JSCJ_CJAC70P06
+  style: discrete
+  graphic_template: mosfet_p
+  pins:
+  - {designator: '1', name: S, electrical_type: passive, side: top, group: source, source_page: 1}
+  - {designator: '2', name: S, electrical_type: passive, side: top, group: source, source_page: 1}
+  - {designator: '3', name: S, electrical_type: passive, side: top, group: source, source_page: 1}
+  - {designator: '4', name: G, electrical_type: input, side: left, group: gate, source_page: 1}
+  - {designator: '5', name: D, electrical_type: passive, side: bottom, group: drain, source_page: 1}
+package:
+  footprint_name: PDFNWB5X6_8L_JSCJ_CJAC70P06
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1
+    page: 1
+    table_or_figure: Marking
+    note: PCB top view places physical source 1 at bottom left.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.824, nom: 4.9, max: 4.976}
+    body_width: {min: 5.674, nom: 5.75, max: 5.826}
+    body_height: {min: 0.9, nom: 0.95, max: 1.0}
+    lead_span_x: {min: 4.944, nom: 5.02, max: 5.096}
+    lead_span_y: {min: 5.974, nom: 6.05, max: 6.126}
+    pitch: {nom: 1.27}
+    lead_width: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_length: {min: 0.559, nom: 0.635, max: 0.711}
+    lead_thickness: {nom: 0.254}
+    pin_count: 8
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.905, y_mm: -2.7075, width_mm: 0.56, height_mm: 0.635}
+      '2': {x_mm: -0.635, y_mm: -2.7075, width_mm: 0.56, height_mm: 0.635}
+      '3': {x_mm: 0.635, y_mm: -2.7075, width_mm: 0.56, height_mm: 0.635}
+      '4': {x_mm: 1.905, y_mm: -2.7075, width_mm: 0.56, height_mm: 0.635}
+      '5': {x_mm: 0.0, y_mm: 0.9625, width_mm: 5.02, height_mm: 4.125}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.905, y_mm: -2.7, width_mm: 0.8, height_mm: 1.0, shape: rect}
+    - {designator: '2', x_mm: -0.635, y_mm: -2.7, width_mm: 0.8, height_mm: 1.0, shape: rect}
+    - {designator: '3', x_mm: 0.635, y_mm: -2.7, width_mm: 0.8, height_mm: 1.0, shape: rect}
+    - {designator: '4', x_mm: 1.905, y_mm: -2.7, width_mm: 0.8, height_mm: 1.0, shape: rect}
+    - designator: '5'
+      x_mm: 0.0
+      y_mm: 0.9625
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm:
+      - [-2.3, -1.3]
+      - [2.3, -1.3]
+      - [2.3, 3.2]
+      - [1.5, 3.2]
+      - [1.5, 2.35]
+      - [1.035, 2.35]
+      - [1.035, 3.2]
+      - [0.235, 3.2]
+      - [0.235, 2.35]
+      - [-0.235, 2.35]
+      - [-0.235, 3.2]
+      - [-1.035, 3.2]
+      - [-1.035, 2.35]
+      - [-1.5, 2.35]
+      - [-1.5, 3.2]
+      - [-2.3, 3.2]
+      paste_polygons_mm:
+      - [[-1.7, -1.15], [-0.3, -1.15], [-0.3, 0.45], [-1.7, 0.45]]
+      - [[-1.7, 0.6], [-0.3, 0.6], [-0.3, 2.2], [-1.7, 2.2]]
+      - [[0.3, -1.15], [1.7, -1.15], [1.7, 0.45], [0.3, 0.45]]
+      - [[0.3, 0.6], [1.7, 0.6], [1.7, 2.2], [0.3, 2.2]]
+      - [[-1.035, 2.35], [-0.235, 2.35], [-0.235, 3.2], [-1.035, 3.2]]
+      - [[0.235, 2.35], [1.035, 2.35], [1.035, 3.2], [0.235, 3.2]]
+      - [[-2.3, 2.35], [-1.505, 2.35], [-1.505, 3.2], [-2.3, 3.2]]
+      - [[1.505, 2.35], [2.3, 2.35], [2.3, 3.2], [1.505, 3.2]]
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

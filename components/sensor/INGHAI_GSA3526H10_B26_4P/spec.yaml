@@ -1,0 +1,89 @@
+schema_version: 1
+part_id: INGHAI_GSA3526H10_B26_4P
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: ''
+  comment: PDM MEMS Mic
+  description: Bottom-port PDM MEMS microphone
+  manufacturer: INGHAi
+  mpn: GSA3526H10-B26-4P
+  datasheet_file: Datasheet/Connector_Electromechanical/GSA3526H10-B26-4P_INGHAi.pdf
+  datasheet_revision: 'A'
+  datasheet_text_mode: text
+  datasheet_manufacturer_logo:
+    page: 1
+    sha256: f1d8d69b19e5a850766a456f3739929e13396e6792c42b0068c967f64670ebd9
+  package_variant: GSA3526H10-B26-4P
+sources:
+  - item: Visual review of manufacturer logo and ordering number
+    page: 1
+    table_or_figure: Title banner and INGHAi logo
+    note: Blue and white spiral at upper left, xref 19, 138 by 133 pixels. The banner and product description identify the ordered MPN.
+  - item: Printed revision
+    page: 14
+    table_or_figure: 15. Specification Revisions
+    note: Rev A, Initial Release (C10115907), 04/17/14. PDF modDate is 2024-06-28.
+  - item: Package dimensions, pin functions and Pin 1 orientation
+    page: 8
+    table_or_figure: 7. Mechanical specification, outline and pin table
+    note: PCB top view uses X across W and Y along L. Mirror the bottom view horizontally to place DATA at upper left. Body and cap use nominal envelopes. The substrate acoustic bore uses the component nominal diameter 0.325 mm.
+  - item: Land pattern and stencil
+    page: 9
+    table_or_figure: 8. Example Land Pattern and 9. Example Solder Stencil Pattern
+    note: Four rectangular lands and GROUND ring are dimensioned. The 0.60 mm PCB acoustic drill is the project selection for the 0.325 +/- 0.05 mm device port and placement allowance. Radial copper clearance is 0.2125 mm and nominal mask web is 0.1625 mm. The stencil keeps four 0.20 mm bridges between round arc caps.
+symbol:
+  name: INGHAI_GSA3526H10_B26_4P
+  style: ic_box
+  pins:
+    - {designator: '1', name: DATA, electrical_type: output, side: right, group: signals, source_page: 8}
+    - {designator: '2', name: SELECT, electrical_type: input, side: left, group: signals, source_page: 8}
+    - {designator: '3', name: GROUND, electrical_type: power, side: bottom, group: ground, source_page: 8}
+    - {designator: '4', name: CLOCK, electrical_type: input, side: left, group: signals, source_page: 8}
+    - {designator: '5', name: VDD, electrical_type: power, side: top, group: supply, source_page: 8}
+package:
+  footprint_name: MIC_MEMS_350X265_BP_INGHAI_GSA3526
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Top-view Pin 1 marker
+    page: 8
+    table_or_figure: 7. Mechanical specification, left outline view
+    note: The top face has a circular mark at upper left. The STEP models it as a shallow recess.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.55, nom: 2.65, max: 2.75}
+    body_width: {min: 3.40, nom: 3.50, max: 3.60}
+    body_height: {min: 0.88, nom: 0.98, max: 1.08}
+    pin_count: 5
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 9
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: AP, pad_designators: [AP], reason: Unplated PCB acoustic opening centered within GROUND}
+    pads:
+      - {designator: '1', x_mm: -0.8375, y_mm: 1.364, width_mm: 0.725, height_mm: 0.522, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -0.8375, y_mm: 0.542, width_mm: 0.725, height_mm: 0.522, shape: rect, solder_mask_expansion_mm: 0.05}
+      - designator: '3'
+        x_mm: 0.0
+        y_mm: -0.710
+        width_mm: 1.625
+        height_mm: 1.625
+        shape: round
+        annular_inner_diameter_mm: 1.025
+        solder_mask_expansion_mm: 0.05
+        paste_mask_enabled: true
+        paste_ring_segments: 4
+        paste_ring_bridge_mm: 0.20
+        paste_ring_rotation_deg: 45.0
+      - {designator: '4', x_mm: 0.8375, y_mm: 0.542, width_mm: 0.725, height_mm: 0.522, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 0.8375, y_mm: 1.364, width_mm: 0.725, height_mm: 0.522, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: AP, x_mm: 0.0, y_mm: -0.710, width_mm: 0.60, height_mm: 0.60, shape: round, hole_mm: 0.60, plated: false, solder_mask_enabled: true, solder_mask_expansion_mm: 0.0, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.13, 0.16, 0.15]
+    lead_color: [0.83, 0.65, 0.31]

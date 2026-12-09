@@ -1,0 +1,64 @@
+schema_version: 1
+part_id: SGMICRO_SGM2036S_ADJXN5G_TR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SGM2036S-ADJXN5G/TR
+  description: 300 mA adjustable low-noise LDO regulator
+  manufacturer: SG Micro Corp
+  mpn: SGM2036S-ADJXN5G/TR
+  datasheet_file: components/power/SGMICRO_SGM2036S_ADJXN5G_TR/SGM2036S_RevA.4_SGMICRO.pdf
+  datasheet_revision: REV. A. 4
+  package_variant: SOT-23-5
+  datasheet_url: https://www.sg-micro.com/rect/assets/17ec502a-e4c4-4cc4-8df9-77986a7c65af/SGM2036S.pdf
+sources:
+- {item: exact order code and package, page: 2, table_or_figure: Package/Ordering Information, note: Use the SGM2036S
+    manufacturer datasheet; the supplied file contains the earlier SGM2036 series.}
+- {item: pin assignment and functions, page: 6, table_or_figure: Pin Configurations / Pin Description, note: Pin 4
+    is FB on the adjustable SOT-23-5 device.}
+- {item: mechanical package and recommended lands, page: 18, table_or_figure: TX00033.001 / Package Outline Dimensions
+    / Recommended Land Pattern, note: 'Recommended 0.99 × 0.69 mm lands, centers on 2.59 mm row spacing and 0.95 mm
+    pitch. Rotate to the top-view pin assignment. Model height uses midpoint body thickness plus midpoint standoff.'}
+symbol:
+  name: SGMICRO_SGM2036S_ADJXN5G_TR
+  style: ic_box
+  pins:
+  - {designator: '1', name: IN, electrical_type: power, side: top, group: supply, source_page: 6}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 6}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 6}
+  - {designator: '4', name: FB, electrical_type: input, side: right, group: feedback, source_page: 6}
+  - {designator: '5', name: OUT, electrical_type: output, side: right, group: regulated, source_page: 6}
+package:
+  footprint_name: SOT95P280X290X145_5_SGM2036S_ADJ
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 upper left, page: 6, table_or_figure: SOT-23-5 Pin Configuration (Top View)}
+  dimensions:
+    body_length: {min: 1.45, nom: 1.6, max: 1.75}
+    body_width: {min: 2.75, nom: 2.9, max: 3.05}
+    body_height: {min: 0.9, nom: 1.175, max: 1.45}
+    standoff: {min: 0, nom: 0.075, max: 0.15}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_thickness: {min: 0.08, nom: 0.15, max: 0.22}
+    lead_span_x: {min: 2.6, nom: 2.8, max: 3.0}
+    pin_count: 5
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 18
+    pads:
+    - {designator: '1', x_mm: -1.295, y_mm: 0.95, width_mm: 0.99, height_mm: 0.69, shape: rect, solder_mask_enabled: true}
+    - {designator: '2', x_mm: -1.295, y_mm: 0.0, width_mm: 0.99, height_mm: 0.69, shape: rect, solder_mask_enabled: true}
+    - {designator: '3', x_mm: -1.295, y_mm: -0.95, width_mm: 0.99, height_mm: 0.69, shape: rect, solder_mask_enabled: true}
+    - {designator: '4', x_mm: 1.295, y_mm: -0.95, width_mm: 0.99, height_mm: 0.69, shape: rect, solder_mask_enabled: true}
+    - {designator: '5', x_mm: 1.295, y_mm: 0.95, width_mm: 0.99, height_mm: 0.69, shape: rect, solder_mask_enabled: true}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

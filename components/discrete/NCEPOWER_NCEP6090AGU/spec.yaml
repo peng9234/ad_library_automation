@@ -1,0 +1,125 @@
+schema_version: 1
+part_id: NCEPOWER_NCEP6090AGU
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: NCEP6090AGU
+  description: 60 V 90 A N-channel power MOSFET, DFN5X6-8L
+  manufacturer: Wuxi NCE Power Co., Ltd
+  mpn: NCEP6090AGU
+  datasheet_file: Datasheet/Discrete_Passive/NCEP6090AGU_NCEPower.pdf
+  datasheet_revision: V2.0
+  datasheet_text_mode: text
+  package_variant: DFN5X6-8L
+sources:
+- item: part, revision and physical pinout
+  page: 1
+  table_or_figure: Ordering Information, schematic diagram and footer
+  note: V2.0 device NCEP6090AGU. Pins 1–3 source, 4 gate, 5–8 common drain including the underside.
+- item: mechanical package
+  page: 6
+  table_or_figure: DFN5X6-8L Package Information, Detail Z and backside view
+  note: D1/E1/A are molded X/Y and seated Z. E=6.00 gives terminal tips at ±3.00. D2=3.81 and H=0.51 define drain
+    main width and nominal notch depth. E2=3.58 to the upper edge of the lateral tie-bar features. K>=1.10. CAD uses
+    K=1.30 from the illustrated nominal geometry so the slug heel is Y=-1.09. L=0.61 gives signal seating centers
+    Y=-2.695. C and A1 give metal gauge and standoff.
+- item: recommended copper
+  page: 6
+  table_or_figure: Land Pattern (Only for Reference)
+  note: Centered on the 6.61 mm overall Y span. Individual lands 0.61×1.27 on 1.27 pitch. Drain main width 3.91,
+    bottom Y=-1.215, internal shoulders Y=+2.595 and outer shoulders Y=+2.285. No stencil is dimensioned; 2×2 slug
+    windows and four finger apertures cover about 60% of drain copper.
+symbol:
+  name: NCEPOWER_NCEP6090AGU
+  style: discrete
+  graphic_template: mosfet_n
+  pins:
+  - {designator: '1', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '2', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '3', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '4', name: G, electrical_type: input, side: left, group: gate, source_page: 1}
+  - {designator: '5', name: D, electrical_type: passive, side: top, group: drain, source_page: 1}
+package:
+  footprint_name: DFN5X6_8L_NCEPOWER_NCEP6090AGU
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1 in top view
+    page: 1
+    table_or_figure: Top View and Schematic Diagram
+    note: Source 1 is bottom left. The CAD corner dimple is a mounting orientation aid. The separate 1 mm witness
+      in the page 6 drawing is centered in X.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.8, nom: 4.9, max: 5.0}
+    body_width: {min: 5.7, nom: 5.75, max: 5.8}
+    body_height: {min: 0.9, nom: 1, max: 1.1}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    lead_span_y: {min: 5.9, nom: 6, max: 6.1}
+    pitch: {nom: 1.27}
+    lead_length: {min: 0.51, nom: 0.61, max: 0.71}
+    lead_width: {min: 0.33, nom: 0.41, max: 0.51}
+    lead_thickness: {min: 0.2, nom: 0.25, max: 0.3}
+    pin_count: 8
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.905, y_mm: -2.695, width_mm: 0.41, height_mm: 0.61}
+      '2': {x_mm: -0.635, y_mm: -2.695, width_mm: 0.41, height_mm: 0.61}
+      '3': {x_mm: 0.635, y_mm: -2.695, width_mm: 0.41, height_mm: 0.61}
+      '4': {x_mm: 1.905, y_mm: -2.695, width_mm: 0.41, height_mm: 0.61}
+      '5': {x_mm: 0.0, y_mm: 0.955, width_mm: 4.22, height_mm: 4.09}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 6
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.905, y_mm: -2.67, width_mm: 0.61, height_mm: 1.27, shape: rect}
+    - {designator: '2', x_mm: -0.635, y_mm: -2.67, width_mm: 0.61, height_mm: 1.27, shape: rect}
+    - {designator: '3', x_mm: 0.635, y_mm: -2.67, width_mm: 0.61, height_mm: 1.27, shape: rect}
+    - {designator: '4', x_mm: 1.905, y_mm: -2.67, width_mm: 0.61, height_mm: 1.27, shape: rect}
+    - designator: '5'
+      x_mm: 0.0
+      y_mm: 0.955
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm:
+      - [-2.21, 2.285]
+      - [-1.955, 2.285]
+      - [-1.955, -1.215]
+      - [1.955, -1.215]
+      - [1.955, 2.285]
+      - [2.21, 2.285]
+      - [2.21, 3.305]
+      - [1.6, 3.305]
+      - [1.6, 2.595]
+      - [0.94, 2.595]
+      - [0.94, 3.305]
+      - [0.33, 3.305]
+      - [0.33, 2.595]
+      - [-0.33, 2.595]
+      - [-0.33, 3.305]
+      - [-0.94, 3.305]
+      - [-0.94, 2.595]
+      - [-1.6, 2.595]
+      - [-1.6, 3.305]
+      - [-2.21, 3.305]
+      paste_polygons_mm:
+      - [[-1.61, -0.755], [-0.19, -0.755], [-0.19, 0.795], [-1.61, 0.795]]
+      - [[-1.61, 0.925], [-0.19, 0.925], [-0.19, 2.475], [-1.61, 2.475]]
+      - [[0.19, -0.755], [1.61, -0.755], [1.61, 0.795], [0.19, 0.795]]
+      - [[0.19, 0.925], [1.61, 0.925], [1.61, 2.475], [0.19, 2.475]]
+      - [[-2.12, 2.54], [-1.69, 2.54], [-1.69, 3.28], [-2.12, 3.28]]
+      - [[1.69, 2.54], [2.12, 2.54], [2.12, 3.28], [1.69, 3.28]]
+      - [[-0.85, 2.54], [-0.42, 2.54], [-0.42, 3.28], [-0.85, 3.28]]
+      - [[0.42, 2.54], [0.85, 2.54], [0.85, 3.28], [0.42, 3.28]]
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

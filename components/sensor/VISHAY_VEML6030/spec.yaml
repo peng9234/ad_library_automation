@@ -1,0 +1,79 @@
+schema_version: 1
+part_id: VISHAY_VEML6030
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: I2C数字环境光传感器 16bit OPLGA-6
+  comment: VEML6030
+  description: 16-bit I2C ambient light sensor in transparent OPLGA-6
+  manufacturer: Vishay
+  mpn: VEML6030
+  datasheet_file: Datasheet/Sensor/VEML6030_Vishay.pdf
+  datasheet_revision: Rev. 1.3
+  datasheet_mpn_match: VEML6030
+  package_variant: 2 x 2 x 0.87
+sources:
+- item: Document, ordering code and package construction
+  page: 1
+  table_or_figure: Ordering Information, Features and package photos
+  note: Document 84366, Rev. 1.3, 12-May-17. The standalone VEML6030 order code is the MOQ 3000 tape-and-reel option. The 2 × 2 × 0.87 mm surface-mount component has a transparent cap and six gold contacts.
+- item: Pin functions
+  page: 2
+  table_or_figure: Fig. 1 Block Diagram
+  note: Pins 1 GND, 2 SDA, 3 INT, 4 ADDR, 5 SCL and 6 VDD. Fig. 1 is a functional drawing. Use the top view on p.10 for pad positions.
+- item: Mechanical package dimensions
+  page: 10
+  table_or_figure: Drawing 6.550-5348.01-4, Issue 1, 19.02.16
+  note: Body 2.00 × 2.00 × 0.87 mm with unspecified tolerances ±0.10 mm. Top View Pinning has pins 1, 2, 3 bottom to top on the right and 6, 5, 4 bottom to top on the left. Bottom metal pads extend 0.45 mm inward from the side edges and measure 0.40 mm along the 0.65 mm pitch, at ±0.775 mm X. Pad 1 has a chamfer. Substrate thickness, bond wire details, corner radii and top Pin 1 dot are model approximations based on the drawing and photos.
+- item: Manufacturer recommended copper
+  page: 10
+  table_or_figure: Recommended Footprint, Drawing 6.550-5348.01-4
+  note: Six rectangular lands 0.55 × 0.30 mm. The 2.30 mm outer span puts columns at X=±0.875 mm. The 1.60 mm outer span and 0.35 mm row gap put rows at Y=-0.65, 0 and +0.65 mm.
+symbol:
+  name: VISHAY_VEML6030
+  style: ic_box
+  pins:
+  - {designator: '1', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+  - {designator: '2', name: SDA, electrical_type: bidirectional, side: left, group: i2c, source_page: 2}
+  - {designator: '3', name: INT, electrical_type: open_collector, side: right, group: interrupt, source_page: 2}
+  - {designator: '4', name: ADDR, electrical_type: input, side: left, group: address, source_page: 2}
+  - {designator: '5', name: SCL, electrical_type: input, side: left, group: i2c, source_page: 2}
+  - {designator: '6', name: VDD, electrical_type: power, side: top, group: supply, source_page: 2}
+package:
+  footprint_name: OPLGA6_200X200X87_VISHAY_VEML6030
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_right
+  pin1_reference: {item: Pin 1 GND at bottom right in PCB top view, page: 10, table_or_figure: Top View Pinning}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.90, nom: 2.00, max: 2.10}
+    body_width: {min: 1.90, nom: 2.00, max: 2.10}
+    body_height: {min: 0.77, nom: 0.87, max: 0.97}
+    standoff: {nom: 0.025}
+    substrate_thickness: {nom: 0.365}
+    pitch: {nom: 0.65}
+    pin_count: 6
+    physical_terminals:
+      '1': {x_mm: 0.775, y_mm: -0.65, width_mm: 0.45, height_mm: 0.40}
+      '2': {x_mm: 0.775, y_mm: 0.00, width_mm: 0.45, height_mm: 0.40}
+      '3': {x_mm: 0.775, y_mm: 0.65, width_mm: 0.45, height_mm: 0.40}
+      '4': {x_mm: -0.775, y_mm: 0.65, width_mm: 0.45, height_mm: 0.40}
+      '5': {x_mm: -0.775, y_mm: 0.00, width_mm: 0.45, height_mm: 0.40}
+      '6': {x_mm: -0.775, y_mm: -0.65, width_mm: 0.45, height_mm: 0.40}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 10
+    pads:
+    - {designator: '1', x_mm: 0.875, y_mm: -0.65, width_mm: 0.55, height_mm: 0.30}
+    - {designator: '2', x_mm: 0.875, y_mm: 0.00, width_mm: 0.55, height_mm: 0.30}
+    - {designator: '3', x_mm: 0.875, y_mm: 0.65, width_mm: 0.55, height_mm: 0.30}
+    - {designator: '4', x_mm: -0.875, y_mm: 0.65, width_mm: 0.55, height_mm: 0.30}
+    - {designator: '5', x_mm: -0.875, y_mm: 0.00, width_mm: 0.55, height_mm: 0.30}
+    - {designator: '6', x_mm: -0.875, y_mm: -0.65, width_mm: 0.55, height_mm: 0.30}
+  model3d:
+    generator: cadquery_script
+    body_color: [0.12, 0.12, 0.13]
+    lead_color: [0.88, 0.67, 0.29]

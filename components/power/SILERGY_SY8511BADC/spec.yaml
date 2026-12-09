@@ -1,0 +1,79 @@
+schema_version: 1
+part_id: SILERGY_SY8511BADC
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SY8511BADC
+  description: 100 V, 1.2 A, 200 kHz asynchronous step-down regulator
+  manufacturer: Silergy Corp.
+  mpn: SY8511BADC
+  datasheet_file: Datasheet/Power/SY8511B_Silergy.pdf
+  datasheet_revision: Rev. 0.9B
+  package_variant: TSOT23-6
+sources:
+- item: Exact order code
+  page: 1
+  table_or_figure: Ordering Information
+  note: SY8511BADC is the only listed order code. The drawing specifies only a 1.0 mm maximum height, used for the
+    model envelope.
+- item: Pin functions
+  page: 2
+  table_or_figure: Pinout (top view) and Pin Description
+- item: Mechanical dimensions and recommended lands
+  page: 9
+  table_or_figure: TSOT23-6 Package Outline & PCB Layout
+  note: Rotate the horizontal drawing to put pin 1 upper left. Use 1.00 × 0.60 mm PCB lands on 2.40 mm row centers
+    and 0.95 mm pitch.
+symbol:
+  name: SILERGY_SY8511BADC
+  style: ic_box
+  pins:
+  - {designator: '1', name: BS, electrical_type: passive, side: right, group: switch, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '3', name: FB, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '4', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '5', name: IN, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '6', name: LX, electrical_type: output, side: right, group: outputs, source_page: 2}
+package:
+  footprint_name: TSOT95P285X295X100_6_SY8511BADC
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at upper left
+    page: 2
+    table_or_figure: Pinout (top view)
+  dimensions:
+    body_length: {min: 1.5, nom: 1.6, max: 1.7}
+    body_width: {min: 2.8, nom: 2.95, max: 3.1}
+    body_height: {nom: 1}
+    standoff: {min: 0.01, nom: 0.055, max: 0.1}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.3, nom: 0.35, max: 0.4}
+    lead_span_x: {min: 2.7, nom: 2.85, max: 3}
+    lead_thickness: {min: 0.1, nom: 0.125, max: 0.15}
+    pin_count: 6
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 9
+    pads:
+    - {designator: '1', x_mm: -1.2, y_mm: 0.95, width_mm: 1, height_mm: 0.6, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '2', x_mm: -1.2, y_mm: 0, width_mm: 1, height_mm: 0.6, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '3', x_mm: -1.2, y_mm: -0.95, width_mm: 1, height_mm: 0.6, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '4', x_mm: 1.2, y_mm: -0.95, width_mm: 1, height_mm: 0.6, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '5', x_mm: 1.2, y_mm: 0, width_mm: 1, height_mm: 0.6, shape: rect, solder_mask_enabled: true, solder_mask_expansion_mm: 0.025}
+    - {designator: '6', x_mm: 1.2, y_mm: 0.95, width_mm: 1, height_mm: 0.6, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: freecad_parametric

@@ -1,0 +1,81 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: JST_SM02B_SRSS_TB
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 2P / 1.00 mm
+  description: SR/SZ 2-circuit 1.00 mm side-entry SMT header
+  manufacturer: JST
+  mpn: SM02B-SRSS-TB(LF)(SN)
+  datasheet_file: Datasheet/Connector_Electromechanical/SH-Series_JST.pdf
+  datasheet_revision: '2010-11-30'
+  datasheet_text_mode: text
+  package_variant: SM02B-SRSS-TB
+  datasheet_mpn_match: SM02B-SRSS-TB
+sources:
+  - item: Package dimensions and ordering
+    page: 3
+    table_or_figure: SR/SZ Shrouded header (SMT type), model table and side view
+    note: The file cover reads SR/SZ. PDF creation/modification date is 2010-11-30. B=4.00, body depth=4.25, terminal
+      extension 0.70, standalone height=2.90. The (LF)(SN) suffix is listed separately in the label note.
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: SR/SZ PC board layout (component side), SMT top/side entry
+    note: Signal lands 0.60 × 1.55, derived as 5.55−4.00. Tabs 1.20 × 1.80; tab inner edge is 0.70 outboard of the outer
+      signal center. Dashed housing edge is 0.20 above the tab lower edge. This sets signal and tab Y to 2.100 and -1.775
+      with the origin centered on the complete depth envelope.
+symbol:
+  name: JST_SM02B_SRSS_TB
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: SR_100_2P_R_JST
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: SR/SZ PC board layout (component side), SMT top/side entry
+    note: SMT layout has no circuit numbers. The library follows the top-entry right / side-entry left JST orientation
+      used by the adjacent family views.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 4}
+    body_width: {nom: 4.25}
+    body_height: {nom: 2.9}
+    pin_count: 2
+    rows: 1
+    cols: 2
+    pitch: {nom: 1}
+    lead_span_y: {nom: 4.95}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Solder fitting in the mechanical drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Solder fitting in the mechanical drawing}
+    pads:
+      - {designator: '1', x_mm: -0.5, y_mm: 2.1, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 0.5, y_mm: 2.1, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -1.8, y_mm: -1.775, width_mm: 1.2, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 1.8, y_mm: -1.775, width_mm: 1.2, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.84
+      - 0.8
+      - 0.68

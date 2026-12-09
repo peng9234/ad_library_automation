@@ -1,0 +1,218 @@
+schema_version: 1
+part_id: TI_DRV8316RRGFR
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: DRV8316RRGFR
+  description: Three-phase integrated MOSFET motor driver with SPI, VQFN-40
+  manufacturer: Texas Instruments
+  mpn: DRV8316RRGFR
+  datasheet_file: Datasheet/Motor_Driver/DRV8316RRGFR_TI.pdf
+  datasheet_revision: ZHCSN76B
+  package_variant: RGF0040E
+sources:
+- item: orderable identity
+  page: 87
+  table_or_figure: Package Option Addendum
+  note: DRV8316RRGFR is the SPI R variant in RGF; document revision April 2022.
+- item: SPI pin map
+  page: 4
+  table_or_figure: Figure 6-1 and Table 6-1
+  note: Assign the R column; retain separate physical pins for the parallel phase, VM and ground terminals.
+- item: thermal ground
+  page: 5
+  table_or_figure: Table 6-1 continued
+  note: Thermal pad 41 connects to analog ground.
+- item: package outline
+  page: 92
+  table_or_figure: 4224999/B
+  note: Use 1.00 mm for maximum-only height, and 0.10 mm typical terminal thickness. Stock nominal STEP represents
+    the regular rows and EP envelope with square metal ends, omitting the optional EP key.
+- item: recommended land
+  page: 93
+  table_or_figure: Example Board Layout
+  note: Use the 4.8 × 6.8 mm opposing row centers, R0.05 terminal corners and 0.06 mm NSMD expansion. Optional thermal
+    vias are board-level.
+- item: recommended stencil
+  page: 94
+  table_or_figure: Example Stencil Design
+  note: Twelve 1.05 × 1.15 mm windows use the printed centers. Rectangular apertures give 68.71% area before stencil
+    corner rounding.
+symbol:
+  name: TI_DRV8316RRGFR
+  style: ic_box
+  pins:
+  - {designator: '9', name: VM, electrical_type: power, side: top, group: motor_supply, source_page: 5}
+  - {designator: '10', name: VM, electrical_type: power, side: top, group: motor_supply, source_page: 5}
+  - {designator: '11', name: VM, electrical_type: power, side: top, group: motor_supply, source_page: 5}
+  - {designator: '25', name: AVDD, electrical_type: power_out, side: top, group: regulator, source_page: 4}
+  - {designator: '8', name: CP, electrical_type: power_out, side: top, group: regulator, source_page: 4}
+  - {designator: '7', name: CPH, electrical_type: passive, side: top, group: charge_pump, source_page: 4}
+  - {designator: '6', name: CPL, electrical_type: passive, side: top, group: charge_pump, source_page: 4}
+  - {designator: '2', name: AGND, electrical_type: ground, side: bottom, group: analog_ground, source_page: 4}
+  - {designator: '26', name: AGND, electrical_type: ground, side: bottom, group: analog_ground, source_page: 4}
+  - {designator: '41', name: Thermal_Pad, electrical_type: ground, side: bottom, group: analog_ground, source_page: 5}
+  - {designator: '12', name: PGND, electrical_type: ground, side: bottom, group: power_ground, source_page: 5}
+  - {designator: '15', name: PGND, electrical_type: ground, side: bottom, group: power_ground, source_page: 5}
+  - {designator: '18', name: PGND, electrical_type: ground, side: bottom, group: power_ground, source_page: 5}
+  - {designator: '4', name: GND_BK, electrical_type: ground, side: bottom, group: buck_ground, source_page: 4}
+  - {designator: '21', name: DRVOFF, electrical_type: input, side: left, group: bridge_control, source_page: 4}
+  - {designator: '23', name: nSLEEP, electrical_type: input, side: left, group: bridge_control, source_page: 5}
+  - {designator: '27', name: INHA, electrical_type: input, side: left, group: pwm, source_page: 4}
+  - {designator: '28', name: INLA, electrical_type: input, side: left, group: pwm, source_page: 4}
+  - {designator: '29', name: INHB, electrical_type: input, side: left, group: pwm, source_page: 4}
+  - {designator: '30', name: INLB, electrical_type: input, side: left, group: pwm, source_page: 5}
+  - {designator: '31', name: INHC, electrical_type: input, side: left, group: pwm, source_page: 4}
+  - {designator: '32', name: INLC, electrical_type: input, side: left, group: pwm, source_page: 5}
+  - {designator: '36', name: nSCS, electrical_type: input, side: left, group: spi, source_page: 5}
+  - {designator: '35', name: SCLK, electrical_type: input, side: left, group: spi, source_page: 5}
+  - {designator: '34', name: SDI, electrical_type: input, side: left, group: spi, source_page: 5}
+  - {designator: '3', name: FB_BK, electrical_type: input, side: left, group: feedback, source_page: 4}
+  - {designator: '37', name: VREF/ILIM, electrical_type: input, side: left, group: feedback, source_page: 5}
+  - {designator: '1', name: NC, electrical_type: nc, side: left, group: no_connect, source_page: 5}
+  - {designator: '24', name: NC, electrical_type: nc, side: left, group: no_connect, source_page: 5}
+  - {designator: '13', name: OUTA, electrical_type: output, side: right, group: motor_phases, source_page: 5}
+  - {designator: '14', name: OUTA, electrical_type: output, side: right, group: motor_phases, source_page: 5}
+  - {designator: '16', name: OUTB, electrical_type: output, side: right, group: motor_phases, source_page: 5}
+  - {designator: '17', name: OUTB, electrical_type: output, side: right, group: motor_phases, source_page: 5}
+  - {designator: '19', name: OUTC, electrical_type: output, side: right, group: motor_phases, source_page: 5}
+  - {designator: '20', name: OUTC, electrical_type: output, side: right, group: motor_phases, source_page: 5}
+  - {designator: '40', name: SOA, electrical_type: output, side: right, group: current_sense, source_page: 5}
+  - {designator: '39', name: SOB, electrical_type: output, side: right, group: current_sense, source_page: 5}
+  - {designator: '38', name: SOC, electrical_type: output, side: right, group: current_sense, source_page: 5}
+  - {designator: '5', name: SW_BK, electrical_type: output, side: right, group: buck, source_page: 5}
+  - {designator: '33', name: SDO, electrical_type: output, side: right, group: spi, source_page: 5}
+  - {designator: '22', name: nFAULT, electrical_type: open_drain, side: right, group: status, source_page: 5}
+package:
+  footprint_name: VQFN50P500X700X100-41N_DRV8316RRGFR
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  units: mm
+  mounting_plane_z_mm: 0
+  polarity_mark_required: true
+  pin1_reference:
+    item: top pin-one index
+    page: 92
+    table_or_figure: RGF0040E
+    note: See top view and page 93 for board orientation.
+  dimensions:
+    body_length: {min: 4.9, nom: 5, max: 5.1}
+    body_width: {min: 6.9, nom: 7, max: 7.1}
+    body_height: {nom: 1}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.1}
+    pin_count: 40
+    rows: 12
+    cols: 8
+    thermal_pad:
+      designator: '41'
+      length: {min: 3.6, nom: 3.7, max: 3.8}
+      width: {min: 5.6, nom: 5.7, max: 5.8}
+      paste_coverage: 69
+      paste_grid:
+      - 4
+      - 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 93
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -2.4, y_mm: 2.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '2', x_mm: -2.4, y_mm: 2.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '3', x_mm: -2.4, y_mm: 1.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '4', x_mm: -2.4, y_mm: 1.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '5', x_mm: -2.4, y_mm: 0.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '6', x_mm: -2.4, y_mm: 0.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '7', x_mm: -2.4, y_mm: -0.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '8', x_mm: -2.4, y_mm: -0.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '9', x_mm: -2.4, y_mm: -1.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '10', x_mm: -2.4, y_mm: -1.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '11', x_mm: -2.4, y_mm: -2.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '12', x_mm: -2.4, y_mm: -2.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '13', x_mm: -1.75, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '14', x_mm: -1.25, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '15', x_mm: -0.75, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '16', x_mm: -0.25, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '17', x_mm: 0.25, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '18', x_mm: 0.75, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '19', x_mm: 1.25, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '20', x_mm: 1.75, y_mm: -3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '21', x_mm: 2.4, y_mm: -2.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '22', x_mm: 2.4, y_mm: -2.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '23', x_mm: 2.4, y_mm: -1.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '24', x_mm: 2.4, y_mm: -1.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '25', x_mm: 2.4, y_mm: -0.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '26', x_mm: 2.4, y_mm: -0.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '27', x_mm: 2.4, y_mm: 0.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '28', x_mm: 2.4, y_mm: 0.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '29', x_mm: 2.4, y_mm: 1.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '30', x_mm: 2.4, y_mm: 1.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '31', x_mm: 2.4, y_mm: 2.25, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '32', x_mm: 2.4, y_mm: 2.75, width_mm: 0.6, height_mm: 0.25, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '33', x_mm: 1.75, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '34', x_mm: 1.25, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '35', x_mm: 0.75, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '36', x_mm: 0.25, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '37', x_mm: -0.25, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '38', x_mm: -0.75, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '39', x_mm: -1.25, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '40', x_mm: -1.75, y_mm: 3.4, width_mm: 0.25, height_mm: 0.6, shape: rounded_rect, solder_mask_expansion_mm: 0.06,
+      corner_radius_pct: 40}
+    - {designator: '41', x_mm: 0, y_mm: 0, width_mm: 3.7, height_mm: 5.7, shape: rect, solder_mask_expansion_mm: 0.06,
+      paste_windows: [{x_mm: -1.25, y_mm: -2.025, width_mm: 1.05, height_mm: 1.15}, {x_mm: 0, y_mm: -2.025, width_mm: 1.05,
+          height_mm: 1.15}, {x_mm: 1.25, y_mm: -2.025, width_mm: 1.05, height_mm: 1.15}, {x_mm: -1.25, y_mm: -0.675,
+          width_mm: 1.05, height_mm: 1.15}, {x_mm: 0, y_mm: -0.675, width_mm: 1.05, height_mm: 1.15}, {x_mm: 1.25,
+          y_mm: -0.675, width_mm: 1.05, height_mm: 1.15}, {x_mm: -1.25, y_mm: 0.675, width_mm: 1.05, height_mm: 1.15},
+        {x_mm: 0, y_mm: 0.675, width_mm: 1.05, height_mm: 1.15}, {x_mm: 1.25, y_mm: 0.675, width_mm: 1.05, height_mm: 1.15},
+        {x_mm: -1.25, y_mm: 2.025, width_mm: 1.05, height_mm: 1.15}, {x_mm: 0, y_mm: 2.025, width_mm: 1.05, height_mm: 1.15},
+        {x_mm: 1.25, y_mm: 2.025, width_mm: 1.05, height_mm: 1.15}]}
+  model3d:
+    generator: freecad_parametric

@@ -1,0 +1,69 @@
+schema_version: 1
+part_id: MICRONE_ME6211C33M5G_N
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ME6211C33M5G-N
+  description: 3.3 V fixed-output LDO with enable
+  manufacturer: Microne
+  mpn: ME6211C33M5G-N
+  datasheet_file: Datasheet/Power/ME6211C33M5G-N_Microne.pdf
+  datasheet_revision: V14
+  package_variant: SOT23-5
+  datasheet_mpn_match: ME6211C33M5G
+sources:
+- item: Orderable MPN
+  page: 3
+  table_or_figure: Selection Guide and full order code diagram
+  note: The table lists ME6211C33M5G. The order code diagram appends product category -N and identifies M5 as SOT23-5.
+- item: Pin functions
+  page: 4
+  table_or_figure: ME6211CXXG SOT23-5 column
+- item: Mechanical dimensions for IPC lands
+  page: 17
+  table_or_figure: SOT23-5 Package Information
+  note: Rotate clockwise 90 degrees. E1 is body X, D is body Y, E is lead span X. Use range midpoints where nominal values are absent.
+symbol:
+  name: MICRONE_ME6211C33M5G_N
+  style: ic_box
+  pins:
+  - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '2', name: VSS, electrical_type: power, side: bottom, group: return, source_page: 4}
+  - {designator: '3', name: CE, electrical_type: input, side: left, group: control, source_page: 4}
+  - {designator: '4', name: NC, electrical_type: no_connect, side: left, group: unused, source_page: 4}
+  - {designator: '5', name: VOUT, electrical_type: output, side: right, group: output, source_page: 4}
+package:
+  footprint_name: SOT23_5_MICRONE_ME6211C33M5G_N
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 4
+    table_or_figure: SOT23-5 top view and pin assignment
+  dimensions:
+    body_length: {min: 1.3, nom: 1.55, max: 1.8}
+    body_width: {min: 2.7, nom: 2.9, max: 3.1}
+    body_height: {min: 0.9, nom: 1.175, max: 1.45}
+    standoff: {min: 0, nom: 0.075, max: 0.15}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.1, nom: 0.35, max: 0.6}
+    lead_width: {min: 0.2, nom: 0.35, max: 0.5}
+    lead_thickness: {min: 0.09, nom: 0.175, max: 0.26}
+    lead_span_x: {min: 2.2, nom: 2.7, max: 3.2}
+    pin_count: 5
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: The supplied PDF provides the mechanical outline only. Use IPC-7351B Table 3-2 Density B, F=0.10 mm and P=0.05
+      mm, with RSS tolerance combination.
+    # Round the generated courtyard outward in the four-decimal AD23 job.
+    courtyard_excess_mm: 0.250051
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

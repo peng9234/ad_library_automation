@@ -1,0 +1,317 @@
+# threshold_ref 是 rules/design_standards.yaml 中的点分路径。结构性检查使用 null。
+schema_version: 1
+rules:
+  # R1 Spec 与数据手册
+  - id: R1-SPEC-001
+    category: spec
+    severity: BLOCKER
+    title: "Spec 路径及结构"
+    description: "器件的 Spec 位于约定路径，必填字段和类型正确，文件中的类别及料号与目录匹配。"
+    threshold_ref: null
+    remediation: "在约定目录补齐 Spec，核对稳定的器件标识和字段类型。"
+  - id: R1-SPEC-002
+    category: spec
+    severity: BLOCKER
+    title: "手册身份与版本"
+    description: "正文模式核对厂家、订货号、封装变体和版次。结构化订货表可声明 datasheet_mpn_tokens，逐段核对 PDF 原文中的独立代码，并验证拼接后的完整订货号。仅以图片印出的厂牌可由指定 PDF 页内图像的 SHA-256 和视觉核对来源证明。ISO 日期可由 PDF 的创建或修改日期精确证实。料号别名支持已验证的 -VB 和 -WS2812B 手册写法、单个连字符或逗号后缀、一组或多组括号订货后缀，以及系列占位。visual_cad 要求文件名匹配，且每个视觉核对页含矢量路径或图像、文本字符数低于阈值。hybrid_cad 采用正文身份和有效图页证据，或在文件名匹配且标题栏视觉核对页至少有 200 条矢量路径时采用标题栏证据。"
+    threshold_ref: datasheet.visual_cad_text_limit
+    remediation: "引用正式手册与适用封装图，核对原厂名、订货号和版次。可用原文基础型号与 (Type Number) 订货模板拼接完整订货号。手册以范围列示时，核对独立印出的基础型号、两端的相同订货后缀、至少四个字母或数字构成的共同系列前缀及不同的数字开头成员。CAD 路径须在 sources 中记录物理页码、具体图号和视觉核对说明。"
+  - id: R1-SPEC-003
+    category: spec
+    severity: BLOCKER
+    title: "引脚与尺寸可溯源"
+    description: "引脚定义、机械尺寸、推荐焊盘及关键公差都有适用页码和图表证据。"
+    threshold_ref: null
+    remediation: "补齐对应的 PDF 页码及图表定位并复核原文。"
+  - id: R1-SPEC-004
+    category: spec
+    severity: BLOCKER
+    title: "焊盘尺寸来源优先级"
+    description: "优先采用厂商推荐焊盘。使用 IPC 计算时记录无厂商推荐的依据和计算来源。自定义 SMD 或 THT 的显式 IPC 焊盘须注明手册物理页码并引用 IPC-7351B 的依据和推导。"
+    threshold_ref: pcb.land_pattern.source_priority
+    remediation: "按手册推荐修正。缺少推荐图时登记所用标准、封装族、表号及结果。"
+  - id: R1-SPEC-005
+    category: spec
+    severity: BLOCKER
+    title: "Nominal 推导完整"
+    description: "对采用内置 Nominal 计算的器件复算输入、焊缝目标和公差，核对有效封装族及其特例。自定义 SMD 显式焊盘的手工推导依据由 R1-SPEC-004 检查，几何及工艺阈值由 R3 检查。"
+    threshold_ref: pcb.land_pattern.ipc_nominal
+    remediation: "按对应标准表和实际工艺更新参数、计算和 Spec。"
+  - id: R1-SPEC-006
+    category: spec
+    severity: BLOCKER
+    title: "引脚例外定义完整"
+    description: "NC、保留脚、裸露焊盘、电气共用脚及无电气连接的机械焊盘均有明确分类和映射。"
+    threshold_ref: schematic.pin_naming
+    remediation: "按手册逐一补全脚号、功能、焊盘和例外类型。"
+  - id: R1-SPEC-007
+    category: spec
+    severity: BLOCKER
+    title: "封装坐标和单位声明"
+    description: "PCB 与 STEP 用 mm 共用同一基准，Spec 明确安装面、Pin 1、方向及原点。"
+    threshold_ref: pcb.coordinates
+    remediation: "按顶面视图标注基准，并记录有依据的封装变体。"
+  # R2 原理图符号
+  - id: R2-SCH-001
+    category: schematic
+    severity: BLOCKER
+    title: "原理图参数齐全且符合 BOM 规范"
+    description: "回读 11 项原理图参数并与 Spec 比对。Designator、Comment、规格型号须可见，规格型号须在本体左下且避开引脚和顶部标签。其余自定义参数须隐藏。拒绝物料名称及其他多余条目。物料编码和参数均须有记录，物料编码允许空值，参数按类型强制匹配规定格式或允许空值。类型须属于 16 项枚举，Designator 由对应的大写前缀和问号组成。是否空贴仅允许否或是，封装须等于目标 PCB footprint_name。"
+    threshold_ref: schematic.required_parameters
+    remediation: "按设计规范填好参数明细，用 Spec 重新生成符号，核对保存的参数记录、可见性及规格型号位置。"
+  - id: R2-SCH-002
+    category: schematic
+    severity: BLOCKER
+    title: "引脚编号和属性一致"
+    description: "单元总数与 Spec 一致。逐单元核对引脚编号、功能名、电气类型、方向和隐藏状态。"
+    threshold_ref: schematic.pin_naming
+    remediation: "修复缺失、多余、错误或未声明共享的引脚。"
+  - id: R2-SCH-003
+    category: schematic
+    severity: BLOCKER
+    title: "引脚连接端点在格点"
+    description: "所有可连接引脚的端点落在原理图格点，以符号坐标系验证。"
+    threshold_ref: schematic.grid_mil
+    remediation: "将引脚端点对齐格点并复核连接性。"
+  - id: R2-SCH-004
+    category: schematic
+    severity: WARNING
+    title: "引脚长度符合解算规范"
+    description: "按单元和脚号核对已保存引脚的解算长度，矩形默认 200 mil，原生图形默认 100 mil，可由 Spec 指定。"
+    threshold_ref: schematic.default_pin_length_mil
+    remediation: "统一引脚长度或记录适用的布局特例。"
+  - id: R2-SCH-005
+    category: schematic
+    severity: WARNING
+    title: "字体和标签清晰"
+    description: "核对字体、字号及引脚标签可见性，保留可见引脚编号并按 Spec 解算显示名称。逐单元检查引脚重叠，核对规格型号与本体、引脚、位号和注释的间距。"
+    threshold_ref: schematic.default_font
+    remediation: "统一字体并调整布局，消除压线或重叠。"
+  - id: R2-SCH-006
+    category: schematic
+    severity: WARNING
+    title: "功能和方向分组"
+    description: "在每个单元的各侧检查电源、地、输入、输出和专用功能引脚是否按 Spec 连续分组。"
+    threshold_ref: schematic.pin_grouping
+    remediation: "调整引脚布局或记录与手册一致的理由。"
+  - id: R2-SCH-007
+    category: schematic
+    severity: BLOCKER
+    title: "符号本体图元和样式"
+    description: "矩形符号各单元保留符合规范的 RECORD=14 本体。原生图形符号逐一核对 RECORD=7/8/12/13 的单元归属、几何、线宽、描边及填充。"
+    threshold_ref: schematic.body_style
+    remediation: "按设计规范重建矩形本体或按 Spec 模板重建原生图形。"
+  # R3 PCB 封装
+  - id: R3-PCB-001
+    category: pcb
+    severity: BLOCKER
+    title: "焊盘几何匹配 Spec"
+    description: "核对焊盘编号、类型、形状、坐标、尺寸和节距。孔形须匹配，槽宽及总长误差不超过 0.01 mm，槽轴角度误差不超过 0.5°，允许模 180° 等价。TopLayer、TopSolder、TopPaste 圆弧须与 Spec 一对一匹配，禁止额外圆弧，圆心、半径和线宽误差不超过 0.01 mm，全圆扫角至少 359.5°，分段起止角误差不超过 0.5°，允许模 360° 等价。原生多边形区域须按层、种类和轮廓一对一匹配，几何误差不超过 0.01 mm。"
+    threshold_ref: null
+    remediation: "按确认后的焊盘图或计算结果重新生成 PcbLib 焊盘。"
+  - id: R3-PCB-002
+    category: pcb
+    severity: BLOCKER
+    title: "原点和方向"
+    description: "按封装顶视图校验原点和 Pin 1 坐标。默认方向为左上，可按 Spec 选择左端、左下、右上、右端或右下。"
+    threshold_ref: pcb.coordinates
+    remediation: "纠正镜像或旋转。对有效特例在 Spec 中记录视图和基准。"
+  - id: R3-PCB-003
+    category: pcb
+    severity: BLOCKER
+    title: "铜间距下限"
+    description: "独立铜特征执行通用下限。经用户批准且有图页依据的原厂推荐焊盘可声明 0.10 mm 至小于 0.127 mm 的下限。完全覆盖贴片焊盘且只接触单一焊盘编号的表层铜图元归入该编号。环内 NPTH 到铜边独立执行通用下限与工艺目标中的较大值。"
+    threshold_ref: pcb.process.min_copper_clearance_mm
+    remediation: "调整铜图元几何并复核焊盘尺寸来源。"
+  - id: R3-PCB-004
+    category: pcb
+    severity: WARNING
+    title: "铜间距工艺裕量"
+    description: "铜间距达到适用强制下限且低于工艺警告阈值时告警。保留原厂细间距的工艺批准须单独登记本规则豁免。"
+    threshold_ref: pcb.process.warn_copper_clearance_below_mm
+    remediation: "提高铜间距裕量或记录工艺批准和适用批次。"
+  - id: R3-PCB-005
+    category: pcb
+    severity: BLOCKER
+    title: "实际阻焊桥"
+    description: "按实际保存的焊盘开窗与区域轮廓测量独立开窗之间的最小阻焊桥。使用定位焊盘及所属铜区域识别自定义开窗的编号，同编号并集参与不同编号间的测量。"
+    threshold_ref: pcb.process.min_solder_mask_web_mm
+    remediation: "调整阻焊扩展或分窗，复核规范和封装适用性。"
+  - id: R3-PCB-006
+    category: pcb
+    severity: BLOCKER
+    title: "丝印线宽"
+    description: "可制造丝印图元的有效线宽大于等于下限。"
+    threshold_ref: pcb.process.min_silkscreen_line_width_mm
+    remediation: "提高丝印笔画宽度并复核标记位置。"
+  - id: R3-PCB-007
+    category: pcb
+    severity: BLOCKER
+    title: "丝印与焊盘或开窗距"
+    description: "测量所有丝印边缘（含各方向的 Pin 1 标记）到原生 Pad、铜区域和实际阻焊开窗的间隙。"
+    threshold_ref: pcb.process.min_silkscreen_clearance_mm
+    remediation: "移动或裁剪丝印并保留可识别的方向标记。"
+  - id: R3-PCB-008
+    category: pcb
+    severity: BLOCKER
+    title: "THT 最小焊环"
+    description: "按成品孔边缘到铜边缘的最小宽度检查镀通孔焊环，槽孔同时检查长轴端部与短轴侧边。"
+    threshold_ref: pcb.process.min_tht_annular_ring_mm
+    remediation: "增大焊盘或按器件引脚和制程调整成品孔。"
+  - id: R3-PCB-009
+    category: pcb
+    severity: BLOCKER
+    title: "THT 孔径余量"
+    description: "IPC Nominal 镀通成品孔相对引脚最大插入包络的直径差须落在项目闭区间。厂商推荐成品孔的直径差须大于零。优先采用焊盘号声明的插入包络，其余焊盘采用封装默认值。未单列插入包络的原厂推荐机械槽按 R3-PCB-001 核对原图。"
+    threshold_ref: pcb.process.tht_drill_allowance_mm
+    remediation: "按引脚最大截面和镀层后的成品孔复算。厂商推荐孔径有干涉时，核对封装变体、引脚上限和原始 PCB 图。"
+  - id: R3-PCB-010
+    category: pcb
+    severity: BLOCKER
+    title: "散热焊盘钢网覆盖率"
+    description: "实际钢网开窗与散热焊盘交集的并集面积占散热焊盘铜面积的比例应落在闭区间。"
+    threshold_ref: pcb.process.thermal_pad_paste_coverage_percent
+    remediation: "调整钢网分窗尺寸和间距，重新计算覆盖率。"
+  - id: R3-PCB-011
+    category: pcb
+    severity: BLOCKER
+    title: "机械层与配对"
+    description: "Mechanical 1 预留给板级板框。普通封装在该层必须零图元，未经 Spec 显式记录板边或槽口工程依据的任意图元均判为 BLOCKER。特例只允许与 Spec 几何一致的参考线段。核对 Mechanical 13 装配外框与 3D Body、Mechanical 15 Courtyard 及各自的 13/12、15/14 顶底层对和类型。"
+    threshold_ref: pcb.mechanical_layers
+    remediation: "移除普通封装的 Mechanical 1 图元，将装配外框与内嵌 STEP 放在 Mechanical 13，将 Courtyard 放在 Mechanical 15，并修正 13/12 与 15/14 的顶底层对及类型。确需板边或槽口参考的特殊连接器须在 Spec 明确启用、记录可追溯工程理由，并仅保留与 Spec 一致的参考线段。"
+  - id: R3-PCB-012
+    category: pcb
+    severity: BLOCKER
+    title: "Courtyard 闭合和边界"
+    description: "Courtyard 闭合并覆盖 Spec 声明的实体和铜焊盘范围，使用适用来源确定扩边。"
+    threshold_ref: pcb.land_pattern.ipc_nominal.profiles
+    remediation: "按封装族或经溯源的 Spec 重新生成闭合边界。"
+  - id: R3-PCB-013
+    category: pcb
+    severity: BLOCKER
+    title: "Pin 1 与极性标识"
+    description: "有方向或极性的器件须提供与手册一致的可识别标记，采用不会被开窗裁掉的位置。Spec 显式声明 pin1_designator 时，依据该焊盘定位标记，并独立核对标记所在象限或侧边。"
+    threshold_ref: pcb.coordinates.pin_1_orientation
+    remediation: "校正 Pin 1 或极性标记及方向。"
+  - id: R3-PCB-014
+    category: pcb
+    severity: BLOCKER
+    title: "禁止重叠或拼接同名焊盘"
+    description: "同层同编号的任意两焊盘铜轮廓间距必须大于 0.0001 mm。自定义多边形焊盘的原生定位焊盘须关闭顶部阻焊和钢网开窗，并完整落在已保存的 TopLayer 铜区域内。"
+    threshold_ref: null
+    remediation: "连续矩形改为单一焊盘，异形铜改用 custom_outline_mm 和原生区域。保留原厂确有间隙的同编号端子。"
+  # R4 3D STEP
+  - id: R4-3D-001
+    category: model_3d
+    severity: BLOCKER
+    title: "STEP 有效实体"
+    description: "归档 STEP 可加载，实体非空且几何有效，单位和坐标变换明确。"
+    threshold_ref: null
+    remediation: "以 mm 重新导出有效实体并复查 STEP。"
+  - id: R4-3D-002
+    category: model_3d
+    severity: BLOCKER
+    title: "包络尺寸误差"
+    description: "按 Spec 的对应包络逐轴比对 STEP 尺寸与手册标称值，误差取绝对值。"
+    threshold_ref: pcb.model_3d.max_bbox_error_mm
+    remediation: "按手册重建对应实体并检查单位与缩放。"
+  - id: R4-3D-003
+    category: model_3d
+    severity: BLOCKER
+    title: "安装基准面高度"
+    description: "将器件的实际安装基准面与 Z 目标面比较，THT 以安装面为准。"
+    threshold_ref: pcb.model_3d.max_seating_plane_error_mm
+    remediation: "修正 STEP 或内嵌模型偏移，复查实际安装面。"
+  - id: R4-3D-004
+    category: model_3d
+    severity: BLOCKER
+    title: "端子投影与焊盘对齐"
+    description: "按映射核对端子底部在 XY 的投影与焊盘对齐基准，取每脚平面偏差。自定义模型须同时检查外露散热端和其余电气焊盘。环形端子以环中心对齐，实际 STEP 投影须与按 XY 容差扩大的保存铜环有正面积交集，并受该铜环覆盖。"
+    threshold_ref: pcb.model_3d.max_pin_to_pad_xy_error_mm
+    remediation: "校准端子几何、焊盘映射和模型变换。"
+  - id: R4-3D-005
+    category: model_3d
+    severity: BLOCKER
+    title: "3D 方向和极性"
+    description: "模型安装方向、Pin 1 或极性标志与器件手册和 Spec 一致。自定义矩形极性带须在 Spec 声明。双引脚二极管的唯一阴极焊盘中心均位于本体中心线同侧时，矩形带以该侧为准，其余沿用 Pin 1 侧。CadQuery 使用 model3d.polarity_band，参数化生成器使用自定义图元中的极性带标记。两者均从归档和内嵌 STEP 独立核对本体顶面位置、包络和体积。"
+    threshold_ref: pcb.coordinates.pin_1_orientation
+    remediation: "修正模型方向或增加手册所示的标志。"
+  # R5 跨产物一致性
+  - id: R5-XREF-001
+    category: cross_reference
+    severity: BLOCKER
+    title: "符号封装链接可解析"
+    description: "SchLib 的 Footprint 链接准确解析到单一 PcbLib 中的目标条目。"
+    threshold_ref: library_files.pcb
+    remediation: "修复封装名称、引用路径或歧义条目。"
+  - id: R5-XREF-002
+    category: cross_reference
+    severity: BLOCKER
+    title: "符号引脚到封装焊盘"
+    description: "对所有电气引脚和焊盘逐一比对 Spec 映射，对共享焊盘和机械焊盘执行声明的例外。"
+    threshold_ref: null
+    remediation: "修复符号、封装或 Spec 中的编号映射并复审。"
+  - id: R5-XREF-003
+    category: cross_reference
+    severity: BLOCKER
+    title: "STEP 实际内嵌"
+    description: "保存的 PcbLib 包含可提取的 STEP 实体，提取结果与归档模型内容相符。"
+    threshold_ref: library_files.models_3d
+    remediation: "将匹配的 STEP 以内嵌方式写入后重开并提取核对。"
+  - id: R5-XREF-004
+    category: cross_reference
+    severity: BLOCKER
+    title: "2D 和 3D 注册一致"
+    description: "应用内嵌模型的实际变换后对齐 PCB、归档 STEP 的坐标、方向、极性和封装边界。"
+    threshold_ref: pcb.coordinates
+    remediation: "修复原点、旋转、偏移或镜像，重生成叠合证据。"
+  - id: R5-XREF-005
+    category: cross_reference
+    severity: INFO
+    title: "2D 和 3D 叠图归档"
+    description: "审查证据应保留带标尺、方向和原点的跨产物叠图。"
+    threshold_ref: null
+    remediation: "保存叠图并在报告中关联对应版本。"
+  # R6 同库无损回归
+  - id: R6-REG-001
+    category: regression
+    severity: BLOCKER
+    title: "可用的双库基线"
+    description: "写入前自动捕获同批次双库及可验证的基线标识。首次建库须有明确空基线记录。"
+    threshold_ref: library_files.backups
+    remediation: "补齐有效基线。已有库写入后缺失基线时停止验收。"
+  - id: R6-REG-002
+    category: regression
+    severity: BLOCKER
+    title: "库容器和条目完整"
+    description: "写入后两库可独立解析及用 AD23 重开，库索引可解析且无重复或孤立条目。"
+    threshold_ref: library_files
+    remediation: "核对保存格式及库索引，必要时恢复两份备份。"
+  - id: R6-REG-003
+    category: regression
+    severity: BLOCKER
+    title: "非目标条目集合无损"
+    description: "比较两份库的前后索引，全部变动须落入声明的器件和共享封装范围。"
+    threshold_ref: null
+    remediation: "恢复意外新增、删除或重命名的旧条目。"
+  - id: R6-REG-004
+    category: regression
+    severity: BLOCKER
+    title: "既有符号内容无损"
+    description: "对未声明变更的符号逐个比较规范化参数、引脚、实际使用的字体、图元与模型链接。"
+    threshold_ref: null
+    remediation: "恢复受影响的既有符号并检查保存逻辑。"
+  - id: R6-REG-005
+    category: regression
+    severity: BLOCKER
+    title: "既有封装内容和嵌入模型无损"
+    description: "对未声明变更的封装逐个比较焊盘、层图元、模型引用、嵌入内容及变换。"
+    threshold_ref: null
+    remediation: "恢复受影响的既有封装与内嵌模型并复审。"
+  - id: R6-REG-006
+    category: regression
+    severity: BLOCKER
+    title: "既有符号封装链接有效"
+    description: "检查既有器件的库间引用关系和共享封装，识别更新后出现的悬空或错误链接。"
+    threshold_ref: null
+    remediation: "恢复正确的库间链接或修正共享封装变更范围。"

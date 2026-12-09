@@ -1,0 +1,99 @@
+schema_version: 1
+part_id: 3PEAK_TPL903233_DF1R
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TPL903233-DF1R
+  description: 3.3 V, 300 mA high-PSRR low-noise LDO regulator
+  manufacturer: 3PEAK
+  mpn: TPL903233-DF1R
+  datasheet_file: Datasheet/Power/TPL903233-DF1R_3PEAK.pdf
+  datasheet_revision: DA20240101A3
+  package_variant: DFN1x1-4
+sources:
+- item: Exact DF1 order code
+  page: 3
+  table_or_figure: Device Comparison Table
+  note: The DF1R order code specifies 3.3 V in the DFN1x1-4 package. See also PDF page 19.
+- item: Pin functions and ground connection
+  page: 5
+  table_or_figure: DFN1x1-4 Top View and Table 1
+  note: Ground the unnumbered exposed pad, assigned designator 5.
+- item: Mechanical outline and derived solder lands
+  page: 17
+  table_or_figure: DF1 (DFN1X1-4-A) Package Outline Dimensions
+  note: Rotate top view 90 degrees clockwise. The four cut-corner contacts flank a 45-degree exposed paddle. Keep
+    the L1 longer footprint of terminal 1 in the model. Mechanical EP dimensions in Spec are the XY projections of
+    D2/E2. The library uses four rounded lands and a round ground land sized for clearance and overlap with the physical
+    pads. Use two explicitly sized paste apertures.
+- item: IPC nominal calculation
+  page: 17
+  table_or_figure: IPC-7351B Table 3-16, density B, adapted for chamfered leads
+  note: Reference fabrication tolerance 0.10 mm and placement tolerance 0.05 mm. Lead pitch is 0.65 mm along the
+    row, nominal b and L are 0.25 mm, and pin 1 has L1 = 0.32 mm. At Y = ±0.347 mm, use 0.225 × 0.165 mm capsule lands
+    with X = ±0.405 mm (pin 1 at -0.380 mm) and a 0.480 mm round ground land. Land spacing is governed by the diagonal EP and
+    checked against the project process margin. Use two 0.312 × 0.150 mm apertures at Y = ±0.102 mm.
+symbol:
+  name: 3PEAK_TPL903233_DF1R
+  style: ic_box
+  pins:
+  - {designator: '1', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 5}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 5}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '4', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '5', name: EP, electrical_type: power, side: bottom, group: return, source_page: 5}
+package:
+  footprint_name: DF1_100X100P65_5_TPL903233
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Laser mark at contact 1
+    page: 17
+    table_or_figure: DF1 Top View
+    note: Rotate the mechanical view 90 degrees clockwise to place terminal 1 upper left.
+  dimensions:
+    body_length: {min: 0.95, nom: 1.0, max: 1.05}
+    body_width: {min: 0.95, nom: 1.0, max: 1.05}
+    body_height: {min: 0.35, nom: 0.375, max: 0.4}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    lead_length: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {min: 0.07, nom: 0.12, max: 0.17}
+    pitch: {nom: 0.65}
+    pin_count: 4
+    thermal_pad:
+      designator: '5'
+      length: &id001 {min: 0.608112, nom: 0.678823, max: 0.749533}
+      width: *id001
+      paste_coverage: 51.9
+      paste_grid:
+      - 2
+      - 1
+  land_pattern:
+    source: ipc_nominal
+    source_page: 17
+    no_recommended_pattern_reason: The manufacturer supplies a mechanical terminal drawing without board lands. Derive
+      a compatible land pattern from the outline using IPC-7351B Table 3-16 (density B) as the no-lead reference,
+      with explicit clearance checks for the diagonal exposed pad.
+    ipc_density: B
+    pads:
+    - {designator: '1', x_mm: -0.380, y_mm: 0.347, width_mm: 0.225, height_mm: 0.165, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '2', x_mm: -0.405, y_mm: -0.347, width_mm: 0.225, height_mm: 0.165, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '3', x_mm: 0.405, y_mm: -0.347, width_mm: 0.225, height_mm: 0.165, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '4', x_mm: 0.405, y_mm: 0.347, width_mm: 0.225, height_mm: 0.165, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '5', x_mm: 0, y_mm: 0, width_mm: 0.48, height_mm: 0.48, shape: round, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, paste_mask_enabled: false, paste_windows: [{x_mm: 0, y_mm: -0.102, width_mm: 0.312,
+          height_mm: 0.15}, {x_mm: 0, y_mm: 0.102, width_mm: 0.312, height_mm: 0.15}]}
+  model3d:
+    generator: cadquery_script

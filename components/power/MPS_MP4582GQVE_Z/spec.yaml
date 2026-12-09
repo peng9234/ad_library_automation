@@ -1,0 +1,198 @@
+schema_version: 1
+part_id: MPS_MP4582GQVE_Z
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MP4582GQVE-Z
+  description: 100 V, 2 A synchronous buck converter with wettable flank terminals
+  manufacturer: Monolithic Power Systems
+  mpn: MP4582GQVE-Z
+  datasheet_file: Datasheet/Power/MP4582_MPS.pdf
+  datasheet_revision: Rev. 1.0
+  package_variant: QFN-19
+  datasheet_manufacturer_match: MonolithicPower.com
+  datasheet_mpn_match: MP4582GQVE
+  datasheet_url: https://www.monolithicpower.com/en/products/power-management/mp4582.html
+sources:
+- item: Orderable MPN
+  page: 2
+  table_or_figure: Ordering Information and QFN-19 Package Reference
+  note: GQVE is the 3 x 5 mm wettable-flank package. -Z is the listed tape-and-reel suffix.
+- item: Pin functions
+  page: 3
+  table_or_figure: Pin Functions
+  note: The center pad (19) is a SW lead. Pins 1 and 9 are NC; the vendor permits connecting them to PGND for thermal performance. TM must float.
+- item: Mechanical dimensions and recommended lands
+  page: 18
+  table_or_figure: QFN-19 package drawing, JEDEC MO-220, section A-A
+  note: Reflect bottom view in X. Preserve the shared conductor outlines 7/8 and 10/11 and implement custom L/U/chamfered lands (1, 6, 7, 9, 10, 15) as native AD23 polygon copper/mask/paste regions with one clean anchor pad per pin (including exact 0.15 x 45 deg chamfer on Pin 1). Physical underside contact envelopes are declared in dimensions.physical_terminals.
+symbol:
+  name: MPS_MP4582GQVE_Z
+  style: ic_box
+  pins:
+  - {designator: '3', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '13', name: BIAS, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '16', name: VCC, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '4', name: AGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '6', name: AGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '15', name: AGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '7', name: PGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '8', name: PGND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '2', name: EN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '18', name: MODE/SYNC, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '1', name: NC, electrical_type: no_connect, side: left, group: unused, source_page: 3}
+  - {designator: '9', name: NC, electrical_type: no_connect, side: left, group: unused, source_page: 3}
+  - {designator: '5', name: TM, electrical_type: passive, side: left, group: unused, source_page: 3}
+  - {designator: '14', name: FB, electrical_type: input, side: right, group: regulation, source_page: 3}
+  - {designator: '17', name: PG, electrical_type: open_drain, side: right, group: regulation, source_page: 3}
+  - {designator: '12', name: BST, electrical_type: power, side: right, group: switch, source_page: 3}
+  - {designator: '10', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: '11', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: '19', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+package:
+  footprint_name: QFN_19_3X5_WF_MPS_MP4582GQVE_Z
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 18
+    table_or_figure: Top view marking and underside chamfer
+  dimensions:
+    body_length: {min: 2.9, nom: 3.0, max: 3.1}
+    body_width: {min: 4.9, nom: 5.0, max: 5.1}
+    body_height: {min: 0.8, nom: 0.9, max: 1}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.2}
+    pin_count: 19
+    physical_terminals:
+      '1': {x_mm: -1.15, y_mm: 2.10, width_mm: 0.50, height_mm: 0.60}
+      '2': {x_mm: -1.15, y_mm: 1.15, width_mm: 0.50, height_mm: 0.25}
+      '3': {x_mm: -0.775, y_mm: 0.65, width_mm: 1.25, height_mm: 0.25}
+      '4': {x_mm: -1.15, y_mm: -0.65, width_mm: 0.50, height_mm: 0.25}
+      '5': {x_mm: -1.15, y_mm: -1.15, width_mm: 0.50, height_mm: 0.25}
+      '6': {x_mm: -1.15, y_mm: -2.15, width_mm: 0.50, height_mm: 0.50}
+      '7': {x_mm: -0.25, y_mm: -2.15, width_mm: 0.75, height_mm: 0.50}
+      '9': {x_mm: 1.15, y_mm: -2.15, width_mm: 0.50, height_mm: 0.50}
+      '10': {x_mm: 1.15, y_mm: -1.25, width_mm: 0.50, height_mm: 0.75}
+      '12': {x_mm: 1.15, y_mm: -0.50, width_mm: 0.50, height_mm: 0.25}
+      '13': {x_mm: 1.15, y_mm: 0.65, width_mm: 0.50, height_mm: 0.25}
+      '14': {x_mm: 1.15, y_mm: 1.15, width_mm: 0.50, height_mm: 0.25}
+      '15': {x_mm: 1.15, y_mm: 2.10, width_mm: 0.50, height_mm: 0.60}
+      '16': {x_mm: 0.50, y_mm: 2.15, width_mm: 0.25, height_mm: 0.50}
+      '17': {x_mm: 0.00, y_mm: 2.15, width_mm: 0.25, height_mm: 0.50}
+      '18': {x_mm: -0.50, y_mm: 2.15, width_mm: 0.25, height_mm: 0.50}
+      '19': {x_mm: 0.00, y_mm: -0.70, width_mm: 0.30, height_mm: 0.65}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 18
+    pads:
+    - designator: '1'
+      x_mm: -1.425
+      y_mm: 2.0
+      width_mm: 0.40
+      height_mm: 0.36
+      custom_outline_mm:
+      - [-1.80, 2.20]
+      - [-1.20, 2.20]
+      - [-1.20, 2.80]
+      - [-0.90, 2.80]
+      - [-0.90, 1.95]
+      - [-1.05, 1.80]
+      - [-1.80, 1.80]
+    - {designator: '2', x_mm: -1.35, y_mm: 1.15, width_mm: 0.90, height_mm: 0.25}
+    - {designator: '3', x_mm: -0.975, y_mm: 0.65, width_mm: 1.65, height_mm: 0.25}
+    - {designator: '4', x_mm: -1.35, y_mm: -0.65, width_mm: 0.90, height_mm: 0.25}
+    - {designator: '5', x_mm: -1.35, y_mm: -1.15, width_mm: 0.90, height_mm: 0.25}
+    - designator: '6'
+      x_mm: -1.35
+      y_mm: -2.10
+      width_mm: 0.40
+      height_mm: 0.36
+      custom_outline_mm:
+      - [-1.80, -1.90]
+      - [-0.90, -1.90]
+      - [-0.90, -2.80]
+      - [-1.20, -2.80]
+      - [-1.20, -2.30]
+      - [-1.80, -2.30]
+    - designator: '7'
+      x_mm: -0.25
+      y_mm: -2.10
+      width_mm: 0.40
+      height_mm: 0.36
+      custom_outline_mm:
+      - [-0.625, -1.90]
+      - [0.15, -1.90]
+      - [0.15, -2.80]
+      - [-0.15, -2.80]
+      - [-0.15, -2.30]
+      - [-0.375, -2.30]
+      - [-0.375, -2.80]
+      - [-0.625, -2.80]
+    - designator: '9'
+      x_mm: 1.35
+      y_mm: -2.10
+      width_mm: 0.40
+      height_mm: 0.36
+      custom_outline_mm:
+      - [0.90, -1.90]
+      - [1.80, -1.90]
+      - [1.80, -2.30]
+      - [1.20, -2.30]
+      - [1.20, -2.80]
+      - [0.90, -2.80]
+    - designator: '10'
+      x_mm: 1.10
+      y_mm: -1.25
+      width_mm: 0.36
+      height_mm: 0.40
+      custom_outline_mm:
+      - [0.90, -0.875]
+      - [1.80, -0.875]
+      - [1.80, -1.125]
+      - [1.30, -1.125]
+      - [1.30, -1.375]
+      - [1.80, -1.375]
+      - [1.80, -1.625]
+      - [0.90, -1.625]
+    - {designator: '12', x_mm: 1.35, y_mm: -0.50, width_mm: 0.90, height_mm: 0.25}
+    - {designator: '13', x_mm: 1.35, y_mm: 0.65, width_mm: 0.90, height_mm: 0.25}
+    - {designator: '14', x_mm: 1.35, y_mm: 1.15, width_mm: 0.90, height_mm: 0.25}
+    - designator: '15'
+      x_mm: 1.35
+      y_mm: 2.00
+      width_mm: 0.40
+      height_mm: 0.36
+      custom_outline_mm:
+      - [0.90, 2.80]
+      - [1.20, 2.80]
+      - [1.20, 2.20]
+      - [1.80, 2.20]
+      - [1.80, 1.80]
+      - [0.90, 1.80]
+    - {designator: '16', x_mm: 0.50, y_mm: 2.35, width_mm: 0.25, height_mm: 0.90}
+    - {designator: '17', x_mm: 0.00, y_mm: 2.35, width_mm: 0.25, height_mm: 0.90}
+    - {designator: '18', x_mm: -0.50, y_mm: 2.35, width_mm: 0.25, height_mm: 0.90}
+    - {designator: '19', x_mm: 0.00, y_mm: -0.70, width_mm: 0.30, height_mm: 0.65}
+    include_reference_outline: false
+    pin_mapping_exceptions:
+    - kind: shared
+      designator: '8'
+      pad_designators:
+      - '7'
+      reason: Pins 7 and 8 share the continuous PGND leadframe and recommended copper land in the p. 2 and p. 18 drawings.
+    - kind: shared
+      designator: '11'
+      pad_designators:
+      - '10'
+      reason: Pins 10 and 11 share the continuous SW leadframe and recommended copper land in the p. 2 and p. 18 drawings.
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

@@ -1,0 +1,86 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: XKB_XKB5858_W_TP_75
+category: switch
+metadata:
+  designator_prefix: S
+  component_type: S:开关
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: Momentary DPDT
+  description: Momentary 6-terminal 5.80 mm DPDT SMT push switch
+  manufacturer: XKB
+  mpn: XKB5858-W-TP-75
+  datasheet_file: Datasheet/Connector_Electromechanical/XKB5858-W-TP-75_XKB.pdf
+  datasheet_revision: A1
+  datasheet_text_mode: visual_cad
+  package_variant: XKB5858-W-TP-75
+sources:
+  - item: Package and switching states, visual review
+    page: 1
+    table_or_figure: Rev A1 (2025.07.16), mounting profile, diagram and ordering key
+    note: W means no lock. Body 5.80 square, terminals span 8.60 ±0.20, and the larger seating-to-actuator envelope is
+      7.60 ±0.20. The 5.20 housing and 2.30 actuator are measured above the 0.10 terminal offset. Terminals are 0.60
+      wide, 0.30 thick.
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: PCB Layout and switching circuit
+    note: Outer/inner 10.00/4.00 gives 3.00 × 1.00 rectangular lands on 2.00 pitch. The default circuit closes 1–2 and
+      4–5. Pushing closes 2–3 and 5–6.
+symbol:
+  name: XKB_XKB5858_W_TP_75
+  style: ic_box
+  graphic_template: switch_dpdt_6p
+  pins:
+    - {designator: '2', name: COM_A, electrical_type: passive, side: left, group: pole_a, source_page: 1}
+    - {designator: '5', name: COM_B, electrical_type: passive, side: left, group: pole_b, source_page: 1}
+    - {designator: '1', name: NC_A, electrical_type: passive, side: right, group: pole_a, source_page: 1}
+    - {designator: '3', name: NO_A, electrical_type: passive, side: right, group: pole_a, source_page: 1}
+    - {designator: '4', name: NC_B, electrical_type: passive, side: right, group: pole_b, source_page: 1}
+    - {designator: '6', name: NO_B, electrical_type: passive, side: right, group: pole_b, source_page: 1}
+package:
+  footprint_name: SW_PUSH_6P_580X580_XKB_5858_75
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: PCB Layout and switching circuit
+    note: In the requested PCB orientation pins 1–3 are left and 4–6 are right, top to bottom. The library footprint
+      provides the pin 1 mark.
+  polarity_mark_required: false
+  dimensions:
+    body_length: {nom: 5.8}
+    body_width: {nom: 5.8}
+    body_height: {min: 7.4, nom: 7.6, max: 7.8}
+    pin_count: 6
+    rows: 3
+    cols: 2
+    pitch: {nom: 2}
+    lead_span_x: {min: 8.4, nom: 8.6, max: 8.8}
+    lead_width: {nom: 0.6}
+    lead_thickness: {nom: 0.3}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -3.5, y_mm: 2, width_mm: 3.0, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -3.5, y_mm: 0, width_mm: 3.0, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -3.5, y_mm: -2, width_mm: 3.0, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: 3.5, y_mm: 2, width_mm: 3.0, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 3.5, y_mm: 0, width_mm: 3.0, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: 3.5, y_mm: -2, width_mm: 3.0, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.16
+      - 0.16
+      - 0.17

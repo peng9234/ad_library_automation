@@ -1,0 +1,16 @@
+"""XUNPU-WAFER-GH1.25-5PWB drawing p. 1 outline and PCB layout."""
+
+from components.connector.JST_BM02B_GHS_TBT.wafer_geometry import WaferProfile, build_wafer
+
+
+PROFILE = WaferProfile(
+    entry='side', key='gh',
+    molded_depth=4.25, standoff=0.3,
+    end_wall=0.85, front_wall=0.38, rear_wall=0.53,
+    contact_width=0.2, foot_length=1.3, foot_thickness=0.3,
+    tab_width=0.2, tab_length=1.4, tab_thickness=0.3,
+)
+
+
+def build_model(spec, footprint, model):
+    build_wafer(spec, footprint, model, PROFILE)

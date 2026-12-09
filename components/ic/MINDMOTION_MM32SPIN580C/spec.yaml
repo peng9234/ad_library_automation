@@ -1,0 +1,147 @@
+schema_version: 1
+part_id: MINDMOTION_MM32SPIN580C
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MM32SPIN580C
+  description: Arm Cortex-M0 motor-control MCU with three-phase gate predriver
+  manufacturer: MindMotion
+  mpn: MM32SPIN580C
+  datasheet_file: Datasheet/MCU_SoC/MM32SPIN580C_MindMotion.pdf
+  datasheet_revision: '2.1'
+  package_variant: QFN48
+  datasheet_manufacturer_match: 灵动微电子
+sources:
+- item: orderable identity
+  page: 9
+  table_or_figure: Table 1
+  note: Printed p8. MM32SPIN580C is the only order code and QFN48 is the sole package.
+- item: top view and exposed-pad connection
+  page: 23
+  table_or_figure: Figure 4
+  note: Printed p22. Exposed pad connects to VSS. The drawing gives no pin number. Reserve local pad designator 49.
+- item: pin definitions
+  page: 24
+  table_or_figure: Table 5
+  note: Printed p23. Pin names follow the table where its abbreviated top-view labels differ.
+- item: pin definitions
+  page: 25
+  table_or_figure: Table 5
+  note: Printed p24. Pin names follow the table where its abbreviated top-view labels differ.
+- item: pin definitions
+  page: 26
+  table_or_figure: Table 5
+  note: Printed p25. Pin names follow the table where its abbreviated top-view labels differ.
+- item: pin definitions
+  page: 27
+  table_or_figure: Table 5
+  note: Printed p26. Pin names follow the table where its abbreviated top-view labels differ.
+- item: package mechanical outline
+  page: 58
+  table_or_figure: Figure 23
+  note: Printed p57. FreeCAD nominal approximation represents the rounded terminal ends and chamfered EP by their nominal
+    rectangular envelopes.
+- item: package dimensions
+  page: 59
+  table_or_figure: Table 51
+  note: Printed p58. A, A1, A3, b, D/E, D2/E2, e and L are used.
+- item: IPC nominal calculation
+  page: 59
+  table_or_figure: IPC-7351B Table 3-15, Density B
+  note: Table 51 supplies lead span 5.90–6.10, lead length 0.30–0.50 and width 0.15–0.25 mm. Use 0.10 mm fabrication and 0.05
+    mm placement tolerance. EP land 4.40 mm square, heel gap constrained by 0.20 mm EP clearance. Z=6.729129, G=4.800000,
+    X=0.220000 mm on both axes. Nine equal TopPaste windows target 60% of copper.
+symbol:
+  name: MINDMOTION_MM32SPIN580C
+  style: ic_box
+  pins:
+  - {designator: '2', name: VCC, electrical_type: power, side: top, group: power, source_page: 24}
+  - {designator: '10', name: VDDA/VDDIO, electrical_type: power, side: top, group: power, source_page: 24}
+  - {designator: '3', name: LDO5V/VDDIO, electrical_type: power_out, side: top, group: regulator, source_page: 24}
+  - {designator: '40', name: VB1, electrical_type: power, side: top, group: bootstrap_supply, source_page: 27}
+  - {designator: '44', name: VB2, electrical_type: power, side: top, group: bootstrap_supply, source_page: 27}
+  - {designator: '48', name: VB3, electrical_type: power, side: top, group: bootstrap_supply, source_page: 27}
+  - {designator: '9', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 24}
+  - {designator: '33', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 27}
+  - {designator: '49', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 23}
+  - {designator: '8', name: NRST, electrical_type: io, side: left, group: system, source_page: 24}
+  - {designator: '11', name: PA0, electrical_type: io, side: left, group: port_a, source_page: 24}
+  - {designator: '12', name: PA1, electrical_type: io, side: left, group: port_a, source_page: 24}
+  - {designator: '13', name: PA2, electrical_type: io, side: left, group: port_a, source_page: 24}
+  - {designator: '14', name: PA3, electrical_type: io, side: left, group: port_a, source_page: 24}
+  - {designator: '15', name: PA4, electrical_type: io, side: left, group: port_a, source_page: 24}
+  - {designator: '16', name: PA5, electrical_type: io, side: left, group: port_a, source_page: 25}
+  - {designator: '17', name: PA6, electrical_type: io, side: left, group: port_a, source_page: 25}
+  - {designator: '18', name: PA7, electrical_type: io, side: left, group: port_a, source_page: 25}
+  - {designator: '28', name: PA9, electrical_type: io, side: left, group: port_a, source_page: 26}
+  - {designator: '29', name: PA10, electrical_type: io, side: left, group: port_a, source_page: 26}
+  - {designator: '30', name: PA11, electrical_type: io, side: left, group: port_a, source_page: 26}
+  - {designator: '31', name: PA13, electrical_type: io, side: left, group: port_a, source_page: 27}
+  - {designator: '32', name: PA14, electrical_type: io, side: left, group: port_a, source_page: 27}
+  - {designator: '19', name: PB0, electrical_type: io, side: left, group: port_b, source_page: 25}
+  - {designator: '20', name: PB1, electrical_type: io, side: left, group: port_b, source_page: 25}
+  - {designator: '21', name: PB2, electrical_type: io, side: left, group: port_b, source_page: 25}
+  - {designator: '22', name: PB10, electrical_type: io, side: left, group: port_b, source_page: 25}
+  - {designator: '23', name: PB11, electrical_type: io, side: left, group: port_b, source_page: 26}
+  - {designator: '24', name: PB12, electrical_type: io, side: left, group: port_b, source_page: 26}
+  - {designator: '25', name: PB13, electrical_type: io, side: left, group: port_b, source_page: 26}
+  - {designator: '26', name: PB14, electrical_type: io, side: left, group: port_b, source_page: 26}
+  - {designator: '27', name: PB15, electrical_type: io, side: left, group: port_b, source_page: 26}
+  - {designator: '1', name: NC, electrical_type: nc, side: left, group: no_connect, source_page: 24}
+  - {designator: '37', name: NC, electrical_type: nc, side: left, group: no_connect, source_page: 27}
+  - {designator: '41', name: NC, electrical_type: nc, side: left, group: no_connect, source_page: 27}
+  - {designator: '45', name: NC, electrical_type: nc, side: left, group: no_connect, source_page: 27}
+  - {designator: '4', name: PC14, electrical_type: io, side: right, group: port_c, source_page: 24}
+  - {designator: '5', name: PC15, electrical_type: io, side: right, group: port_c, source_page: 24}
+  - {designator: '6', name: PD0, electrical_type: io, side: right, group: port_d, source_page: 24}
+  - {designator: '7', name: PD1, electrical_type: io, side: right, group: port_d, source_page: 24}
+  - {designator: '34', name: LO3, electrical_type: output, side: right, group: gate_outputs, source_page: 27}
+  - {designator: '35', name: LO2, electrical_type: output, side: right, group: gate_outputs, source_page: 27}
+  - {designator: '36', name: LO1, electrical_type: output, side: right, group: gate_outputs, source_page: 27}
+  - {designator: '39', name: HO1, electrical_type: output, side: right, group: gate_outputs, source_page: 27}
+  - {designator: '43', name: HO2, electrical_type: output, side: right, group: gate_outputs, source_page: 27}
+  - {designator: '47', name: HO3, electrical_type: output, side: right, group: gate_outputs, source_page: 27}
+  - {designator: '38', name: VS1, electrical_type: passive, side: right, group: switch_node, source_page: 27}
+  - {designator: '42', name: VS2, electrical_type: passive, side: right, group: switch_node, source_page: 27}
+  - {designator: '46', name: VS3, electrical_type: passive, side: right, group: switch_node, source_page: 27}
+package:
+  footprint_name: QFN40P600X600X75-49N_MM32SPIN580C
+  family: qfn
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: pin 1 at the upper-left row in PCB top view
+    page: 23
+    table_or_figure: Figure 4
+  dimensions:
+    body_length: {min: 5.9, nom: 6.0, max: 6.1}
+    body_width: {min: 5.9, nom: 6.0, max: 6.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.4}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {nom: 0.2}
+    pin_count: 48
+    thermal_pad:
+      designator: '49'
+      length: {min: 4.3, nom: 4.4, max: 4.5}
+      width: {min: 4.3, nom: 4.4, max: 4.5}
+      paste_coverage: 60
+      paste_grid:
+      - 3
+      - 3
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: DS_MM32SPIN580C Ver 2.1 gives the device outline and terminal dimensions in Section 6.1.
+      It supplies no carrier PCB land pattern.
+  model3d:
+    generator: freecad_parametric

@@ -1,0 +1,82 @@
+schema_version: 1
+part_id: MAXINMICRO_MX27517
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MX27517
+  description: Single 4 A low-side gate driver with enable, SOT23-6L
+  manufacturer: Maxinmicro
+  mpn: MX27517
+  datasheet_file: Datasheet/Motor_Driver/MX27517_Maxinmicro.pdf
+  datasheet_revision: V11
+  package_variant: SOT23-6L
+  datasheet_manufacturer_match: WUXI MAXIN MICRO
+sources:
+- item: orderable identity
+  page: 1
+  table_or_figure: Ordering information
+  note: MX27517 is the only orderable listed and maps to SOT23-6L. No additional package suffix is printed.
+- item: terminal assignment
+  page: 2
+  table_or_figure: Pin information
+  note: The terminal table identifies pin 5 as EN. The simplified application sketch on the same page depicts pin
+    5 tied low and labels it GND; the detailed table controls the symbol.
+- item: package outline and nominal land derivation
+  page: 9
+  table_or_figure: Package information, IPC-7351B Table 3-2
+  note: Rotate drawing to put E/E1 on X and D on Y. Use H1 midpoint and H2 nominal for an overall 1.195 mm model.
+    Width and stock thickness are unlabelled; scaled artwork gives b≈0.37 mm and thickness≈0.15 mm. Use b 0.35/0.37/0.39
+    mm as a drawing-derived input interval, with F=0.10 mm and P=0.05 mm. Use Density B gull-wing coarse goals and
+    recorded E=2.60/2.80/3.00 mm and L=0.30/0.45/0.60 mm.
+- item: datasheet revision
+  page: 10
+  table_or_figure: Version update record
+  note: V11 is the latest revision shown.
+symbol:
+  name: MAXINMICRO_MX27517
+  style: ic_box
+  pins:
+  - {designator: '1', name: VDD, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+  - {designator: '4', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+  - {designator: '3', name: IN+, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '5', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '6', name: OUT, electrical_type: output, side: right, group: gate_drive, source_page: 2}
+package:
+  footprint_name: SOT95P280X292X145-6_MX27517
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  units: mm
+  mounting_plane_z_mm: 0
+  polarity_mark_required: true
+  pin1_reference:
+    item: pin-one reference
+    page: 2
+    table_or_figure: Terminal assignments
+    note: Pin 1 is upper left relative to the top-view terminal assignment.
+  dimensions:
+    body_length: {min: 1.4, nom: 1.6, max: 1.8}
+    body_width: {min: 2.72, nom: 2.92, max: 3.12}
+    body_height: {nom: 1.195}
+    standoff: {min: 0.04, nom: 0.095, max: 0.15}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.35, nom: 0.37, max: 0.39}
+    lead_thickness: {nom: 0.15}
+    pin_count: 6
+    rows: 3
+    lead_span_x: {min: 2.6, nom: 2.8, max: 3}
+  land_pattern:
+    source: ipc_nominal
+    include_reference_outline: false
+    ipc_density: B
+    no_recommended_pattern_reason: No recommended copper layout is present; the package mechanical drawing is on page
+      9. Use the recorded IPC-7351B Table 3-2, Density B inputs.
+  model3d:
+    generator: freecad_parametric

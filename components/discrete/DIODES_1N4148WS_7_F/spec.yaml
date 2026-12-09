@@ -1,0 +1,62 @@
+schema_version: 1
+part_id: "DIODES_1N4148WS_7_F"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "1N4148WS-7-F"
+  description: "Surface-mount fast switching diode, SOD-323"
+  manufacturer: "Diodes Incorporated"
+  mpn: "1N4148WS-7-F"
+  datasheet_file: "Datasheet/Discrete_Passive/1N4148WS-7-F_Diodes.pdf"
+  datasheet_revision: "Rev. 28 - 2"
+  datasheet_text_mode: "text"
+  datasheet_mpn_match: "1N4148WS-7-F"
+  datasheet_manufacturer_match: "Diodes Incorporated"
+  package_variant: "SOD323"
+sources:
+  - {item: "orderable part, polarity and document identity", page: 1, table_or_figure: "Ordering Information, Mechanical Data and footer", note: "DS30097 Rev. 28 - 2, September 2024. The cathode band identifies the cathode end."}
+  - {item: "pin numbers and functions", page: 1, table_or_figure: "Device Schematic and Marking Information", note: "The device schematic embedded in the PDF explicitly numbers cathode 1 and anode 2. The marking drawing places the cathode band at the left end in top view."}
+  - {item: "mechanical package and lead dimensions", page: 4, table_or_figure: "SOD323 Package Outline Dimensions", note: "E is body X and D is body Y. A2 is molded height (1.00/1.05/1.10). Adding A1 gives total height; A1 is 0.05 typical and 0.10 maximum. The lower bound uses the seating datum of zero because no A1 minimum is specified. He is the outside lead span, L is the flat foot, and b and c are lead width and thickness."}
+  - {item: "recommended copper", page: 4, table_or_figure: "SOD323 Suggested Pad Layout", note: "X=0.590, Y=0.450 and X1=2.700 overall. Pad centers are +/- (X1-X)/2 = +/-1.055 mm from the body center."}
+symbol:
+  name: "DIODES_1N4148WS_7_F"
+  style: "two_pin_passive"
+  graphic_template: diode
+  pins:
+    - {designator: "1", name: "Cathode", electrical_type: "passive", side: "left", group: "terminals", source_page: 1}
+    - {designator: "2", name: "Anode", electrical_type: "passive", side: "right", group: "terminals", source_page: 1}
+package:
+  footprint_name: "SOD323_DIODES_1N4148WS"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "left"
+  pin1_reference: {item: "cathode band on the left, PCB top view", page: 1, table_or_figure: "Mechanical Data, Device Schematic and Marking Information", note: "The band is represented by a flush rectangular STEP inlay. Its cosmetic width, length and depth are CAD choices because the marking drawing specifies the side only."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.60, nom: 1.70, max: 1.80}
+    body_width: {min: 1.20, nom: 1.30, max: 1.40}
+    body_height: {min: 1.00, nom: 1.10, max: 1.20}
+    standoff: {min: 0.00, nom: 0.05, max: 0.10}
+    lead_span_x: {min: 2.30, nom: 2.50, max: 2.70}
+    lead_width: {min: 0.25, nom: 0.30, max: 0.35}
+    lead_length: {min: 0.20, nom: 0.30, max: 0.40}
+    lead_thickness: {min: 0.10, nom: 0.11, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 4
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: -1.055, y_mm: 0.0, width_mm: 0.590, height_mm: 0.450, shape: "rect"}
+      - {designator: "2", x_mm: 1.055, y_mm: 0.0, width_mm: 0.590, height_mm: 0.450, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm: [-0.730, -0.500, 1.090]
+      size_mm: [0.040, 1.000, 0.010]

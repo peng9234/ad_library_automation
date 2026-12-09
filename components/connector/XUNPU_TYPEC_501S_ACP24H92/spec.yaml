@@ -1,0 +1,142 @@
+# PCB top view in millimetres. The simplified STEP uses the same datum.
+schema_version: 1
+part_id: XUNPU_TYPEC_501S_ACP24H92
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: USB-C 24P
+  description: USB Type-C 24-contact vertical receptacle, 9.20 mm mounted height
+  manufacturer: XUNPU
+  mpn: TYPEC-501S-ACP24H92
+  datasheet_file: Datasheet/Connector_Electromechanical/TYPEC-501S-ACP24H92_XUNPU.pdf
+  datasheet_revision: REV:A
+  datasheet_text_mode: visual_cad
+  package_variant: TYPEC-501S-ACP24H92
+sources:
+  - item: Package dimensions and visual review of drawing identity
+    page: 1
+    table_or_figure: TYPEC-501S-ACP24H92 Rev A title block, outline and section A-A
+    note: Nominal shell height 9.20 mm, depth 3.16 mm and mounting tail 1.15 mm. The lower tail envelope spans 4.30 mm. The stamped shell
+      tabs show a lateral width of 0.50 +/-0.05 mm. The round-hole insertion check uses a separate engineering thickness allowance of 0.30
+      +/-0.10 mm, giving a maximum rectangular diagonal of 0.68007 mm. The STEP uses simplified inward-facing tab projections.
+  - item: Recommended PCB land pattern and visual review
+    page: 2
+    table_or_figure: Recommended PCB layout (top view) and USB Type-C pin assignments
+    note: A1 is on the upper left. Four round plated holes are specified. The two locating pegs use a round left NPTH and a horizontal right
+      NPTH slot.
+symbol:
+  name: XUNPU_TYPEC_501S_ACP24H92
+  style: connector
+  pins:
+    - {designator: A1, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}
+    - {designator: A2, name: SSTXp1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: A3, name: SSTXn1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: A4, name: VBUS, electrical_type: passive, side: right, group: power, source_page: 2}
+    - {designator: A5, name: CC1, electrical_type: passive, side: left, group: configuration, source_page: 2}
+    - {designator: A6, name: DP1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: A7, name: DN1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: A8, name: SBU1, electrical_type: passive, side: left, group: configuration, source_page: 2}
+    - {designator: A9, name: VBUS, electrical_type: passive, side: right, group: power, source_page: 2}
+    - {designator: A10, name: SSRXn2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: A11, name: SSRXp2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: A12, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}
+    - {designator: B1, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}
+    - {designator: B2, name: SSTXp2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: B3, name: SSTXn2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: B4, name: VBUS, electrical_type: passive, side: right, group: power, source_page: 2}
+    - {designator: B5, name: CC2, electrical_type: passive, side: left, group: configuration, source_page: 2}
+    - {designator: B6, name: DP2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: B7, name: DN2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: B8, name: SBU2, electrical_type: passive, side: left, group: configuration, source_page: 2}
+    - {designator: B9, name: VBUS, electrical_type: passive, side: right, group: power, source_page: 2}
+    - {designator: B10, name: SSRXn1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: B11, name: SSRXp1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: B12, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}
+package:
+  footprint_name: USBC_24P_V_HYB_XUNPU_501S_H92
+  family: custom
+  mount_type: mixed
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 and PCB top-view datum
+    page: 2
+    table_or_figure: Recommended PCB layout (top view) and USB Type-C pin assignments
+    note: A1 marks the top left datum.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.94}
+    body_width: {nom: 3.16}
+    body_height: {nom: 9.2}
+    pin_count: 24
+    rows: 2
+    cols: 12
+    tht_pin_tail_length: {nom: 1.15}
+    lead_span_y: {nom: 4.3}
+    pitch: {nom: 0.5}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 2
+    include_reference_outline: false
+    tht_lead_diameters:
+      MP1: {min: 0.49244289, nom: 0.58309519, max: 0.68007353}
+      MP2: {min: 0.49244289, nom: 0.58309519, max: 0.68007353}
+      MP3: {min: 0.49244289, nom: 0.58309519, max: 0.68007353}
+      MP4: {min: 0.49244289, nom: 0.58309519, max: 0.68007353}
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Shell mounting feature per the manufacturer PCB layout}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Shell mounting feature per the manufacturer PCB layout}
+      - {kind: mechanical, designator: MP3, pad_designators: [MP3], reason: Shell mounting feature per the manufacturer PCB layout}
+      - {kind: mechanical, designator: MP4, pad_designators: [MP4], reason: Shell mounting feature per the manufacturer PCB layout}
+      - {kind: mechanical, designator: MH1, pad_designators: [MH1], reason: Insulating locating peg per the manufacturer PCB layout}
+      - {kind: mechanical, designator: MH2, pad_designators: [MH2], reason: Insulating locating peg per the manufacturer PCB layout}
+    pads:
+      - {designator: A1, x_mm: -2.75, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A2, x_mm: -2.25, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A3, x_mm: -1.75, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A4, x_mm: -1.25, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A5, x_mm: -0.75, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A6, x_mm: -0.25, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A7, x_mm: 0.25, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A8, x_mm: 0.75, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A9, x_mm: 1.25, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A10, x_mm: 1.75, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A11, x_mm: 2.25, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: A12, x_mm: 2.75, y_mm: 0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B12, x_mm: -2.75, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B11, x_mm: -2.25, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B10, x_mm: -1.75, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B9, x_mm: -1.25, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B8, x_mm: -0.75, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B7, x_mm: -0.25, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B6, x_mm: 0.25, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B5, x_mm: 0.75, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B4, x_mm: 1.25, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B3, x_mm: 1.75, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B2, x_mm: 2.25, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: B1, x_mm: 2.75, y_mm: -0.835, width_mm: 0.3, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP1, x_mm: -2.4, y_mm: 2.15, width_mm: 1.1, height_mm: 1.1, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 0.7,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: MP2, x_mm: 2.4, y_mm: 2.15, width_mm: 1.1, height_mm: 1.1, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 0.7,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: MP3, x_mm: -2.4, y_mm: -2.15, width_mm: 1.1, height_mm: 1.1, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 0.7,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: MP4, x_mm: 2.4, y_mm: -2.15, width_mm: 1.1, height_mm: 1.1, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 0.7,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: MH1, x_mm: -3.75, y_mm: 0, width_mm: 0.65, height_mm: 0.65, shape: round, solder_mask_expansion_mm: 0, hole_mm: 0.65,
+        plated: false, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: MH2, x_mm: 3.75, y_mm: 0, width_mm: 1, height_mm: 0.6, shape: oval, solder_mask_expansion_mm: 0, hole_mm: 0.6, plated: false,
+        solder_mask_enabled: true, paste_mask_enabled: false, slot_length_mm: 1, slot_rotation_deg: 0.0}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.55
+      - 0.58
+      - 0.61

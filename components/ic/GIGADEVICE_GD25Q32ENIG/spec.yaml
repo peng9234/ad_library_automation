@@ -1,0 +1,109 @@
+schema_version: 1
+part_id: GIGADEVICE_GD25Q32ENIG
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 32Mbit 2.7–3.6V SPI NOR
+  comment: GD25Q32ENIG
+  description: 32-Mbit Quad SPI NOR flash, USON8 (3x4mm), Industrial Green
+  manufacturer: GigaDevice
+  mpn: GD25Q32ENIG
+  datasheet_file: Datasheet/Memory_Clock/GD25Q32E_GigaDevice.pdf
+  datasheet_revision: Rev 1.3
+  datasheet_url: https://www.gigadevice.com/product/flash/spi-nor-flash/gd25q32e
+  package_variant: USON8 (3x4mm)
+sources:
+- item: Industrial Green order code
+  page: 50
+  table_or_figure: 9.1 Valid Part Numbers, Industrial (I)
+  note: GD25Q32ENIG is listed verbatim. Package code N, temperature grade I and green code G are defined on
+    page 49.
+- item: Pin assignment
+  page: 6
+  table_or_figure: Figure 2 (page 5) and Table 2
+  note: Pin numbers and active-low names follow the connection diagram and table.
+- item: Mechanical package
+  page: 55
+  table_or_figure: 10.4 USON8 (3x4mm)
+  note: D is PCB X and E is PCB Y. The bottom-view numbering is mirrored about X for PCB top view. Nominal
+    Z seating offset A1 is 0.02 mm. Two floating strips, each D1 × E1 = 0.20 × 0.80 mm, centered at Y=±0.80
+    mm. EP1 has the optional pin-1-side chamfer shown in the outline.
+- item: IPC Nominal calculation
+  page: 55
+  table_or_figure: IPC-7351B Table 3-16, density C
+  note: Terminal span 2.90–3.10 mm and L/b tolerances are from the outline. Toe/heel/side goals 0.20/0.00/-0.04
+    mm and RSS fabrication/placement 0.10/0.05 mm give Z=3.5291, G=1.4897, X=0.3200 mm. Move each
+    land inward by 0.0547 mm to center it on the nominal contact. Final Z=3.4197 and G=1.3803 mm,
+    with 0.2099 mm of nominal toe and heel extension. Underside lands have 60% split stencil coverage.
+symbol:
+  name: GIGADEVICE_GD25Q32ENIG
+  style: ic_box
+  pins:
+  - {designator: '1', name: C\S\, electrical_type: input, side: left, group: control, source_page: 6}
+  - {designator: '2', name: SO (IO1), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: '3', name: W\P\ (IO2), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: '4', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 6}
+  - {designator: '5', name: SI (IO0), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: '6', name: SCLK, electrical_type: input, side: left, group: control, source_page: 6}
+  - {designator: '7', name: H\O\L\D\ (IO3), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 6}
+package:
+  footprint_name: USON8_3X4_GD25Q32ENIG
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  family: custom
+  dimensions:
+    body_length: {min: 2.9, nom: 3, max: 3.1}
+    body_width: {min: 3.9, nom: 4, max: 4.1}
+    body_height: {min: 0.5, nom: 0.55, max: 0.6}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    lead_span_x: {min: 2.9, nom: 3, max: 3.1}
+    lead_length: {min: 0.5, nom: 0.6, max: 0.7}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.2}
+    pitch: {nom: 0.8}
+    pin_count: 8
+  pin1_reference:
+    item: Package index
+    page: 55
+    table_or_figure: 10.4 marking-side drawing
+    note: Pin 1 or ball A1 is at the upper-left orientation corner.
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  land_pattern:
+    source: ipc_nominal
+    source_page: 55
+    ipc_density: C
+    no_recommended_pattern_reason: The Rev 1.3 package drawing gives terminal geometry only. No GigaDevice
+      PCB land pattern is supplied.
+    courtyard_excess_mm: 0.25
+    pads:
+    - {designator: '1', x_mm: -1.2, y_mm: 1.2, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '2', x_mm: -1.2, y_mm: 0.4, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '3', x_mm: -1.2, y_mm: -0.4, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '4', x_mm: -1.2, y_mm: -1.2, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '5', x_mm: 1.2, y_mm: -1.2, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '6', x_mm: 1.2, y_mm: -0.4, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '7', x_mm: 1.2, y_mm: 0.4, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: '8', x_mm: 1.2, y_mm: 1.2, width_mm: 1.019728, height_mm: 0.32, shape: rounded_rect}
+    - {designator: EP1, x_mm: 0, y_mm: 0.8, width_mm: 0.2, height_mm: 0.8, shape: rect, paste_mask_enabled: false,
+      paste_windows: [{x_mm: 0, y_mm: 0.6, width_mm: 0.16, height_mm: 0.3}, {x_mm: 0, y_mm: 1.0, width_mm: 0.16,
+          height_mm: 0.3}]}
+    - {designator: EP2, x_mm: 0, y_mm: -0.8, width_mm: 0.2, height_mm: 0.8, shape: rect, paste_mask_enabled: false,
+      paste_windows: [{x_mm: 0, y_mm: -1.0, width_mm: 0.16, height_mm: 0.3}, {x_mm: 0, y_mm: -0.6, width_mm: 0.16,
+          height_mm: 0.3}]}
+    pin_mapping_exceptions:
+    - kind: mechanical
+      designator: EP1
+      pad_designators:
+      - EP1
+      reason: Floating underside metal per Note 2. Leave the isolated land unconnected.
+    - kind: mechanical
+      designator: EP2
+      pad_designators:
+      - EP2
+      reason: Floating underside metal per Note 2. Leave the isolated land unconnected.

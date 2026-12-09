@@ -1,0 +1,84 @@
+schema_version: 1
+part_id: NEXPERIA_BAS316_115
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: BAS316,115
+  description: 100 V high-speed switching diode, SOD323 (SC-76)
+  manufacturer: Nexperia
+  mpn: BAS316,115
+  datasheet_file: Datasheet/Discrete_Passive/BAS316-115_Nexperia.pdf
+  datasheet_revision: 1 July 2022
+  datasheet_text_mode: text
+  package_variant: SOD323
+  datasheet_mpn_match: BAS316
+  datasheet_manufacturer_match: Nexperia B.V.
+sources:
+- item: part, pinout, package and revision
+  page: 2
+  table_or_figure: Tables 2-4 and footer
+  note: 'BAS316,115 is Nexperia ordering code 934054945115 for type BAS316 (A6 marking): https://www.nexperia.com/chemical-content/BAS316.html
+    .'
+- item: package dimensions
+  page: 6
+  table_or_figure: 'Figure 7: Package outline SOD323'
+  note: The dimensioned PCB-top view is rotated so cathode 1 is left. Total height is 0.8-1.1 mm, CAD uses 0.95
+    mm. Mold standoff is depicted but not quantified; 0.04 mm is a CAD appearance choice. Span 2.50 and flat 0.30
+    give contact offsets +/-1.10 mm.
+- item: recommended copper and paste
+  page: 7
+  table_or_figure: 'Figure 8: Reflow soldering footprint for SOD323'
+  note: 'Use the reflow figure: 0.60 mm square copper, 0.50 mm square stencil, and 2.20 mm centers. Figure 9 is
+    the wave-solder pattern.'
+symbol:
+  name: NEXPERIA_BAS316_115
+  style: two_pin_passive
+  graphic_template: diode
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 2}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 2}
+package:
+  footprint_name: SOD323_NEXPERIA_BAS316_115
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 2
+    table_or_figure: 'Table 2: Pinning information'
+    note: 1=K and 2=A. Cathode shading is on the left.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.6, nom: 1.7, max: 1.8}
+    body_width: {min: 1.15, nom: 1.25, max: 1.35}
+    body_height: {min: 0.8, nom: 0.95, max: 1.1}
+    standoff: {nom: 0.04}
+    lead_span_x: {min: 2.3, nom: 2.5, max: 2.7}
+    lead_width: {min: 0.25, nom: 0.325, max: 0.4}
+    lead_length: {min: 0.15, nom: 0.3, max: 0.45}
+    lead_thickness: {min: 0.1, nom: 0.175, max: 0.25}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 7
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.1, y_mm: 0, width_mm: 0.6, height_mm: 0.6, shape: rect, paste_mask_expansion_mm: -0.05}
+    - {designator: '2', x_mm: 1.1, y_mm: 0, width_mm: 0.6, height_mm: 0.6, shape: rect, paste_mask_expansion_mm: -0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -0.67
+      - -0.455
+      - 0.935
+      size_mm:
+      - 0.23
+      - 0.91
+      - 0.015

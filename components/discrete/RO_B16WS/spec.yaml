@@ -1,0 +1,81 @@
+schema_version: 1
+part_id: RO_B16WS
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: B16WS
+  description: 60 V 1 A Schottky barrier rectifier, SOD-323
+  manufacturer: R+O
+  mpn: B16WS
+  datasheet_file: Datasheet/Discrete_Passive/B16WS_RO.pdf
+  datasheet_revision: Rev:2.0
+  datasheet_text_mode: text
+  package_variant: SOD-323
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: part, manufacturer and revision
+  page: 1
+  table_or_figure: Features, Mechanical Data and footer
+  note: Visible footer and PDF text identify Rev:2.0. The PDF also contains a hidden Rev:1.0 text string.
+- item: package and model dimensions
+  page: 3
+  table_or_figure: Ordering Information and Package Outline Dimensions (SOD-323)
+  note: Package code R1. A/E are molded X/Y, D is seated height, D1 is the molded height, H is standoff, and C/B/L1/F
+    are span, width, foot length and metal gauge. CAD uses D1=0.85 and H=0.07, so D=0.92. Selected C=2.475 and
+    L1=0.325 give contact centers at +/-1.075 mm.
+- item: recommended copper
+  page: 3
+  table_or_figure: Suggested Pad Layout
+  note: Z is center-to-center, as shown by the crossed center references. Select midpoints Z=2.15, X=Y=0.70 mm.
+symbol:
+  name: RO_B16WS
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD323_RO_B16WS
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 1
+    table_or_figure: Mechanical Data and Function Diagram
+    note: Cathode line marks the left terminal. Library numbering assigns 1=K and 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.6, nom: 1.7, max: 1.8}
+    body_width: {min: 1.2, nom: 1.3, max: 1.4}
+    body_height: {min: 0.8, nom: 0.92, max: 1.1}
+    standoff: {min: 0, nom: 0.07, max: 0.14}
+    lead_span_x: {min: 2.3, nom: 2.475, max: 2.8}
+    lead_width: {min: 0.25, nom: 0.325, max: 0.4}
+    lead_length: {min: 0.25, nom: 0.325, max: 0.4}
+    lead_thickness: {min: 0.08, nom: 0.13, max: 0.18}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.075, y_mm: 0, width_mm: 0.7, height_mm: 0.7, shape: rect}
+    - {designator: '2', x_mm: 1.075, y_mm: 0, width_mm: 0.7, height_mm: 0.7, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -0.69
+      - -0.505
+      - 0.905
+      size_mm:
+      - 0.13
+      - 1.01
+      - 0.015

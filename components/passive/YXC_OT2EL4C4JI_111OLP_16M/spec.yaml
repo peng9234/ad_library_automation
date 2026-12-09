@@ -1,0 +1,77 @@
+schema_version: 1
+part_id: YXC_OT2EL4C4JI_111OLP_16M
+category: passive
+metadata:
+  designator_prefix: X
+  component_type: X:晶振
+  parameter_detail: 16MHz ±10ppm 3.3V
+  comment: OT2EL4C4JI-111OLP-16M
+  description: 16MHz CMOS crystal oscillator, YSO110TR 3225-4P
+  manufacturer: YXC
+  mpn: OT2EL4C4JI-111OLP-16M
+  datasheet_file: Datasheet/Memory_Clock/OT2EL4C4JI-111OLP-16M_YXC.pdf
+  datasheet_revision: Unmarked (PDF dated 2025-12-30)
+  datasheet_text_mode: visual_cad
+  package_variant: YSO110TR 3225-4P
+  datasheet_url: https://www.yxc.hk/uploadfiles/2023/07/20230711101848085.pdf
+sources:
+- {item: Series specifications and exact order option, page: 1, table_or_figure: YSO110TR Wide Voltage specifications, note: 'The identified order
+    suffix selects this package. The 3.3 V BOM entry is a documented operating point within the 1.8–3.3 V specification. Use ±10 ppm at 25 °C.
+    Manufacturer series PDF: https://www.yxc.hk/uploadfiles/2023/07/20230711101848085.pdf. Order lookup: https://jlcpcb.com/partdetail/YXC-OT2EL4C4JI_111OLP16M/C5189452.'}
+- {item: Mechanical package dimensions and copper land pattern, page: 3, table_or_figure: 'Dimensions and Recommended Land Pattern, 3225 row',
+  note: Visual CAD at 280 DPI. Retain the marking-side Pin 1 at lower left and the stated maximum height of 1.20 mm as the model envelope. Termination
+    size follows the bottom-view gap and outer edges for the 3225 row and the labeled termination dimensions for the 2520 row.}
+- {item: CAD seating contact and enclosure representation, page: 3, table_or_figure: 'Dimensions and Recommended Land Pattern, 3225 row', note: 'The
+    STEP uses a ceramic substrate, gold end terminations at Z=0, a welded rim and a metal lid. The nominal plated outlines follow the bottom view.
+    The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height, lid edge breaks and
+    added library index geometry are visual details where the manufacturer does not dimension them.'}
+- {item: Oscillator pins and directions, page: 2, table_or_figure: Pin Dimension and Pin Assignments, note: 'Visual CAD at 280 DPI. Pin 1 is an
+    active-high or floating enable. Pulling it low tri-states the output. Pins 2, 3, and 4 are GND, OUTPUT and VDD.'}
+symbol:
+  name: YXC_OT2EL4C4JI_111OLP_16M
+  style: ic_box
+  pins:
+  - {designator: '1', name: Tri-state, electrical_type: input, side: left, group: enable, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+  - {designator: '3', name: OUTPUT, electrical_type: output, side: right, group: clock, source_page: 2}
+  - {designator: '4', name: VDD, electrical_type: power, side: top, group: supply, source_page: 2}
+package:
+  footprint_name: OSC_3225_4P_YXC_OT2_16M
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: Pin 1 location, page: 3, table_or_figure: 'Dimensions and Recommended Land Pattern, 3225 row', note: Pin 1 is lower left
+      in the datasheet top view.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.1, nom: 3.2, max: 3.3}
+    body_width: {min: 2.4, nom: 2.5, max: 2.6}
+    body_height: {nom: 1.2}
+    standoff: {nom: 0.025}
+    lead_length: {nom: 1.0}
+    lead_width: {nom: 0.75}
+    lead_thickness: {nom: 0.025}
+    pitch: {nom: 2.1}
+    pin_count: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    pads:
+    - {designator: '1', x_mm: -1.05, y_mm: -0.95, width_mm: 1.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: 1.05, y_mm: -0.95, width_mm: 1.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '3', x_mm: 1.05, y_mm: 0.95, width_mm: 1.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '4', x_mm: -1.05, y_mm: 0.95, width_mm: 1.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.24
+    - 0.25
+    - 0.27
+    lead_color:
+    - 0.78
+    - 0.53
+    - 0.2

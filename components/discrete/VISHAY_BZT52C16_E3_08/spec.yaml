@@ -1,0 +1,68 @@
+schema_version: 1
+part_id: VISHAY_BZT52C16_E3_08
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: 'BZT52C16-E3-08'
+  description: '16 V small-signal Zener diode, 5% grade, SOD-123'
+  manufacturer: 'Vishay Semiconductors'
+  mpn: 'BZT52C16-E3-08'
+  datasheet_file: Datasheet/Discrete_Passive/BZT52C16-E8-08_Vishay.pdf
+  datasheet_revision: 'Rev. 1.1'
+  datasheet_text_mode: text
+  package_variant: 'SOD-123'
+  datasheet_mpn_match: BZT52C16
+  # Derived from the printed order-code range and the page 2 base-type row.
+  datasheet_order_code_template: (Type Number)-E3-08
+  datasheet_url: https://www.vishay.com/doc?86342
+sources:
+  - {item: 'commercial order code and revision', page: 1, table_or_figure: 'Ordering Information and document footer', note: 'Vishay document 86342 Rev. 1.1, dated 24 Sep 2024, specifies the BZT52C2V2-E3-08 to BZT52C75-E3-08 order-code range. The user confirmed BZT52C16-E3-08. The local filename carries E8-08.'}
+  - {item: 'base type and marking code', page: 2, table_or_figure: 'Electrical Characteristics', note: 'BZT52C16 is the 16 V member of the range, marking YM. Combine this base type with the page 1 E3-08 suffix.'}
+  - {item: 'terminal polarity', page: 1, table_or_figure: 'Numbered circuit configuration and cathode mark', note: 'Pin 1 is A and pin 2 is K. In PCB top view pin 1 is on the left, and the cathode band is on the pin 2 end at the right.'}
+  - {item: 'package outline and model band', page: 5, table_or_figure: 'S8-V-3910.01-003 (4), drawing Rev. 01', note: 'Rotate the top-view drawing 180 degrees to match the numbered page 1 diagram. Adopt 0.05 mm nominal standoff from the 0.10 mm maximum. The flush band depth, exact band width and mold draft are CAD details.'}
+  - {item: 'recommended copper', page: 5, table_or_figure: 'Footprint recommendation', note: 'Two 0.85 mm square lands with 2.50 mm inner gap give 3.35 mm center separation.'}
+symbol:
+  name: VISHAY_BZT52C16_E3_08
+  style: two_pin_passive
+  graphic_template: diode_zener
+  pins:
+    - {designator: '1', name: 'A', electrical_type: passive, side: left, group: terminals, source_page: 1}
+    - {designator: '2', name: 'K', electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD123_VISHAY_BZT52C16_E3_08
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: left
+  pin1_reference: {item: 'Pin 1 anode and pin 2 cathode', page: 1, table_or_figure: 'Numbered circuit configuration', note: 'Pin 1 is at negative X. The band identifies pin 2 at positive X.'}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.55, nom: 2.7, max: 2.85}
+    body_width: {min: 1.45, nom: 1.55, max: 1.65}
+    body_height: {min: 1, nom: 1.175, max: 1.35}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    lead_span_x: {min: 3.55, nom: 3.7, max: 3.85}
+    lead_width: {min: 0.45, nom: 0.55, max: 0.65}
+    lead_length: {min: 0.25, nom: 0.35, max: 0.45}
+    lead_thickness: {min: 0.09, nom: 0.12, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    include_reference_outline: false
+    source: datasheet_recommended
+    source_page: 5
+    pads:
+      - {designator: '1', x_mm: -1.675, y_mm: 0, width_mm: 0.85, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 1.675, y_mm: 0, width_mm: 0.85, height_mm: 0.85, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    # Document 86342 numbers the banded cathode as pin 2, at positive X.
+    polarity_band:
+      origin_mm: [0.94, -0.63, 1.16]
+      size_mm: [0.17, 1.26, 0.015]

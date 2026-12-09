@@ -1,0 +1,80 @@
+schema_version: 1
+part_id: SGMICRO_SGM61720YPS8G_TR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SGM61720YPS8G/TR
+  description: 60 V, 2.5 A synchronous buck converter
+  manufacturer: SG Micro Corp
+  mpn: SGM61720YPS8G/TR
+  datasheet_file: Datasheet/Power/SGM61720_SGMICRO.pdf
+  datasheet_revision: REV. B.1
+  package_variant: SOIC-8 (Exposed Pad)
+sources:
+- {item: exact order code, page: 2, table_or_figure: Package/Ordering Information}
+- {item: pin assignment and functions, page: 3, table_or_figure: Pin Configuration / Pin Description, note: Use the
+    datasheet designator GND for the exposed pad. OUT pin 6 is the internal-circuit bias supply input from the regulated
+    output node.}
+- {item: mechanical package and recommended lands, page: 19, table_or_figure: TX00013.002 / Recommended Land Pattern,
+  note: 'Recommended row centers 5.56 mm apart, 1.91 × 0.61 mm lands at 1.27 mm pitch. The exposed land is 2.33 ×
+    3.22 mm in the page 3 PCB orientation. CadQuery includes the exposed paddle and bent leads.'}
+symbol:
+  name: SGMICRO_SGM61720YPS8G_TR
+  style: ic_box
+  pins:
+  - {designator: '1', name: BS, electrical_type: power, side: top, group: bootstrap, source_page: 3}
+  - {designator: '2', name: IN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '4', name: LDO, electrical_type: output, side: right, group: auxiliary, source_page: 3}
+  - {designator: '5', name: FB, electrical_type: input, side: right, group: feedback, source_page: 3}
+  - {designator: '6', name: OUT, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '7', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '8', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: GND, name: Exposed Pad, electrical_type: power, side: bottom, group: return, source_page: 3}
+package:
+  footprint_name: SOIC127P600X490X170_8EP_SGM61720
+  family: soic
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 upper left, page: 3, table_or_figure: Pin Configuration (Top View)}
+  dimensions:
+    body_length: {min: 3.8, nom: 3.9, max: 4.0}
+    body_width: {min: 4.7, nom: 4.9, max: 5.1}
+    body_height: {min: 1.25, nom: 1.525, max: 1.7}
+    standoff: {min: 0, nom: 0.075, max: 0.15}
+    pitch: {nom: 1.27}
+    lead_length: {min: 0.4, nom: 0.835, max: 1.27}
+    lead_width: {min: 0.33, nom: 0.42, max: 0.51}
+    lead_thickness: {min: 0.17, nom: 0.21, max: 0.25}
+    lead_span_x: {min: 5.8, nom: 6, max: 6.2}
+    pin_count: 8
+    thermal_pad:
+      designator: GND
+      length: {min: 2.13, nom: 2.33, max: 2.53}
+      width: {min: 3.02, nom: 3.22, max: 3.42}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 19
+    pads:
+    - {designator: '1', x_mm: -2.78, y_mm: 1.905, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '2', x_mm: -2.78, y_mm: 0.635, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '3', x_mm: -2.78, y_mm: -0.635, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '4', x_mm: -2.78, y_mm: -1.905, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '5', x_mm: 2.78, y_mm: -1.905, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '6', x_mm: 2.78, y_mm: -0.635, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '7', x_mm: 2.78, y_mm: 0.635, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: '8', x_mm: 2.78, y_mm: 1.905, width_mm: 1.91, height_mm: 0.61, shape: rect, solder_mask_enabled: true}
+    - {designator: GND, x_mm: 0, y_mm: 0, width_mm: 2.33, height_mm: 3.22, shape: rect, solder_mask_enabled: true}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

@@ -1,0 +1,91 @@
+category: ic
+metadata:
+  comment: SOT23_6
+  datasheet_file: fixture.pdf
+  datasheet_revision: '1'
+  description: Geometry test fixture
+  designator_prefix: U
+  component_type: "U:集成电路"
+  parameter_detail: ""
+  manufacturer: Fixture
+  mpn: SOT23_6
+package:
+  dimensions:
+    body_height:
+      nom: 1.15
+    body_length:
+      nom: 1.6
+    body_width:
+      nom: 2.9
+    lead_length:
+      nom: 0.35
+    lead_span_x:
+      nom: 2.8
+    lead_width:
+      nom: 0.35
+    pin_count: 6
+    pitch:
+      nom: 0.95
+    standoff:
+      nom: 0.1
+  family: sot23
+  footprint_name: SOT23_6
+  land_pattern:
+    include_reference_outline: true
+    reference_outline_reason: >-
+      Preserve the Mechanical 1 reference tracks in this read-only Phase 3 AD23
+      binary fixture to verify legacy parsing and geometry. Test fixture only.
+    source: ipc_nominal
+    no_recommended_pattern_reason: The geometry fixture has an outline drawing and
+      supplies no recommended manufacturer land pattern.
+  mount_type: smd
+  origin_convention: geometric_center
+part_id: SOT23_6
+sources:
+- item: package outline
+  page: 1
+  table_or_figure: Figure 1
+symbol:
+  name: SOT23_6
+  pins:
+  - designator: '1'
+    electrical_type: passive
+    group: group 0
+    name: Pin 1
+    side: left
+    source_page: 1
+  - designator: '2'
+    electrical_type: passive
+    group: group 1
+    name: Pin 2
+    side: right
+    source_page: 1
+  - designator: '3'
+    electrical_type: passive
+    group: group 2
+    name: Pin 3
+    side: top
+    source_page: 1
+  - designator: '4'
+    electrical_type: passive
+    group: group 0
+    name: Pin 4
+    side: bottom
+    source_page: 1
+  - designator: '5'
+    electrical_type: passive
+    group: group 1
+    name: Pin 5
+    side: left
+    source_page: 1
+  - designator: '6'
+    electrical_type: passive
+    group: group 2
+    name: Pin 6
+    side: right
+    source_page: 1
+  style: ic_box
+audit_waivers:
+- rule_id: R2-SCH-005
+  reason: The captured AD23 reference uses Times New Roman 10 pt. Fixture only.
+  approved_by: Phase 3 test fixture

@@ -1,0 +1,128 @@
+schema_version: 1
+part_id: MOTORCOMM_YT8531C_CA
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: YT8531C-CA
+  description: 10/100/1000BASE-T Ethernet PHY with RGMII, QFN-40
+  manufacturer: Motorcomm
+  mpn: YT8531C-CA
+  datasheet_file: Datasheet/Interface_Comm/YT8531C_Motorcomm.pdf
+  datasheet_revision: V1.00
+  package_variant: QFN 40 5x5 mm
+sources:
+- item: document identification
+  page: 1
+  table_or_figure: Cover
+  note: Version V1.00 dated 2023-04-03.
+- item: orderable identity
+  page: 66
+  table_or_figure: Table 110 (printed page 57)
+  note: YT8531C-CA is the consumer C orderable for the 5 × 5 mm QFN. The H, DC, DH and P orderables are distinct product
+    variants.
+- item: pin functions
+  page: 15
+  table_or_figure: Table 1 (printed page 6)
+  note: PHY address and LED strap names are retained. Pins 15–20 are RGMII MAC-to-PHY signals.
+- item: C pin 30 and exposed ground
+  page: 18
+  table_or_figure: Tables 8–10 (printed page 9)
+  note: C uses REG_O, the switching regulator output; pin 41 is exposed ground.
+- item: package outline and land calculation
+  page: 65
+  table_or_figure: Table 109 (printed page 56), IPC-7351B Table 3-15
+  note: Use 5.00 mm lead span, b=0.15/0.20/0.25 mm, L=0.30/0.40/0.50 mm, F=0.10 mm and P=0.05 mm. Z=5.711803, G=4.100
+    and X=0.220 mm. EP 3.70 mm maintains 0.20 mm copper setback. Use a 3×3 stencil at 60%. The nominal STEP uses rectangular
+    terminal ends and EP within the drawn envelope.
+symbol:
+  name: MOTORCOMM_YT8531C_CA
+  style: ic_box
+  pins:
+  - {designator: '3', name: AVDDL, electrical_type: power, side: top, group: analog_supply, source_page: 15}
+  - {designator: '8', name: AVDDL, electrical_type: power, side: top, group: analog_supply, source_page: 15}
+  - {designator: '38', name: AVDDL, electrical_type: power, side: top, group: analog_supply, source_page: 15}
+  - {designator: '11', name: AVDD33, electrical_type: power, side: top, group: analog_supply, source_page: 15}
+  - {designator: '40', name: AVDD33, electrical_type: power, side: top, group: analog_supply, source_page: 15}
+  - {designator: '21', name: DVDDL, electrical_type: power, side: top, group: digital_supply, source_page: 15}
+  - {designator: '29', name: DVDD33, electrical_type: power, side: top, group: digital_supply, source_page: 15}
+  - {designator: '28', name: DVDD_RGMII, electrical_type: power, side: top, group: digital_supply, source_page: 15}
+  - {designator: '30', name: REG_O, electrical_type: power_out, side: top, group: regulator, source_page: 18}
+  - {designator: '41', name: GND, electrical_type: ground, side: bottom, group: thermal_ground, source_page: 18}
+  - {designator: '12', name: RESET_\N\, electrical_type: input, side: left, group: reset, source_page: 17}
+  - {designator: '13', name: MDC, electrical_type: input, side: left, group: management, source_page: 15}
+  - {designator: '14', name: MDIO, electrical_type: io, side: left, group: management, source_page: 15}
+  - {designator: '18', name: TXD0, electrical_type: input, side: left, group: rgmii_tx, source_page: 15}
+  - {designator: '17', name: TXD1, electrical_type: input, side: left, group: rgmii_tx, source_page: 15}
+  - {designator: '16', name: TXD2, electrical_type: input, side: left, group: rgmii_tx, source_page: 15}
+  - {designator: '15', name: TXD3, electrical_type: input, side: left, group: rgmii_tx, source_page: 15}
+  - {designator: '19', name: TX_CTL, electrical_type: input, side: left, group: rgmii_tx, source_page: 15}
+  - {designator: '20', name: TX_CLK, electrical_type: input, side: left, group: rgmii_tx, source_page: 15}
+  - {designator: '36', name: XTAL_I, electrical_type: input, side: left, group: crystal, source_page: 16}
+  - {designator: '37', name: XTAL_O, electrical_type: output, side: left, group: crystal, source_page: 16}
+  - {designator: '1', name: TRXP0, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '2', name: TRXN0, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '4', name: TRXP1, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '5', name: TRXN1, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '6', name: TRXP2, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '7', name: TRXN2, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '9', name: TRXP3, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '10', name: TRXN3, electrical_type: io, side: right, group: mdi, source_page: 15}
+  - {designator: '25', name: RXD0/RXDLY, electrical_type: output, side: right, group: rgmii_rx, source_page: 15}
+  - {designator: '24', name: RXD1/TXDLY, electrical_type: output, side: right, group: rgmii_rx, source_page: 15}
+  - {designator: '23', name: RXD2/PLLOFF, electrical_type: output, side: right, group: rgmii_rx, source_page: 15}
+  - {designator: '22', name: RXD3/PHYAD0, electrical_type: output, side: right, group: rgmii_rx, source_page: 15}
+  - {designator: '26', name: RX_CTL/PHYAD2, electrical_type: output, side: right, group: rgmii_rx, source_page: 15}
+  - {designator: '27', name: RX_CLK/PHYAD1, electrical_type: output, side: right, group: rgmii_rx, source_page: 15}
+  - {designator: '32', name: LED0/CFG_EXT, electrical_type: output, side: right, group: led_straps, source_page: 15}
+  - {designator: '33', name: LED1/CFG_LDO0, electrical_type: output, side: right, group: led_straps, source_page: 15}
+  - {designator: '34', name: LED2/CFG_LDO1, electrical_type: output, side: right, group: led_straps, source_page: 15}
+  - {designator: '31', name: INT_\N\/PME_\N\, electrical_type: open_drain, side: right, group: status, source_page: 18}
+  - {designator: '35', name: CLKOUT, electrical_type: output, side: right, group: clock, source_page: 15}
+  - {designator: '39', name: RBIAS, electrical_type: output, side: right, group: bias, source_page: 18}
+package:
+  footprint_name: QFN40P500X500X90-41N_YT8531C_CA
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  units: mm
+  mounting_plane_z_mm: 0
+  polarity_mark_required: true
+  pin1_reference:
+    item: top pin-one index
+    page: 65
+    table_or_figure: Mechanical Information (printed page 56)
+    note: Pin 1 on the upper left viewed from the PCB top.
+  dimensions:
+    body_length: {nom: 5}
+    body_width: {nom: 5}
+    body_height: {min: 0.8, nom: 0.85, max: 0.9}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.4}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {nom: 0.203}
+    pin_count: 40
+    rows: 10
+    cols: 10
+    thermal_pad:
+      designator: '41'
+      length: {min: 3.5, nom: 3.7, max: 3.9}
+      width: {min: 3.5, nom: 3.7, max: 3.9}
+      paste_coverage: 60
+      paste_grid:
+      - 3
+      - 3
+  land_pattern:
+    source: ipc_nominal
+    include_reference_outline: false
+    ipc_density: B
+    no_recommended_pattern_reason: The supplied mechanical section contains the package outline only. Use the sourced
+      IPC-7351B Table 3-15 Density B calculation.
+    courtyard_excess_mm: 0.250051
+  model3d:
+    generator: freecad_parametric

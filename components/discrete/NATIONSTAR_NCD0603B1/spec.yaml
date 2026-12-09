@@ -1,0 +1,56 @@
+schema_version: 1
+part_id: "NATIONSTAR_NCD0603B1"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "NCD0603B1"
+  description: "Blue surface-mount chip LED, 0603"
+  manufacturer: "Nationstar"
+  mpn: "NCD0603B1"
+  datasheet_file: "Datasheet/Connector_Electromechanical/NCD0603B1_Nationstar.pdf"
+  datasheet_revision: "A 版"
+  datasheet_text_mode: "text"
+  package_variant: "Chip LED"
+sources:
+  - {item: "orderable part and revision", page: 1, table_or_figure: "Specification cover", note: "Version A; release date 2019-10-30."}
+  - {item: "mechanical outline and terminals", page: 2, table_or_figure: "Outline Dimension", note: "Printed 1/7. Substrate stack is 0.28 mm, epoxy lens 1.00 x 0.80 x 0.32 mm. The 0.43 x 0.70 mm terminal is modeled with a 0.14 mm outboard seating strip and raised inboard metal. This CAD simplification preserves the body envelope and places the seating centroid 0.045 mm inboard of the recommended land."}
+  - {item: "recommended copper", page: 2, table_or_figure: "Recommended Soldering Pad", note: "2.30 mm overall X and 0.80 mm gap give (2.30 - 0.80)/2 = 0.75 mm pad X, with 0.80 mm pad Y and center X = +/-0.775 mm."}
+symbol:
+  name: "NATIONSTAR_NCD0603B1"
+  style: "two_pin_passive"
+  graphic_template: diode_led
+  pins:
+    - {designator: "1", name: "K", electrical_type: "passive", side: "left", group: "terminals", source_page: 2}
+    - {designator: "2", name: "A", electrical_type: "passive", side: "right", group: "terminals", source_page: 2}
+package:
+  footprint_name: "LED_0603_NATIONSTAR_NCD0603B1"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "left"
+  pin1_reference: {item: "Pin 1 and cathode mark", page: 2, table_or_figure: "Outline Dimension and Polarity", note: "Physical page 2, printed 1/7. Pin 1 is the left cathode. A flush green T-form inlay identifies that end."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.5, nom: 1.6, max: 1.7}
+    body_width: {min: 0.7, nom: 0.8, max: 0.9}
+    body_height: {min: 0.5, nom: 0.6, max: 0.7}
+    lead_length: {nom: 0.43}
+    lead_width: {nom: 0.7}
+    pin_count: 2
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 2
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: -0.775, y_mm: 0.0, width_mm: 0.75, height_mm: 0.8, shape: "rect"}
+      - {designator: "2", x_mm: 0.775, y_mm: 0.0, width_mm: 0.75, height_mm: 0.8, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm: [-0.47, -0.35, 0.59]
+      size_mm: [0.04, 0.7, 0.01]

@@ -1,0 +1,84 @@
+schema_version: 1
+part_id: TI_LSF0102DQER
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: LSF0102DQER
+  description: Two-channel auto-bidirectional level translator, DQE X2SON-8
+  manufacturer: Texas Instruments
+  mpn: LSF0102DQER
+  datasheet_file: Datasheet/Interface_Comm/LSF0102DQER_TI.pdf
+  datasheet_revision: ZHCSBY4L
+  datasheet_text_mode: text
+  datasheet_manufacturer_match: Texas Instruments
+  datasheet_mpn_match: LSF0102DQER
+  package_variant: DQE0008A
+sources:
+- {item: revision and DQE pinout, page: 4, table_or_figure: Figure 5-4 and Table 5-2}
+- {item: orderable part and DQE package, page: 25, table_or_figure: 'Package Option Addendum, Packaging Information'}
+- {item: X2SON dimensions and keyed terminal, page: 32, table_or_figure: 'DQE0008A Package Outline, 4225204/A', note: 'The seven
+    ordinary terminals are 0.25–0.35 mm long, and keyed Pin 1 is 0.35–0.45 mm. Shared 0.35 mm is the stock dual-row audit reference.
+    The CAD script models each actual nominal length, 0.30 and 0.40 mm.'}
+- {item: manufacturer copper and mask, page: 33, table_or_figure: 'DQE0008A Example Board Layout, 4225204/A', note: The 0.60 mm
+    Pin 1 land has the same outward edge as the 0.50 mm lands. 0.04 mm NSMD growth is within the 0.05 mm drawing limit and preserves
+    mask web.}
+- {item: manufacturer stencil, page: 34, table_or_figure: 'DQE0008A Example Stencil Design, 4225204/A'}
+symbol:
+  name: TI_LSF0102DQER
+  style: ic_box
+  pins:
+  - {designator: '2', name: Vref_A, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '7', name: Vref_B, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '1', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+  - {designator: '8', name: EN, electrical_type: input, side: left, group: enable, source_page: 4}
+  - {designator: '3', name: A1, electrical_type: io, side: left, group: port_a, source_page: 4}
+  - {designator: '4', name: A2, electrical_type: io, side: left, group: port_a, source_page: 4}
+  - {designator: '6', name: B1, electrical_type: io, side: right, group: port_b, source_page: 4}
+  - {designator: '5', name: B2, electrical_type: io, side: right, group: port_b, source_page: 4}
+package:
+  footprint_name: X2SON35P100X140X40-8N_DQE
+  family: dfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 index area and keyed land, page: 32, table_or_figure: DQE0008A Package Outline}
+  dimensions:
+    body_length: {min: 0.95, nom: 1, max: 1.05}
+    body_width: {min: 1.35, nom: 1.4, max: 1.45}
+    body_height: {min: 0.34, nom: 0.37, max: 0.4}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.35}
+    lead_width: {min: 0.15, nom: 0.175, max: 0.2}
+    lead_length: {min: 0.25, nom: 0.35, max: 0.45}
+    lead_thickness: {nom: 0.13}
+    pin_count: 8
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 33
+    pads:
+    - {designator: '1', x_mm: -0.4, y_mm: 0.525, width_mm: 0.6, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '2', x_mm: -0.45, y_mm: 0.175, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '3', x_mm: -0.45, y_mm: -0.175, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '4', x_mm: -0.45, y_mm: -0.525, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '5', x_mm: 0.45, y_mm: -0.525, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '6', x_mm: 0.45, y_mm: -0.175, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '7', x_mm: 0.45, y_mm: 0.175, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '8', x_mm: 0.45, y_mm: 0.525, width_mm: 0.5, height_mm: 0.175, shape: rounded_rect, corner_radius_pct: 57,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

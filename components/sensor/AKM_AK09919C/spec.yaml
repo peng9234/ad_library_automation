@@ -1,0 +1,81 @@
+schema_version: 1
+part_id: AKM_AK09919C
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 3-axis magnetometer, 1.65–1.95 V, I²C/I3C
+  comment: AK09919C
+  description: Three-axis Hall-effect digital compass with I2C/I3C interface
+  manufacturer: Asahi Kasei Microdevices
+  mpn: AK09919C
+  datasheet_file: Datasheet/Sensor/AK09919C_AKM.pdf
+  datasheet_revision: 200300034-E-00
+  package_variant: 4-pin WL-CSP (BGA)
+  datasheet_manufacturer_match: AKM
+  datasheet_url: https://www.akm.com/cn/zh-cn/products/electronic-compass/lineup-electronic-compass/ak09919c/
+sources:
+- item: Exact order code and package
+  page: 1
+  table_or_figure: Package and features
+  note: AK09919C is the 4-ball WL-CSP option.
+- item: Pin definitions and power supply
+  page: 5
+  table_or_figure: Sections 5 and 7
+  note: VSS/SCL/VDD/SDA at A1/A2/B1/B2 respectively.
+- item: Package outline and PCB lands
+  page: 49
+  table_or_figure: Figures 13.3–13.4
+  note: Figure 13.3 supersedes the rounded cover-page envelope. Die thickness 0.400 mm, bump height 0.147 mm, total 0.547
+    mm nominal and 0.583 mm max. Ø0.210 mm lands on 0.400 mm pitch in the top view. Mask expands 0.025 mm per side.
+symbol:
+  name: AKM_AK09919C
+  style: ic_box
+  pins:
+  - {designator: A1, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 5}
+  - {designator: A2, name: SCL, electrical_type: input, side: left, group: host, source_page: 5}
+  - {designator: B1, name: VDD, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: B2, name: SDA, electrical_type: io, side: left, group: host, source_page: 5}
+package:
+  footprint_name: WLCSP4_076X076_P040_AKM_AK09919C
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 0.76, min: 0.73, max: 0.79}
+    body_width: {nom: 0.76, min: 0.73, max: 0.79}
+    body_height: {nom: 0.547}
+    pin_count: 4
+    standoff: {nom: 0.147}
+    lead_width: {nom: 0.22, min: 0.21, max: 0.25}
+    pitch: {nom: 0.4}
+    rows: 2
+    cols: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 49
+    pads:
+    - {designator: A1, x_mm: -0.2, y_mm: 0.2, width_mm: 0.21, height_mm: 0.21, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A2, x_mm: 0.2, y_mm: 0.2, width_mm: 0.21, height_mm: 0.21, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B1, x_mm: -0.2, y_mm: -0.2, width_mm: 0.21, height_mm: 0.21, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B2, x_mm: 0.2, y_mm: -0.2, width_mm: 0.21, height_mm: 0.21, shape: round, solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.13
+    - 0.15
+    - 0.19
+    lead_color:
+    - 0.75
+    - 0.77
+    - 0.8
+  pin1_reference:
+    item: A1 and marking
+    page: 48
+    table_or_figure: Figures 13.1–13.2
+    note: Top view, A1 is upper left, matching the wafer-back orientation circle.

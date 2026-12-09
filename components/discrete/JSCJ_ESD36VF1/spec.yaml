@@ -1,0 +1,75 @@
+schema_version: 1
+part_id: JSCJ_ESD36VF1
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ESD36VF1
+  description: 36 V unidirectional ESD protection diode
+  manufacturer: JSCJ
+  mpn: ESD36VF1
+  datasheet_file: Datasheet/Protection_ESD/ESD36VF1_JSCJ.pdf
+  datasheet_revision: Rev. - 2.0
+  package_variant: WBFBP-02C
+sources:
+- item: Identity, device polarity and marking bar
+  page: 1
+  table_or_figure: WBFBP-02C perspective, circuit and MARKING
+  note: Assign 1 = K and 2 = A. The smaller underside lead is the cathode. The top cathode bar is modeled as a flush
+    inlay with unscaled nominal thickness for visibility.
+- item: Mechanical outline and recommended asymmetric lands
+  page: 5
+  table_or_figure: WBFBP-02C Package Outline / Suggested Pad Layout
+  note: Orient the small K land on the left. Rotated vendor copper has centers K = -0.400 and A = 0.340 mm and lengths 0.500
+    and 0.620 mm. Adapt these lands to K = -0.380 and A = 0.315 mm with lengths 0.500 and 0.570 mm, retaining 0.130 and
+    0.100 mm nominal toe extensions, respectively, and a 0.160 mm inner gap. The nominal physical contact centers from
+    L, L1, L2 and L3 are K = -0.335 and A = 0.270 mm, consistent with the 0.605 mm terminal pitch.
+symbol:
+  name: JSCJ_ESD36VF1
+  style: two_pin_passive
+  graphic_template: tvs_uni
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: '', source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: '', source_page: 1}
+package:
+  footprint_name: WBFBP02C_100X60_ESD36VF1
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: left
+  pin1_reference:
+    item: Cathode band on left
+    page: 1
+    table_or_figure: MARKING and diode symbol
+  dimensions:
+    body_length: {min: 0.95, nom: 1.0, max: 1.05}
+    body_width: {min: 0.55, nom: 0.6, max: 0.65}
+    body_height: {min: 0.45, nom: 0.5, max: 0.55}
+    standoff: {min: 0.01, nom: 0.055, max: 0.1}
+    lead_length: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    pitch: {min: 0.555, nom: 0.605, max: 0.655}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    pads:
+    - {designator: '1', x_mm: -0.38, y_mm: 0, width_mm: 0.5, height_mm: 0.4, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '2', x_mm: 0.315, y_mm: 0, width_mm: 0.57, height_mm: 0.4, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: cadquery_script
+    polarity_band:
+      origin_mm:
+      - -0.31
+      - -0.3
+      - 0.49
+      size_mm:
+      - 0.05
+      - 0.6
+      - 0.01

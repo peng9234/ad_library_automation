@@ -1,0 +1,78 @@
+schema_version: 1
+part_id: LITTELFUSE_SMBJ48CA
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 48V 600W 77.4V bidirectional
+  do_not_populate: 否
+  comment: SMBJ48CA
+  description: 48 V VRWM bidirectional TVS diode, 600 W at 10/1000 us, DO-214AA/SMB J-Bend
+  manufacturer: Littelfuse
+  mpn: SMBJ48CA
+  datasheet_file: Datasheet/Protection_ESD/SMBJ48CA_Littelfuse.pdf
+  datasheet_revision: JC.07/04/25 v4.
+  datasheet_text_mode: text
+  package_variant: DO-214AA/SMB J-Bend
+sources:
+- item: MPN and electrical ratings
+  page: 2
+  table_or_figure: Electrical Characteristics
+  note: SMBJ48CA is bidirectional. VRWM 48 V, maximum VC 77.4 V at IPP 7.8 A.
+- item: pulse power
+  page: 1
+  table_or_figure: Maximum Ratings and series features
+  note: 600 W peak pulse power for a 10/1000 us waveform. This row has no stacked-die asterisk.
+- item: mechanical package and terminals
+  page: 5
+  table_or_figure: DO-214AA/SMB J-Bend package outline
+  note: Use metric B/C/D/F for body and standoff, G/A/E/H for lead span, width, J-foot and thickness. Height is measured
+    from the seating plane. The 0.06 mm inside bend radius, mold draft where undimensioned, and underside lead relief
+    are CAD appearance details.
+- item: recommended copper limits
+  page: 5
+  table_or_figure: Package outline land dimensions J/L, I, K
+  note: Use minimum land X 2.16 and Y 2.26 mm. The published maximum inner gap is 2.74 mm. Chosen gap 1.8116 mm centers
+    the lands on the nominal flat contacts and retains copper beyond the maximum part span.
+symbol:
+  name: LITTELFUSE_SMBJ48CA
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 5}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 5}
+package:
+  footprint_name: DO214AA_SMB_LITTELFUSE_SMBJ48CA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 4.06, nom: 4.405, max: 4.75}
+    body_width: {min: 3.3, nom: 3.62, max: 3.94}
+    body_height: {min: 1.99, nom: 2.3, max: 2.61}
+    standoff: {min: 0, nom: 0.1015, max: 0.203}
+    lead_span_x: {min: 5.21, nom: 5.4, max: 5.59}
+    lead_width: {min: 1.93, nom: 2.065, max: 2.2}
+    lead_length: {min: 0.76, nom: 1.14, max: 1.52}
+    lead_thickness: {min: 0.152, nom: 0.2285, max: 0.305}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.9858, y_mm: 0, width_mm: 2.16, height_mm: 2.26, shape: rect}
+    - {designator: '2', x_mm: 1.9858, y_mm: 0, width_mm: 2.16, height_mm: 2.26, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: symmetric terminal numbering
+    page: 2
+    table_or_figure: Electrical Characteristics, Bi column
+    note: Both terminals are electrically interchangeable. Library numbering assigns left 1 and right 2.

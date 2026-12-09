@@ -1,0 +1,210 @@
+schema_version: 1
+part_id: ST_STM32H523RCT6
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: STM32H523RCT6
+  description: Arm Cortex-M33 MCU, 256 KiB Flash, LQFP64
+  manufacturer: STMicroelectronics
+  mpn: STM32H523RCT6
+  datasheet_file: components/ic/ST_STM32H523RCT6/STM32H523RCT6_ST_source.pdf
+  datasheet_revision: DS14540 Rev 2
+  package_variant: LQFP64
+  datasheet_url: https://estore.st.com/en/stm32h523rct6-cpn.html
+sources:
+- item: ordering code definition
+  page: 223
+  table_or_figure: Section 7
+  note: R=64 pins, C=256 KiB, T=LQFP, 6=industrial temperature. No TR option is present on this MPN.
+- item: exact orderable identity
+  page: 227
+  table_or_figure: STMicroelectronics IPC-1752 material declaration, p2
+  note: Part STM32H523RCT6, material declaration 645W*478XXXA rev B, active 2026-03-13. The original manufacturer page is
+    appended unaltered after all 226 original DS14540 Rev 2 pages. Primary datasheet Datasheet/MCU_SoC/STM32H523RCT6_ST.pdf
+    SHA-256 196eff2d8315b480063a6d83d76358872b4e45e8b3d6dcc314e6e8c4f94da175. Official declaration https://www.st.com/resource/en/material_declaration/645w_478xxxa.pdf
+    SHA-256 f06ddaa4e5097a5e3310054a56d56e9966488c4d7e58d8f68f602633b0d00f95.
+- item: LQFP64 top-view pinout
+  page: 60
+  table_or_figure: Figure 7
+  note: Pin names follow the package-specific drawing, including both slash-separated shared supply/reference terminals. Table
+    13, pp65–78, confirms the LQFP64 pin-number column and supply versus I/O types.
+- item: package mechanical outline
+  page: 203
+  table_or_figure: Figure 65
+  note: Drawing 5W_LQFP64_ME_V1.
+- item: package mechanical dimensions
+  page: 204
+  table_or_figure: Table 121
+  note: A nominal is A2 plus the midpoint of A1. The nominal thickness c is the midpoint of its given limits. D, D1, E, E1
+    and e use basic dimensions.
+- item: recommended PCB lands
+  page: 205
+  table_or_figure: Figure 66
+  note: Rotate the illustrated lands clockwise to the upper-left pin-1 orientation. Copper span 12.70 mm, opposing inner gap
+    10.30 mm, pitch 0.50 mm, pads 1.20 × 0.30 mm.
+symbol:
+  name: ST_STM32H523RCT6
+  style: ic_box
+  pins:
+  - {designator: '1', name: VBAT, electrical_type: power, side: top, group: power, source_page: 60}
+  - {designator: '13', name: VDDA/VREF+, electrical_type: power, side: top, group: power, source_page: 60}
+  - {designator: '19', name: VDD, electrical_type: power, side: top, group: power, source_page: 60}
+  - {designator: '32', name: VDD, electrical_type: power, side: top, group: power, source_page: 60}
+  - {designator: '48', name: VDD, electrical_type: power, side: top, group: power, source_page: 60}
+  - {designator: '64', name: VDD, electrical_type: power, side: top, group: power, source_page: 60}
+  - {designator: '30', name: VCAP, electrical_type: power_out, side: top, group: regulator, source_page: 60}
+  - {designator: '62', name: VCAP, electrical_type: power_out, side: top, group: regulator, source_page: 60}
+  - {designator: '12', name: VSSA/VREF-, electrical_type: ground, side: bottom, group: ground, source_page: 60}
+  - {designator: '18', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 60}
+  - {designator: '31', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 60}
+  - {designator: '47', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 60}
+  - {designator: '63', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 60}
+  - {designator: '3', name: PC14-OSC32_IN, electrical_type: io, side: left, group: system, source_page: 60}
+  - {designator: '4', name: PC15-OSC32_OUT, electrical_type: io, side: left, group: system, source_page: 60}
+  - {designator: '5', name: PH0-OSC_IN, electrical_type: io, side: left, group: system, source_page: 60}
+  - {designator: '6', name: PH1-OSC_OUT, electrical_type: io, side: left, group: system, source_page: 60}
+  - {designator: '7', name: NRST, electrical_type: io, side: left, group: system, source_page: 60}
+  - {designator: '60', name: BOOT0, electrical_type: input, side: left, group: system, source_page: 60}
+  - {designator: '14', name: PA0, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '15', name: PA1, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '16', name: PA2, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '17', name: PA3, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '20', name: PA4, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '21', name: PA5, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '22', name: PA6, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '23', name: PA7, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '41', name: PA8, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '42', name: PA9, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '43', name: PA10, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '44', name: PA11, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '45', name: PA12, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '46', name: PA13, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '49', name: PA14, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '50', name: PA15, electrical_type: io, side: left, group: port_a, source_page: 60}
+  - {designator: '26', name: PB0, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '27', name: PB1, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '28', name: PB2, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '29', name: PB10, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '33', name: PB12, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '34', name: PB13, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '35', name: PB14, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '36', name: PB15, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '55', name: PB3, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '56', name: PB4, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '57', name: PB5, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '58', name: PB6, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '59', name: PB7, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '61', name: PB8, electrical_type: io, side: left, group: port_b, source_page: 60}
+  - {designator: '2', name: PC13, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '8', name: PC0, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '9', name: PC1, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '10', name: PC2, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '11', name: PC3, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '24', name: PC4, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '25', name: PC5, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '37', name: PC6, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '38', name: PC7, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '39', name: PC8, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '40', name: PC9, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '51', name: PC10, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '52', name: PC11, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '53', name: PC12, electrical_type: io, side: right, group: port_c, source_page: 60}
+  - {designator: '54', name: PD2, electrical_type: io, side: right, group: port_d, source_page: 60}
+package:
+  footprint_name: LQFP50P1200X1200X160-64N_STM32H523RCT6
+  family: qfp
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: pin 1 at the upper-left row in PCB top view
+    page: 60
+    table_or_figure: Figure 7
+  dimensions:
+    body_length: {nom: 10.0}
+    body_width: {nom: 10.0}
+    body_height: {min: 1.4, nom: 1.5, max: 1.6}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.45, nom: 0.6, max: 0.75}
+    lead_width: {min: 0.17, nom: 0.22, max: 0.27}
+    lead_thickness: {min: 0.09, nom: 0.145, max: 0.2}
+    pin_count: 64
+    lead_span_x: {nom: 12.0}
+    lead_span_y: {nom: 12.0}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 205
+    pads:
+    - {designator: '1', x_mm: -5.75, y_mm: 3.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '2', x_mm: -5.75, y_mm: 3.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '3', x_mm: -5.75, y_mm: 2.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '4', x_mm: -5.75, y_mm: 2.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '5', x_mm: -5.75, y_mm: 1.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '6', x_mm: -5.75, y_mm: 1.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '7', x_mm: -5.75, y_mm: 0.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '8', x_mm: -5.75, y_mm: 0.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '9', x_mm: -5.75, y_mm: -0.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '10', x_mm: -5.75, y_mm: -0.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '11', x_mm: -5.75, y_mm: -1.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '12', x_mm: -5.75, y_mm: -1.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '13', x_mm: -5.75, y_mm: -2.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '14', x_mm: -5.75, y_mm: -2.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '15', x_mm: -5.75, y_mm: -3.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '16', x_mm: -5.75, y_mm: -3.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '17', x_mm: -3.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '18', x_mm: -3.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '19', x_mm: -2.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '20', x_mm: -2.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '21', x_mm: -1.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '22', x_mm: -1.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '23', x_mm: -0.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '24', x_mm: -0.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '25', x_mm: 0.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '26', x_mm: 0.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '27', x_mm: 1.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '28', x_mm: 1.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '29', x_mm: 2.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '30', x_mm: 2.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '31', x_mm: 3.25, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '32', x_mm: 3.75, y_mm: -5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '33', x_mm: 5.75, y_mm: -3.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '34', x_mm: 5.75, y_mm: -3.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '35', x_mm: 5.75, y_mm: -2.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '36', x_mm: 5.75, y_mm: -2.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '37', x_mm: 5.75, y_mm: -1.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '38', x_mm: 5.75, y_mm: -1.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '39', x_mm: 5.75, y_mm: -0.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '40', x_mm: 5.75, y_mm: -0.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '41', x_mm: 5.75, y_mm: 0.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '42', x_mm: 5.75, y_mm: 0.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '43', x_mm: 5.75, y_mm: 1.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '44', x_mm: 5.75, y_mm: 1.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '45', x_mm: 5.75, y_mm: 2.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '46', x_mm: 5.75, y_mm: 2.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '47', x_mm: 5.75, y_mm: 3.25, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '48', x_mm: 5.75, y_mm: 3.75, width_mm: 1.2, height_mm: 0.3}
+    - {designator: '49', x_mm: 3.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '50', x_mm: 3.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '51', x_mm: 2.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '52', x_mm: 2.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '53', x_mm: 1.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '54', x_mm: 1.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '55', x_mm: 0.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '56', x_mm: 0.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '57', x_mm: -0.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '58', x_mm: -0.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '59', x_mm: -1.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '60', x_mm: -1.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '61', x_mm: -2.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '62', x_mm: -2.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '63', x_mm: -3.25, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+    - {designator: '64', x_mm: -3.75, y_mm: 5.75, width_mm: 0.3, height_mm: 1.2}
+  model3d:
+    generator: freecad_parametric

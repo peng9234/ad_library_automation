@@ -1,0 +1,82 @@
+schema_version: 1
+part_id: MDD_ST56C
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ST56C
+  description: 60 V 5 A trench Schottky rectifier, DO-214AB (SMC)
+  manufacturer: MDD
+  mpn: ST56C
+  datasheet_file: Datasheet/Discrete_Passive/ST56C_MDD.pdf
+  datasheet_revision: Rev:2024A2
+  package_variant: DO-214AB/SMC
+sources:
+- item: part identity and polarity
+  page: 1
+  table_or_figure: Maximum Ratings And Electrical Characteristics; Mechanical Data
+- item: mechanical package and terminals
+  page: 1
+  table_or_figure: DO-214AB/SMC dimension drawing
+  note: Metric units govern where displayed inch values differ by rounding or transcription. Overall span 7.875 mm, feet 0.9065
+    mm, metal 0.2285 mm, cosmetic inner bend radius 0.060 mm.
+- item: recommended copper
+  page: 3
+  table_or_figure: Suggested Pad Layout
+  note: A=4.3 mm (Y), B=4.1 mm (X), C=7.9 mm center-to-center, D=3.8 mm inner gap, E=12 mm across. The independent
+    physical terminal locations follow the J-foot seating contacts.
+symbol:
+  name: MDD_ST56C
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: DO214AB_SMC_MDD_ST56C
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 6.5, nom: 6.8, max: 7.1}
+    body_width: {min: 5.5, nom: 5.875, max: 6.25}
+    body_height: {min: 2, nom: 2.325, max: 2.65}
+    standoff: {min: 0, nom: 0.125, max: 0.25}
+    lead_span_x: {min: 7.6, nom: 7.875, max: 8.15}
+    lead_width: {min: 2.75, nom: 3, max: 3.25}
+    lead_length: {min: 0.76, nom: 0.9065, max: 1.6}
+    lead_thickness: {min: 0.152, nom: 0.2285, max: 0.305}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -3.341201, y_mm: 0.0, width_mm: 0.6204021, height_mm: 3.0}
+      '2': {x_mm: 3.341201, y_mm: 0.0, width_mm: 0.6204021, height_mm: 3.0}
+  land_pattern:
+    source: datasheet_recommended
+    include_reference_outline: false
+    source_page: 3
+    pads:
+    - {designator: '1', x_mm: -3.95, y_mm: 0.0, width_mm: 4.1, height_mm: 4.3, shape: rect}
+    - {designator: '2', x_mm: 3.95, y_mm: 0.0, width_mm: 4.1, height_mm: 4.3, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -2.66
+      - -2.7
+      - 2.31
+      size_mm:
+      - 0.35
+      - 5.4
+      - 0.015
+  pin1_reference:
+    item: Pin 1 reference
+    page: 1
+    table_or_figure: DO-214AB/SMC dimension drawing
+    note: The band is the cathode. The library uses 1=K and 2=A.

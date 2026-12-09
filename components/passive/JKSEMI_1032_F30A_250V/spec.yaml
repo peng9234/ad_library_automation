@@ -1,0 +1,77 @@
+schema_version: 1
+part_id: JKSEMI_1032_F30A_250V
+category: passive
+metadata:
+  designator_prefix: F
+  component_type: F:保险丝
+  parameter_detail: 30A 250V 快断
+  comment: 1032-F30A-250V
+  description: JKSEMI 1032 DBF ceramic SMD fuse, 30 A, 250 V AC, LCSC C5220756
+  manufacturer: JKSEMI
+  mpn: 1032 DBF
+  datasheet_file: Datasheet/Protection_ESD/1032-F30A-250V_JKSEMI.pdf
+  datasheet_revision: A/1
+  datasheet_mpn_match: 1032 DBF
+  datasheet_manufacturer_logo:
+    page: 1
+    sha256: dde56abcceabecfb18506631c5902ab8bc395251d30153d6893443ef851b4bc9
+  datasheet_url: https://www.lcsc.com/product-detail/C5220756.html
+  package_variant: '1032'
+sources:
+- item: Manufacturer logo visual review
+  page: 1
+  table_or_figure: JKSEMI title block logo
+  note: The embedded red image identifies JKSEMI. The adjacent title block prints Type 1032 DBF and Version A/1.
+- item: Controlled rating and catalog designation
+  page: 3
+  table_or_figure: Section 6 Product Characteristic, 30A row
+  note: The 30 A row shares the 250 V AC rating and lists 1.57–1.70 mΩ and I²t 784 A²s. The PDF names the family 1032 DBF. LCSC C5220756 lists this rating as 1032 F30A/250V, normalized to 1032-F30A-250V in the library ID and comment.
+- item: Opening time
+  page: 4
+  table_or_figure: Section 9.4 Opening Time
+  note: The 30 A fuse holds for over 4 h at rated current and opens in under 60 s at 200% rated current.
+- item: Mechanical package dimensions
+  page: 1
+  table_or_figure: Section 3 Dimensions and Structure
+  note: Overall length is 10.25 ±0.30 mm, flat cap section is square at 3.20 ±0.20 mm, and each cap is 1.75 mm long. The requested 10.10 × 3.10 × 3.10 mm model falls within these ranges. Its physical contact centers are at ±4.175 mm X.
+- item: Package construction and marking
+  page: 2
+  table_or_figure: Material Details and Section 5 Product Marking
+  note: Ceramic tube, silver-alloy wire and gold-plated brass caps. Model cup wall, tube bore, corner radius and 30A print placement are approximated. The nonpolar terminals are assigned library numbers 1 and 2 from left to right.
+- item: Manufacturer recommended copper
+  page: 6
+  table_or_figure: Section 11.1 Installation Recommendations
+  note: L=12.60 mm, H=3.43 mm, G=6.10 mm and L′=3.25 mm. Use one 3.25 × 3.43 mm land per terminal at X=±4.675 mm from the package center.
+symbol:
+  name: JKSEMI_1032_F30A_250V
+  style: two_pin_passive
+  graphic_template: fuse
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: FUSE_1032_JKSEMI_1032_F30A_250V
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 9.95, nom: 10.10, max: 10.55}
+    body_width: {min: 3.00, nom: 3.10, max: 3.40}
+    body_height: {min: 3.00, nom: 3.10, max: 3.40}
+    lead_length: {nom: 1.75}
+    pin_count: 2
+    physical_terminals:
+      '1': {x_mm: -4.175, y_mm: 0, width_mm: 1.75, height_mm: 3.10}
+      '2': {x_mm: 4.175, y_mm: 0, width_mm: 1.75, height_mm: 3.10}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 6
+    pads:
+    - {designator: '1', x_mm: -4.675, y_mm: 0, width_mm: 3.25, height_mm: 3.43}
+    - {designator: '2', x_mm: 4.675, y_mm: 0, width_mm: 3.25, height_mm: 3.43}
+  model3d:
+    generator: cadquery_script
+    body_color: [0.94, 0.91, 0.82]
+    lead_color: [0.82, 0.63, 0.26]

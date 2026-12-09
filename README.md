@@ -1,93 +1,41 @@
-# Library
+# Altium Designer 元器件库自动化
 
+以数据手册为依据维护通用 AD23 单一总库。每个器件的原理图符号、PCB 封装和内嵌 STEP 模型均从可追溯的 Spec 生成，并通过独立审查。
 
+## 目录
 
-## Getting started
+| 路径 | 用途 |
+| --- | --- |
+| `datasheets/` | 新增器件使用的数据手册 |
+| `components/<category>/<part_id>/` | 器件 Spec 和审查证据 |
+| `library/` | 目标总库 `Common.SchLib`、`Common.PcbLib`，以及 STEP 源文件和滚动备份 |
+| `rules/` | 机器可读的设计规范和 R1–R6 审查规则 |
+| `memory/` | 工程目标、架构决策、器件台账和复盘 |
+| `.agents/` | 常驻规则和工作区作业技能 |
+| `tools/`、`tests/` | Python 配置加载、环境诊断和基础测试 |
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## 环境与快速开始
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+使用 Windows、Altium Designer 23、FreeCAD 1.0 和 Python 3.11 或更高版本。项目虚拟环境和 FreeCAD 自带 Python 分别用于自动化工具和 STEP 生成。默认安装位置及环境变量覆盖见 [设计规范](rules/design_standards.yaml)。
 
-## Add your files
+在仓库根目录运行以下命令。
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
-
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m tools.cli info
+.\.venv\Scripts\python.exe -m tools.cli check-env
+.\.venv\Scripts\python.exe -m pytest
 ```
-cd existing_repo
-git remote add origin http://gitlab.kingkong.tech/robot/hardware/common/library.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+`python -m tools.cli audit <spec.yaml> --backup-dir <batch_dir>` 独立读取已保存的双库。可用 `--schlib`、`--pcblib` 指定候选文件，用 `--output-dir` 指定证据目录。缺少可校验的写入前批次时，R6 判定为失败。
 
-- [ ] [Set up project integrations](http://gitlab.kingkong.tech/robot/hardware/common/library/-/settings/integrations)
+`python -m tools.cli publish <spec.yaml> --timeout 120` 在隔离目录中生成 STEP 和候选双库并执行 43 条规则。审查通过并处置全部 WARNING 后，同批提交双库、STEP 和台账。默认把报告、叠图和失败证据保留在 Spec 的 `audit/` 下。
 
-## Collaborate with your team
+`check-env` 校验规则文件及阈值引用，检查 AD23 可执行文件路径并运行 FreeCAD Python 的版本探针。
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+## 审查门禁
 
-## Test and Deploy
+先完成带手册页码的 Spec。写入总库前自动备份两份库，写入后运行全量 R1–R6，包含对既有未授权修改器件的无损回归。全量审查 `BLOCKER == 0` 才能标记完成并登记台账。每个 WARNING 必须修复或留下可追溯的豁免。错误、漏检、AD23 兼容性问题和封装特例须复盘并评估规则改进。
 
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+当期范围和后续路线见 [工程目标](memory/PROJECT_GOALS.md)，现场操作约束见 [AGENTS.md](AGENTS.md)。

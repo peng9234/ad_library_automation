@@ -1,0 +1,73 @@
+schema_version: 1
+part_id: 3PEAK_TP75176E_FR
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: 'TP75176E-FR'
+  description: '10 Mbps full fail-safe RS-485 transceiver, 3 to 5.5 V, DFN-8'
+  manufacturer: '3PEAK'
+  mpn: 'TP75176E-FR'
+  datasheet_file: Datasheet/Interface_Comm/TP75176E-FR_3PEAK.pdf
+  datasheet_revision: 'Rev. B.02'
+  datasheet_text_mode: text
+  package_variant: '8-Pin DFN'
+sources:
+  - {item: 'DFN ordering code and revision', page: 2, table_or_figure: 'Order Information', note: 'TP75176E-FR is the 8-pin DFN, marking 75176.'}
+  - {item: 'user-confirmed DFN electrical pinout', page: 1, table_or_figure: 'Pin Configuration (Top View)', note: 'Apply the SOP/MSOP numbering to the DFN: 1 RO, 2 /RE, 3 DE, 4 DI, 5 GND, 6 A, 7 B, 8 VCC. The drawing uses R, D, A/Y and B/Z for RO, DI, A and B respectively.'}
+  - {item: 'user-confirmed exposed-pad mapping', page: 17, table_or_figure: 'DFN-8 bottom view', note: 'The mechanical drawing shows an unnumbered exposed pad. Expose it as pin 9 EP, passive, because this revision does not specify an electrical tie.'}
+  - {item: 'user-confirmed package height and dimensions', page: 17, table_or_figure: 'DFN-8 outline and dimension table', note: 'Use the taller A band 0.80–0.90 mm with nominal 0.85 mm. A1 is standoff, A3 is leadframe thickness, E and D are X and Y, and E1 and D1 are the exposed metal X and Y dimensions. The parametric STEP uses nominal rectangular contacts and EP, approximating the undimensioned rounded tips and EP key.'}
+  - {item: 'IPC land and EP stencil basis', page: 17, table_or_figure: 'DFN-8 outline, IPC-7351B Table 3-16', note: 'Use body spans, L and b with the workspace density B and fabrication/placement tolerances. Maintain 0.20 mm minimum nominal EP copper setback and use a segmented stencil targeting 60% coverage.'}
+symbol:
+  name: 3PEAK_TP75176E_FR
+  style: ic_box
+  pins:
+    - {designator: '8', name: 'VCC', electrical_type: power, side: top, group: supply, source_page: 1}
+    - {designator: '5', name: 'GND', electrical_type: ground, side: bottom, group: ground, source_page: 1}
+    - {designator: '9', name: 'EP', electrical_type: passive, side: bottom, group: thermal, source_page: 17}
+    - {designator: '4', name: 'DI', electrical_type: input, side: left, group: driver, source_page: 1}
+    - {designator: '3', name: 'DE', electrical_type: input, side: left, group: enables, source_page: 1}
+    - {designator: '2', name: 'R\E\', electrical_type: input, side: left, group: enables, source_page: 1}
+    - {designator: '1', name: 'RO', electrical_type: output, side: right, group: receiver, source_page: 1}
+    - {designator: '6', name: 'A', electrical_type: io, side: right, group: bus, source_page: 1}
+    - {designator: '7', name: 'B', electrical_type: io, side: right, group: bus, source_page: 1}
+package:
+  footprint_name: DFN65P300X300X90-9N_3PEAK_TP75176E_FR
+  family: dfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference: {item: 'terminal N1 and EP notch', page: 17, table_or_figure: 'DFN-8 bottom view', note: 'Mirror to top view and rotate to put terminals 1 through 4 on the left from top to bottom.'}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.924, nom: 3, max: 3.076}
+    body_width: {min: 2.924, nom: 3, max: 3.076}
+    body_height: {min: 0.8, nom: 0.85, max: 0.9}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.65}
+    lead_length: {min: 0.399, nom: 0.475, max: 0.551}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.203}
+    pin_count: 8
+    thermal_pad:
+      designator: '9'
+      length: {min: 1.4, nom: 1.5, max: 1.6}
+      width: {min: 2.2, nom: 2.3, max: 2.4}
+      paste_coverage: 60
+      paste_grid: [2, 2]
+  land_pattern:
+    include_reference_outline: false
+    source: ipc_nominal
+    ipc_density: B
+    # Keep the calculated 0.25 mm courtyard outside the 0.0001 mm job-grid rounding boundary.
+    courtyard_excess_mm: 0.250051
+    no_recommended_pattern_reason: >-
+      Rev. B.02 page 17 provides the DFN outline only. Apply IPC-7351B Table 3-16 Density B
+      with 0.10 mm fabrication allowance and 0.05 mm placement allowance.
+  model3d:
+    generator: freecad_parametric

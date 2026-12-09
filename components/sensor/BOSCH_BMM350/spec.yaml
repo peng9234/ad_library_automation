@@ -1,0 +1,95 @@
+schema_version: 1
+part_id: BOSCH_BMM350
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 3-axis TMR, 1.72–1.98 V, I²C/I3C
+  comment: 0273.017.027
+  description: BMM350 three-axis TMR magnetometer with high data rate
+  manufacturer: Bosch Sensortec
+  mpn: 0273.017.027
+  datasheet_file: Datasheet/Sensor/BMM350_Bosch.pdf
+  datasheet_revision: BST-BMM350-DS001-27
+  package_variant: WLCSP
+  datasheet_url: https://www.bosch-sensortec.com/en/products/motion-sensors/magnetometers/bmm350
+sources:
+- item: Sales part number and product name
+  page: 1
+  table_or_figure: Document identification
+  note: BMM350 is the device name. The exact sales part number is 0273.017.027.
+- item: Ball names and functions
+  page: 23
+  table_or_figure: Figures 3–4
+  note: Laser-marking side. C3 BYPASS connects to ground. C2 CRST connects to an external 2.2 µF capacitor.
+- item: Recommended land pattern
+  page: 24
+  table_or_figure: Section 5.1; HSMI BST-BMM350-HS000-07 p. 14 Fig. 16
+  note: Use the referenced Bosch NSMD pattern, Ø0.250 mm lands at 0.400 mm pitch. Apply 0.025 mm of mask expansion per
+    edge and retain 0.100 mm of mask web. https://www.bosch-sensortec.com/media/boschsensortec/downloads/handling_soldering_mounting_instructions/bst-bmm350-hs000.pdf#page=14
+- item: Package outline
+  page: 53
+  table_or_figure: Figure 10
+  note: Nine bumps at 0.400 mm pitch, Ø0.269±0.030 mm, bump height 0.194 mm REF, body thickness 0.306±0.025 mm. Outer
+    marking layer is included in body thickness.
+symbol:
+  name: BOSCH_BMM350
+  style: ic_box
+  pins:
+  - {designator: A1, name: INT, electrical_type: output, side: right, group: interrupt, source_page: 23}
+  - {designator: A2, name: SDA, electrical_type: io, side: left, group: host, source_page: 23}
+  - {designator: A3, name: SCK, electrical_type: input, side: left, group: host, source_page: 23}
+  - {designator: B1, name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 23}
+  - {designator: B2, name: ADSEL, electrical_type: input, side: left, group: address, source_page: 23}
+  - {designator: B3, name: VDDIO, electrical_type: power, side: top, group: supply, source_page: 23}
+  - {designator: C1, name: VDD, electrical_type: power, side: top, group: supply, source_page: 23}
+  - {designator: C2, name: CRST, electrical_type: passive, side: right, group: reset_capacitor, source_page: 23}
+  - {designator: C3, name: BYPASS, electrical_type: ground, side: bottom, group: ground, source_page: 23}
+package:
+  footprint_name: WLCSP9_128X128_P040_BOSCH_BMM350
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 1.28}
+    body_width: {nom: 1.28}
+    body_height: {nom: 0.5, min: 0.46, max: 0.54}
+    pin_count: 9
+    standoff: {nom: 0.194}
+    lead_width: {nom: 0.269, min: 0.239, max: 0.299}
+    pitch: {nom: 0.4}
+    rows: 3
+    cols: 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 24
+    pads:
+    - {designator: A1, x_mm: -0.4, y_mm: 0.4, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A2, x_mm: 0, y_mm: 0.4, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A3, x_mm: 0.4, y_mm: 0.4, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B1, x_mm: -0.4, y_mm: 0, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B2, x_mm: 0, y_mm: 0, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B3, x_mm: 0.4, y_mm: 0, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C1, x_mm: -0.4, y_mm: -0.4, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C2, x_mm: 0, y_mm: -0.4, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C3, x_mm: 0.4, y_mm: -0.4, width_mm: 0.25, height_mm: 0.25, shape: round, solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.12
+    - 0.14
+    - 0.18
+    lead_color:
+    - 0.76
+    - 0.78
+    - 0.81
+  pin1_reference:
+    item: A1 orientation
+    page: 53
+    table_or_figure: Figure 10
+    note: Laser-marking top view places A1 in the upper-left corner.

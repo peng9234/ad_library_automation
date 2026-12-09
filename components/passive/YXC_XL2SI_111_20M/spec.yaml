@@ -1,0 +1,75 @@
+schema_version: 1
+part_id: YXC_XL2SI_111_20M
+category: passive
+metadata:
+  designator_prefix: X
+  component_type: X:晶振
+  parameter_detail: 20MHz ±10ppm 20pF
+  comment: XL2SI-111-20M
+  description: 20MHz quartz crystal resonator, YSX321SL 3225-4P
+  manufacturer: YXC
+  mpn: XL2SI-111-20M
+  datasheet_file: Datasheet/Memory_Clock/XL2SI-111-20M_YXC.pdf
+  datasheet_revision: Unmarked (PDF dated 2025-05-08)
+  datasheet_text_mode: visual_cad
+  package_variant: YSX321SL 3225-4P
+  datasheet_url: https://file.elecfans.com/web2/M00/AF/0C/poYBAGSjiY6APDiBAAay-xkgHWA811.pdf#page=3
+sources:
+- {item: Order code and electrical option, page: 1, table_or_figure: YSX321SL Specifications, note: 'Visual CAD at 300 DPI. The local PDF gives
+    the series; exact order option 20MHz ±10ppm 20pF is corroborated at https://file.elecfans.com/web2/M00/AF/0C/poYBAGSjiY6APDiBAAay-xkgHWA811.pdf#page=3.'}
+- {item: Mechanical package dimensions and copper land pattern, page: 1, table_or_figure: Dimensions and Recommended Land Pattern / Top View Crystal
+    Connection, note: Visual CAD at 300 DPI. The top view shows crystal electrodes at pins 1 and 3 and case ground at pins 2 and 4. Physical termination
+    bounds use the 1.20 × 0.70 mm inner gaps and the outer body edges at the wrap plating. The suggested PCB lands remain 1.40 × 1.20 mm.}
+- {item: CAD seating contact and enclosure representation, page: 1, table_or_figure: Dimensions and Recommended Land Pattern / Top View Crystal
+    Connection, note: 'The STEP uses a ceramic substrate, gold end terminations at Z=0, a welded rim and a metal lid. The nominal plated outlines
+    follow the bottom view. The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height,
+    lid edge breaks and added library index geometry are visual details where the manufacturer does not dimension them.'}
+symbol:
+  name: YXC_XL2SI_111_20M
+  style: ic_box
+  graphic_template: crystal_4p
+  pins:
+  - {designator: '1', name: X1, electrical_type: passive, side: left, group: crystal, source_page: 1}
+  - {designator: '2', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 1}
+  - {designator: '3', name: X2, electrical_type: passive, side: right, group: crystal, source_page: 1}
+  - {designator: '4', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 1}
+package:
+  footprint_name: XTAL_3225_4P_YXC_XL2SI_20M
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: Pin 1 location, page: 1, table_or_figure: Dimensions and Recommended Land Pattern / Top View Crystal Connection, note: Pin
+      1 is lower left in the datasheet top view.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.1, nom: 3.2, max: 3.3}
+    body_width: {min: 2.4, nom: 2.5, max: 2.6}
+    body_height: {min: 0.6, nom: 0.7, max: 0.8}
+    standoff: {nom: 0.025}
+    lead_length: {nom: 1.0}
+    lead_width: {nom: 0.9}
+    lead_thickness: {nom: 0.025}
+    pitch: {nom: 2.2}
+    pin_count: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    pads:
+    - {designator: '1', x_mm: -1.1, y_mm: -0.85, width_mm: 1.4, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: 1.1, y_mm: -0.85, width_mm: 1.4, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '3', x_mm: 1.1, y_mm: 0.85, width_mm: 1.4, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '4', x_mm: -1.1, y_mm: 0.85, width_mm: 1.4, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.84
+    - 0.79
+    - 0.65
+    lead_color:
+    - 0.78
+    - 0.53
+    - 0.2

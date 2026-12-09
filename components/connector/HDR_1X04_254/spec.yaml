@@ -1,0 +1,59 @@
+schema_version: 1
+part_id: HDR_1X04_254
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: "P:连接器"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: 1x4 2.54 mm
+  description: General-purpose 1x4 vertical 2.54 mm square-pin header reference
+  manufacturer: Common Library Reference
+  mpn: HDR_1X04_254
+  datasheet_file: datasheets/connector/HDR_1X04_254_Standard.pdf
+  datasheet_revision: "1.0"
+  package_variant: 1x4 vertical 2.54 mm square-pin header
+sources:
+  - {item: reference identity and ordering code, page: 1, table_or_figure: Table 1}
+  - {item: pin definitions, page: 2, table_or_figure: Table 2}
+  - {item: mechanical package outline and insertion envelope, page: 3, table_or_figure: "Figure 1 and Table 3"}
+  - {item: recommended plated through-hole land pattern, page: 3, table_or_figure: Table 4}
+symbol:
+  name: HDR_1X04_254
+  style: connector
+  pins:
+    - {designator: "1", name: P1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: "2", name: P2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: "3", name: P3, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: "4", name: P4, electrical_type: passive, side: left, group: contacts, source_page: 2}
+package:
+  footprint_name: HDRV4W64P254_1X4_1016X254X850P
+  family: pin_header
+  mount_type: tht
+  origin_convention: tht_pin_1
+  pin1_quadrant: left
+  pin1_reference: {item: leftmost contact at the PCB datum, page: 3, table_or_figure: Figure 1,
+                   note: The library STEP uses a recess in the plastic top face at the marked end.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 10.06, nom: 10.16, max: 10.26}
+    body_width: {min: 2.44, nom: 2.54, max: 2.64}
+    body_height: {min: 2.40, nom: 2.50, max: 2.60}
+    pitch: {nom: 2.54}
+    pin_count: 4
+    rows: 1
+    cols: 4
+    tht_pin_tail_length: {min: 2.90, nom: 3.00, max: 3.10}
+    tht_pin_above_body_length: {min: 2.90, nom: 3.00, max: 3.10}
+    tht_lead_diameter: {min: 0.87681, nom: 0.90510, max: 0.93339}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    pads:
+      - {designator: "1", x_mm: 0.00, y_mm: 0, width_mm: 1.65, height_mm: 1.65, hole_mm: 1.20, shape: rect, paste_mask_enabled: false}
+      - {designator: "2", x_mm: 2.54, y_mm: 0, width_mm: 1.65, height_mm: 1.65, hole_mm: 1.20, shape: round, paste_mask_enabled: false}
+      - {designator: "3", x_mm: 5.08, y_mm: 0, width_mm: 1.65, height_mm: 1.65, hole_mm: 1.20, shape: round, paste_mask_enabled: false}
+      - {designator: "4", x_mm: 7.62, y_mm: 0, width_mm: 1.65, height_mm: 1.65, hole_mm: 1.20, shape: round, paste_mask_enabled: false}
+  model3d:
+    generator: freecad_parametric

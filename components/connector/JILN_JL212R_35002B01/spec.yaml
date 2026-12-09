@@ -1,0 +1,85 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: JILN_JL212R_35002B01
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 2P / 3.50 mm
+  description: 2-pole 3.50 mm right-angle spring terminal block, dual solder legs per pole
+  manufacturer: JILN
+  mpn: JL212R-35002B01
+  datasheet_file: Datasheet/Connector_Electromechanical/JL212R-35002B01_JILN.pdf
+  datasheet_revision: A0
+  datasheet_text_mode: visual_cad
+  package_variant: JL212R-350XXB01, 2 poles, black
+sources:
+  - item: Package dimensions and ordering
+    page: 1
+    table_or_figure: JL212R-350XXB01 outline and ordering key
+    note: Two poles give 7.70. Molded depth 12.30 and fully extended envelope 13.80. Body solid bounds the pusher. Leads
+      0.80 × 0.40; use ±0.15 conservatively for insertion fit, the smallest tolerance in the untoleranced-dimension table.
+  - item: Visual review of revision and PCB pattern
+    page: 1
+    table_or_figure: Rev. A0 (21.10.14) and PCB LAYOUT
+    note: Two holes per pole, Ø1.10 finished and 1.85 copper (library). Datasheet rows are 1.70 and 8.70 from the end
+      opposite the pusher; recentering on the complete 13.80 envelope gives Y=−5.20 and +1.80.
+symbol:
+  name: JILN_JL212R_35002B01
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: TERM_350_2P_R_THT_JILN_JL212R
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: Rev. A0 (21.10.14) and PCB LAYOUT
+    note: Pole numbering starts at the left, with 1A in the row 1.70 mm from the dimensioned edge.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 7.7}
+    body_width: {nom: 13.8}
+    body_height: {nom: 8.5}
+    pitch: {nom: 3.5}
+    pin_count: 2
+    rows: 1
+    cols: 2
+    tht_pin_tail_length: {min: 3.2, nom: 3.5, max: 3.8}
+    tht_lead_diameter: {min: 0.696419, nom: 0.894427, max: 1.097725}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: multiple_pads, designator: '1', pad_designators: [1A, 1B], reason: Two solder leads per pole in p1 PCB
+          LAYOUT}
+      - {kind: multiple_pads, designator: '2', pad_designators: [2A, 2B], reason: Two solder leads per pole in p1 PCB
+          LAYOUT}
+    pads:
+      - {designator: 1A, x_mm: -1.75, y_mm: -5.2, width_mm: 1.85, height_mm: 1.85, shape: rect, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.1, paste_mask_enabled: false}
+      - {designator: 1B, x_mm: -1.75, y_mm: 1.8, width_mm: 1.85, height_mm: 1.85, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.1, paste_mask_enabled: false}
+      - {designator: 2A, x_mm: 1.75, y_mm: -5.2, width_mm: 1.85, height_mm: 1.85, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.1, paste_mask_enabled: false}
+      - {designator: 2B, x_mm: 1.75, y_mm: 1.8, width_mm: 1.85, height_mm: 1.85, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.1, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.22
+      - 0.22
+      - 0.22

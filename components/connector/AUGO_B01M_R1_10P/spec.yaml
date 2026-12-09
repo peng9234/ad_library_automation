@@ -1,0 +1,94 @@
+schema_version: 1
+part_id: AUGO_B01M_R1_10P
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  parameter_detail: ''
+  comment: 10P / 2.5 mm
+  description: 10-circuit 2.50 mm battery board-to-board plug with 4.20 mm exposed blades
+  manufacturer: AUGO
+  mpn: AUGO-B01M-R1-10P
+  datasheet_file: Datasheet/Connector_Electromechanical/AUGO-B01M-R1-10P_AUGO.pdf
+  datasheet_revision: '01'
+  datasheet_text_mode: visual_cad
+  datasheet_mpn_match: AUGO-B01M-R1
+  package_variant: AUGO-B01M-R1-A 10P, H=4.2 mm
+sources:
+  - item: Visual CAD review of title block and dimensions
+    page: 1
+    table_or_figure: AUGO-B01M-R1-A title block, three views and No. of Pins table
+    note: AUGO ELECTRONICS CO.,LTD., Rev 01. The views depict 11 contacts. The 10P table row specifies DIM.A 27.00 and DIM.B 22.50 mm. H=4.20 mm is the user-confirmed option. Plastic height is 3.00 mm, tail is 2.48 mm, exposed blade is 0.60 by 2.37 mm.
+  - item: Tail insertion envelope and board-retention barb note
+    page: 1
+    table_or_figure: Front and side view tail profiles, scale 1:1 in title block
+    note: >
+      Plotted view scale measured from the annotated 2.37 mm blade (18.36 pt) and 2.50 mm pitch (19.38 pt) is 7.75 pt/mm.
+      Front-view blade and tail thickness is 0.60 mm. Side-view shank inside the PCB barrel measures 0.50 mm (3.84 pt),
+      giving a nominal shank diagonal of 0.781 mm (0.640 to 0.922 mm under the title-block X.xx +/-0.10 mm general tolerance),
+      which leaves positive clearance in the manufacturer-recommended 1.00 +/-0.05 mm finished hole.
+      Below the barrel shank, the stamped tip flares to 0.89 mm (6.92 pt) as a board-retention barb for wave-solder retention.
+  - item: PCB holes, copper and Pin 1
+    page: 1
+    table_or_figure: Recommended P.C.B. Layout
+    note: >
+      Drill diameter 1.00 mm and pitch 2.50 mm are from the drawing. Ten positions are centered
+      along the body X axis. Copper diameter 1.70 mm follows the library's AUGO_B01F_X_10P
+      land selection. The unnumbered drawing is represented with Pin 1 on the left, indicated
+      by a library-added Pin 1 top recess and a square first land.
+symbol:
+  name: AUGO_B01M_R1_10P
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: P6, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '8', name: P8, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '9', name: P9, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '10', name: P10, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: BTB_THT_250_10P_H42_AUGO_B01M
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Library Pin 1 placement for unnumbered 10P row
+    page: 1
+    table_or_figure: Recommended P.C.B. Layout
+    note: Pin 1 is assigned to the left end in PCB top view. The STEP has an identifying top recess outside the first blade.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 27.00}
+    body_width: {nom: 4.00}
+    body_height: {nom: 3.00}
+    tht_pin_above_body_length: {nom: 4.20}
+    tht_pin_tail_length: {nom: 2.48}
+    tht_lead_diameter: {min: 0.640312, nom: 0.781025, max: 0.921954}
+    pitch: {nom: 2.50}
+    pin_count: 10
+    rows: 1
+    cols: 10
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    pads:
+      - {designator: '1', x_mm: -11.25, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: rect, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '2', x_mm: -8.75, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '3', x_mm: -6.25, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '4', x_mm: -3.75, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '5', x_mm: -1.25, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '6', x_mm: 1.25, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '7', x_mm: 3.75, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '8', x_mm: 6.25, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '9', x_mm: 8.75, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+      - {designator: '10', x_mm: 11.25, y_mm: 0.0, width_mm: 1.70, height_mm: 1.70, shape: round, hole_mm: 1.00, solder_mask_expansion_mm: 0.05, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.21, 0.22, 0.22]
+    lead_color: [0.83, 0.65, 0.31]

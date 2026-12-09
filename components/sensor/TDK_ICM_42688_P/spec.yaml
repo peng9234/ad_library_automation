@@ -1,0 +1,108 @@
+schema_version: 1
+part_id: TDK_ICM_42688_P
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: ±16 g, ±2000 °/s, I²C/I3C/SPI
+  comment: ICM-42688-P
+  description: Six-axis MEMS accelerometer and gyroscope with external-clock support
+  manufacturer: TDK InvenSense
+  mpn: ICM-42688-P
+  datasheet_file: Datasheet/Sensor/ICM-42688-P_TDK-InvenSense.pdf
+  datasheet_revision: '1.2'
+  package_variant: 14-Pin LGA
+  datasheet_manufacturer_match: InvenSense
+  datasheet_url: https://www.invensense.tdk.com/en-us/products/6-axis/icm-42688-p
+sources:
+- item: Exact ordering and nominal package
+  page: 1
+  table_or_figure: Ordering Information
+  note: 'ICM-42688-P, 14-pin LGA. The supplied revision 1.2 cover is marked pre-production. The Rev 1.7 production drawing
+    and signal table retain this geometry and pinout: https://invensense.tdk.com/wp-content/uploads/2022/12/DS-000347-ICM-42688-P-v1.7.pdf'
+- item: Pinout and reserved pins
+  page: 19
+  table_or_figure: Table 9 and Figure 4
+  note: Pin 7 RESV must connect to GND. Pins 2/3/10/11 may be left open or connected to GND.
+- item: Package contacts and recommended PCB lands
+  page: 54
+  table_or_figure: Section 10.2; AN-000393 Rev 1.1 p. 5 Figure 2
+  note: 'Read the marking-side top view; X=3.000, Y=2.500. Contact centers: left/right x=±1.1625 and top/bottom y=±0.9125
+    mm. Vendor AN-000393 specifies matched-size 0.475 × 0.250 mm lands and 0.050 mm per-edge mask expansion for ICM-42xxx:
+    https://invensense.tdk.com/wp-content/uploads/2023/05/an-000393_imu-pcb-design-and-mems-assembly-guidelines.pdf#page=5'
+- item: Package dimensions and stack
+  page: 55
+  table_or_figure: Section 10.2 dimension table
+  note: A = 0.910 mm nominal; A1 = 0.105 mm REF. Model the section stack from seating Z=0 with the specified REF substrate
+    and total A.
+symbol:
+  name: TDK_ICM_42688_P
+  style: ic_box
+  pins:
+  - {designator: '1', name: AP_SDO / AP_AD0, electrical_type: io, side: left, group: host, source_page: 19}
+  - {designator: '2', name: RESV, electrical_type: passive, side: left, group: reserved, source_page: 19}
+  - {designator: '3', name: RESV, electrical_type: passive, side: left, group: reserved, source_page: 19}
+  - {designator: '4', name: INT1 / INT, electrical_type: output, side: right, group: interrupt, source_page: 19}
+  - {designator: '5', name: VDDIO, electrical_type: power, side: top, group: supply, source_page: 19}
+  - {designator: '6', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 19}
+  - {designator: '7', name: RESV, electrical_type: passive, side: left, group: reserved, source_page: 19}
+  - {designator: '8', name: VDD, electrical_type: power, side: top, group: supply, source_page: 19}
+  - {designator: '9', name: INT2 / FSYNC / CLKIN, electrical_type: io, side: right, group: interrupt, source_page: 19}
+  - {designator: '10', name: RESV, electrical_type: passive, side: left, group: reserved, source_page: 19}
+  - {designator: '11', name: RESV, electrical_type: passive, side: left, group: reserved, source_page: 19}
+  - {designator: '12', name: AP_CS, electrical_type: input, side: left, group: host, source_page: 19}
+  - {designator: '13', name: AP_SCL / AP_SCLK, electrical_type: input, side: left, group: host, source_page: 19}
+  - {designator: '14', name: AP_SDA / AP_SDIO / AP_SDI, electrical_type: io, side: left, group: host, source_page: 19}
+package:
+  footprint_name: LGA14_300X250_P050_TDK_ICM42688P
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 3}
+    body_width: {nom: 2.5}
+    body_height: {nom: 0.91, min: 0.85, max: 0.97}
+    pin_count: 14
+    lead_length: {nom: 0.475, min: 0.425, max: 0.525}
+    lead_width: {nom: 0.25, min: 0.2, max: 0.3}
+    pitch: {nom: 0.5}
+    rows: 4
+    cols: 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 54
+    pads:
+    - {designator: '1', x_mm: -1.1625, y_mm: 0.75, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: -1.1625, y_mm: 0.25, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '3', x_mm: -1.1625, y_mm: -0.25, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '4', x_mm: -1.1625, y_mm: -0.75, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '5', x_mm: -0.5, y_mm: -0.9125, width_mm: 0.25, height_mm: 0.475, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '6', x_mm: 0, y_mm: -0.9125, width_mm: 0.25, height_mm: 0.475, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '7', x_mm: 0.5, y_mm: -0.9125, width_mm: 0.25, height_mm: 0.475, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '8', x_mm: 1.1625, y_mm: -0.75, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '9', x_mm: 1.1625, y_mm: -0.25, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '10', x_mm: 1.1625, y_mm: 0.25, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '11', x_mm: 1.1625, y_mm: 0.75, width_mm: 0.475, height_mm: 0.25, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '12', x_mm: 0.5, y_mm: 0.9125, width_mm: 0.25, height_mm: 0.475, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '13', x_mm: 0, y_mm: 0.9125, width_mm: 0.25, height_mm: 0.475, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '14', x_mm: -0.5, y_mm: 0.9125, width_mm: 0.25, height_mm: 0.475, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.12
+    - 0.13
+    - 0.15
+    lead_color:
+    - 0.76
+    - 0.61
+    - 0.28
+  pin1_reference:
+    item: Pin 1 index
+    page: 54
+    table_or_figure: Section 10.2 package top view
+    note: Pin 1 is the uppermost terminal along the left side. The top index is inside the upper-left corner.

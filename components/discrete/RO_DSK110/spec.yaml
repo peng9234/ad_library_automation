@@ -1,0 +1,74 @@
+schema_version: 1
+part_id: RO_DSK110
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: DSK110
+  description: 100 V 1 A Schottky barrier rectifier
+  manufacturer: R+O
+  mpn: DSK110
+  datasheet_file: Datasheet/Discrete_Passive/DSK110_RO.pdf
+  datasheet_revision: Rev:2.0
+  datasheet_text_mode: text
+  package_variant: SOD-123FL
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: identity and polarity
+  page: 1
+  table_or_figure: Function Diagram and Maximum Ratings
+  note: DSK110 column, marking K110. Visible page footer is Rev:2.0. The PDF extraction also includes an older,
+    visually hidden Rev:1.0 text layer.
+- item: mechanical package
+  page: 3
+  table_or_figure: Package Outline Dimensions (SOD-123FL)
+  note: Use the drawing's millimeter columns, which take precedence over inconsistent inch values. B/C/E are mold
+    X/Y and seated height, D is total span, A/G are lead width/thickness. F=0.85 within the published range centers
+    each STEP contact on the recommended land.
+- item: recommended copper
+  page: 3
+  table_or_figure: Suggested Pad Layout
+  note: Use minimum J=1.00 and M=1.50 and maximum inner gap K=1.90. Centers at ±1.45.
+symbol:
+  name: RO_DSK110
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD123FL_RO_DSK110
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: Cathode band
+    page: 3
+    table_or_figure: Package Outline Dimensions
+    note: Number 1 is the banded left end, K. Number 2 is A. Inlay geometry and shallow relief are cosmetic.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.55, nom: 2.7, max: 2.85}
+    body_width: {min: 1.6, nom: 1.75, max: 1.9}
+    body_height: {min: 1.0, nom: 1.1, max: 1.2}
+    lead_span_x: {min: 3.6, nom: 3.75, max: 3.9}
+    lead_width: {min: 0.9, nom: 1.0, max: 1.1}
+    lead_thickness: {min: 0.1, nom: 0.175, max: 0.25}
+    lead_length: {min: 0.4, nom: 0.85, max: 0.9}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.45, y_mm: 0.0, width_mm: 1.0, height_mm: 1.5, shape: rect}
+    - {designator: '2', x_mm: 1.45, y_mm: 0.0, width_mm: 1.0, height_mm: 1.5, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

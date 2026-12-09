@@ -1,0 +1,231 @@
+schema_version: 1
+part_id: QUECTEL_FCS960KAAMD
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: FCS960KAAMD
+  description: Single-antenna Wi-Fi 6 and Bluetooth 5.4 module, 44-terminal LCC
+  manufacturer: Quectel Wireless Solutions Co., Ltd.
+  mpn: FCS960KAAMD
+  datasheet_file: FCS960KAAMD_source_bundle.pdf
+  datasheet_revision: 'Version: 1.0.0'
+  package_variant: LCC
+  datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/e90f7221b9b414cc93516da4c1d1501f.pdf?productCode=C54565062
+sources:
+- item: hardware design and revision
+  page: 1
+  table_or_figure: FCS960K Hardware Design cover
+  note: Version 1.0.0, 2023-06-30, Preliminary. Bundle pages 1-49 are the supplied Datasheet/Interface_Comm/FCS960KAAMD_Quectel.pdf
+    in original page order.
+- item: pin assignment
+  page: 15
+  table_or_figure: 'Figure 1: Pin Assignment (Top View)'
+  note: Printed page 14. Use the actual figure caption, not the list-of-figures number.
+- item: pin descriptions and electrical types
+  page: 16
+  table_or_figure: 'Table 7: Pin Description'
+  note: Printed page 15. Continued on PDF pages 17 and 18.
+- item: optional Bluetooth antenna terminal
+  page: 17
+  table_or_figure: 'Table 7: Pin Description (continued), footnote 3'
+  note: Printed page 16. Keep the physical pin 32 named ANT_BT; treat it as unused on the single-antenna FCS960KAAMD ordering
+    variant.
+- item: debug, USB, GPIO and reserved pins
+  page: 18
+  table_or_figure: 'Table 7: Pin Description (continued)'
+  note: Printed page 17. Keep reserved pins open.
+- item: mechanical dimensions
+  page: 31
+  table_or_figure: 'Figure 16: Top and Side Dimensions'
+  note: Printed page 30. Substrate 12 x 12 mm by 0.60 mm. Overall height 2.00 mm. Shield size is scaled from Figure 16; skirt,
+    plating thickness and pin index recess are modeled appearance details.
+- item: physical terminal geometry
+  page: 32
+  table_or_figure: 'Figure 17: Bottom Dimensions (Bottom View)'
+  note: Printed page 31. Compare with the mirrored PCB top view. The 0.50 x 0.875 mm contact occupies the inside of the package
+    edge. The castellation has a 0.40 mm finished hole and 0.65 mm outer pad diameter.
+- item: recommended copper and clearance
+  page: 33
+  table_or_figure: 'Figure 18: Recommended Footprint'
+  note: Printed page 32. Oval lands 1.875 x 0.50 mm at 0.90 mm pitch, extending 1.00 mm past the package edge; row
+    center +/-6.0625 mm. The STEP contacts sit 0.4375 mm inboard of the package edge. Keep a 3.0 mm nominal component
+    clearance from the module body, implemented as 2.0 mm courtyard beyond the copper.
+- item: shield and Pin 1 index
+  page: 34
+  table_or_figure: 'Figure 19: Top and Bottom Views'
+  note: Printed page 33. The photo depicts an upper-left circular shield index.
+- item: exact order code and antenna option
+  page: 52
+  table_or_figure: Quectel FCS960K Product Specification v1.1, Ordering Code table
+  note: 'Bundle pages 50-52 are the released three-page product specification, unedited. Source PDF SHA-256: 118cd3c4c9b8bd3aa435525f7e3cbc90e4cbb5a9e5b59e0728d6af6758e81a37.
+    The FCS960KAAMD row specifies a shared Wi-Fi/Bluetooth antenna.'
+symbol:
+  name: QUECTEL_FCS960KAAMD
+  style: ic_box
+  pins:
+  - {designator: '9', name: VBAT, electrical_type: power, side: top, group: supply, source_page: 16}
+  - {designator: '22', name: VDD_IO, electrical_type: power, side: top, group: supply, source_page: 16}
+  - {designator: '1', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '3', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '20', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '31', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '33', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '36', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '4', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '5', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '8', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '21', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '23', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '37', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '38', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '39', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '40', name: RESERVED, electrical_type: nc, side: bottom, group: reserved, source_page: 18}
+  - {designator: '32', name: ANT_BT, electrical_type: nc, side: right, group: unused_antenna, source_page: 17}
+  - {designator: '12', name: WLAN_EN, electrical_type: input, side: left, group: enable_wake, source_page: 16}
+  - {designator: '24', name: HOST_WAKE_WLAN, electrical_type: input, side: left, group: enable_wake, source_page: 16}
+  - {designator: '34', name: BT_EN, electrical_type: input, side: left, group: enable_wake, source_page: 17}
+  - {designator: '6', name: HOST_WAKE_BT, electrical_type: input, side: left, group: enable_wake, source_page: 17}
+  - {designator: '17', name: SDIO_CLK, electrical_type: input, side: left, group: sdio_clock, source_page: 17}
+  - {designator: '26', name: PCM_CLK, electrical_type: input, side: left, group: pcm_input, source_page: 17}
+  - {designator: '27', name: PCM_DIN, electrical_type: input, side: left, group: pcm_input, source_page: 17}
+  - {designator: '28', name: PCM_SYNC, electrical_type: input, side: left, group: pcm_input, source_page: 17}
+  - {designator: '43', name: BT_RXD, electrical_type: input, side: left, group: uart_inputs, source_page: 17}
+  - {designator: '44', name: BT_CTS, electrical_type: input, side: left, group: uart_inputs, source_page: 17}
+  - {designator: '30', name: DBG_RXD, electrical_type: input, side: left, group: uart_inputs, source_page: 18}
+  - {designator: '2', name: ANT_WIFI/BT, electrical_type: io, side: right, group: antenna, source_page: 17}
+  - {designator: '13', name: WLAN_WAKE_HOST, electrical_type: output, side: right, group: wake_outputs, source_page: 16}
+  - {designator: '7', name: BT_WAKE_HOST, electrical_type: output, side: right, group: wake_outputs, source_page: 17}
+  - {designator: '16', name: SDIO_CMD, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '18', name: SDIO_DATA0, electrical_type: io, side: right, group: sdio, source_page: 17}
+  - {designator: '19', name: SDIO_DATA1, electrical_type: io, side: right, group: sdio, source_page: 17}
+  - {designator: '14', name: SDIO_DATA2, electrical_type: io, side: right, group: sdio, source_page: 17}
+  - {designator: '15', name: SDIO_DATA3, electrical_type: io, side: right, group: sdio, source_page: 17}
+  - {designator: '10', name: USB_DM, electrical_type: io, side: right, group: usb, source_page: 18}
+  - {designator: '11', name: USB_DP, electrical_type: io, side: right, group: usb, source_page: 18}
+  - {designator: '25', name: PCM_DOUT, electrical_type: output, side: right, group: pcm, source_page: 17}
+  - {designator: '41', name: BT_RTS, electrical_type: output, side: right, group: uart_outputs, source_page: 17}
+  - {designator: '42', name: BT_TXD, electrical_type: output, side: right, group: uart_outputs, source_page: 17}
+  - {designator: '29', name: DBG_TXD, electrical_type: output, side: right, group: uart_outputs, source_page: 18}
+  - {designator: '35', name: GPIO, electrical_type: io, side: right, group: gpio, source_page: 18}
+package:
+  footprint_name: LCC90P1200X1200_QUECTEL_FCS960KAAMD
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 11.85, nom: 12, max: 12.15}
+    body_width: {min: 11.85, nom: 12, max: 12.15}
+    body_height: {min: 1.8, nom: 2, max: 2.2}
+    standoff: {nom: 0.035}
+    pitch: {nom: 0.9}
+    pin_count: 44
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -5.5625, y_mm: 4.5, width_mm: 0.875, height_mm: 0.5}
+      '2': {x_mm: -5.5625, y_mm: 3.6, width_mm: 0.875, height_mm: 0.5}
+      '3': {x_mm: -5.5625, y_mm: 2.7, width_mm: 0.875, height_mm: 0.5}
+      '4': {x_mm: -5.5625, y_mm: 1.8, width_mm: 0.875, height_mm: 0.5}
+      '5': {x_mm: -5.5625, y_mm: 0.9, width_mm: 0.875, height_mm: 0.5}
+      '6': {x_mm: -5.5625, y_mm: 0.0, width_mm: 0.875, height_mm: 0.5}
+      '7': {x_mm: -5.5625, y_mm: -0.9, width_mm: 0.875, height_mm: 0.5}
+      '8': {x_mm: -5.5625, y_mm: -1.8, width_mm: 0.875, height_mm: 0.5}
+      '9': {x_mm: -5.5625, y_mm: -2.7, width_mm: 0.875, height_mm: 0.5}
+      '10': {x_mm: -5.5625, y_mm: -3.6, width_mm: 0.875, height_mm: 0.5}
+      '11': {x_mm: -5.5625, y_mm: -4.5, width_mm: 0.875, height_mm: 0.5}
+      '12': {x_mm: -4.5, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '13': {x_mm: -3.6, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '14': {x_mm: -2.7, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '15': {x_mm: -1.8, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '16': {x_mm: -0.9, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '17': {x_mm: 0.0, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '18': {x_mm: 0.9, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '19': {x_mm: 1.8, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '20': {x_mm: 2.7, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '21': {x_mm: 3.6, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '22': {x_mm: 4.5, y_mm: -5.5625, width_mm: 0.5, height_mm: 0.875}
+      '23': {x_mm: 5.5625, y_mm: -4.5, width_mm: 0.875, height_mm: 0.5}
+      '24': {x_mm: 5.5625, y_mm: -3.6, width_mm: 0.875, height_mm: 0.5}
+      '25': {x_mm: 5.5625, y_mm: -2.7, width_mm: 0.875, height_mm: 0.5}
+      '26': {x_mm: 5.5625, y_mm: -1.8, width_mm: 0.875, height_mm: 0.5}
+      '27': {x_mm: 5.5625, y_mm: -0.9, width_mm: 0.875, height_mm: 0.5}
+      '28': {x_mm: 5.5625, y_mm: 0.0, width_mm: 0.875, height_mm: 0.5}
+      '29': {x_mm: 5.5625, y_mm: 0.9, width_mm: 0.875, height_mm: 0.5}
+      '30': {x_mm: 5.5625, y_mm: 1.8, width_mm: 0.875, height_mm: 0.5}
+      '31': {x_mm: 5.5625, y_mm: 2.7, width_mm: 0.875, height_mm: 0.5}
+      '32': {x_mm: 5.5625, y_mm: 3.6, width_mm: 0.875, height_mm: 0.5}
+      '33': {x_mm: 5.5625, y_mm: 4.5, width_mm: 0.875, height_mm: 0.5}
+      '34': {x_mm: 4.5, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '35': {x_mm: 3.6, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '36': {x_mm: 2.7, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '37': {x_mm: 1.8, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '38': {x_mm: 0.9, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '39': {x_mm: 0.0, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '40': {x_mm: -0.9, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '41': {x_mm: -1.8, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '42': {x_mm: -2.7, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '43': {x_mm: -3.6, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+      '44': {x_mm: -4.5, y_mm: 5.5625, width_mm: 0.5, height_mm: 0.875}
+  land_pattern:
+    source: datasheet_recommended
+    include_reference_outline: false
+    source_page: 33
+    pads:
+    - {designator: '1', x_mm: -6.0625, y_mm: 4.5, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '2', x_mm: -6.0625, y_mm: 3.6, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '3', x_mm: -6.0625, y_mm: 2.7, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '4', x_mm: -6.0625, y_mm: 1.8, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '5', x_mm: -6.0625, y_mm: 0.9, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '6', x_mm: -6.0625, y_mm: 0.0, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '7', x_mm: -6.0625, y_mm: -0.9, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '8', x_mm: -6.0625, y_mm: -1.8, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '9', x_mm: -6.0625, y_mm: -2.7, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '10', x_mm: -6.0625, y_mm: -3.6, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '11', x_mm: -6.0625, y_mm: -4.5, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '12', x_mm: -4.5, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '13', x_mm: -3.6, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '14', x_mm: -2.7, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '15', x_mm: -1.8, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '16', x_mm: -0.9, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '17', x_mm: -0.0, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '18', x_mm: 0.9, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '19', x_mm: 1.8, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '20', x_mm: 2.7, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '21', x_mm: 3.6, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '22', x_mm: 4.5, y_mm: -6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '23', x_mm: 6.0625, y_mm: -4.5, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '24', x_mm: 6.0625, y_mm: -3.6, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '25', x_mm: 6.0625, y_mm: -2.7, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '26', x_mm: 6.0625, y_mm: -1.8, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '27', x_mm: 6.0625, y_mm: -0.9, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '28', x_mm: 6.0625, y_mm: -0.0, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '29', x_mm: 6.0625, y_mm: 0.9, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '30', x_mm: 6.0625, y_mm: 1.8, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '31', x_mm: 6.0625, y_mm: 2.7, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '32', x_mm: 6.0625, y_mm: 3.6, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '33', x_mm: 6.0625, y_mm: 4.5, width_mm: 1.875, height_mm: 0.5, shape: oval}
+    - {designator: '34', x_mm: 4.5, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '35', x_mm: 3.6, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '36', x_mm: 2.7, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '37', x_mm: 1.8, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '38', x_mm: 0.9, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '39', x_mm: 0.0, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '40', x_mm: -0.9, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '41', x_mm: -1.8, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '42', x_mm: -2.7, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '43', x_mm: -3.6, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    - {designator: '44', x_mm: -4.5, y_mm: 6.0625, width_mm: 0.5, height_mm: 1.875, shape: oval}
+    courtyard_excess_mm: 1.99996  # Native job precision emits the +/-9.0000 mm outline.
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: Pin 1 reference
+    page: 15
+    table_or_figure: 'Figure 1: Pin Assignment (Top View); Figure 19 at PDF page 34'
+    note: First pad down the left edge. The shield bears a circular index.

@@ -1,0 +1,80 @@
+schema_version: 1
+part_id: RO_SMAJ33CA
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 33V 400W 53.3V bidirectional
+  do_not_populate: 否
+  comment: SMAJ33CA
+  description: 33 V VRWM bidirectional TVS diode, 400 W at 10/1000 us, SMA/DO-214AC
+  manufacturer: R+O
+  mpn: SMAJ33CA
+  datasheet_file: Datasheet/Protection_ESD/SMAJ33CA_RO.pdf
+  datasheet_revision: Rev:2.2
+  datasheet_text_mode: text
+  package_variant: SMA/DO-214AC
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: MPN and electrical ratings
+  page: 3
+  table_or_figure: Electrical Characteristics
+  note: SMAJ33CA is bidirectional. VRWM 33 V, maximum VC 53.3 V at IPP 7.5 A.
+- item: pulse power
+  page: 1
+  table_or_figure: Maximum Ratings and series features
+  note: 400 W peak pulse power for a 10/1000 us waveform.
+- item: mechanical package and terminals
+  page: 2
+  table_or_figure: SMA/DO-214AC package outline
+  note: Use metric B/C/D/F for body and standoff, G/A/E/H for lead span, width, J-foot and thickness. Height is measured
+    from the seating plane. The 0.06 mm inside bend radius, mold draft where undimensioned, and underside lead relief
+    are CAD appearance details.
+- item: recommended copper limits
+  page: 2
+  table_or_figure: Package outline land dimensions J, M, K
+  note: Use minimum land X 2.1 and Y 2.26 mm. The published maximum inner gap is 2.74 mm. Chosen gap 1.47 mm centers
+    the lands on the nominal flat contacts and retains copper beyond the maximum part span. The SMA PDF lists these symbols
+    without the land sketch. The same vendor's SMBJ54A PDF page 2 supplies the J/M/K diagram key.
+symbol:
+  name: RO_SMAJ33CA
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 2}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 2}
+package:
+  footprint_name: DO214AC_SMA_RO_SMAJ33CA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 3.95, nom: 4.3, max: 4.65}
+    body_width: {min: 2.35, nom: 2.6, max: 2.85}
+    body_height: {min: 1.98, nom: 2.195, max: 2.41}
+    standoff: {min: 0, nom: 0.1015, max: 0.203}
+    lead_span_x: {min: 4.7, nom: 5.0, max: 5.3}
+    lead_width: {min: 1.25, nom: 1.45, max: 1.65}
+    lead_length: {min: 0.76, nom: 1.14, max: 1.52}
+    lead_thickness: {min: 0.15, nom: 0.23, max: 0.31}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 2
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.785, y_mm: 0, width_mm: 2.1, height_mm: 2.26, shape: rect}
+    - {designator: '2', x_mm: 1.785, y_mm: 0, width_mm: 2.1, height_mm: 2.26, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: symmetric terminal numbering
+    page: 3
+    table_or_figure: Electrical Characteristics, Bi column
+    note: Both terminals are electrically interchangeable. Library numbering assigns left 1 and right 2.

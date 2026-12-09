@@ -1,0 +1,60 @@
+schema_version: 1
+part_id: "DIODES_1N4148W_7_F"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "1N4148W-7-F"
+  description: "Surface-mount fast switching diode, SOD123"
+  manufacturer: "Diodes"
+  mpn: "1N4148W-7-F"
+  datasheet_file: "Datasheet/Discrete_Passive/1N4148W-7-F_Diodes.pdf"
+  datasheet_revision: "DS30086 Rev. 31 - 2"
+  datasheet_text_mode: "text"
+  datasheet_manufacturer_match: "Diodes Incorporated"
+  package_variant: "SOD123"
+sources:
+  - {item: "orderable part, revision and pinout", page: 1, table_or_figure: "Device marking and document footer", note: "Left band identifies the cathode. Pin 1 = K, pin 2 = A follows the series diode convention."}
+  - {item: "mechanical package and lead dimensions", page: 4, table_or_figure: "Package Outline Dimensions", note: "E/D are molded X/Y, A is total seated height, A1 is standoff, He is span, and b/L/c are lead width/flat length/thickness. The STEP uses He=3.65 mm and maximum permitted L=0.40 mm, giving foot centers at +/-1.625 mm, 0.050 mm from the lands."}
+  - {item: "recommended copper", page: 4, table_or_figure: "Suggested Pad Layout", note: "X=0.900 mm, Y=0.950 mm and X1=4.050 mm overall give center offsets (4.050 - 0.900)/2 = 1.575 mm."}
+symbol:
+  name: "DIODES_1N4148W_7_F"
+  style: "two_pin_passive"
+  graphic_template: diode
+  pins:
+    - {designator: "1", name: "K", electrical_type: "passive", side: "left", group: "terminals", source_page: 1}
+    - {designator: "2", name: "A", electrical_type: "passive", side: "right", group: "terminals", source_page: 1}
+package:
+  footprint_name: "SOD123_DIODES_1N4148W"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "left"
+  pin1_reference: {item: "Pin 1 and cathode band", page: 1, table_or_figure: "Polarity and marking", note: "Pin 1 is the left cathode. LL-0017 flush rectangular STEP inlay; the band cosmetic dimensions are CAD choices."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.55, nom: 2.65, max: 2.85}
+    body_width: {min: 1.4, nom: 1.55, max: 1.7}
+    body_height: {min: 1.0, nom: 1.05, max: 1.35}
+    standoff: {min: 0.0, nom: 0.05, max: 0.1}
+    lead_span_x: {min: 3.55, nom: 3.65, max: 3.85}
+    lead_width: {min: 0.52, nom: 0.57, max: 0.62}
+    lead_length: {min: 0.25, nom: 0.3, max: 0.4}
+    lead_thickness: {min: 0.1, nom: 0.11, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 4
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: -1.575, y_mm: 0.0, width_mm: 0.9, height_mm: 0.95, shape: "rect"}
+      - {designator: "2", x_mm: 1.575, y_mm: 0.0, width_mm: 0.9, height_mm: 0.95, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm: [-1.16, -0.615, 1.04]
+      size_mm: [0.105, 1.23, 0.01]

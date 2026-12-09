@@ -1,0 +1,53 @@
+schema_version: 1
+part_id: C_2220
+category: passive
+metadata:
+  designator_prefix: C
+  component_type: "C:贴片电容"
+  part_code: ""
+  parameter_detail: "22uF 50V ±10% X7R"
+  do_not_populate: "否"
+  comment: C_2220
+  description: Generic non-polarized EIA 2220 MLCC capacitor
+  manufacturer: Generic
+  mpn: C_2220
+  datasheet_file: datasheets/passive/GENERIC_CHIP_R_C_0201_2512_IPC7351B.pdf
+  datasheet_revision: "1.0"
+  package_variant: "2220 (5750M metric)"
+sources:
+  - {item: reference identity and ordering code, page: 1, table_or_figure: Table 1}
+  - {item: pin definitions, page: 2, table_or_figure: Table 2}
+  - {item: mechanical package outline and dimensions, page: 3, table_or_figure: "Figure 1 and Table 3"}
+  - {item: PCB land pattern basis, page: 4, table_or_figure: Table 4, note: "IPC-7351B Table 3-5, Density B. Fabrication 0.10 mm and placement 0.05 mm."}
+symbol:
+  name: C_2220
+  style: two_pin_passive
+  graphic_template: capacitor
+  pins:
+    - {designator: "1", name: "1", side: left, electrical_type: passive, group: terminals, source_page: 2}
+    - {designator: "2", name: "2", side: right, electrical_type: passive, group: terminals, source_page: 2}
+package:
+  footprint_name: C2220
+  family: chip
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: left terminal in PCB top view, page: 3, table_or_figure: Figure 1}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 5.40, nom: 5.70, max: 6.00}
+    body_width: {min: 4.70, nom: 5.00, max: 5.30}
+    body_height: {min: 2.20, nom: 2.50, max: 2.80}
+    lead_length: {min: 0.40, nom: 0.65, max: 0.90}
+    pin_count: 2
+    # Nominal model clearance under the ceramic. The metal ends define the seating plane.
+    standoff: {nom: 0.01}
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: "Page 4 supplies mechanical dimensions and IPC-7351B Density B calculation basis without a vendor recommended land pattern."
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.66, 0.49, 0.31]
+    lead_color: [0.82, 0.84, 0.86]

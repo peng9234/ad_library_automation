@@ -1,0 +1,85 @@
+schema_version: 1
+part_id: RO_SS210
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SS210
+  description: 100 V 2 A Schottky barrier rectifier, DO-214AC (SMA)
+  manufacturer: R+O
+  mpn: SS210
+  datasheet_file: Datasheet/Discrete_Passive/SS210_RO.pdf
+  datasheet_revision: Rev:2.0
+  datasheet_text_mode: text
+  package_variant: SMA/DO-214AC
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: part identification and revision
+  page: 1
+  table_or_figure: Maximum Ratings and printed footer
+  note: SS210 is the 100 V member. The visible footer is Rev:2.0. The extracted footer also contains hidden Rev:1.0
+    text.
+- item: mechanical package
+  page: 3
+  table_or_figure: SMA/DO-214AC Package Outline Dimensions
+  note: B/C/D are mold X/Y and seated height. G/A/E/H are full span, terminal width, J-foot length and gauge. F is
+    the relief from the shoulders to the central underside. CAD uses G=5.30, E=0.76, H=0.195 and a 0.03 mm inner bend
+    radius. Undimensioned central mold clearance is 0.05 mm.
+- item: recommended copper
+  page: 3
+  table_or_figure: Suggested Pad Layout
+  note: 'Use the published limits as nominal CAD dimensions: J=2.10 minimum, M=1.70 minimum, K=2.30 maximum. Pitch
+    is 4.40 mm. R2 and R3 on this page are reel codes for the same outline.'
+symbol:
+  name: RO_SS210
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: DO214AC_SMA_RO_SS210
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 1
+    table_or_figure: Mechanical Data and Function Diagram
+    note: Cathode line and schematic bar identify the left terminal. Library numbering assigns 1=K, 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.95, nom: 4.3, max: 4.65}
+    body_width: {min: 2.35, nom: 2.6, max: 2.85}
+    body_height: {min: 1.98, nom: 2.195, max: 2.41}
+    standoff: {nom: 0.05}
+    lead_span_x: {min: 4.7, nom: 5.3, max: 5.3}
+    lead_width: {min: 1.25, nom: 1.45, max: 1.65}
+    lead_length: {min: 0.76, nom: 0.76, max: 1.52}
+    lead_thickness: {min: 0.15, nom: 0.195, max: 0.31}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -2.2, y_mm: 0, width_mm: 2.1, height_mm: 1.7, shape: rect}
+    - {designator: '2', x_mm: 2.2, y_mm: 0, width_mm: 2.1, height_mm: 1.7, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -1.75
+      - -1.08
+      - 2.18
+      size_mm:
+      - 0.23
+      - 2.16
+      - 0.015

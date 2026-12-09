@@ -1,0 +1,99 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: XUNPU_BTB0_408_10PLBDR_M41
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 10P / 0.4 mm
+  description: 10-circuit 0.40 mm SMT board-to-board socket
+  manufacturer: XUNPU
+  mpn: BTB0.408-10PLBDR-M41
+  datasheet_file: Datasheet/Connector_Electromechanical/BTB0.408-10PLBDR-M41_XUNPU.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: BTB0.408-XPLBDR-M41 10P
+  datasheet_mpn_match: BTB0.408-XPLBDR-M41
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: BTB0.408-10PLBDR-M41 manufacture drawing and 10-pin row
+    note: 10-pin table and side view give 4.50 mm length, 2.08 mm main housing depth, 2.50 mm overall terminal span, and 0.77 mm height.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: Recommended PCB Layout (Connector Side)
+    note: Visual CAD review verified revision A. Signal outer/inner spans are 2.80/2.00 mm. Fitting outer/inner spans are 2.90/1.06 mm. The fitting lands preserve the rectangular extent of the bevelled
+      drawing.
+symbol:
+  name: XUNPU_BTB0_408_10PLBDR_M41
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: P6, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '8', name: P8, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '9', name: P9, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '10', name: P10, electrical_type: passive, side: right, group: contacts, source_page: 1}
+package:
+  footprint_name: BTB_040_10P_XUNPU_M41
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: Recommended PCB Layout (Connector Side)
+    note: 'The drawing gives an unnumbered symmetrical pattern. With equivalent footprints viewed from each connector side, the library uses the mirrored mating convention: header pin 1 at lower right and
+      socket pin 1 at lower left. Verify against mating assembly pinout.'
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 4.5}
+    body_width: {nom: 2.08}
+    body_height: {nom: 0.77}
+    pitch: {nom: 0.4}
+    pin_count: 10
+    rows: 2
+    cols: 5
+    lead_span_y: {nom: 2.5}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP3, pad_designators: [MP3], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP4, pad_designators: [MP4], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -0.8, y_mm: -1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -0.8, y_mm: 1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -0.4, y_mm: -1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -0.4, y_mm: 1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 0.0, y_mm: -1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: 0.0, y_mm: 1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: 0.4, y_mm: -1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: 0.4, y_mm: 1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '9', x_mm: 0.8, y_mm: -1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '10', x_mm: 0.8, y_mm: 1.2, width_mm: 0.2, height_mm: 0.4, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -1.8, y_mm: -0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 1.8, y_mm: -0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP3, x_mm: -1.8, y_mm: 0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP4, x_mm: 1.8, y_mm: 0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

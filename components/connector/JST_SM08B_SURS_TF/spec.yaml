@@ -1,0 +1,92 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: JST_SM08B_SURS_TF
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 8P / 0.80 mm
+  description: SUR 8-circuit 0.80 mm side-entry SMT header
+  manufacturer: JST
+  mpn: SM08B-SURS-TF
+  datasheet_file: Datasheet/Connector_Electromechanical/SUR-Series_JST.pdf
+  datasheet_revision: '2026-03-04'
+  datasheet_text_mode: text
+  package_variant: SM08B-SURS-TF
+sources:
+  - item: Package dimensions and ordering
+    page: 3
+    table_or_figure: SUR Header, Side entry type and model table
+    note: B=8.60 and A=5.60. Depth 2.70 and seated height 1.75 (1.70 + 0.05). Assembly view dimensions including the
+      socket do not describe the standalone header. Revision date is PDF creation/modification metadata.
+  - item: Recommended PCB land pattern
+    page: 3
+    table_or_figure: SUR PC board layout and Assembly layout, Side entry type
+    note: Signal lands 0.50 × 1.00 on 0.80 pitch. Tab lands 1.20 × 1.70 and tab inner edge 0.70 outboard of the last
+      signal center. Rear signal inner edge is 2.30 above the tab outer edge, which is 0.35 beyond the dashed 2.70 housing
+      outline. Centered body datum gives signal Y=+1.10 and tab Y=−0.85.
+symbol:
+  name: JST_SM08B_SURS_TF
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '6', name: P6, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 3}
+    - {designator: '8', name: P8, electrical_type: passive, side: left, group: contacts, source_page: 3}
+package:
+  footprint_name: SUR_080_8P_R_JST
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 3
+    table_or_figure: SUR PC board layout and Assembly layout, Side entry type
+    note: No. 1 is leftmost in the mating view. With the mating face toward −Y on the PCB, it is leftmost on the +Y signal
+      row.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.6}
+    body_width: {nom: 2.7}
+    body_height: {nom: 1.75}
+    pin_count: 8
+    rows: 1
+    cols: 8
+    pitch: {nom: 0.8}
+    standoff: {nom: 0.05}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Solder fitting in the mechanical drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Solder fitting in the mechanical drawing}
+    pads:
+      - {designator: '1', x_mm: -2.8, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -2.0, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -1.2, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -0.4, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 0.4, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: 1.2, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: 2.0, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: 2.8, y_mm: 1.1, width_mm: 0.5, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -4.1, y_mm: -0.85, width_mm: 1.2, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 4.1, y_mm: -0.85, width_mm: 1.2, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.84
+      - 0.8
+      - 0.68

@@ -1,0 +1,90 @@
+schema_version: 1
+part_id: HRS_FH34SRJ_8S_0_5SH
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: FPC 8P 0.50 mm
+  description: 8-position 0.50 mm pitch right-angle dual-contact back-flip ZIF FPC/FFC connector
+  manufacturer: HRS
+  mpn: FH34SRJ-8S-0.5SH(50)
+  datasheet_file: Datasheet/Connector_Electromechanical/FH34SRJ-8S-0.5SH_HRS.pdf
+  datasheet_revision: Nov.1.2016
+  datasheet_text_mode: text
+  package_variant: FH34SRJ-8S-0.5SH(50)
+  datasheet_manufacturer_match: HIROSE ELECTRIC CO., LTD.
+sources:
+  - item: Drawing identity and ordering evidence
+    page: 3
+    table_or_figure: FH34SRJ (50) / Recommended PCB Mounting Pattern
+    note: Orderable suffix (50) as printed in the p3 and p4 tables.
+  - item: Package outline and dimensions
+    page: 3
+    table_or_figure: FH34SRJ (50) / Recommended PCB Mounting Pattern
+    note: 8-position dimensions in mm, A=6.00, B=3.50, E=5.10, F=5.90. Closed housing depth 2.90 mm. The p3 section shows a 3.80 mm reference with the actuator.
+  - item: Recommended PCB land pattern and fitting nails
+    page: 4
+    table_or_figure: FH34SRJ (50) / Recommended PCB Mounting Pattern
+    note: PCB top view. Pad coordinates in mm relative to the centered land pattern. Signal pad sizes and mounting tabs are listed explicitly. Solder mask expansion 0.05 mm.
+  - item: Parametric STEP construction
+    page: 3
+    table_or_figure: FH34SRJ (50) / Recommended PCB Mounting Pattern
+    note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
+symbol:
+  name: HRS_FH34SRJ_8S_0_5SH
+  style: connector
+  pins:
+    - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '2', name: '2', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '3', name: '3', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '4', name: '4', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '5', name: '5', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '6', name: '6', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '7', name: '7', electrical_type: passive, side: left, group: contacts, source_page: 4}
+    - {designator: '8', name: '8', electrical_type: passive, side: left, group: contacts, source_page: 4}
+package:
+  footprint_name: FPC_050_8P_HRS_FH34SRJ
+  family: custom
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_right
+  pin1_reference:
+    item: Pin 1 in the PCB view
+    page: 4
+    table_or_figure: FH34SRJ (50) / Recommended PCB Mounting Pattern
+    note: Pin 1 is upper right at (+1.75, +1.25) mm in the p4 PCB mounting pattern, viewed from the top.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 5.85, nom: 6.0, max: 6.15}
+    body_width: {nom: 2.9}
+    body_height: {nom: 1.0}
+    pitch: {nom: 0.5}
+    pin_count: 8
+    rows: 1
+    cols: 8
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Mechanical solder mounting tab (fitting nail) per datasheet}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Mechanical solder mounting tab (fitting nail) per datasheet}
+    pads:
+      - {designator: '1', x_mm: 1.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 1.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 0.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: 0.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -0.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: -0.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: -1.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: -1.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -2.75, y_mm: -1.25, width_mm: 0.4, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 2.75, y_mm: -1.25, width_mm: 0.4, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

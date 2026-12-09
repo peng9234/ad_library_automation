@@ -1,0 +1,179 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same datum.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: XUNPU_PCIE_52P52H
+category: connector
+metadata:
+  designator_prefix: "P"
+  component_type: "P:连接器"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "52P / 0.80 mm"
+  description: "52-contact 0.80 mm Mini PCI Express card-edge socket, 5.20 mm high"
+  manufacturer: "XUNPU"
+  mpn: "PCIE-52P52H"
+  datasheet_file: "Datasheet/Connector_Electromechanical/PCIE-52P52H_XUNPU.pdf"
+  datasheet_revision: "REV:A"
+  datasheet_text_mode: "visual_cad"
+  package_variant: "PCIE-52P52H 52P H5.20 Mini PCI Express socket"
+sources:
+  - item: "Visual CAD review of part identity and package dimensions"
+    page: 1
+    table_or_figure: "PCIE-52P52H title block and four package views"
+    note: "Title block gives XUNPU PCIE-52P52H REV:A. Base length is 28.30, outer ears span 29.90, body width is 8.20 and overall width with tails is 9.08. With the hole line at Y=0, the board-facing view gives the lower body edge at Y=-3.70 and the upper edge at Y=+4.50. The modeled overall bounds are Y=-4.58 to +4.50. The housing and key marker are simplified. Molded locating posts use the nominal 1.35 and 0.85 diameters with an approximate 0.60 projection."
+  - item: "Recommended PCB lands and locating holes"
+    page: 1
+    table_or_figure: "RECOMMENDED P.C.BOARD PATTERN LAYOUT"
+    note: "PCB X=0 is the midpoint of the two locating holes at drawing X=0.00 and 25.00, also the midpoint of the two hold-down tabs. Drawn signal lands are 0.60 x 2.00 on 0.80 pitch with a break at the card key, and rows are at Y=+/-3.10. Tabs are 2.30 x 3.20 and locating holes are 1.60 and 1.10, both +/-0.05. The distant card-retention keepout is a board-level provision."
+symbol:
+  name: XUNPU_PCIE_52P52H
+  style: connector
+  pins:
+    - {designator: "1", name: "P1", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "2", name: "P2", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "3", name: "P3", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "4", name: "P4", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "5", name: "P5", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "6", name: "P6", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "7", name: "P7", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "8", name: "P8", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "9", name: "P9", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "10", name: "P10", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "11", name: "P11", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "12", name: "P12", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "13", name: "P13", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "14", name: "P14", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "15", name: "P15", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "16", name: "P16", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "17", name: "P17", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "18", name: "P18", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "19", name: "P19", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "20", name: "P20", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "21", name: "P21", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "22", name: "P22", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "23", name: "P23", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "24", name: "P24", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "25", name: "P25", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "26", name: "P26", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "27", name: "P27", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "28", name: "P28", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "29", name: "P29", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "30", name: "P30", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "31", name: "P31", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "32", name: "P32", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "33", name: "P33", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "34", name: "P34", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "35", name: "P35", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "36", name: "P36", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "37", name: "P37", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "38", name: "P38", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "39", name: "P39", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "40", name: "P40", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "41", name: "P41", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "42", name: "P42", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "43", name: "P43", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "44", name: "P44", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "45", name: "P45", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "46", name: "P46", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "47", name: "P47", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "48", name: "P48", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "49", name: "P49", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "50", name: "P50", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+    - {designator: "51", name: "P51", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "52", name: "P52", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+package:
+  footprint_name: MINIPCIE_080_52P_H52_XUNPU_52P52H
+  family: custom
+  mount_type: "mixed"
+  pin1_quadrant: "bottom_left"
+  body_center_mm: [0.0, 0.4]
+  component_center_mm: [0.0, -0.04]
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_reference:
+    item: "Pin 1 and PCB datum"
+    page: 1
+    table_or_figure: "RECOMMENDED P.C.BOARD PATTERN LAYOUT"
+    note: "The recommended board-top drawing labels the leftmost pad in the lower odd row Pin 1."
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 29.9}
+    body_width: {nom: 8.2}
+    body_height: {nom: 5.2}
+    pitch: {nom: 0.8}
+    pin_count: 52
+    rows: 2
+    cols: 26
+    lead_span_y: {nom: 9.08}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: "mechanical", designator: "MP1", pad_designators: ["MP1"], reason: "Non-electrical SMT hold-down tab per the PCB layout"}
+      - {kind: "mechanical", designator: "MP2", pad_designators: ["MP2"], reason: "Non-electrical SMT hold-down tab per the PCB layout"}
+      - {kind: "mechanical", designator: "MH1", pad_designators: ["MH1"], reason: "Non-electrical locating post per the PCB layout"}
+      - {kind: "mechanical", designator: "MH2", pad_designators: ["MH2"], reason: "Non-electrical locating post per the PCB layout"}
+    pads:
+      - {designator: "1", x_mm: -11.8, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "2", x_mm: -11.4, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "3", x_mm: -11.0, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "4", x_mm: -10.6, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "5", x_mm: -10.2, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "6", x_mm: -9.8, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "7", x_mm: -9.4, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "8", x_mm: -9.0, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "9", x_mm: -8.6, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "10", x_mm: -8.2, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "11", x_mm: -7.8, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "12", x_mm: -7.4, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "13", x_mm: -7.0, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "14", x_mm: -6.6, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "15", x_mm: -6.2, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "16", x_mm: -5.8, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "17", x_mm: -2.2, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "18", x_mm: -1.8, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "19", x_mm: -1.4, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "20", x_mm: -1.0, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "21", x_mm: -0.6, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "22", x_mm: -0.2, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "23", x_mm: 0.2, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "24", x_mm: 0.6, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "25", x_mm: 1.0, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "26", x_mm: 1.4, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "27", x_mm: 1.8, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "28", x_mm: 2.2, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "29", x_mm: 2.6, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "30", x_mm: 3.0, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "31", x_mm: 3.4, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "32", x_mm: 3.8, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "33", x_mm: 4.2, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "34", x_mm: 4.6, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "35", x_mm: 5.0, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "36", x_mm: 5.4, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "37", x_mm: 5.8, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "38", x_mm: 6.2, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "39", x_mm: 6.6, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "40", x_mm: 7.0, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "41", x_mm: 7.4, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "42", x_mm: 7.8, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "43", x_mm: 8.2, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "44", x_mm: 8.6, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "45", x_mm: 9.0, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "46", x_mm: 9.4, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "47", x_mm: 9.8, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "48", x_mm: 10.2, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "49", x_mm: 10.6, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "50", x_mm: 11.0, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "51", x_mm: 11.4, y_mm: -3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "52", x_mm: 11.8, y_mm: 3.1, width_mm: 0.6, height_mm: 2.0, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "MP1", x_mm: -14.65, y_mm: -3.5, width_mm: 2.3, height_mm: 3.2, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "MP2", x_mm: 14.65, y_mm: -3.5, width_mm: 2.3, height_mm: 3.2, shape: "rect", solder_mask_expansion_mm: 0.025}
+      - {designator: "MH1", x_mm: -12.5, y_mm: 0.0, width_mm: 1.6, height_mm: 1.6, shape: "round", hole_mm: 1.6, plated: false, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: "MH2", x_mm: 12.5, y_mm: 0.0, width_mm: 1.1, height_mm: 1.1, shape: "round", hole_mm: 1.1, plated: false, solder_mask_enabled: true, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.16, 0.16, 0.17]

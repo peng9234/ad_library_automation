@@ -1,0 +1,90 @@
+# Coordinates are PCB top view in millimetres, with the copper envelope centered at (0, 0).
+# The STEP uses the same datum and represents the mounted envelope with simplified solids.
+schema_version: 1
+part_id: XUNPU_WAFER_SH1_0_3PLB
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: "P:连接器"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: 3P / 1 mm
+  description: 3-circuit 1 mm vertical SMT wafer
+  manufacturer: "XUNPU"
+  mpn: WAFER-SH1.0-3PLB
+  datasheet_file: Datasheet/Connector_Electromechanical/WAFER-SH1.0-3PLB_XUNPU.pdf
+  datasheet_revision: "REV:A"
+  datasheet_text_mode: "visual_cad"
+  package_variant: WAFER-SH1.0-NPLB
+  datasheet_mpn_match: WAFER-SH1.0-NPLB
+sources:
+  - item: Visual CAD review of drawing identity, part table and package outline
+    page: 1
+    table_or_figure: WAFER-SH1.0-NPLB manufacture DWG, title block, part table and outline views
+    note: >-
+      The XUNPU title block identifies WAFER-SH1.0-NPLB and REV:A. The WAFER-SH1.0-3PLB row gives A=2.00, B=5.35 and C=3.60 mm.
+      The plastic depth is 3.05 mm, the overall depth with leads is 3.74 mm, and the mounted height is 4.40 mm. The removable pick-and-place cap brings the drawing height to 5.09 mm and is omitted from the mounted envelope.
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: WAFER-SH1.0-NPLB P.C.B LAYOUT
+    note: >-
+      PCB top-view copper spans 4.15 mm along Y. The 0.50 x 1.40 mm signal lands are
+      centered at Y=-1.375 mm. The 1.20 x 2.00 mm fittings are
+      centered at Y=1.075 mm and offset 1.10 mm outward from the end signals along X.
+  - item: Parametric STEP construction
+    page: 1
+    table_or_figure: WAFER-SH1.0-NPLB side elevation and P.C.B LAYOUT
+    note: >-
+      The simplified closed housing is shifted away from the signal row so the signal feet and opposite housing edge
+      bound the nominal centered overall depth. The 0.20 mm signal feet are centered on their lands and reach the
+      dimensioned envelope edge. The fitting solids use land-centered projections with half the fitting land depth.
+      The SH contact-solid thickness is a 0.15 mm modeling allowance carried over from the GH vertical envelope. The flush colored dot is a library Pin 1 indicator.
+symbol:
+  name: XUNPU_WAFER_SH1_0_3PLB
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: WAFER_SH100_3P_V_XUNPU_PLB
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: WAFER-SH1.0-NPLB P.C.B LAYOUT
+    note: The layout shows the signal row at the lower edge. The library assigns circuit 1 to its leftmost land.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 5.15, nom: 5.35, max: 5.55}
+    body_width: {min: 2.95, nom: 3.05, max: 3.15}
+    body_height: {min: 4.30, nom: 4.40, max: 4.50}
+    lead_span_y: {min: 3.64, nom: 3.74, max: 3.84}
+    lead_width: {nom: 0.20}
+    pitch: {nom: 1.00}
+    pin_count: 3
+    rows: 1
+    cols: 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Left non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Right non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -1, y_mm: -1.375, width_mm: 0.50, height_mm: 1.40, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 0, y_mm: -1.375, width_mm: 0.50, height_mm: 1.40, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 1, y_mm: -1.375, width_mm: 0.50, height_mm: 1.40, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -2.1, y_mm: 1.075, width_mm: 1.20, height_mm: 2.00, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 2.1, y_mm: 1.075, width_mm: 1.20, height_mm: 2.00, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.84, 0.80, 0.68]

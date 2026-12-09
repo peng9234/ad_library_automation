@@ -1,0 +1,69 @@
+schema_version: 1
+part_id: INGHAI_GSA4030H10_F26_4P
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: ''
+  comment: Top-Port MEMS Mic
+  description: Top-port digital MEMS microphone
+  manufacturer: INGHAi
+  mpn: GSA4030H10-F26-4P
+  datasheet_file: Datasheet/Connector_Electromechanical/GSA4030H10-F26-4P_INGHAi.pdf
+  datasheet_revision: '2026-07-23'
+  datasheet_text_mode: visual_cad
+  package_variant: GSA4030H10-F26-4P
+sources:
+  - item: Visual review of recommended PCB land pattern
+    page: 5
+    table_or_figure: SMT Parameters 1, Recommend PCB land pattern layout
+    note: Manufacturer logo and MPN appear in the heading. The four GND strips use the confirmed rectangular envelopes. The drawing calls out eight 0.1 mm by 45 degree corner chamfers, omitted in this rectangle representation.
+  - item: Visual review of outline, pin functions and datum
+    page: 7
+    table_or_figure: Outline Dimensions and Pin Definition, three views and both tables
+    note: PCB top view mirrors the bottom view horizontally. Pin 1 is lower right. X runs along package W and Y along L. The STEP uses the nominal substrate and cap envelopes with flush circular port and Pin 1 indicators. Revision date is the PDF modDate 2026-07-23.
+symbol:
+  name: INGHAI_GSA4030H10_F26_4P
+  style: ic_box
+  pins:
+    - {designator: '1', name: VDD, electrical_type: power, side: top, group: supply, source_page: 7}
+    - {designator: '2', name: L/R, electrical_type: input, side: left, group: signals, source_page: 7}
+    - {designator: '3', name: CLK, electrical_type: input, side: left, group: signals, source_page: 7}
+    - {designator: '4', name: DATA, electrical_type: output, side: right, group: signals, source_page: 7}
+    - {designator: '5', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 7}
+package:
+  footprint_name: MIC_MEMS_400X300_TP_INGHAI_GSA4030
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_right
+  pin1_reference:
+    item: Pin 1 top-view orientation
+    page: 7
+    table_or_figure: Outline Dimensions and Pin Definition, TOP VIEW
+    note: The Pin 1 callout points to the lower-right corner. The STEP uses a separate round identification mark in that quadrant.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.90, nom: 3.00, max: 3.10}
+    body_width: {min: 3.90, nom: 4.00, max: 4.10}
+    body_height: {min: 0.95, nom: 1.05, max: 1.15}
+    pin_count: 5
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    pin_mapping_exceptions:
+      - {kind: multiple_pads, designator: '5', pad_designators: ['5'], reason: One GND terminal uses four separated PCB lands all numbered 5 for direct AD23 net binding per the recommended layout}
+    pads:
+      - {designator: '1', x_mm: 0.425, y_mm: -0.675, width_mm: 0.45, height_mm: 0.95, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 0.425, y_mm: 0.675, width_mm: 0.45, height_mm: 0.95, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -0.425, y_mm: 0.675, width_mm: 0.45, height_mm: 0.95, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -0.425, y_mm: -0.675, width_mm: 0.45, height_mm: 0.95, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 0.0, y_mm: 1.725, width_mm: 1.30, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 0.0, y_mm: -1.725, width_mm: 1.30, height_mm: 0.35, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -1.225, y_mm: 0.0, width_mm: 0.35, height_mm: 2.30, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 1.225, y_mm: 0.0, width_mm: 0.35, height_mm: 2.30, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.13, 0.16, 0.15]
+    lead_color: [0.83, 0.65, 0.31]

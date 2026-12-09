@@ -1,0 +1,88 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: HCTL_HC_1_25_5PLT
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 5P / 1.25 mm
+  description: 5-circuit 1.25 mm vertical SMT wafer
+  manufacturer: HCTL
+  mpn: HC-1.25-5PLT-X
+  datasheet_file: Datasheet/Connector_Electromechanical/HC-1.25-5PLT_HCTL.pdf
+  datasheet_revision: A
+  datasheet_text_mode: hybrid_cad
+  package_variant: HC-1.25-NPLT-X
+  datasheet_mpn_match: HC-1.25-NPLT-X
+  datasheet_manufacturer_match: ShenzhenhuacantianluELECTRONICS CO.,LTD
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: HC-1.25-NPLT-X external dimensions and circuit table
+    note: Uses table dimensions A=5.00, B=6.85, and C=11.10. The elevation dimensions show 4.75 mm to the molded top and a 0.75 mm raised feature. Overall Z is 5.50 mm. The simplified model uses the outer
+      envelope.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: HC-1.25-NPLT-X PCB layout
+    note: Visual CAD review confirms Rev A and the 5-circuit HC-1.25-5PLT-X row. Signal lands are 0.80 × 1.62. Fittings are 2.35 × 2.50, centered at X=±4.825.
+  - item: Variant qualification
+    page: 1
+    table_or_figure: HC-1.25-NPLT-X external dimensions and circuit table
+    note: The -X drawing leaves the color or locating option unspecified. The target base component ID remains HC-1.25-5PLT.
+symbol:
+  name: HCTL_HC_1_25_5PLT
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: WAFER_125_5P_HCTL_PLT
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: HC-1.25-NPLT-X PCB layout
+    note: The signal row is at the top. The PCB drawing omits pin numbers. The library follows the left-end convention.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 11.1}
+    body_width: {nom: 4.2}
+    body_height: {nom: 5.5}
+    pitch: {nom: 1.25}
+    pin_count: 5
+    rows: 1
+    cols: 5
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -2.5, y_mm: 1.6, width_mm: 0.8, height_mm: 1.62, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -1.25, y_mm: 1.6, width_mm: 0.8, height_mm: 1.62, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 0.0, y_mm: 1.6, width_mm: 0.8, height_mm: 1.62, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: 1.25, y_mm: 1.6, width_mm: 0.8, height_mm: 1.62, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 2.5, y_mm: 1.6, width_mm: 0.8, height_mm: 1.62, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -4.825, y_mm: -1.16, width_mm: 2.35, height_mm: 2.5, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 4.825, y_mm: -1.16, width_mm: 2.35, height_mm: 2.5, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

@@ -1,0 +1,83 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: HCTL_HC_XH_4A_G
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 4P / 2.50 mm
+  description: XH 4-circuit 2.50 mm vertical shrouded through-hole header
+  manufacturer: HCTL
+  mpn: HC-XH-4A-G
+  datasheet_file: Datasheet/Connector_Electromechanical/HC-XH-4A-G_HCTL.pdf
+  datasheet_revision: A
+  datasheet_text_mode: hybrid_cad
+  package_variant: HC-XH-4A-G
+  datasheet_manufacturer_match: ShenzhenhuacantianluELECTRONICS CO.,LTD
+sources:
+  - item: Package dimensions and ordering
+    page: 1
+    table_or_figure: Four-circuit ordering row, XH front/side views
+    note: A=7.50, B=12.50. The 0.64 ±0.05 square pin has nominal/maximum diagonals 0.905097/0.975807 mm.
+  - item: Visual review of revision and PCB pattern
+    page: 1
+    table_or_figure: Rev. A title block and PCB LAYOUT
+    note: PCB pattern calls out Ø0.90 +0.10/−0.00. Use finished Ø1.00 at the published upper limit because Ø0.95 interferes
+      with the maximum pin. Copper 1.65 is a library selection with 0.325 radial ring. The package and solder row use
+      the centered planner datum for the simplified seating envelope.
+symbol:
+  name: HCTL_HC_XH_4A_G
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: XH_250_4P_V_THT_HCTL_4A_G
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: Rev. A title block and PCB LAYOUT
+    note: The PCB layout has an unnumbered row. Library numbering starts at the left end in this orientation.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 12.25, nom: 12.5, max: 12.75}
+    body_width: {min: 5.65, nom: 5.9, max: 6.15}
+    body_height: {min: 6.75, nom: 7, max: 7.25}
+    pitch: {nom: 2.5}
+    pin_count: 4
+    rows: 1
+    cols: 4
+    tht_pin_tail_length: {min: 2.9, nom: 3.1, max: 3.3}
+    tht_lead_diameter: {min: 0.834386, nom: 0.905097, max: 0.975808}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -3.75, y_mm: 0, width_mm: 1.65, height_mm: 1.65, shape: rect, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '2', x_mm: -1.25, y_mm: 0, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '3', x_mm: 1.25, y_mm: 0, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+      - {designator: '4', x_mm: 3.75, y_mm: 0, width_mm: 1.65, height_mm: 1.65, shape: round, solder_mask_expansion_mm: 0.05,
+        hole_mm: 1.0, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.84
+      - 0.8
+      - 0.68

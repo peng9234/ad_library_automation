@@ -1,0 +1,79 @@
+schema_version: 1
+part_id: ONSEMI_MMSZ4685T1G
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MMSZ4685T1G
+  description: 3.6 V 500 mW Zener diode
+  manufacturer: onsemi
+  mpn: MMSZ4685T1G
+  datasheet_file: Datasheet/Discrete_Passive/MMSZ4685T1G_onsemi.pdf
+  datasheet_revision: Rev. 10
+  datasheet_text_mode: text
+  package_variant: SOD-123
+  datasheet_manufacturer_match: ON Semiconductor
+sources:
+- item: identity and ordering family
+  page: 1
+  table_or_figure: Device Marking Information and Ordering Information
+  note: MMSZ4678T1/D, November 2013, Rev. 10. Non-SZ T1G tape and reel variant.
+- item: exact device and electrical values
+  page: 3
+  table_or_figure: Electrical Characteristics
+  note: MMSZ4685T1G row, nominal Zener voltage 3.6 V.
+- item: mechanical package and polarity
+  page: 6
+  table_or_figure: SOD-123 CASE 425-04 ISSUE G, STYLE 1
+  note: Use published nominal E/D/A/HE/A1/b and c max 0.15 as representative metal thickness. L only specifies a
+    minimum of 0.25 mm. Use a representative 0.40 mm foot within available projection, giving contact centers ±1.64
+    at the specified 3.68 span. Upper heel bend is cosmetic.
+- item: recommended copper
+  page: 6
+  table_or_figure: Soldering Footprint
+  note: Controlling inch values 0.036 × 0.048, span 0.165. Convert at 25.4 mm/in to 0.9144 × 1.2192 on centers ±1.6383.
+    Rounded metric labels would differ by up to 0.0044 mm.
+symbol:
+  name: ONSEMI_MMSZ4685T1G
+  style: two_pin_passive
+  graphic_template: diode_zener
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 6}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 6}
+package:
+  footprint_name: SOD123_ONSEMI_MMSZ4685T1G
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: Cathode band
+    page: 6
+    table_or_figure: STYLE 1 and package top view
+    note: Rotate cathode 1 from top to left on the PCB. Inlay dimensions and shallow relief are cosmetic.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.54, nom: 2.69, max: 2.84}
+    body_width: {min: 1.4, nom: 1.6, max: 1.8}
+    body_height: {min: 0.94, nom: 1.17, max: 1.35}
+    standoff: {min: 0.0, nom: 0.05, max: 0.1}
+    lead_span_x: {min: 3.56, nom: 3.68, max: 3.86}
+    lead_width: {min: 0.51, nom: 0.61, max: 0.71}
+    lead_length: {nom: 0.4}
+    lead_thickness: {nom: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 6
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.6383, y_mm: 0.0, width_mm: 0.9144, height_mm: 1.2192, shape: rect}
+    - {designator: '2', x_mm: 1.6383, y_mm: 0.0, width_mm: 0.9144, height_mm: 1.2192, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

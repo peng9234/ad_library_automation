@@ -1,0 +1,65 @@
+schema_version: 1
+part_id: SHININGIC_YX59012ST26R
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: YX59012ST26R
+  description: 100 V, 1.2 A asynchronous step-down regulator
+  manufacturer: ShiningIC
+  mpn: YX59012ST26R
+  datasheet_file: Datasheet/Power/YX59012_Belling.pdf
+  datasheet_revision: Ver1.40
+  package_variant: SOT23-6
+sources:
+- item: Exact order code, pin map and package
+  page: 2
+  table_or_figure: 订购信息 / 引脚信息 / 引脚描述
+  note: The only ordering row is YX59012ST26R. The PDF imprint identifies ShiningIC (裕芯电子).
+- item: Mechanical outline and land calculation input
+  page: 13
+  table_or_figure: SOT23-6 封装描述
+  note: Use IPC-7351B Table 3-2 density B with fabrication 0.10 mm and placement 0.05 mm. Inputs are E1 = 2.65–2.95,
+    L = 0.30–0.60 and b = 0.30–0.50 mm.
+symbol:
+  name: SHININGIC_YX59012ST26R
+  style: ic_box
+  pins:
+  - {designator: '1', name: BST, electrical_type: passive, side: right, group: switch, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '3', name: FB, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '4', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '6', name: SW, electrical_type: output, side: right, group: outputs, source_page: 2}
+package:
+  footprint_name: SOT95P280X292X115_6_YX59012ST26R
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at upper left
+    page: 2
+    table_or_figure: 引脚信息 (top view)
+  dimensions:
+    body_length: {min: 1.5, nom: 1.6, max: 1.7}
+    body_width: {min: 2.82, nom: 2.92, max: 3.02}
+    body_height: {min: 1.05, nom: 1.15, max: 1.25}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_span_x: {min: 2.65, nom: 2.8, max: 2.95}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.2}
+    pin_count: 6
+  land_pattern:
+    source: ipc_nominal
+    no_recommended_pattern_reason: The PDF gives a SOT23-6 outline and no recommended land pattern. Use IPC-7351B
+      Table 3-2 Nominal density B with workspace fabrication and placement tolerances.
+    ipc_density: B
+  model3d:
+    generator: freecad_parametric

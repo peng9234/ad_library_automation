@@ -1,0 +1,63 @@
+schema_version: 1
+part_id: RO_SMD1206_150_16
+category: passive
+metadata:
+  designator_prefix: F
+  component_type: F:保险丝
+  part_code: ''
+  parameter_detail: 1.5A 16V 自恢复
+  do_not_populate: 否
+  comment: SMD1206-150-16
+  description: Surface-mount polymer PTC resettable fuse, 1.50 A hold, 3.0 A trip, 16 V max
+  manufacturer: R+O
+  mpn: SMD1206-150-16
+  datasheet_file: Datasheet/Protection_ESD/SMD1206-150-16_RO.pdf
+  datasheet_revision: Rev:1.1
+  datasheet_text_mode: text
+  package_variant: SMD1206
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: MPN and PTC electrical limits
+  page: 3
+  table_or_figure: Electrical Characteristics
+  note: Exact 150-16 row, mark 15. Hold current 1.50 A, trip current 3.0 A, maximum voltage 16 V.
+- item: mechanical package and terminals
+  page: 6
+  table_or_figure: Physical Dimensions and Recommended Pad Layout, 150-16 row
+  note: A/B/C are outline X/Y/Z. D is the end contact reach, 0.15 mm minimum, used as the CAD reach. The chip generator
+    uses full-width end cap envelopes. The small E notch shown in the series drawing is not represented.
+- item: recommended copper
+  page: 5
+  table_or_figure: Physical Dimensions and Recommended Pad Layout
+  note: Use drawing nominal values. Each land is 1.20 by 1.90 mm, inner gap 1.90 mm, centers ±1.55 mm.
+symbol:
+  name: RO_SMD1206_150_16
+  style: two_pin_passive
+  graphic_template: fuse_ptc
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 5}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 5}
+package:
+  footprint_name: FUSE1206_RO_SMD1206_150_16
+  family: chip
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 3.0, nom: 3.3, max: 3.6}
+    body_width: {min: 1.5, nom: 1.7, max: 1.9}
+    body_height: {min: 1.0, nom: 1.3, max: 1.6}
+    lead_length: {nom: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.55, y_mm: 0, width_mm: 1.2, height_mm: 1.9, shape: rect}
+    - {designator: '2', x_mm: 1.55, y_mm: 0, width_mm: 1.2, height_mm: 1.9, shape: rect}
+  model3d:
+    generator: freecad_parametric

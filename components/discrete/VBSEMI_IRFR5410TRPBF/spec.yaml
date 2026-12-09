@@ -1,0 +1,88 @@
+schema_version: 1
+part_id: VBSEMI_IRFR5410TRPBF
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: IRFR5410TRPBF
+  description: -100 V P-channel power MOSFET
+  manufacturer: VBsemi
+  mpn: IRFR5410TRPBF
+  datasheet_file: Datasheet/Discrete_Passive/IRFR5410TRPBF_VBsemi.pdf
+  datasheet_revision: Rev. P
+  datasheet_text_mode: text
+  package_variant: TO-252AA
+  datasheet_mpn_match: IRFR5410TRPBF-VB
+sources:
+- item: identity and pinout
+  page: 1
+  table_or_figure: TO-252 top view
+  note: PDF heading appends -VB. Gate 1 left, drain 2 in the center and on its integral tab, source 3 right. The
+    TO-252 sketch and case drawing define the package.
+- item: mechanical package and drawing revision
+  page: 6
+  table_or_figure: TO-252AA CASE OUTLINE, DWG 5347
+  note: ECN T16-0236, 16-May-16, Rev. P. D1 ≥ 4.10 mm, L5 1.01–1.52 mm. Model uses H=9.90, L3=1.08 reference, mold
+    center Y=0.8225, C2=0.675 and b3=5.205. With the tab toe at +4.95, the drawn D1 seating area uses the 5.412
+    nominal span that centers it on the recommended drain land and satisfies the D1 lower limit. Corner relief,
+    formed lead bends, and top dimple are CAD approximations of the package detail.
+- item: recommended copper
+  page: 7
+  table_or_figure: RECOMMENDED MINIMUM PADS FOR DPAK (TO-252)
+  note: Manufacturer's printed millimeters. Outer Y ±5.334, drain 5.690 × 6.180 and gap 2.202; signal pads 1.397
+    × 2.286 on 4.572 pitch. PCB midpoint is the footprint origin. Drain stencil uses a 2 × 2 grid at 60% because
+    the figure specifies copper only.
+symbol:
+  name: VBSEMI_IRFR5410TRPBF
+  style: discrete
+  graphic_template: mosfet_p
+  pins:
+  - {designator: '1', name: G, electrical_type: input, side: left, group: gate, source_page: 1}
+  - {designator: '2', name: D, electrical_type: passive, side: bottom, group: drain, source_page: 1}
+  - {designator: '3', name: S, electrical_type: passive, side: top, group: source, source_page: 1}
+package:
+  footprint_name: TO252_3_VBSEMI_IRFR5410TRPBF
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1
+    page: 1
+    table_or_figure: TO-252 top view
+    note: Gate 1 is lower left with the tab pointing towards +Y.
+  polarity_mark_required: true
+  body_center_mm:
+  - 0
+  - 0.8225
+  component_center_mm:
+  - 0
+  - 0
+  dimensions:
+    body_length: {min: 6.35, nom: 6.54, max: 6.73}
+    body_width: {min: 5.97, nom: 6.095, max: 6.22}
+    body_height: {min: 2.18, nom: 2.28, max: 2.38}
+    standoff: {min: 0.0, nom: 0.06, max: 0.127}
+    lead_span_y: {min: 9.4, nom: 9.9, max: 10.41}
+    lead_width: {min: 0.64, nom: 0.76, max: 0.88}
+    lead_length: {min: 1.4, nom: 1.59, max: 1.78}
+    pitch: {nom: 4.56}
+    lead_thickness: {min: 0.46, nom: 0.535, max: 0.61}
+    pin_count: 3
+    thermal_pad: {designator: '2', length: 5.205, width: 5.412, paste_coverage: 60.0, paste_grid: [2, 2]}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 7
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -2.286, y_mm: -4.191, width_mm: 1.397, height_mm: 2.286, shape: rect}
+    - {designator: '2', x_mm: 0.0, y_mm: 2.244, width_mm: 5.69, height_mm: 6.18, shape: rect}
+    - {designator: '3', x_mm: 2.286, y_mm: -4.191, width_mm: 1.397, height_mm: 2.286, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

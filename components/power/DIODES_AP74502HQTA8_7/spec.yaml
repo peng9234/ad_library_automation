@@ -1,0 +1,72 @@
+schema_version: 1
+part_id: DIODES_AP74502HQTA8_7
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: AP74502HQTA8-7
+  description: Automotive reverse battery and overvoltage protection controller, 11 mA gate drive
+  manufacturer: Diodes Incorporated
+  mpn: AP74502HQTA8-7
+  datasheet_file: Datasheet/Power/AP74502HQTA8-7_Diodes.pdf
+  datasheet_revision: DS47093 Rev. 2 - 2
+  datasheet_manufacturer_match: Diodes Incorporated
+  package_variant: SOT28
+sources:
+- {item: pin assignment and top-view orientation, page: 1, table_or_figure: Pin Assignments}
+- {item: pin names and electrical functions, page: 2, table_or_figure: Pin Descriptions, note: Pin 4 is VCAP in the function table
+    and VCP in the top-view figure. Use the pin-function name VCAP.}
+- {item: order code and marking, page: 19, table_or_figure: Ordering Information and Marking Information, note: 'H selects 11 mA
+    drive, Q selects automotive grade, TA8 identifies SOT28 and -7 identifies tape and reel.'}
+- {item: package outline and pad layout, page: 20, table_or_figure: SOT28 Package Outline Dimensions / Suggested Pad Layout, note: 'Rotate
+    the outline to match the page 1 top view. Pad transverse pitch C=0.650 mm, individual pads X=0.450 by Y=0.900 mm, outer row
+    span Y1=3.100 mm. Mold draft and bent gull-wing contacts follow View C. The manufacturer STEP is listed at https://www.diodes.com/package/view/1191.info.'}
+symbol:
+  name: DIODES_AP74502HQTA8_7
+  style: ic_box
+  pins:
+  - {designator: '1', name: EN/UVLO, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '3', name: NC, electrical_type: nc, side: bottom, group: unused, source_page: 2}
+  - {designator: '4', name: VCAP, electrical_type: output, side: right, group: drive, source_page: 2}
+  - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '6', name: GATE, electrical_type: output, side: right, group: drive, source_page: 2}
+  - {designator: '7', name: OVLO, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '8', name: SRC, electrical_type: power, side: top, group: supply, source_page: 2}
+package:
+  footprint_name: SOT28_65P280X290X110_DIODES_AP74502HQ
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 upper left, page: 1, table_or_figure: SOT28 Pin Assignments (Top View)}
+  dimensions:
+    body_length: {min: 1.55, nom: 1.6, max: 1.65}
+    body_width: {min: 2.85, nom: 2.9, max: 2.95}
+    body_height: {min: 0.9, nom: 1.0, max: 1.1}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {nom: 0.65}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.2, nom: 0.3, max: 0.4}
+    lead_thickness: {min: 0.08, nom: 0.14, max: 0.2}
+    lead_span_x: {min: 2.65, nom: 2.8, max: 2.95}
+    pin_count: 8
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 20
+    pads:
+    - {designator: '1', x_mm: -1.1, y_mm: 0.975, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '2', x_mm: -1.1, y_mm: 0.325, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '3', x_mm: -1.1, y_mm: -0.325, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '4', x_mm: -1.1, y_mm: -0.975, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '5', x_mm: 1.1, y_mm: -0.975, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '6', x_mm: 1.1, y_mm: -0.325, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '7', x_mm: 1.1, y_mm: 0.325, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    - {designator: '8', x_mm: 1.1, y_mm: 0.975, width_mm: 0.9, height_mm: 0.45, shape: rect, solder_mask_enabled: true}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

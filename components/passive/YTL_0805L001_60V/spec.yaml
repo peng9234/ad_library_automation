@@ -1,0 +1,65 @@
+schema_version: 1
+part_id: YTL_0805L001_60V
+category: passive
+metadata:
+  designator_prefix: F
+  component_type: "F:保险丝"
+  part_code: ''
+  parameter_detail: "10mA 60V 自恢复"
+  do_not_populate: 否
+  comment: 0805L001/60V
+  description: 0805 resettable PPTC fuse, 10 mA hold, 30 mA trip, 60 VDC maximum
+  manufacturer: YTL
+  mpn: 0805L001/60V
+  datasheet_file: Datasheet/Protection_ESD/0805L001-60V_YTL.pdf
+  datasheet_revision: '2025-07-07'
+  datasheet_text_mode: visual_cad
+  package_variant: '0805'
+sources:
+- item: 280 DPI visual_cad review of manufacturer, orderable part and electrical ratings
+  page: 1
+  table_or_figure: YATELIAN logo and Electrical Characteristics (25 °C)
+  note: The 0805L001/60V row gives 0.01 A hold, 0.03 A trip and 60 VDC maximum. X is the top ID code.
+    The PDF has no visible revision. Source date is the 2025-07-07 PDF modification metadata.
+- item: 280 DPI visual_cad review of mechanical package and end contacts
+  page: 3
+  table_or_figure: Product Dimensions (mm), 0805L001/60V row
+  note: A/B/C midpoints set the nominal envelope. Use the 0.20 mm D minimum as the nominal full-width end-cap reach.
+    The local E recess is omitted from the chip model.
+- item: 280 DPI visual_cad review of recommended copper
+  page: 3
+  table_or_figure: Recommended Pad Layout (mm)
+  note: Use nominal drawing values. Two lands measure 1.00 mm along X and 1.50 mm along Y, with 1.20 mm inner gap
+    and 2.20 mm center spacing.
+symbol:
+  name: YTL_0805L001_60V
+  style: two_pin_passive
+  graphic_template: fuse_ptc
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 3}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 3}
+package:
+  footprint_name: FUSE0805_YTL_0805L001_60V
+  family: chip
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference: {item: terminal numbering, page: 3, table_or_figure: Product Dimensions (mm), note: Interchangeable terminals numbered left to right from PCB top.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 2.00, nom: 2.10, max: 2.20}
+    body_width: {min: 1.20, nom: 1.35, max: 1.50}
+    body_height: {min: 0.40, nom: 0.65, max: 0.90}
+    lead_length: {nom: 0.20}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.10, y_mm: 0, width_mm: 1.00, height_mm: 1.50, shape: rect}
+    - {designator: '2', x_mm: 1.10, y_mm: 0, width_mm: 1.00, height_mm: 1.50, shape: rect}
+  model3d:
+    generator: freecad_parametric

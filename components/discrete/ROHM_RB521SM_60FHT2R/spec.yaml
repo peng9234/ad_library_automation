@@ -1,0 +1,82 @@
+schema_version: 1
+part_id: ROHM_RB521SM_60FHT2R
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: RB521SM-60FHT2R
+  description: 60 V 200 mA AEC-Q101 Schottky barrier diode, EMD2
+  manufacturer: ROHM
+  mpn: RB521SM-60FHT2R
+  datasheet_file: Datasheet/Discrete_Passive/RB521SM-60FHT2R_ROHM.pdf
+  datasheet_revision: 2015.11 - Rev.A
+  datasheet_text_mode: text
+  datasheet_mpn_match: RB521SM
+  package_variant: EMD2
+sources:
+- item: orderable part, package and revision
+  page: 1
+  table_or_figure: RB521SM-60FH title, Taping Dimensions and footer
+  note: The title gives RB521SM-60FH. The carrier drawing is labeled T2R. The full concatenated code
+    RB521SM-60FHT2R is independently confirmed by the ROHM ESD data for this EMD2 device.
+    The published footer is 2015.11 - Rev.A.
+    https://fscdn.rohm.com/en/techdata_basic/diode/esd/ESD_SBD-RB521SM-60FHT2R-e.pdf
+- item: mechanical package and terminals
+  page: 1
+  table_or_figure: Dimensions and Structure
+  note: EMD2 is JEDEC SOD-523 and JEITA SC-79. Rotate the body sketch 90 degrees counterclockwise
+    so the top cathode is left. Mold X/Y are 1.20/0.80 mm, seated height 0.60 mm, tip-to-tip span
+    1.60 mm, width 0.30 mm and gauge 0.12 mm nominal. The 0.20 mm seating flat uses the nominal
+    (1.60-1.20)/2 mm protrusion. The shallow ramp into the mold and its standoff are local CAD details.
+- item: recommended copper and terminal registration
+  page: 1
+  table_or_figure: EMD2 Land Size Figure
+  note: The recommended union per pin is 0.60 mm along X and 0.80 mm along Y, with centers at X ±0.85 mm. The metal
+    contact centers are at X ±0.70 mm.
+symbol:
+  name: ROHM_RB521SM_60FHT2R
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: EMD2_ROHM_RB521SM_60FHT2R
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: left
+  pin1_reference: {item: cathode and Pin 1, page: 1, table_or_figure: Dimensions and Structure, note: Pin 1 is the banded cathode. The datasheet drawing is rotated so it appears at left.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.15, nom: 1.20, max: 1.25}
+    body_width: {min: 0.75, nom: 0.80, max: 0.85}
+    body_height: {min: 0.50, nom: 0.60, max: 0.70}
+    standoff: {nom: 0.025}
+    lead_span_x: {min: 1.50, nom: 1.60, max: 1.70}
+    lead_width: {min: 0.25, nom: 0.30, max: 0.35}
+    lead_length: {min: 0.125, nom: 0.20, max: 0.275}
+    lead_thickness: {min: 0.07, nom: 0.12, max: 0.17}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.699991, y_mm: 0.0, width_mm: 0.200018, height_mm: 0.3}
+      '2': {x_mm: 0.699991, y_mm: 0.0, width_mm: 0.200018, height_mm: 0.3}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.85, y_mm: 0.0, width_mm: 0.6, height_mm: 0.8, shape: rect}
+    - {designator: '2', x_mm: 0.85, y_mm: 0.0, width_mm: 0.6, height_mm: 0.8, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm: [-0.46, -0.29, 0.585]
+      size_mm: [0.065, 0.58, 0.015]

@@ -1,0 +1,107 @@
+schema_version: 1
+part_id: TECHPUBLIC_TPESD7538P
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 5V 8-line 0.29pF (I/O-I/O)
+  do_not_populate: 否
+  comment: TPESD7538P
+  description: 5 V eight-line ESD TVS steering array with shared avalanche clamp, DFN3810-9
+  manufacturer: Tech Public
+  mpn: TPESD7538P
+  datasheet_file: Datasheet/Protection_ESD/TPESD7538P_TechPublic.pdf
+  datasheet_revision: '2021-08-06'
+  datasheet_text_mode: visual_cad
+  package_variant: DFN3810-9
+sources:
+- item: 280 DPI visual_cad review of identity, pinout and topology
+  page: 1
+  table_or_figure: Mechanical Characteristics, Dimensions and Pin Configuration, and Marking
+  note: No printed revision. The PDF creation and modification metadata both show 2021-08-06. Pin 3 is GND. Pins 1, 2
+    and 4 through 9 are the eight I/Os. Each I/O steers positive transients toward the common avalanche clamp and negative
+    transients through the lower steering diode to GND. The line-to-ground topology is asymmetric and has a 5 V reverse
+    working rating. Pin 1 is bottom-left from the PCB top.
+- item: 280 DPI visual_cad review of electrical ratings
+  page: 2
+  table_or_figure: Absolute Maximum Ratings and Electrical Characteristics
+  note: Reverse working voltage 5 V I/O to GND, 18 V maximum clamping at 5 A (8/20 us), 0.50 pF typical I/O-to-GND. The
+    0.29 pF typical I/O-to-I/O capacitance is from page 1.
+- item: 280 DPI visual_cad review of mechanical package
+  page: 4
+  table_or_figure: DFN3810-9 Package Outline Drawing
+  note: Use D/E/A/A1 for body and seating and b/L/A2 for lead width, depth and thickness. From the top, the five-contact
+    lower row is numbered 1–5 left to right. The four-contact upper row is 6–9 right to left. Terminal centers are ±0.350
+    mm in Y, inset L/2 from the body edge. The laser dot depth and body edge break are CAD appearance details.
+- item: 280 DPI visual_cad review of recommended copper
+  page: 4
+  table_or_figure: Land Pattern - DFN3810-9
+  note: Pad X/Y=0.20/0.60 mm. Z/G=1.55/0.35 mm and row separation C=0.95 mm, yielding centers at Y=±0.475 mm. Use
+    P/P1=0.80/0.90 mm in X. The lead and land centers differ by 0.125 mm in Y. The FreeCAD seating contacts center
+    at Y ±0.350 mm.
+symbol:
+  name: TECHPUBLIC_TPESD7538P
+  style: ic_box
+  pins:
+  - {designator: '1', name: I/O, electrical_type: passive, side: left, group: data lines, source_page: 1}
+  - {designator: '2', name: I/O, electrical_type: passive, side: left, group: data lines, source_page: 1}
+  - {designator: '3', name: GND, electrical_type: power, side: bottom, group: ground return, source_page: 1}
+  - {designator: '4', name: I/O, electrical_type: passive, side: left, group: data lines, source_page: 1}
+  - {designator: '5', name: I/O, electrical_type: passive, side: left, group: data lines, source_page: 1}
+  - {designator: '6', name: I/O, electrical_type: passive, side: right, group: data lines, source_page: 1}
+  - {designator: '7', name: I/O, electrical_type: passive, side: right, group: data lines, source_page: 1}
+  - {designator: '8', name: I/O, electrical_type: passive, side: right, group: data lines, source_page: 1}
+  - {designator: '9', name: I/O, electrical_type: passive, side: right, group: data lines, source_page: 1}
+package:
+  footprint_name: DFN3810_9_TECHPUBLIC_TPESD7538P
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.7, nom: 3.8, max: 3.9}
+    body_width: {min: 0.9, nom: 1.0, max: 1.1}
+    body_height: {min: 0.45, nom: 0.5, max: 0.55}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.8}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_length: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_thickness: {nom: 0.13}
+    pin_count: 9
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.7, y_mm: -0.35, width_mm: 0.2, height_mm: 0.3}
+      '2': {x_mm: -0.8, y_mm: -0.35, width_mm: 0.2, height_mm: 0.3}
+      '3': {x_mm: 0.0, y_mm: -0.35, width_mm: 0.2, height_mm: 0.3}
+      '4': {x_mm: 0.8, y_mm: -0.35, width_mm: 0.2, height_mm: 0.3}
+      '5': {x_mm: 1.7, y_mm: -0.35, width_mm: 0.2, height_mm: 0.3}
+      '6': {x_mm: 1.3, y_mm: 0.35, width_mm: 0.2, height_mm: 0.3}
+      '7': {x_mm: 0.4, y_mm: 0.35, width_mm: 0.2, height_mm: 0.3}
+      '8': {x_mm: -0.4, y_mm: 0.35, width_mm: 0.2, height_mm: 0.3}
+      '9': {x_mm: -1.3, y_mm: 0.35, width_mm: 0.2, height_mm: 0.3}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.7, y_mm: -0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '2', x_mm: -0.8, y_mm: -0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '3', x_mm: 0.0, y_mm: -0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '4', x_mm: 0.8, y_mm: -0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '5', x_mm: 1.7, y_mm: -0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '6', x_mm: 1.3, y_mm: 0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '7', x_mm: 0.4, y_mm: 0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '8', x_mm: -0.4, y_mm: 0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+    - {designator: '9', x_mm: -1.3, y_mm: 0.475, width_mm: 0.2, height_mm: 0.6, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: Pin 1 laser indicator
+    page: 4
+    table_or_figure: DFN3810-9 Package Outline Drawing
+    note: The package top view shows the indicator at the lower left.

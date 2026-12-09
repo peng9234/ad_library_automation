@@ -1,0 +1,79 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: HROPARTS_DP_02RP
+category: switch
+metadata:
+  designator_prefix: S
+  component_type: S:开关
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 2-position DIP switch
+  description: Two-position red raised-side-actuator through-hole DIP switch
+  manufacturer: Hroparts
+  mpn: DP-02RP
+  datasheet_file: Datasheet/Connector_Electromechanical/DP-02RP_Hroparts.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: DP family, 2P red raised actuator
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: DP series raised actuator (P) and 2P ordering table
+    note: 2P A=6.64 and B=2.54. The housing is 9.60 deep and 9.40 above the PCB. The raised actuator projects 2.50 in the top view on the numbered side. The STEP uses a rectangular 12.10 overall depth,
+      centered on that envelope.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: DP series PCB Layout (Pattern Side) and Circuit Diagram
+    note: Visual review confirms Rev A and the manufacturer’s Ø0.97 ±0.05 drill, with 2.54 pitch in X and 7.62 between rows. The rows retain symmetry about the molded housing center at Y=+1.25. The 1.75
+      mm copper is a library selection.
+symbol:
+  name: HROPARTS_DP_02RP
+  style: ic_box
+  graphic_template: switch_dip_2p
+  pins:
+    - {designator: '1', name: SW1_A, electrical_type: passive, side: left, group: switch_contacts, source_page: 1}
+    - {designator: '2', name: SW2_A, electrical_type: passive, side: left, group: switch_contacts, source_page: 1}
+    - {designator: '4', name: SW1_B, electrical_type: passive, side: right, group: switch_contacts, source_page: 1}
+    - {designator: '3', name: SW2_B, electrical_type: passive, side: right, group: switch_contacts, source_page: 1}
+package:
+  footprint_name: SW_DIP_2P_254_HROPARTS_DP_02RP
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: DP series PCB Layout (Pattern Side) and Circuit Diagram
+    note: Circuit diagram associates the terminal pair across the rows with each switch. The four physical terminals use the library DIP convention, with the Pin 1 end beside the first switch label.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 6.64}
+    body_width: {nom: 12.1}
+    body_height: {nom: 9.4}
+    pitch: {nom: 2.54}
+    pin_count: 4
+    rows: 2
+    cols: 2
+    tht_pin_tail_length: {nom: 3.5}
+    tht_lead_diameter: {min: 0.502494, nom: 0.618466, max: 0.743303}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -1.27, y_mm: -2.56, width_mm: 1.75, height_mm: 1.75, shape: rect, hole_mm: 0.97, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 1.27, y_mm: -2.56, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 0.97, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 1.27, y_mm: 5.06, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 0.97, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -1.27, y_mm: 5.06, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 0.97, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.6
+      - 0.09
+      - 0.09

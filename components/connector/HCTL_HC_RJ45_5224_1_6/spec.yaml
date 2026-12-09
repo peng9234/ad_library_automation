@@ -1,0 +1,90 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: HCTL_HC_RJ45_5224_1_6
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 8P / 1.27 mm
+  description: 8P8C right-angle PCB modular jack, all plastic
+  manufacturer: HCTL
+  mpn: HC-RJ45-5224-1-6
+  datasheet_file: Datasheet/Connector_Electromechanical/HC-RJ45-5224-1-6_HCTL.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: HC-RJ45-5224-1-6 all-plastic unshielded
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: HC-RJ45-5224-1-6 body and side elevation
+    note: Maximum housing width 15.20, top width 14.55, depth 16.10 and seating-plane height 16.20. Tail length 3.20 ±0.25. The drawing’s material note identifies round Ø0.46 contact stock.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: PC Board Layout (Component Side Shown)
+    note: Visual CAD review confirms Rev A, 2.54 row spacing, 8.89 from the odd row to post center, and 6.25 from post center to the mating face. The resulting odd-row setback from the rear is 0.96. The
+      recommended Ø0.89 finished hole is retained.
+symbol:
+  name: HCTL_HC_RJ45_5224_1_6
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: P6, electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '8', name: P8, electrical_type: passive, side: right, group: contacts, source_page: 1}
+package:
+  footprint_name: RJ45_8P8C_THT_HCTL_5224_1_6
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: PC Board Layout (Component Side Shown)
+    note: Pin 1 is the leftmost pin in the lower odd row in the explicit component-side drawing.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 15.2}
+    body_width: {nom: 16.1}
+    body_height: {nom: 16.2}
+    pitch: {nom: 1.27}
+    pin_count: 8
+    rows: 2
+    cols: 4
+    tht_pin_tail_length: {min: 2.95, nom: 3.2, max: 3.45}
+    tht_lead_diameter: {nom: 0.46}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MH1, pad_designators: [MH1], reason: Non-electrical housing locating post per the PCB drawing}
+      - {kind: mechanical, designator: MH2, pad_designators: [MH2], reason: Non-electrical housing locating post per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -4.445, y_mm: -7.09, width_mm: 1.5, height_mm: 1.5, shape: rect, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -3.175, y_mm: -4.55, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -1.905, y_mm: -7.09, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -0.635, y_mm: -4.55, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: 0.635, y_mm: -7.09, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: 1.905, y_mm: -4.55, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: 3.175, y_mm: -7.09, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: 4.445, y_mm: -4.55, width_mm: 1.5, height_mm: 1.5, shape: round, hole_mm: 0.89, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: MH1, x_mm: -5.715, y_mm: 1.8, width_mm: 3.25, height_mm: 3.25, shape: round, hole_mm: 3.25, paste_mask_enabled: false, plated: false, solder_mask_enabled: true}
+      - {designator: MH2, x_mm: 5.715, y_mm: 1.8, width_mm: 3.25, height_mm: 3.25, shape: round, hole_mm: 3.25, paste_mask_enabled: false, plated: false, solder_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

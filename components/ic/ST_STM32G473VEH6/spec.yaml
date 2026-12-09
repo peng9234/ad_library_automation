@@ -1,0 +1,283 @@
+schema_version: 1
+part_id: ST_STM32G473VEH6
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: STM32G473VEH6
+  description: Arm Cortex-M4 MCU, 170 MHz, 512 KB Flash, TFBGA100
+  manufacturer: STMicroelectronics
+  mpn: STM32G473VEH6
+  datasheet_mpn_tokens: ['STM32G473VE', 'H', '6']
+  datasheet_file: Datasheet/MCU_SoC/STM32G473_ST.pdf
+  datasheet_revision: DS12712 Rev 5
+  package_variant: TFBGA100
+  datasheet_url: https://estore.st.com/en/stm32g473veh6-cpn.html
+sources:
+- item: base device and flash variant
+  page: 2
+  table_or_figure: Table 1
+  note: STM32G473VE is listed in the STM32G473xE row.
+- item: orderable identity and packing
+  page: 225
+  table_or_figure: Table 119
+  note: 'VEH6: V = 100 balls, H = TFBGA, tray orderable code. E = 512 Kbytes, 6 = -40 to +85 °C. ST lists STM32G473VEH6 at https://estore.st.com/en/stm32g473veh6-cpn.html.'
+- item: top-view ball map
+  page: 53
+  table_or_figure: Figure 13
+  note: A1 at upper left, columns increase to the right, rows increase downward, I omitted. Ball names and designators were cross-checked against
+    Table 12, pp. 56–70. Oscillator, BOOT0 and reset functions are grouped as system pins.
+- item: package mechanical outline
+  page: 208
+  table_or_figure: Figure 65
+  note: A08Q. D is PCB X and E is PCB Y. Centered array with F and G both 0.400 mm. A1 only has a 0.15 mm minimum. The model uses a 0.25 mm standoff
+    with A2 = 0.76 mm for A = 1.01 mm, below the 1.10 mm maximum. The 0.15 mm substrate split is a modeling estimate within A2.
+- item: package mechanical dimensions
+  page: 209
+  table_or_figure: Table 112
+  note: Pitch 0.8 mm. Nominal solder ball diameter b = 0.4 mm.
+- item: recommended PCB lands
+  page: 209
+  table_or_figure: Figure 66, Table 113
+  note: Round NSMD copper Ø0.400 mm and mask Ø0.470 mm. The footprint uses copper-sized paste openings because Table 113 omits stencil aperture. Pitch
+    0.8 mm gives 0.400 mm copper clearance and 0.330 mm nominal mask web.
+symbol:
+  name: ST_STM32G473VEH6
+  style: ic_box
+  pins:
+  - {designator: A1, name: PE4, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: C4, name: PE0, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: B3, name: PE1, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: C3, name: PE2, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: B2, name: PE3, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: B1, name: PE5, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: C2, name: PE6, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: G5, name: PE7, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: H5, name: PE8, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: H6, name: PE9, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: K6, name: PE10, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: J6, name: PE11, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: G6, name: PE12, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: K7, name: PE13, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: J7, name: PE14, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: H7, name: PE15, electrical_type: io, side: right, group: port_e, source_page: 53}
+  - {designator: D3, name: VBAT, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: D5, name: VDD, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: D7, name: VDD, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: F5, name: VDD, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: F7, name: VDD, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: J5, name: VDDA, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: K5, name: VREF+, electrical_type: power, side: top, group: power, source_page: 53}
+  - {designator: D2, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: D6, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: E5, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: E6, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: E7, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: F6, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: K4, name: VSSA, electrical_type: ground, side: bottom, group: ground, source_page: 53}
+  - {designator: E1, name: PF0-OSC_IN, electrical_type: io, side: left, group: system, source_page: 53}
+  - {designator: E2, name: PF1-OSC_OUT, electrical_type: io, side: left, group: system, source_page: 53}
+  - {designator: A3, name: PB8-BOOT0, electrical_type: io, side: left, group: system, source_page: 53}
+  - {designator: F3, name: PG10-NRST, electrical_type: io, side: left, group: system, source_page: 53}
+  - {designator: C1, name: PC14-OSC32_IN, electrical_type: io, side: left, group: system, source_page: 53}
+  - {designator: D1, name: PC15-OSC32_OUT, electrical_type: io, side: left, group: system, source_page: 53}
+  - {designator: G4, name: PA0, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: G2, name: PA1, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: H1, name: PA2, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: H3, name: PA3, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: H2, name: PA4, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: J1, name: PA5, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: J2, name: PA6, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: K1, name: PA7, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: E10, name: PA8, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: D10, name: PA9, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: D9, name: PA10, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: C10, name: PA11, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: C9, name: PA12, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: D8, name: PA13, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: B10, name: PA14, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: B9, name: PA15, electrical_type: io, side: left, group: port_a, source_page: 53}
+  - {designator: H4, name: PB0, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: K3, name: PB1, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: J4, name: PB2, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: A5, name: PB3, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: C5, name: PB4, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: B5, name: PB5, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: A4, name: PB6, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: B4, name: PB7, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: A2, name: PB9, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: J8, name: PB10, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: H8, name: PB11, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: K8, name: PB12, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: J9, name: PB13, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: H9, name: PB14, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: K9, name: PB15, electrical_type: io, side: left, group: port_b, source_page: 53}
+  - {designator: F2, name: PC0, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: F4, name: PC1, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: F1, name: PC2, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: G1, name: PC3, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: K2, name: PC4, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: J3, name: PC5, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: F9, name: PC6, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: F10, name: PC7, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: E8, name: PC8, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: E9, name: PC9, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: C8, name: PC10, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: C7, name: PC11, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: A10, name: PC12, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: D4, name: PC13, electrical_type: io, side: right, group: port_c, source_page: 53}
+  - {designator: B8, name: PD0, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: A9, name: PD1, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: B7, name: PD2, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: C6, name: PD3, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: A8, name: PD4, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: A7, name: PD5, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: A6, name: PD6, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: B6, name: PD7, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: K10, name: PD8, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: G8, name: PD9, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: G7, name: PD10, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: H10, name: PD11, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: J10, name: PD12, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: G9, name: PD13, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: F8, name: PD14, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: G10, name: PD15, electrical_type: io, side: right, group: port_d, source_page: 53}
+  - {designator: G3, name: PF2, electrical_type: io, side: right, group: port_f, source_page: 53}
+  - {designator: E3, name: PF9, electrical_type: io, side: right, group: port_f, source_page: 53}
+  - {designator: E4, name: PF10, electrical_type: io, side: right, group: port_f, source_page: 53}
+package:
+  footprint_name: TFBGA100_STM32G473VEH6
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  mounting_plane_z_mm: 0.0
+  pin1_reference:
+    item: A1 index corner
+    page: 208
+    table_or_figure: Figure 65
+    note: Use the A1 corner in the PCB top view of Figure 13.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 7.85, nom: 8.0, max: 8.15}
+    body_width: {min: 7.85, nom: 8.0, max: 8.15}
+    body_height: {nom: 1.01}
+    standoff: {nom: 0.25}
+    pitch: {nom: 0.8}
+    lead_width: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_span_x: {nom: 7.2}
+    lead_span_y: {nom: 7.2}
+    pin_count: 100
+    rows: 10
+    cols: 10
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 209
+    pads:
+    - {designator: A1, x_mm: -3.6, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A2, x_mm: -2.8, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A3, x_mm: -2.0, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A4, x_mm: -1.2, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A5, x_mm: -0.4, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A6, x_mm: 0.4, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A7, x_mm: 1.2, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A8, x_mm: 2.0, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A9, x_mm: 2.8, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: A10, x_mm: 3.6, y_mm: 3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B1, x_mm: -3.6, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B2, x_mm: -2.8, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B3, x_mm: -2.0, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B4, x_mm: -1.2, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B5, x_mm: -0.4, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B6, x_mm: 0.4, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B7, x_mm: 1.2, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B8, x_mm: 2.0, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B9, x_mm: 2.8, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: B10, x_mm: 3.6, y_mm: 2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C1, x_mm: -3.6, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C2, x_mm: -2.8, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C3, x_mm: -2.0, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C4, x_mm: -1.2, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C5, x_mm: -0.4, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C6, x_mm: 0.4, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C7, x_mm: 1.2, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C8, x_mm: 2.0, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C9, x_mm: 2.8, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: C10, x_mm: 3.6, y_mm: 2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D1, x_mm: -3.6, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D2, x_mm: -2.8, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D3, x_mm: -2.0, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D4, x_mm: -1.2, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D5, x_mm: -0.4, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D6, x_mm: 0.4, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D7, x_mm: 1.2, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D8, x_mm: 2.0, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D9, x_mm: 2.8, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: D10, x_mm: 3.6, y_mm: 1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E1, x_mm: -3.6, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E2, x_mm: -2.8, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E3, x_mm: -2.0, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E4, x_mm: -1.2, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E5, x_mm: -0.4, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E6, x_mm: 0.4, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E7, x_mm: 1.2, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E8, x_mm: 2.0, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E9, x_mm: 2.8, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: E10, x_mm: 3.6, y_mm: 0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F1, x_mm: -3.6, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F2, x_mm: -2.8, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F3, x_mm: -2.0, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F4, x_mm: -1.2, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F5, x_mm: -0.4, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F6, x_mm: 0.4, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F7, x_mm: 1.2, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F8, x_mm: 2.0, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F9, x_mm: 2.8, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: F10, x_mm: 3.6, y_mm: -0.4, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G1, x_mm: -3.6, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G2, x_mm: -2.8, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G3, x_mm: -2.0, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G4, x_mm: -1.2, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G5, x_mm: -0.4, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G6, x_mm: 0.4, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G7, x_mm: 1.2, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G8, x_mm: 2.0, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G9, x_mm: 2.8, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: G10, x_mm: 3.6, y_mm: -1.2, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H1, x_mm: -3.6, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H2, x_mm: -2.8, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H3, x_mm: -2.0, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H4, x_mm: -1.2, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H5, x_mm: -0.4, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H6, x_mm: 0.4, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H7, x_mm: 1.2, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H8, x_mm: 2.0, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H9, x_mm: 2.8, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: H10, x_mm: 3.6, y_mm: -2.0, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J1, x_mm: -3.6, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J2, x_mm: -2.8, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J3, x_mm: -2.0, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J4, x_mm: -1.2, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J5, x_mm: -0.4, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J6, x_mm: 0.4, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J7, x_mm: 1.2, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J8, x_mm: 2.0, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J9, x_mm: 2.8, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: J10, x_mm: 3.6, y_mm: -2.8, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K1, x_mm: -3.6, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K2, x_mm: -2.8, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K3, x_mm: -2.0, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K4, x_mm: -1.2, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K5, x_mm: -0.4, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K6, x_mm: 0.4, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K7, x_mm: 1.2, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K8, x_mm: 2.0, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K9, x_mm: 2.8, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+    - {designator: K10, x_mm: 3.6, y_mm: -3.6, width_mm: 0.4, height_mm: 0.4, shape: round, solder_mask_expansion_mm: 0.035, paste_mask_expansion_mm: 0.0}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    filename: TFBGA100_STM32G473VEH6.step

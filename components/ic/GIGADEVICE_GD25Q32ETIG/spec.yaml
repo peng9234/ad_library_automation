@@ -1,0 +1,74 @@
+schema_version: 1
+part_id: GIGADEVICE_GD25Q32ETIG
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 32Mbit 2.7–3.6V SPI NOR
+  comment: GD25Q32ETIG
+  description: 32-Mbit Quad SPI NOR flash, SOP8 150mil, Industrial Green
+  manufacturer: GigaDevice
+  mpn: GD25Q32ETIG
+  datasheet_file: Datasheet/Memory_Clock/GD25Q32E_GigaDevice.pdf
+  datasheet_revision: Rev 1.3
+  datasheet_url: https://www.gigadevice.com/product/flash/spi-nor-flash/gd25q32e
+  package_variant: SOP8 150mil
+sources:
+- item: Industrial Green order code
+  page: 50
+  table_or_figure: 9.1 Valid Part Numbers, Industrial (I)
+  note: GD25Q32ETIG is listed verbatim. Package code T, temperature grade I and green code G are defined on
+    page 49.
+- item: Pin assignment
+  page: 5
+  table_or_figure: Figure 1 and Table 1
+  note: Pin numbers and active-low names follow the connection diagram and table.
+- item: Mechanical package
+  page: 52
+  table_or_figure: 10.1 SOP8 150mil
+  note: PCB top view rotates the drawing so the left row starts at upper-left pin 1. E1 is PCB X, D is PCB
+    Y. Nominal A = A1 + A2 and nominal L is the midpoint of the printed range. PCB lands use IPC-7351B Table
+    3-2 density B with repository fabrication/placement tolerances of 0.10/0.05 mm.
+symbol:
+  name: GIGADEVICE_GD25Q32ETIG
+  style: ic_box
+  pins:
+  - {designator: '1', name: C\S\, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '2', name: SO (IO1), electrical_type: io, side: right, group: data, source_page: 5}
+  - {designator: '3', name: W\P\ (IO2), electrical_type: io, side: right, group: data, source_page: 5}
+  - {designator: '4', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 5}
+  - {designator: '5', name: SI (IO0), electrical_type: io, side: right, group: data, source_page: 5}
+  - {designator: '6', name: SCLK, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '7', name: H\O\L\D\ (IO3), electrical_type: io, side: right, group: data, source_page: 5}
+  - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 5}
+package:
+  footprint_name: SOP8_150MIL_GD25Q32ETIG
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  family: soic
+  dimensions:
+    body_length: {min: 3.8, nom: 3.9, max: 4.0}
+    body_width: {min: 4.8, nom: 4.9, max: 5.0}
+    body_height: {min: 1.35, nom: 1.6, max: 1.75}
+    standoff: {min: 0.1, nom: 0.15, max: 0.25}
+    lead_span_x: {min: 5.8, nom: 6.0, max: 6.2}
+    lead_length: {min: 0.4, nom: 0.65, max: 0.9}
+    lead_width: {min: 0.31, nom: 0.41, max: 0.51}
+    lead_thickness: {min: 0.1, nom: 0.2, max: 0.25}
+    pitch: {nom: 1.27}
+    pin_count: 8
+  pin1_reference:
+    item: Package index
+    page: 52
+    table_or_figure: 10.1 marking-side drawing
+    note: Pin 1 or ball A1 is at the upper-left orientation corner.
+  model3d:
+    generator: freecad_parametric
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    include_reference_outline: false
+    no_recommended_pattern_reason: The Rev 1.3 package drawing gives terminal geometry only. No GigaDevice
+      PCB land pattern is supplied.

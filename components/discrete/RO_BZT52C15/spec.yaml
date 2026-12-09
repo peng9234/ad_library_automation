@@ -1,0 +1,82 @@
+schema_version: 1
+part_id: RO_BZT52C15
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: BZT52C15
+  description: 15 V Zener diode, SOD-123
+  manufacturer: R+O
+  mpn: BZT52C15
+  datasheet_file: Datasheet/Discrete_Passive/BZT52C15_RO.pdf
+  datasheet_revision: Rev:2.1
+  datasheet_text_mode: text
+  package_variant: SOD-123
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: part and revision
+  page: 2
+  table_or_figure: Electrical Characteristics and footer
+  note: 15 V member marked WJ.
+- item: package dimensions
+  page: 4
+  table_or_figure: Ordering Information and Package Outline Dimensions (SOD-123)
+  note: Package code R1. A/B/C/D/E/F/G/H are span, molded X, molded Y, seated height, lead width, standoff, lead
+    foot length and lead gauge. Metric values govern where the inch columns disagree. CAD uses G=0.43 within 0.15-0.45
+    mm so (A-G)/2=1.635 mm.
+- item: recommended copper
+  page: 4
+  table_or_figure: Suggested Pad Layout
+  note: J and M copper minima 0.91 and 1.22 mm and K maximum inner gap 2.36 mm are the drawing targets, giving
+    offsets (K+J)/2=1.635 mm.
+symbol:
+  name: RO_BZT52C15
+  style: two_pin_passive
+  graphic_template: diode_zener
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 4}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 4}
+package:
+  footprint_name: SOD123_RO_BZT52C15
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 4
+    table_or_figure: Package Outline Dimensions (SOD-123)
+    note: The cathode band is drawn at left. Library numbering assigns 1=K and 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.55, nom: 2.7, max: 2.85}
+    body_width: {min: 1.4, nom: 1.6, max: 1.8}
+    body_height: {min: 0.95, nom: 1.15, max: 1.35}
+    standoff: {min: 0, nom: 0.075, max: 0.15}
+    lead_span_x: {min: 3.55, nom: 3.7, max: 3.85}
+    lead_width: {min: 0.51, nom: 0.61, max: 0.71}
+    lead_length: {min: 0.15, nom: 0.43, max: 0.45}
+    lead_thickness: {min: 0.08, nom: 0.165, max: 0.25}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.635, y_mm: 0, width_mm: 0.91, height_mm: 1.22, shape: rect}
+    - {designator: '2', x_mm: 1.635, y_mm: 0, width_mm: 0.91, height_mm: 1.22, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -1.11
+      - -0.62
+      - 1.135
+      size_mm:
+      - 0.17
+      - 1.24
+      - 0.015

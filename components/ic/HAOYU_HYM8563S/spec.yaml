@@ -1,0 +1,67 @@
+schema_version: 1
+part_id: HAOYU_HYM8563S
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 32.768kHz 2.0–5.5V I2C
+  comment: HYM8563S
+  description: I2C real-time clock and calendar with open-drain interrupt and clock outputs
+  manufacturer: HAOYU
+  mpn: HYM8563S
+  datasheet_file: Datasheet/Memory_Clock/HYM8563S_HAOYU.pdf
+  datasheet_revision: '2012-11-22'
+  datasheet_text_mode: text
+  package_variant: MSOP8
+  datasheet_manufacturer_match: 武汉昊昱微电子股份公司
+sources:
+- {item: Order code and package selection, page: 15, table_or_figure: 定购信息, note: HYM8563S is MSOP8. HYM8563T is SOP8. This PDF carries no printed
+    revision. The revision field records the PDF metadata date.}
+- {item: Pin names and directions, page: 2, table_or_figure: Figure 2 and 管脚说明, note: INT is overbarred. INT and CLKOUT are open drain. SDA is
+    bidirectional.}
+- {item: MSOP8 package outline and mechanical dimensions, page: 17, table_or_figure: MSOP8 drawing and metric dimension table, note: 'Rotate the
+    marking-side view 90 degrees clockwise to place Pin 1 at upper left. E1 is X, D is Y, E is the X lead span, and L is the seating-foot length.
+    Use the range midpoint where no nominal is listed. Overall model height is nominal A1 plus A2, with 1.10 mm as the specified maximum.'}
+- {item: IPC nominal calculation, page: 17, table_or_figure: 'IPC-7351B Table 3-2, Density B', note: 'No copper land pattern appears in the PDF.
+    Inputs are E 4.70/4.90/5.10, L 0.40/0.55/0.70, b 0.29/0.335/0.38, pitch 0.65 mm. Workspace fabrication and placement tolerances are 0.10 and
+    0.05 mm, respectively. Resolved Z/G/X are 5.8153 / 2.5938 / 0.4935 mm, giving 1.6108 × 0.4935 mm lands
+    at X = ±2.1023 mm and 0.65 mm pitch in Y.'}
+symbol:
+  name: HAOYU_HYM8563S
+  style: ic_box
+  pins:
+  - {designator: '1', name: OSCI, electrical_type: input, side: left, group: oscillator, source_page: 2}
+  - {designator: '2', name: OSCO, electrical_type: output, side: left, group: oscillator, source_page: 2}
+  - {designator: '3', name: I\N\T\, electrical_type: open_drain, side: right, group: outputs, source_page: 2}
+  - {designator: '4', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+  - {designator: '5', name: SDA, electrical_type: io, side: right, group: i2c, source_page: 2}
+  - {designator: '6', name: SCL, electrical_type: input, side: left, group: i2c, source_page: 2}
+  - {designator: '7', name: CLKOUT, electrical_type: open_drain, side: right, group: outputs, source_page: 2}
+  - {designator: '8', name: VDD, electrical_type: power, side: top, group: supply, source_page: 2}
+package:
+  footprint_name: MSOP65P490X110-8N_HYM8563S
+  family: soic
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 index, page: 17, table_or_figure: MSOP8 marking-side view, note: Rotate clockwise by 90 degrees.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.9, nom: 3.0, max: 3.1}
+    body_width: {min: 2.9, nom: 3.0, max: 3.1}
+    body_height: {min: 0.8, nom: 0.95, max: 1.1}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    lead_span_x: {min: 4.7, nom: 4.9, max: 5.1}
+    lead_length: {min: 0.4, nom: 0.55, max: 0.7}
+    lead_width: {min: 0.29, nom: 0.335, max: 0.38}
+    lead_thickness: {min: 0.15, nom: 0.175, max: 0.2}
+    pitch: {nom: 0.65}
+    pin_count: 8
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: HAOYU PDF p17 specifies terminal geometry only.
+  model3d:
+    generator: freecad_parametric

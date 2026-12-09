@@ -1,0 +1,74 @@
+schema_version: 1
+part_id: MAXINMICRO_MX74700T
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MX74700T
+  description: Low-IQ ideal-diode controller for external N-channel MOSFET reverse-current protection
+  manufacturer: Maxinmicro
+  mpn: MX74700T
+  datasheet_file: Datasheet/Power/MX74700T_Maxinmicro.pdf
+  datasheet_revision: V10
+  package_variant: SOT23-6
+  datasheet_url: https://www.maxinmicro.com/action/download?file=38
+sources:
+- item: Orderable MPN
+  page: 1
+  table_or_figure: Ordering Information
+  note: MX74700T is the listed SOT23-6 product.
+- item: Pin functions
+  page: 2
+  table_or_figure: Terminal Assignments
+- item: Mechanical dimensions for IPC lands
+  page: 11
+  table_or_figure: SOT23-6 package outline
+  note: D is body Y, E1 is body X, E is lead span X. Model height uses nominal H2 plus the H1 midpoint; H=1.45 mm is maximum. The drawing omits
+    b and c. Use the SOT23-6 MO-178 reference ranges b=0.30-0.50 mm and c=0.08-0.22 mm as engineering inputs (SG Micro TX00034.001), with b nominal
+    corroborated by the vendor top-view lead-width/pitch ratio. Confirm against samples before volume release.
+- item: Revision status
+  page: 12
+  table_or_figure: Version update record
+  note: V10 preliminary. Printed pagination uses /16; citations use physical PDF pages.
+symbol:
+  name: MAXINMICRO_MX74700T
+  style: ic_box
+  pins:
+  - {designator: '6', name: ANODE, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '1', name: VCAP, electrical_type: output, side: right, group: gate-drive, source_page: 2}
+  - {designator: '5', name: GATE, electrical_type: output, side: right, group: gate-drive, source_page: 2}
+  - {designator: '4', name: CATHODE, electrical_type: input, side: right, group: sense, source_page: 2}
+package:
+  footprint_name: SOT23_6_MAXINMICRO_MX74700T
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 2
+    table_or_figure: Terminal Assignments, top view
+  dimensions:
+    body_length: {min: 1.4, nom: 1.6, max: 1.8}
+    body_width: {min: 2.72, nom: 2.92, max: 3.12}
+    body_height: {nom: 1.195}
+    standoff: {min: 0.04, nom: 0.095, max: 0.15}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_thickness: {min: 0.08, nom: 0.15, max: 0.22}
+    lead_span_x: {min: 2.6, nom: 2.8, max: 3.0}
+    pin_count: 6
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: The supplied PDF provides the mechanical outline only. Use IPC-7351B Table 3-2 Density B, F=0.10 mm and P=0.05
+      mm, with RSS tolerance combination.
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

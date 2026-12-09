@@ -1,0 +1,55 @@
+schema_version: 1
+part_id: "XINGLIGHT_XL_1010RGBC_WS2812B"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "XL-1010RGBC-WS2812B"
+  description: "Addressable RGB surface-mount LED, 1010"
+  manufacturer: "XINGLIGHT"
+  mpn: "XL-1010RGBC-WS2812B"
+  datasheet_file: "Datasheet/Connector_Electromechanical/XL-1010RGBC-WS2812B_XINGLIGHT.pdf"
+  datasheet_revision: "2025-09-08"
+  datasheet_text_mode: "text"
+  datasheet_manufacturer_logo: {page: 1, sha256: "be1877a20f66812b27c21ca2c3e379d8e3031d9084fa972c5b492aeaa12bc315"}
+  package_variant: "1010"
+sources:
+  - {item: "orderable part, manufacturer and document date", page: 1, table_or_figure: "Technical Data Sheet and XINGLIGHT logo", note: "Visual review confirms the raster XINGLIGHT logo on physical pages 1 and 11. The title carries the PDF part number; no printed revision was found. The exact PDF CreationDate and ModDate are 2025-09-08."}
+  - {item: "mechanical dimensions and pinout", page: 11, table_or_figure: "Outline Dimension and pin function table", note: "Outline 1.00 x 1.00 x 0.80 mm with +/-0.10 mm tolerance; substrate is 0.28 mm. Compact STEP seating contacts fit the nominal outline and use the PCB land centers."}
+  - {item: "recommended copper", page: 11, table_or_figure: "Recommended Soldering Pattern", note: "Four 0.45 mm square pads with 0.40 mm inner gaps on both axes give centers at +/-0.425 mm."}
+symbol:
+  name: "XINGLIGHT_XL_1010RGBC_WS2812B"
+  style: "discrete"
+  pins:
+    - {designator: "1", name: "DO", electrical_type: "output", side: "right", group: "data", source_page: 11}
+    - {designator: "2", name: "VDD", electrical_type: "power", side: "top", group: "supply", source_page: 11}
+    - {designator: "3", name: "GND", electrical_type: "power", side: "bottom", group: "supply", source_page: 11}
+    - {designator: "4", name: "DI", electrical_type: "input", side: "left", group: "data", source_page: 11}
+package:
+  footprint_name: "LED_RGB_1010_XINGLIGHT_WS2812B"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "Pin 1 and package polarity", page: 11, table_or_figure: "Outline Dimension and pin function diagram", note: "Pin 1 DO lies at upper left; the green GND mark sits on lower left near pin 3. A small upper-left circular STEP fiducial denotes Pin 1 for CAD orientation."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 0.9, nom: 1.0, max: 1.1}
+    body_width: {min: 0.9, nom: 1.0, max: 1.1}
+    body_height: {min: 0.7, nom: 0.8, max: 0.9}
+    pin_count: 4
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 11
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: -0.425, y_mm: 0.425, width_mm: 0.45, height_mm: 0.45, shape: "rect"}
+      - {designator: "2", x_mm: 0.425, y_mm: 0.425, width_mm: 0.45, height_mm: 0.45, shape: "rect"}
+      - {designator: "3", x_mm: -0.425, y_mm: -0.425, width_mm: 0.45, height_mm: 0.45, shape: "rect"}
+      - {designator: "4", x_mm: 0.425, y_mm: -0.425, width_mm: 0.45, height_mm: 0.45, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

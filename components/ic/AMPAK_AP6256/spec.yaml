@@ -1,0 +1,170 @@
+schema_version: 1
+part_id: AMPAK_AP6256
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: AP6256
+  description: 1x1 802.11ac Wi-Fi and Bluetooth 5.2 shielded SDIO module
+  manufacturer: AMPAK Technology Inc.
+  mpn: AP6256
+  datasheet_file: Datasheet/Interface_Comm/AP6256_AMPAK.pdf
+  datasheet_revision: '2.8'
+  package_variant: 12 x 12 mm shielded 47-terminal module
+  datasheet_text_mode: hybrid_cad
+sources:
+- item: module and revision
+  page: 1
+  table_or_figure: SPECIFICATION cover
+  note: Revision 2.8, Jul. 15th, 2021.
+- item: physical pin numbering
+  page: 15
+  table_or_figure: 5.1 Pin Outline
+  note: Printed page 12. Top view, perimeter contacts 1-44 and test lands 45-47.
+- item: pin assignment 1-31
+  page: 16
+  table_or_figure: 5.2 Pin Assignment
+  note: Printed page 13. SDIO names and I/O directions are preserved as tabulated.
+- item: pin assignment 32-47
+  page: 17
+  table_or_figure: 5.2 Pin Assignment (continued)
+  note: Printed page 14. TP1(NC), TP2(NC), and TP3(NC) must float.
+- item: mechanical dimensions and visual review
+  page: 18
+  table_or_figure: 6.1 Module Dimensions
+  note: 'Printed page 15. Body 12.00 x 12.00 mm and shield 10.60 x 10.60 mm. Use the seated 1.65 mm maximum envelope. Mirror
+    X in the bottom view: test lands at X=-2.70/-0.90/+0.90 mm, Y=+3.60 mm. Model R0.25 mm edge cutouts and 0.50 mm test contacts.
+    Shield rim, plating and substrate thickness are undimensioned appearance details.'
+- item: recommended copper and stencil
+  page: 19
+  table_or_figure: 6.2 Recommended Footprint
+  note: Printed page 16. Perimeter land size 1.125 x 0.50 mm, spacing 0.90 mm, outer row center spacing 11.375 mm. Interior
+    land diameter 0.60 mm. Default paste uses the recommended land size.
+symbol:
+  name: AMPAK_AP6256
+  style: ic_box
+  pins:
+  - {designator: '9', name: VBAT, electrical_type: power, side: top, group: supply, source_page: 16}
+  - {designator: '22', name: VDDIO, electrical_type: power, side: top, group: supply, source_page: 16}
+  - {designator: '21', name: VIN_LDO_OUT, electrical_type: power, side: top, group: internal_regulator, source_page: 16}
+  - {designator: '23', name: VIN_LDO, electrical_type: power, side: top, group: internal_regulator, source_page: 16}
+  - {designator: '1', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '3', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '20', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '31', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 16}
+  - {designator: '33', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 17}
+  - {designator: '36', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 17}
+  - {designator: '4', name: NC, electrical_type: nc, side: bottom, group: unconnected, source_page: 16}
+  - {designator: '5', name: NC, electrical_type: nc, side: bottom, group: unconnected, source_page: 16}
+  - {designator: '8', name: NC, electrical_type: nc, side: bottom, group: unconnected, source_page: 16}
+  - {designator: '30', name: NC, electrical_type: nc, side: bottom, group: unconnected, source_page: 16}
+  - {designator: '32', name: NC, electrical_type: nc, side: bottom, group: unconnected, source_page: 17}
+  - {designator: '35', name: NC, electrical_type: nc, side: bottom, group: unconnected, source_page: 17}
+  - {designator: '45', name: TP1(NC), electrical_type: nc, side: bottom, group: unconnected, source_page: 17}
+  - {designator: '46', name: TP2(NC), electrical_type: nc, side: bottom, group: unconnected, source_page: 17}
+  - {designator: '47', name: TP3(NC), electrical_type: nc, side: bottom, group: unconnected, source_page: 17}
+  - {designator: '6', name: BT_WAKE, electrical_type: input, side: left, group: enable_wake, source_page: 16}
+  - {designator: '12', name: WL_REG_ON, electrical_type: input, side: left, group: enable_wake, source_page: 16}
+  - {designator: '34', name: BT_REG_ON, electrical_type: input, side: left, group: enable_wake, source_page: 17}
+  - {designator: '10', name: XTAL_IN, electrical_type: input, side: left, group: clock, source_page: 16}
+  - {designator: '24', name: LPO, electrical_type: input, side: left, group: clock, source_page: 16}
+  - {designator: '29', name: SDIO_VSEL, electrical_type: input, side: left, group: sdio_control, source_page: 16}
+  - {designator: '27', name: PCM_IN, electrical_type: input, side: left, group: pcm_input, source_page: 16}
+  - {designator: '43', name: UART_RXD, electrical_type: input, side: left, group: uart_inputs, source_page: 17}
+  - {designator: '44', name: UART_CTS_N, electrical_type: input, side: left, group: uart_inputs, source_page: 17}
+  - {designator: '2', name: WL_BT_ANT, electrical_type: io, side: right, group: antenna, source_page: 16}
+  - {designator: '7', name: BT_HOST_WAKE, electrical_type: output, side: right, group: host_wake, source_page: 16}
+  - {designator: '13', name: WL_HOST_WAKE, electrical_type: output, side: right, group: host_wake, source_page: 16}
+  - {designator: '11', name: XTAL_OUT, electrical_type: output, side: right, group: clock_out, source_page: 16}
+  - {designator: '18', name: SDIO_DATA_0, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '19', name: SDIO_DATA_1, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '14', name: SDIO_DATA_2, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '15', name: SDIO_DATA_3, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '16', name: SDIO_DATA_CMD, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '17', name: SDIO_DATA_CLK, electrical_type: io, side: right, group: sdio, source_page: 16}
+  - {designator: '25', name: PCM_OUT, electrical_type: output, side: right, group: pcm, source_page: 16}
+  - {designator: '26', name: PCM_CLK, electrical_type: io, side: right, group: pcm, source_page: 16}
+  - {designator: '28', name: PCM_SYNC, electrical_type: io, side: right, group: pcm, source_page: 16}
+  - {designator: '37', name: GPIO_6, electrical_type: io, side: right, group: gpio, source_page: 17}
+  - {designator: '38', name: GPIO_3, electrical_type: io, side: right, group: gpio, source_page: 17}
+  - {designator: '39', name: GPIO_5, electrical_type: io, side: right, group: gpio, source_page: 17}
+  - {designator: '40', name: GPIO_2, electrical_type: io, side: right, group: gpio, source_page: 17}
+  - {designator: '41', name: UART_RTS_N, electrical_type: output, side: right, group: uart_outputs, source_page: 17}
+  - {designator: '42', name: UART_TXD, electrical_type: output, side: right, group: uart_outputs, source_page: 17}
+package:
+  footprint_name: LCC90P1200X1200_AMPAK_AP6256
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 11.8, nom: 12, max: 12.2}
+    body_width: {min: 11.8, nom: 12, max: 12.2}
+    body_height: {nom: 1.65}
+    standoff: {nom: 0.035}
+    pitch: {nom: 0.9}
+    pin_count: 47
+  land_pattern:
+    source: datasheet_recommended
+    include_reference_outline: false
+    source_page: 19
+    pads:
+    - {designator: '1', x_mm: -5.6875, y_mm: 4.5, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '2', x_mm: -5.6875, y_mm: 3.6, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '3', x_mm: -5.6875, y_mm: 2.7, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '4', x_mm: -5.6875, y_mm: 1.8, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '5', x_mm: -5.6875, y_mm: 0.9, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '6', x_mm: -5.6875, y_mm: 0.0, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '7', x_mm: -5.6875, y_mm: -0.9, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '8', x_mm: -5.6875, y_mm: -1.8, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '9', x_mm: -5.6875, y_mm: -2.7, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '10', x_mm: -5.6875, y_mm: -3.6, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '11', x_mm: -5.6875, y_mm: -4.5, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '12', x_mm: -4.5, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '13', x_mm: -3.6, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '14', x_mm: -2.7, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '15', x_mm: -1.8, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '16', x_mm: -0.9, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '17', x_mm: -0.0, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '18', x_mm: 0.9, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '19', x_mm: 1.8, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '20', x_mm: 2.7, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '21', x_mm: 3.6, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '22', x_mm: 4.5, y_mm: -5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '23', x_mm: 5.6875, y_mm: -4.5, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '24', x_mm: 5.6875, y_mm: -3.6, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '25', x_mm: 5.6875, y_mm: -2.7, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '26', x_mm: 5.6875, y_mm: -1.8, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '27', x_mm: 5.6875, y_mm: -0.9, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '28', x_mm: 5.6875, y_mm: -0.0, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '29', x_mm: 5.6875, y_mm: 0.9, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '30', x_mm: 5.6875, y_mm: 1.8, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '31', x_mm: 5.6875, y_mm: 2.7, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '32', x_mm: 5.6875, y_mm: 3.6, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '33', x_mm: 5.6875, y_mm: 4.5, width_mm: 1.125, height_mm: 0.5, shape: rect}
+    - {designator: '34', x_mm: 4.5, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '35', x_mm: 3.6, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '36', x_mm: 2.7, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '37', x_mm: 1.8, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '38', x_mm: 0.9, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '39', x_mm: 0.0, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '40', x_mm: -0.9, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '41', x_mm: -1.8, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '42', x_mm: -2.7, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '43', x_mm: -3.6, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '44', x_mm: -4.5, y_mm: 5.6875, width_mm: 0.5, height_mm: 1.125, shape: rect}
+    - {designator: '45', x_mm: -2.7, y_mm: 3.6, width_mm: 0.6, height_mm: 0.6, shape: round}
+    - {designator: '46', x_mm: -0.9, y_mm: 3.6, width_mm: 0.6, height_mm: 0.6, shape: round}
+    - {designator: '47', x_mm: 0.9, y_mm: 3.6, width_mm: 0.6, height_mm: 0.6, shape: round}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: Pin 1 reference
+    page: 15
+    table_or_figure: 5.1 Pin Outline; see 6.1 Module Dimensions for the cover index
+    note: Top view, first pad down the left edge.

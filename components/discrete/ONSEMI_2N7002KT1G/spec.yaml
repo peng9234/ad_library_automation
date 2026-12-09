@@ -1,0 +1,60 @@
+schema_version: 1
+part_id: "ONSEMI_2N7002KT1G"
+category: "discrete"
+metadata:
+  designator_prefix: "Q"
+  component_type: "Q:场效应管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "2N7002KT1G"
+  description: "60 V N-channel MOSFET, SOT-23"
+  manufacturer: "onsemi"
+  mpn: "2N7002KT1G"
+  datasheet_file: "Datasheet/Discrete_Passive/2N7002KT1G_onsemi.pdf"
+  datasheet_revision: "Rev. 15"
+  datasheet_text_mode: "text"
+  datasheet_mpn_match: "2N7002KT1G"
+  datasheet_manufacturer_match: "ON Semiconductor"
+  package_variant: "SOT-23 (TO-236)"
+sources:
+  - {item: "ordering identity and revision", page: 1, table_or_figure: "Ordering Information and Publication Order Number 2N7002K/D", note: "October 2016, Rev. 15. 2N7002KT1G is the Pb-free order code."}
+  - {item: "pin numbers and functions", page: 6, table_or_figure: "Case 318-08, Issue AR, Style 21", note: "Page 1 Marking Diagram & Pin Assignment confirms the top view and gate/source/drain mapping."}
+  - {item: "mechanical package dimensions", page: 6, table_or_figure: "SOT-23 (TO-236) Case 318-08, Issue AR, millimeter table and View C", note: "Package axes are E in X and D in Y. A is total height from seating, A1 is standoff, HE is the across-leads span, b and c are lead width and thickness, and L is the seating foot from View C. Pitch e is the full spacing between the paired leads."}
+  - {item: "recommended copper", page: 6, table_or_figure: "Recommended Soldering Footprint", note: "Drawing rotated 90 degrees clockwise from the printed top view. The 2.90 mm outside span minus 0.90 mm pad length gives 2.00 mm row-center separation. The three pads are 0.90 mm in X by 0.80 mm in Y with 0.95 mm half-pitch along Y."}
+symbol:
+  name: "ONSEMI_2N7002KT1G"
+  style: "discrete"
+  graphic_template: mosfet_n
+  pins:
+    - {designator: "1", name: "GATE", electrical_type: "input", side: "left", group: "gate", source_page: 6}
+    - {designator: "2", name: "SOURCE", electrical_type: "passive", side: "bottom", group: "source", source_page: 6}
+    - {designator: "3", name: "DRAIN", electrical_type: "passive", side: "top", group: "drain", source_page: 6}
+package:
+  footprint_name: "SOT23_3_ONSEMI_2N7002KT1G"
+  family: "sot23"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "Pin 1 and PCB top-view orientation", page: 1, table_or_figure: "Marking Diagram & Pin Assignment", note: "Rotated 90 degrees clockwise to put the gate at upper left. The STEP dot identifies Pin 1 for CAD orientation. The manufacturer permits either microdot position."}
+  dimensions:
+    body_length: {min: 1.20, nom: 1.30, max: 1.40}
+    body_width: {min: 2.80, nom: 2.90, max: 3.04}
+    body_height: {min: 0.89, nom: 1.00, max: 1.11}
+    standoff: {min: 0.01, nom: 0.06, max: 0.10}
+    pitch: {min: 1.78, nom: 1.90, max: 2.04}
+    lead_span_x: {min: 2.10, nom: 2.40, max: 2.64}
+    lead_width: {min: 0.37, nom: 0.44, max: 0.50}
+    lead_length: {min: 0.30, nom: 0.43, max: 0.55}
+    lead_thickness: {min: 0.08, nom: 0.14, max: 0.20}
+    pin_count: 3
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 6
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: -1.00, y_mm: 0.95, width_mm: 0.90, height_mm: 0.80, shape: "rect"}
+      - {designator: "2", x_mm: -1.00, y_mm: -0.95, width_mm: 0.90, height_mm: 0.80, shape: "rect"}
+      - {designator: "3", x_mm: 1.00, y_mm: 0.00, width_mm: 0.90, height_mm: 0.80, shape: "rect"}
+  model3d:
+    generator: "freecad_parametric"

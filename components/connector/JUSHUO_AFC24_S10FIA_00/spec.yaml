@@ -1,0 +1,93 @@
+schema_version: 1
+part_id: JUSHUO_AFC24_S10FIA_00
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: FPC 10P 0.50 mm
+  description: 10-position 0.50 mm pitch right-angle lower-contact back-flip ZIF FPC/FFC connector
+  manufacturer: JUSHUO
+  mpn: AFC24-S10FIA-00
+  datasheet_file: Datasheet/Connector_Electromechanical/AFC24-S10FIA-00_JUSHUO.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: AFC24-S**FIA-00
+sources:
+  - item: Drawing identity and ordering evidence
+    page: 1
+    table_or_figure: Customer Drawing AFC24-S**F**-**
+    note: Revision A and the F lower-contact, I gold flash, A reel ordering positions are visible in the drawing.
+  - item: Visual review of package outline and dimensions
+    page: 1
+    table_or_figure: Customer Drawing AFC24-S**F**-**
+    note: 10-position dimensions in mm, A=4.50, B=5.60, C=8.50, D=8.60.
+  - item: Recommended PCB land pattern and fitting nails
+    page: 1
+    table_or_figure: Customer Drawing AFC24-S**F**-**
+    note: PCB top view. Pad coordinates in mm relative to the centered land pattern. Signal pad sizes and mounting tabs are listed explicitly. Solder mask expansion 0.05 mm.
+  - item: Parametric STEP construction
+    page: 1
+    table_or_figure: Customer Drawing AFC24-S**F**-**
+    note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
+symbol:
+  name: JUSHUO_AFC24_S10FIA_00
+  style: connector
+  pins:
+    - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: '2', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: '3', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: '4', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: '5', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: '6', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '7', name: '7', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '8', name: '8', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '9', name: '9', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '10', name: '10', electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: FPC_050_10P_JUSHUO_AFC24
+  family: custom
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 in the PCB view
+    page: 1
+    table_or_figure: Customer Drawing AFC24-S**F**-**
+    note: Circuit 1 is the leftmost contact on the upper row.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.6}
+    body_width: {nom: 4.9}
+    body_height: {nom: 2.0}
+    pitch: {nom: 0.5}
+    pin_count: 10
+    rows: 1
+    cols: 10
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Mechanical solder mounting tab (fitting nail) per datasheet}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Mechanical solder mounting tab (fitting nail) per datasheet}
+    pads:
+      - {designator: '1', x_mm: -2.25, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -1.75, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -1.25, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -0.75, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -0.25, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: 0.25, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: 0.75, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: 1.25, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '9', x_mm: 1.75, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '10', x_mm: 2.25, y_mm: 1.775, width_mm: 0.3, height_mm: 1.2, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -3.9, y_mm: -1.375, width_mm: 1.8, height_mm: 2.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 3.9, y_mm: -1.375, width_mm: 1.8, height_mm: 2.0, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

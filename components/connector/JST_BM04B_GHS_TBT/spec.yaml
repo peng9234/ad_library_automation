@@ -1,0 +1,85 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: JST_BM04B_GHS_TBT
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 4P / 1.25 mm
+  description: GH 4-circuit 1.25 mm top-entry SMT header
+  manufacturer: JST
+  mpn: BM04B-GHS-TBT(LF)(SN)
+  datasheet_mpn_match: BM04B-GHS-TBT
+  datasheet_file: Datasheet/Connector_Electromechanical/GH-Series_JST.pdf
+  datasheet_revision: '2026-04-10'
+  datasheet_text_mode: text
+  package_variant: BM04B-GHS-TBT
+sources:
+  - item: Ordering code and document identity
+    page: 3
+    table_or_figure: GH Header model number table and Note 1
+    note: Base order designation BM04B-GHS-TBT is listed. The PDF gives (LF)(SN) separately as a label note. The full catalog order designation is BM04B-GHS-TBT(LF)(SN).
+  - item: Package outline and dimensions
+    page: 3
+    table_or_figure: GH Header, Top entry type
+    note: A=3.75, B=8.25. The drawing shows molded depth 4.25 plus 0.70 terminal projection. Height from the PCB is 4.20, including the stated baseline offset.
+  - item: Recommended PCB land pattern
+    page: 2
+    table_or_figure: PC board layout and Assembly layout, Top entry type
+    note: Signal lands 0.60 × 1.70 and fitting lands 1.00 wide. The PCB drawing’s dashed outline and 0.30 or 0.25 lower offset locate the physical envelope center, which shifts all tab and signal centers
+      +0.025 from the copper bounding-box datum.
+symbol:
+  name: JST_BM04B_GHS_TBT
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 2}
+package:
+  footprint_name: GH_125_4P_JST_BM
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_right
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 2
+    table_or_figure: PC board layout and Assembly layout, Top entry type
+    note: The drawing indicates No. 1 at the right end of the upper signal row.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.25}
+    body_width: {nom: 4.95}
+    body_height: {nom: 4.2}
+    pitch: {nom: 1.25}
+    pin_count: 4
+    rows: 1
+    cols: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 2
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: 1.875, y_mm: 1.975, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 0.625, y_mm: 1.975, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -0.625, y_mm: 1.975, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -1.875, y_mm: 1.975, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -3.725, y_mm: -1.375, width_mm: 1.0, height_mm: 2.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 3.725, y_mm: -1.375, width_mm: 1.0, height_mm: 2.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.84
+      - 0.8
+      - 0.68

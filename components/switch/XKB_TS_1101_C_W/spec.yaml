@@ -1,0 +1,74 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: XKB_TS_1101_C_W
+category: switch
+metadata:
+  designator_prefix: S
+  component_type: S:开关
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: Tactile SPST-NO
+  description: 2-terminal normally open SMT tactile switch, 260 gf white actuator
+  manufacturer: XKB
+  mpn: TS-1101-C-W
+  datasheet_file: Datasheet/Connector_Electromechanical/TS-1101-C-W_XKB.pdf
+  datasheet_revision: A2
+  datasheet_text_mode: visual_cad
+  package_variant: TS-1101-C-W, 2.50 mm white cap
+sources:
+  - item: Package and circuit, visual review
+    page: 1
+    table_or_figure: Rev A2 (2025.12.15), outline and Circuit Diagram
+    note: Body 6.05 × 3.70; seated height 2.50, underlying body height 1.80, cap 2.65 × 1.30. Terminal span 8.00, 0.60
+      width and 0.20 thickness. Contact 1 is shown on the left in the side view.
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: P.C.B MOUNTING PATTERN DIMENSION
+    note: Outer and inner spans 8.60 and 6.40 give two 1.10 × 1.00 lands at X=±3.75.
+symbol:
+  name: XKB_TS_1101_C_W
+  style: ic_box
+  graphic_template: switch_spst_2p
+  pins:
+    - {designator: '1', name: A, electrical_type: passive, side: left, group: switch_contacts, source_page: 1}
+    - {designator: '2', name: B, electrical_type: passive, side: right, group: switch_contacts, source_page: 1}
+package:
+  footprint_name: SW_TACT_2P_605X370_XKB_TS1101
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: P.C.B MOUNTING PATTERN DIMENSION
+    note: View oriented so that terminal 1 is left, matching the dimensioned profile.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 6.05}
+    body_width: {nom: 3.7}
+    body_height: {min: 2.4, nom: 2.5, max: 2.6}
+    pin_count: 2
+    rows: 1
+    cols: 2
+    lead_span_x: {nom: 8}
+    lead_width: {nom: 0.6}
+    lead_thickness: {nom: 0.2}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -3.75, y_mm: 0, width_mm: 1.1, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 3.75, y_mm: 0, width_mm: 1.1, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.16
+      - 0.16
+      - 0.17

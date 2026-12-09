@@ -1,0 +1,100 @@
+schema_version: 1
+part_id: TECHPUBLIC_TPI3USB4000AZMEX
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TPI3USB4000AZMEX
+  description: Dual 2:1 USB 2.0 multiplexer/demultiplexer with overvoltage protection, QFN-10
+  manufacturer: Tech Public
+  mpn: TPI3USB4000AZMEX
+  datasheet_file: Datasheet/Interface_Comm/TPI3USB4000AZMEX_TechPublic.pdf
+  datasheet_revision: Undated artwork; PDF modified 2025-04-10
+  datasheet_text_mode: visual_cad
+  datasheet_manufacturer_match: TECH PUBLIC
+  datasheet_mpn_match: TPI3USB4000AZMEX
+  package_variant: QFN1418-10L
+sources:
+- {item: 'visual review of manufacturer, MPN and pinout', page: 1, table_or_figure: 'Title, Pin Configurations (Top View) and Pin
+    Description', note: Tech Public logo and full MPN visible. EN has a printed overbar. All seven pages were rendered at 280 DPI;
+    no printed revision is present. PDF ModDate is 2025-04-10.}
+- {item: visual review of package dimensions, page: 7, table_or_figure: 'Package information, QFN1418-10L', note: Use the drawing
+    top view with D along +X and E along +Y. Rotate the functional pinout on p. 1 90 degrees clockwise to match. Use the 0.400 mm
+    typical terminal pitch and the symmetric row centers shown in the drawing. Ordinary leads are L=0.35–0.45 mm and keyed Pin 1
+    is L1=0.45–0.55 mm. A3=0.152 mm reference.}
+- {item: IPC nominal calculation, page: 7, table_or_figure: IPC-7351B Table 3-15 Density B, note: 'Start with Jt=0.30, Jh=0, Js=-0.04
+    mm, F=0.10 mm and P=0.05 mm. RSS width gives 0.15 - 0.08 + sqrt(0.10^2 + 0.10^2 + 0.05^2) = 0.22 mm. Unconstrained X-row Z/G are 2.100/0.430 mm (2.100/0.230 mm for Pin 1), and Y-row Z/G are 2.500/0.830 mm. Adapt rectangular bounds
+    for the two orthogonal rows to maintain the 0.15 mm copper and 0.075 mm mask-web thresholds and the 0.05 mm contact-centre test.
+    Radial inner/outer limits are 0.05/0.93 mm for terminal 1, 0.13/0.95 mm for the other X-row lands and 0.48/1.00 mm for the Y
+    rows. The nominal toe extensions are 0.23, 0.25 and 0.10 mm, respectively. Use 0.04 mm NSMD expansion and 1:1 paste.'}
+symbol:
+  name: TECHPUBLIC_TPI3USB4000AZMEX
+  style: ic_box
+  pins:
+  - {designator: '9', name: VDD, electrical_type: power, side: top, group: supply, source_page: 1}
+  - {designator: '3', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 1}
+  - {designator: '8', name: E\N\, electrical_type: input, side: left, group: control, source_page: 1}
+  - {designator: '10', name: SEL, electrical_type: input, side: left, group: control, source_page: 1}
+  - {designator: '1', name: C0+, electrical_type: io, side: left, group: common, source_page: 1}
+  - {designator: '2', name: C0-, electrical_type: io, side: left, group: common, source_page: 1}
+  - {designator: '5', name: L0+, electrical_type: io, side: right, group: port_0, source_page: 1}
+  - {designator: '4', name: L0-, electrical_type: io, side: right, group: port_0, source_page: 1}
+  - {designator: '7', name: L1+, electrical_type: io, side: right, group: port_1, source_page: 1}
+  - {designator: '6', name: L1-, electrical_type: io, side: right, group: port_1, source_page: 1}
+package:
+  footprint_name: QFN40P140X180X55-10N_TPI3USB4000AZMEX
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference: {item: top-side pin 1 dot and extended keyed bottom contact, page: 7, table_or_figure: 'Package information, QFN1418-10L'}
+  dimensions:
+    body_length: {min: 1.35, nom: 1.4, max: 1.45}
+    body_width: {min: 1.75, nom: 1.8, max: 1.85}
+    body_height: {min: 0.45, nom: 0.5, max: 0.55}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.4}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_length: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_thickness: {nom: 0.152}
+    pin_count: 10
+    rows: 2
+    cols: 3
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: PDF pages 1–7 contain a pin map and a package outline but no recommended copper. Use the IPC-7351B
+      Table 3-15 Density B basis with 0.10 mm fabrication and 0.05 mm placement tolerances. The unconstrained toe target creates
+      interference or insufficient clearance at perpendicular corner lands. The explicit land sizes apply the documented toe and
+      heel adjustment to meet copper, mask and contact-centre requirements.
+    source_page: 7
+    pads:
+    - {designator: '1', x_mm: -0.49, y_mm: 0.2, width_mm: 0.88, height_mm: 0.22, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '2', x_mm: -0.54, y_mm: -0.2, width_mm: 0.82, height_mm: 0.22, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '3', x_mm: -0.4, y_mm: -0.74, width_mm: 0.22, height_mm: 0.52, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '4', x_mm: 0, y_mm: -0.74, width_mm: 0.22, height_mm: 0.52, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '5', x_mm: 0.4, y_mm: -0.74, width_mm: 0.22, height_mm: 0.52, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '6', x_mm: 0.54, y_mm: -0.2, width_mm: 0.82, height_mm: 0.22, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '7', x_mm: 0.54, y_mm: 0.2, width_mm: 0.82, height_mm: 0.22, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '8', x_mm: 0.4, y_mm: 0.74, width_mm: 0.22, height_mm: 0.52, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '9', x_mm: 0, y_mm: 0.74, width_mm: 0.22, height_mm: 0.52, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    - {designator: '10', x_mm: -0.4, y_mm: 0.74, width_mm: 0.22, height_mm: 0.52, shape: rounded_rect, corner_radius_pct: 36,
+      solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

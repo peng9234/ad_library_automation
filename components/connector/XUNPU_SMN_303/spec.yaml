@@ -1,0 +1,97 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same datum.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: XUNPU_SMN_303
+category: connector
+metadata:
+  designator_prefix: "P"
+  component_type: "P:连接器"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "Nano SIM / 1.37 mm"
+  description: "Nano-SIM push-push socket with seven SMT contacts and card detection"
+  manufacturer: "XUNPU"
+  mpn: "SMN-303"
+  datasheet_file: "Datasheet/Connector_Electromechanical/SMN-303_XUNPU.pdf"
+  datasheet_revision: "REV:A"
+  datasheet_text_mode: "visual_cad"
+  package_variant: "SMN-303 Nano SIM 1.37H push-push with locating posts"
+sources:
+  - item: "Visual CAD review of part identity and package dimensions"
+    page: 1
+    table_or_figure: "SMN-303 title block and top, side and front views"
+    note: "Title block gives XUNPU SMN-303 REV:A. The centered shell contour is 13.72 along Y, and the 14.50 overall Y dimension includes the SMT terminals. The overall Y extent is -6.86 to +7.64. The shell lands span 13.00 between their X centers, while the housing is approximately 12.60 wide. The 9.02 front dimension is the inner card-slot frame. The STEP simplifies the shell, tabs and locating posts."
+  - item: "Pin assignment and orientation"
+    page: 1
+    table_or_figure: "PIN/NO ASSIGNMENT table and package top view"
+    note: "The top view labels C3, C7, C2, C6, C1, C5, CD from left to right. C3 is the first physical terminal in PCB top view and defines the library top-left orientation marker. C1 is VCC. CD is normally shorted to GND and opens on card insertion."
+  - item: "Recommended PCB lands, datum and locating holes"
+    page: 1
+    table_or_figure: "RECOMMENDED PCB LAYOUT TOP VIEW"
+    note: "XY zero is the center of the 13.72 mm product contour in Y and the product centerline in X. The bottom shell-pad row is at -6.11, the top row at +5.89, and the signal row at +7.37. Hole Y is 1.25 above the bottom shell-pad row. Individual X offsets -5.00 and +3.50 were measured from the page 1 1:1 CAD vector geometry and sum to the labeled 8.50 mm span. The drawing labels six under-socket no-pattern/no-via areas for board layout."
+  - item: "Carrier orientation and package width cross-check"
+    page: 2
+    table_or_figure: "SMN-303 tape and reel DETAIL A"
+    note: "The 16.00 dimension is the carrier pocket pitch. The view corroborates the full push-push shell width and terminal orientation."
+symbol:
+  name: XUNPU_SMN_303
+  style: connector
+  pins:
+    - {designator: "C3", name: "CLK", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "C7", name: "I/O", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "C2", name: "RST", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "C6", name: "VPP", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "C1", name: "VCC", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "C5", name: "GND", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}
+    - {designator: "CD", name: "Detect Switch", electrical_type: "passive", side: "right", group: "contacts", source_page: 1}
+package:
+  footprint_name: SIM_NANO_PUSHPUSH_XUNPU_SMN303
+  family: custom
+  mount_type: "mixed"
+  pin1_quadrant: "top_left"
+  component_center_mm: [0.0, 0.39]
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_reference:
+    item: "First physical pad and PCB top-view orientation"
+    page: 1
+    table_or_figure: "SMN-303 package top view"
+    note: "C3 is the leftmost of the seven SMT terminals and anchors the top-left footprint and STEP orientation marks."
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 13.0}
+    body_width: {nom: 13.72}
+    body_height: {nom: 1.37}
+    lead_span_y: {nom: 14.5}
+    pin_count: 7
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: "mechanical", designator: "MP1", pad_designators: ["MP1"], reason: "Non-electrical shell solder tab per the PCB layout"}
+      - {kind: "mechanical", designator: "MP2", pad_designators: ["MP2"], reason: "Non-electrical shell solder tab per the PCB layout"}
+      - {kind: "mechanical", designator: "MP3", pad_designators: ["MP3"], reason: "Non-electrical shell solder tab per the PCB layout"}
+      - {kind: "mechanical", designator: "MP4", pad_designators: ["MP4"], reason: "Non-electrical shell solder tab per the PCB layout"}
+      - {kind: "mechanical", designator: "MH1", pad_designators: ["MH1"], reason: "Non-electrical housing locating post per the PCB layout"}
+      - {kind: "mechanical", designator: "MH2", pad_designators: ["MH2"], reason: "Non-electrical housing locating post per the PCB layout"}
+    pads:
+      - {designator: "C3", x_mm: -4.83, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "C7", x_mm: -3.56, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "C2", x_mm: -2.29, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "C6", x_mm: -1.02, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "C1", x_mm: 0.25, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "C5", x_mm: 1.52, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "CD", x_mm: 2.47, y_mm: 7.37, width_mm: 0.8, height_mm: 1.14, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "MP1", x_mm: -6.5, y_mm: 5.89, width_mm: 0.7, height_mm: 2.1, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "MP2", x_mm: 6.5, y_mm: 5.89, width_mm: 0.7, height_mm: 2.1, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "MP3", x_mm: -6.5, y_mm: -6.11, width_mm: 0.7, height_mm: 2.1, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "MP4", x_mm: 6.5, y_mm: -6.11, width_mm: 0.7, height_mm: 2.1, shape: "rect", solder_mask_expansion_mm: 0.03}
+      - {designator: "MH1", x_mm: -5.0, y_mm: -4.86, width_mm: 0.75, height_mm: 0.75, shape: "round", hole_mm: 0.75, plated: false, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: "MH2", x_mm: 3.5, y_mm: -4.86, width_mm: 0.75, height_mm: 0.75, shape: "round", hole_mm: 0.75, plated: false, solder_mask_enabled: true, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.68, 0.69, 0.7]

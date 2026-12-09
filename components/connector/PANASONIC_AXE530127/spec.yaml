@@ -1,0 +1,141 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: PANASONIC_AXE530127
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 30P / 0.4 mm
+  description: A4S 30-circuit 0.40 mm narrow-pitch SMT socket
+  manufacturer: Panasonic
+  mpn: AXE530127
+  datasheet_file: Datasheet/Connector_Electromechanical/AXE530127_Panasonic.pdf
+  datasheet_revision: ACCTB7E 201803-T
+  datasheet_text_mode: text
+  package_variant: A4S
+sources:
+  - item: Ordering code and document identity
+    page: 2
+    table_or_figure: Product Types, 30-pin socket ordering table
+    note: The manufacturer lists AXE530127 for the 30-pin A4S socket.
+  - item: Package outline and dimensions
+    page: 5
+    table_or_figure: Socket external dimensions and 30-pin dimension table
+    note: A=8.50, B=5.60 and C=7.40. Housing depth 2.20, terminal span 2.50, height 0.77. The two fittings at each end are electrically continuous within that end.
+  - item: Recommended PCB land pattern
+    page: 9
+    table_or_figure: Socket Recommended PC board pattern (TOP VIEW)
+    note: Signal copper 0.23 × 0.50 at 0.40 pitch, with centers at Y=±1.20. Corner fitting lands preserve the 0.90 × 0.92 nominal rectangles. The CAD pad shape uses full rectangles for the drawing’s C0.30
+      corners. The manufacturer supplies a separate 120 µm stencil recommendation.
+symbol:
+  name: PANASONIC_AXE530127
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '2', name: P2, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '4', name: P4, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '6', name: P6, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '8', name: P8, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '9', name: P9, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '10', name: P10, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '11', name: P11, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '12', name: P12, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '13', name: P13, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '14', name: P14, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '15', name: P15, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '16', name: P16, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '17', name: P17, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '18', name: P18, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '19', name: P19, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '20', name: P20, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '21', name: P21, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '22', name: P22, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '23', name: P23, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '24', name: P24, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '25', name: P25, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '26', name: P26, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '27', name: P27, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '28', name: P28, electrical_type: passive, side: right, group: contacts, source_page: 9}
+    - {designator: '29', name: P29, electrical_type: passive, side: left, group: contacts, source_page: 9}
+    - {designator: '30', name: P30, electrical_type: passive, side: right, group: contacts, source_page: 9}
+package:
+  footprint_name: BTB_040_30P_AXE530127
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 9
+    table_or_figure: Socket Recommended PC board pattern (TOP VIEW)
+    note: Odd circuits run left to right on the lower row, and even circuits run left to right on the upper row in the specified board view. The common recommended copper drawing does not label the rows.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.5}
+    body_width: {nom: 2.2}
+    body_height: {nom: 0.77}
+    pitch: {nom: 0.4}
+    pin_count: 30
+    rows: 2
+    cols: 15
+    lead_span_y: {nom: 2.5}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 9
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP3, pad_designators: [MP3], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP4, pad_designators: [MP4], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -2.8, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '2', x_mm: -2.8, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '3', x_mm: -2.4, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '4', x_mm: -2.4, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '5', x_mm: -2.0, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '6', x_mm: -2.0, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '7', x_mm: -1.6, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '8', x_mm: -1.6, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '9', x_mm: -1.2, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '10', x_mm: -1.2, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '11', x_mm: -0.8, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '12', x_mm: -0.8, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '13', x_mm: -0.4, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '14', x_mm: -0.4, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '15', x_mm: 0.0, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '16', x_mm: 0.0, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '17', x_mm: 0.4, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '18', x_mm: 0.4, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '19', x_mm: 0.8, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '20', x_mm: 0.8, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '21', x_mm: 1.2, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '22', x_mm: 1.2, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '23', x_mm: 1.6, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '24', x_mm: 1.6, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '25', x_mm: 2.0, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '26', x_mm: 2.0, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '27', x_mm: 2.4, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '28', x_mm: 2.4, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '29', x_mm: 2.8, y_mm: -1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '30', x_mm: 2.8, y_mm: 1.2, width_mm: 0.23, height_mm: 0.5, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP1, x_mm: -3.8, y_mm: -0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP2, x_mm: 3.8, y_mm: -0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP3, x_mm: -3.8, y_mm: 0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP4, x_mm: 3.8, y_mm: 0.99, width_mm: 0.9, height_mm: 0.92, shape: rect, solder_mask_expansion_mm: 0.04}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

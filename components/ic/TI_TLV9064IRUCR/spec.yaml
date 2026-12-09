@@ -1,0 +1,79 @@
+schema_version: 1
+part_id: "TI_TLV9064IRUCR"
+category: "ic"
+metadata:
+  designator_prefix: "U"
+  component_type: "U:集成电路"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "TLV9064IRUCR"
+  description: "Quad 10MHz 1.8V-5.5V RRIO CMOS Operational Amplifier, X2QFN-14 (RUC)"
+  manufacturer: "Texas Instruments"
+  mpn: "TLV9064IRUCR"
+  datasheet_file: "Datasheet/Analog_Logic/TLV906x_TI.pdf"
+  datasheet_revision: "ZHCSGC0N"
+  package_variant: "RUC0014A"
+sources:
+  - {item: "X2QFN pinout and pin functions", page: 8, table_or_figure: "Figure 5-11 and Table 5-5"}
+  - {item: "orderable part and RUC package code", page: 37, table_or_figure: "PACKAGE OPTION ADDENDUM, PACKAGING INFORMATION"}
+  - {item: "X2QFN mechanical outline and terminals", page: 96, table_or_figure: "RUC0014A PACKAGE OUTLINE, 4220584/A", note: "Height is 0.40 mm maximum; the STEP uses 0.38 mm. Flush terminal boxes use the specified 0.30 mm lower lead length, 0.20 mm midpoint width and 0.15 mm reference thickness. Contact centers are 0.05 mm inward of the board pad centers."}
+  - {item: "peripheral lands and solder mask", page: 97, table_or_figure: "RUC0014A LAND PATTERN EXAMPLE, 4220584/A", note: "Use 0.04 mm expansion within TI's 0.05 mm maximum and R0.05 corners."}
+  - {item: "peripheral pad paste apertures", page: 98, table_or_figure: "RUC0014A SOLDER PASTE EXAMPLE, 4220584/A"}
+symbol:
+  name: "TI_TLV9064IRUCR"
+  style: "ic_box"
+  pins:
+    - {designator: "1", name: "IN1-", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "2", name: "IN1+", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "3", name: "V+", electrical_type: "power", side: "top", group: "supply", source_page: 8}
+    - {designator: "4", name: "IN2+", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "5", name: "IN2-", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "6", name: "OUT2", electrical_type: "output", side: "right", group: "outputs", source_page: 8}
+    - {designator: "7", name: "OUT3", electrical_type: "output", side: "right", group: "outputs", source_page: 8}
+    - {designator: "8", name: "IN3-", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "9", name: "IN3+", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "10", name: "V-", electrical_type: "power", side: "bottom", group: "return", source_page: 8}
+    - {designator: "11", name: "IN4+", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "12", name: "IN4-", electrical_type: "input", side: "left", group: "inputs", source_page: 8}
+    - {designator: "13", name: "OUT4", electrical_type: "output", side: "right", group: "outputs", source_page: 8}
+    - {designator: "14", name: "OUT1", electrical_type: "output", side: "right", group: "outputs", source_page: 8}
+package:
+  footprint_name: "X2QFN14_200X200X40_P40"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "pin 1 at the upper left in top view", page: 96, table_or_figure: "RUC0014A PACKAGE OUTLINE, 4220584/A"}
+  dimensions:
+    body_length: {min: 1.9, nom: 2, max: 2.1}
+    body_width: {min: 1.9, nom: 2, max: 2.1}
+    body_height: {nom: 0.38}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.4}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_thickness: {nom: 0.15}
+    pin_count: 14
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 97
+    pads:
+      - {designator: "1", x_mm: -0.9, y_mm: 0.8, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "2", x_mm: -0.9, y_mm: 0.4, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "3", x_mm: -0.9, y_mm: 0, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "4", x_mm: -0.9, y_mm: -0.4, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "5", x_mm: -0.9, y_mm: -0.8, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "6", x_mm: -0.2, y_mm: -0.9, width_mm: 0.2, height_mm: 0.6, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "7", x_mm: 0.2, y_mm: -0.9, width_mm: 0.2, height_mm: 0.6, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "8", x_mm: 0.9, y_mm: -0.8, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "9", x_mm: 0.9, y_mm: -0.4, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "10", x_mm: 0.9, y_mm: 0, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "11", x_mm: 0.9, y_mm: 0.4, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "12", x_mm: 0.9, y_mm: 0.8, width_mm: 0.6, height_mm: 0.2, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "13", x_mm: 0.2, y_mm: 0.9, width_mm: 0.2, height_mm: 0.6, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "14", x_mm: -0.2, y_mm: 0.9, width_mm: 0.2, height_mm: 0.6, shape: "rounded_rect", corner_radius_pct: 50, solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

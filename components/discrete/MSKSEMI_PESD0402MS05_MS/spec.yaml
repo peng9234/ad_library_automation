@@ -1,0 +1,64 @@
+schema_version: 1
+part_id: MSKSEMI_PESD0402MS05_MS
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PESD0402MS05-MS
+  description: 5 V bidirectional ultra-low capacitance ESD protection device
+  manufacturer: MSKSEMI
+  mpn: PESD0402MS05-MS
+  datasheet_file: Datasheet/Protection_ESD/PESD0402MS05-MS_MSKSEMI.pdf
+  datasheet_revision: '2023-06-17'
+  datasheet_text_mode: text
+  package_variant: '0402'
+sources:
+- {item: identity and pinout, page: 2, table_or_figure: 'Features, package outline and pin configuration', note: 'Opposed
+    TVS elements, unnumbered interchangeable terminals. Device view shows a clipped end contact and side exposures.'}
+- {item: mechanical dimensions and recommended copper, page: 5, table_or_figure: 'Package Mechanical Data, Recommended
+    Solder Pad Footprint and Reel Specification', note: 0402 ordering row. L/W/H/p midpoint geometry; contact ends nominally
+    centered at +/-0.375. Copper 0.50 by 0.65 with 0.90 center spacing. Contact thickness and local clipping are cosmetic
+    approximations.}
+- {item: revision traceability, page: 1, table_or_figure: Product specification cover, note: No printed revision. Date
+    is verified from PDF metadata.}
+symbol:
+  name: MSKSEMI_PESD0402MS05_MS
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: IO1, electrical_type: passive, side: left, group: terminals, source_page: 2}
+  - {designator: '2', name: IO2, electrical_type: passive, side: right, group: terminals, source_page: 2}
+package:
+  footprint_name: DFN0402_MSKSEMI_PESD0402MS05_MS
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 2, table_or_figure: 'Features, package outline and pin configuration',
+    note: Terminals interchangeable; assign 1 to negative X in PCB top view.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 0.9, nom: 1.0, max: 1.1}
+    body_width: {min: 0.42, nom: 0.52, max: 0.62}
+    body_height: {min: 0.25, nom: 0.35, max: 0.45}
+    lead_length: {min: 0.15, nom: 0.25, max: 0.35}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.375, y_mm: 0.0, width_mm: 0.25, height_mm: 0.52}
+      '2': {x_mm: 0.375, y_mm: 0.0, width_mm: 0.25, height_mm: 0.52}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.45, y_mm: 0.0, width_mm: 0.5, height_mm: 0.65, shape: rect,
+      solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+    - {designator: '2', x_mm: 0.45, y_mm: 0, width_mm: 0.5, height_mm: 0.65, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

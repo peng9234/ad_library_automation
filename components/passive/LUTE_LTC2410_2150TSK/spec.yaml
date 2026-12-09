@@ -1,0 +1,74 @@
+schema_version: 1
+part_id: LUTE_LTC2410_2150TSK
+category: passive
+metadata:
+  designator_prefix: F
+  component_type: F:保险丝
+  part_code: ''
+  parameter_detail: 15A 125V 慢断
+  do_not_populate: 否
+  comment: LTC2410-2150TSK
+  description: 15 A, 125 VAC/VDC ceramic time-lag surface mount fuse
+  manufacturer: LUTE
+  mpn: LTC2410-2150TSK
+  datasheet_file: Datasheet/Protection_ESD/LTC2410-2150TSK_LUTE.pdf
+  datasheet_revision: Revision 2020
+  datasheet_text_mode: text
+  package_variant: '2410'
+  datasheet_manufacturer_match: LUTE
+sources:
+- {item: electrical rating and mechanical dimensions, page: 3, table_or_figure: 'Performance Specifications, Product
+    Dimensions and Material Details', note: 'Exact row: 15 A, 125 VAC and 125 VDC. Assembly 6.10 x 2.50 x 2.50 mm, end
+    caps 1.60 mm long. Gold plated brass caps and opaque square ceramic tube; undimensioned tube inset and radii are
+    cosmetic CAD approximations.'}
+- {item: electrical construction, page: 1, table_or_figure: Description and Electrical Characteristics, note: 'Two interchangeable
+    fuse terminals, time-lag characteristic.'}
+- {item: recommended copper, page: 3, table_or_figure: Recommended pad layout, note: '8.0 outside span and 3.0 inside
+    gap, 2.5 x 3.0 mm lands at x=+/-2.75. Physical cap center is x=+/-2.25; cap centers are registered within the larger
+    manufacturer lands.'}
+symbol:
+  name: LUTE_LTC2410_2150TSK
+  style: two_pin_passive
+  graphic_template: fuse
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 3}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 3}
+package:
+  footprint_name: FUSE2410_LUTE_LTC2410_2150TSK
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 3, table_or_figure: 'Performance Specifications, Product Dimensions
+      and Material Details', note: No polarity. Number left cap 1 and right cap 2.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 5.9, nom: 6.1, max: 6.3}
+    body_width: {min: 2.4, nom: 2.5, max: 2.6}
+    body_height: {min: 2.4, nom: 2.5, max: 2.6}
+    lead_length: {min: 1.5, nom: 1.6, max: 1.7}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -2.25, y_mm: 0.0, width_mm: 1.6, height_mm: 2.3028284}
+      '2': {x_mm: 2.25, y_mm: 0.0, width_mm: 1.6, height_mm: 2.3028284}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -2.75, y_mm: 0.0, width_mm: 2.5, height_mm: 3.0, shape: rect,
+      solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+    - {designator: '2', x_mm: 2.75, y_mm: 0, width_mm: 2.5, height_mm: 3, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.88
+    - 0.84
+    - 0.72
+    lead_color:
+    - 0.78
+    - 0.6
+    - 0.24

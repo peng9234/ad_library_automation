@@ -1,0 +1,63 @@
+schema_version: 1
+part_id: FUXINSEMI_PESD36VL1BA
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PESD36VL1BA
+  description: 36 V bidirectional ESD TVS diode
+  manufacturer: FUXINSEMI
+  mpn: PESD36VL1BA
+  datasheet_file: Datasheet/Protection_ESD/PESD36VL1BA_FUXINSEMI.pdf
+  datasheet_revision: Ver2.1
+  datasheet_text_mode: visual_cad
+  package_variant: SOD-323
+sources:
+- {item: 'order, manufacturer, revision and pinout', page: 1, table_or_figure: 'Title, Mechanical Characteristics and
+    PIN Configuration', note: '280 DPI visual CAD. Revision Ver2.1, SOD-323, bidirectional with interchangeable unnumbered
+    terminals, marking 2N.'}
+- {item: mechanical dimensions and recommended copper, page: 3, table_or_figure: Package Mechanical Data and Land Pattern,
+  note: '280 DPI visual CAD. A/E are body, C terminal span, B/F/L1 lead section, H standoff. D is printed 0.00–1.00
+    mm; use 1.00 mm published maximum as the 3D clearance envelope because the lower endpoint is nonphysical and no
+    nominal is printed. P is outer span 3.00 mm, P1 is 0.80 mm square, centers +/-1.10 mm.'}
+symbol:
+  name: FUXINSEMI_PESD36VL1BA
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: IO1, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: IO2, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD323_FUXINSEMI_PESD36VL1BA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: 'Title, Mechanical Characteristics and PIN
+      Configuration', note: Symmetric leads; local convention numbers the left contact 1.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 1.6, nom: 1.7, max: 1.8}
+    body_width: {min: 1.2, nom: 1.3, max: 1.4}
+    body_height: {nom: 1.0}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    lead_span_x: {min: 2.5, nom: 2.6, max: 2.7}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_length: {min: 0.25, nom: 0.325, max: 0.4}
+    lead_thickness: {min: 0.08, nom: 0.115, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.1, y_mm: 0, width_mm: 0.8, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+    - {designator: '2', x_mm: 1.1, y_mm: 0, width_mm: 0.8, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

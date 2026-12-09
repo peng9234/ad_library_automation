@@ -1,0 +1,82 @@
+schema_version: 1
+part_id: JINGDAO_SMCJ54CA
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 54V 1500W 87.1V bidirectional
+  do_not_populate: 否
+  comment: SMCJ54CA
+  description: 54 V VRWM bidirectional TVS diode, 1500 W at 10/1000 us, SMC
+  manufacturer: Jingdao
+  mpn: SMCJ54CA
+  datasheet_file: Datasheet/Protection_ESD/SMCJ54CA_Jingdao.pdf
+  datasheet_revision: '2017.12'
+  datasheet_text_mode: text
+  package_variant: SMC
+sources:
+- item: MPN and electrical ratings
+  page: 2
+  table_or_figure: Electrical Characteristics
+  note: SMCJ54CA is bidirectional. VRWM 54 V, maximum VC 87.1 V at IPP 17.3 A.
+- item: pulse power
+  page: 1
+  table_or_figure: Maximum Ratings and series features
+  note: 1500 W peak pulse power for a 10/1000 us waveform.
+- item: mechanical package and terminals
+  page: 4
+  table_or_figure: SMC package outline
+  note: Jingdao outline E/D/A/A1, E1/b/L/C. Height is measured from the seating plane. The 0.06 mm inside bend radius,
+    mold draft where undimensioned, and underside lead relief are CAD appearance details.
+- item: recommended copper
+  page: 4
+  table_or_figure: Recommended mounting pad size
+  note: Two 4.10 by 4.30 mm lands with 3.80 mm inner gap, 7.90 mm pitch and 12.00 mm outer span. The left corners
+    are undimensioned in the series sketch. Both CA lands use the same rectangular extents. The FreeCAD seating-contact
+    centers are at X approximately ±3.131 mm.
+symbol:
+  name: JINGDAO_SMCJ54CA
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 4}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 4}
+package:
+  footprint_name: DO214AB_SMC_JINGDAO_SMCJ54CA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 6.5, nom: 6.75, max: 7}
+    body_width: {min: 5.6, nom: 5.9, max: 6.2}
+    body_height: {min: 2.0, nom: 2.31, max: 2.62}
+    standoff: {min: 0.05, nom: 0.13, max: 0.21}
+    lead_span_x: {min: 7.6, nom: 7.8, max: 8}
+    lead_width: {min: 2.75, nom: 3.0, max: 3.25}
+    lead_length: {min: 0.9, nom: 1.25, max: 1.6}
+    lead_thickness: {min: 0.15, nom: 0.23, max: 0.31}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -3.1312041, y_mm: 0.0, width_mm: 0.9624083, height_mm: 3.0}
+      '2': {x_mm: 3.1312041, y_mm: 0.0, width_mm: 0.9624083, height_mm: 3.0}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -3.95, y_mm: 0.0, width_mm: 4.1, height_mm: 4.3, shape: rect}
+    - {designator: '2', x_mm: 3.95, y_mm: 0.0, width_mm: 4.1, height_mm: 4.3, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: symmetric terminal numbering
+    page: 2
+    table_or_figure: Electrical Characteristics, Bi column
+    note: Both terminals are electrically interchangeable. Library numbering assigns left 1 and right 2.

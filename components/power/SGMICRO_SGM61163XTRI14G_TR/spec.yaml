@@ -1,0 +1,152 @@
+schema_version: 1
+part_id: SGMICRO_SGM61163XTRI14G_TR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SGM61163XTRI14G/TR
+  description: 4.5 to 18 V, 6 A synchronous buck converter with RT/CLK and tracking
+  manufacturer: SG Micro Corp
+  mpn: SGM61163XTRI14G/TR
+  datasheet_file: Datasheet/Power/SGM61163XTRI14G-TR_SGMICRO.pdf
+  datasheet_revision: REV. B.1
+  package_variant: TQFN-3.5×3.5-14L
+sources:
+- {item: order code and package, page: 2, table_or_figure: Package/Ordering Information}
+- {item: pin assignment and functions, page: 3, table_or_figure: Pin Configuration / Pin Description, note: 'The unnumbered
+    center structure is the analog-ground EP. Pairs of GND, PVIN and SW pins stay individually numbered.'}
+- item: mechanical package and recommended lands
+  page: 25
+  table_or_figure: TX00206.000 / Recommended Land Pattern
+  note: 0.70 mm land length, 0.25 mm width, 0.50 mm side pitch, 1.50 mm top/bottom lead spacing. The side rows use
+    the same 4.10 mm outside span by drawing symmetry. The EP is a 2.05 mm square with forked extensions, 0.75 mm
+    outer width, 0.55 mm tine pitch, 0.20 mm tine width and 0.625 mm slots. The PCB land drawing shows a square
+    EP core corner. The separate mechanical package drawing shows the metal corner relief.
+- item: composite exposed-pad stencil
+  page: 25
+  table_or_figure: Recommended Land Pattern
+  note: One native EP copper polygon combines the central square and forked tabs. Four non-overlapping 0.90 mm square
+    paste regions give 61.10% coverage on the EP.
+symbol:
+  name: SGMICRO_SGM61163XTRI14G_TR
+  style: ic_box
+  pins:
+  - {designator: '1', name: RT/CLK, electrical_type: input, side: left, group: timing, source_page: 3}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '3', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '4', name: PVIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '5', name: PVIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '6', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '7', name: FB, electrical_type: input, side: right, group: feedback, source_page: 3}
+  - {designator: '8', name: COMP, electrical_type: output, side: right, group: feedback, source_page: 3}
+  - {designator: '9', name: SS/TR, electrical_type: bidirectional, side: left, group: timing, source_page: 3}
+  - {designator: '10', name: EN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '11', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: '12', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: '13', name: BOOT, electrical_type: power, side: top, group: bootstrap, source_page: 3}
+  - {designator: '14', name: PG, electrical_type: open_drain, side: right, group: monitor, source_page: 3}
+  - {designator: EP, name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+package:
+  footprint_name: TQFN50P350X350X80_14EP_SGM61163
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 on top row left of center, page: 3, table_or_figure: Pin Configuration (Top View)}
+  dimensions:
+    body_length: {min: 3.4, nom: 3.5, max: 3.6}
+    body_width: {min: 3.4, nom: 3.5, max: 3.6}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.2}
+    pin_count: 14
+    thermal_pad: {designator: EP, length: 2.05, width: 3.5, paste_coverage: 61.1, paste_grid: [2, 2]}
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.75, y_mm: 1.55, width_mm: 0.25, height_mm: 0.4}
+      '2': {x_mm: -1.55, y_mm: 1.0, width_mm: 0.4, height_mm: 0.25}
+      '3': {x_mm: -1.55, y_mm: 0.5, width_mm: 0.4, height_mm: 0.25}
+      '4': {x_mm: -1.55, y_mm: 0.0, width_mm: 0.4, height_mm: 0.25}
+      '5': {x_mm: -1.55, y_mm: -0.5, width_mm: 0.4, height_mm: 0.25}
+      '6': {x_mm: -1.55, y_mm: -1.0, width_mm: 0.4, height_mm: 0.25}
+      '7': {x_mm: -0.75, y_mm: -1.55, width_mm: 0.25, height_mm: 0.4}
+      '8': {x_mm: 0.75, y_mm: -1.55, width_mm: 0.25, height_mm: 0.4}
+      '9': {x_mm: 1.55, y_mm: -1.0, width_mm: 0.4, height_mm: 0.25}
+      '10': {x_mm: 1.55, y_mm: -0.5, width_mm: 0.4, height_mm: 0.25}
+      '11': {x_mm: 1.55, y_mm: 0.0, width_mm: 0.4, height_mm: 0.25}
+      '12': {x_mm: 1.55, y_mm: 0.5, width_mm: 0.4, height_mm: 0.25}
+      '13': {x_mm: 1.55, y_mm: 1.0, width_mm: 0.4, height_mm: 0.25}
+      '14': {x_mm: 0.75, y_mm: 1.55, width_mm: 0.25, height_mm: 0.4}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 25
+    pads:
+    - {designator: '1', x_mm: -0.75, y_mm: 1.7, width_mm: 0.25, height_mm: 0.7, shape: rect,
+      solder_mask_enabled: true}
+    - {designator: '2', x_mm: -1.7, y_mm: 1.0, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '3', x_mm: -1.7, y_mm: 0.5, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '4', x_mm: -1.7, y_mm: 0.0, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '5', x_mm: -1.7, y_mm: -0.5, width_mm: 0.7, height_mm: 0.25, shape: rect,
+      solder_mask_enabled: true}
+    - {designator: '6', x_mm: -1.7, y_mm: -1.0, width_mm: 0.7, height_mm: 0.25, shape: rect,
+      solder_mask_enabled: true}
+    - {designator: '7', x_mm: -0.75, y_mm: -1.7, width_mm: 0.25, height_mm: 0.7, shape: rect,
+      solder_mask_enabled: true}
+    - {designator: '8', x_mm: 0.75, y_mm: -1.7, width_mm: 0.25, height_mm: 0.7, shape: rect,
+      solder_mask_enabled: true}
+    - {designator: '9', x_mm: 1.7, y_mm: -1.0, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '10', x_mm: 1.7, y_mm: -0.5, width_mm: 0.7, height_mm: 0.25, shape: rect,
+      solder_mask_enabled: true}
+    - {designator: '11', x_mm: 1.7, y_mm: 0.0, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '12', x_mm: 1.7, y_mm: 0.5, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '13', x_mm: 1.7, y_mm: 1.0, width_mm: 0.7, height_mm: 0.25, shape: rect, solder_mask_enabled:
+      true}
+    - {designator: '14', x_mm: 0.75, y_mm: 1.7, width_mm: 0.25, height_mm: 0.7, shape: rect,
+      solder_mask_enabled: true}
+    - designator: EP
+      x_mm: 0.0
+      y_mm: 0.0
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm:
+      - [-1.025, -1.025]
+      - [-0.375, -1.025]
+      - [-0.375, -2.05]
+      - [-0.175, -2.05]
+      - [-0.175, -1.425]
+      - [0.175, -1.425]
+      - [0.175, -2.05]
+      - [0.375, -2.05]
+      - [0.375, -1.025]
+      - [1.025, -1.025]
+      - [1.025, 1.025]
+      - [0.375, 1.025]
+      - [0.375, 2.05]
+      - [0.175, 2.05]
+      - [0.175, 1.425]
+      - [-0.175, 1.425]
+      - [-0.175, 2.05]
+      - [-0.375, 2.05]
+      - [-0.375, 1.025]
+      - [-1.025, 1.025]
+      paste_polygons_mm:
+      - [[-0.95, -0.95], [-0.05, -0.95], [-0.05, -0.05], [-0.95, -0.05]]
+      - [[-0.95, 0.05], [-0.05, 0.05], [-0.05, 0.95], [-0.95, 0.95]]
+      - [[0.05, -0.95], [0.95, -0.95], [0.95, -0.05], [0.05, -0.05]]
+      - [[0.05, 0.05], [0.95, 0.05], [0.95, 0.95], [0.05, 0.95]]
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

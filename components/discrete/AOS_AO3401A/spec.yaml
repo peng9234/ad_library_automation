@@ -1,0 +1,54 @@
+schema_version: 1
+part_id: "AOS_AO3401A"
+category: "discrete"
+metadata:
+  designator_prefix: "Q"
+  component_type: "Q:场效应管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "AO3401A"
+  description: "-30 V -4.0 A P-channel MOSFET, SOT-23"
+  manufacturer: "AOS"
+  mpn: "AO3401A"
+  datasheet_file: "Datasheet/Discrete_Passive/AO3401A_AOS.pdf"
+  datasheet_revision: "Rev 3.1: December 2023"
+  datasheet_text_mode: "text"
+  package_variant: "SOT23"
+sources:
+  - {item: "orderable part, pinout and revision", page: 1, table_or_figure: "AO3401A datasheet p1 summary and SOT23 Top/Bottom View", note: "Rev 3.1: December 2023. Package SOT23. Pinout: 1=G, 2=S, 3=D."}
+  - {item: "mechanical package dimensions (user-confirmed AOS standard SOT-23)", page: 1, table_or_figure: "SOT23 package designation and user-confirmed AOS standard SOT-23-3 (JEDEC TO-236AB) outline", note: "Supplied 5-page PDF omits mechanical outline pages; user confirmed building from AOS standard SOT-23-3 dimensions: body 1.30 +/-0.10 (X) by 2.90 (2.80-3.04 Y), height 1.00 (0.89-1.15), standoff 0.05 (0.01-0.10), lead span 2.40 +/-0.20, pair pitch 1.90 +/-0.10, lead length 0.40 +/-0.10, lead width 0.40 +/-0.10, thickness 0.13 (0.08-0.20)."}
+  - {item: "IPC nominal calculation", page: 1, table_or_figure: "IPC-7351B Table 3-2 Density B stock calculation", note: "Footprint pads and courtyard automatically calculated by the library IPC-7351B Density B engine for sot23."}
+symbol:
+  name: "AOS_AO3401A"
+  style: "discrete"
+  graphic_template: mosfet_p
+  pins:
+    - {designator: "1", name: "G", electrical_type: "input", side: "left", group: "gate", source_page: 1}
+    - {designator: "2", name: "S", electrical_type: "passive", side: "top", group: "source", source_page: 1}
+    - {designator: "3", name: "D", electrical_type: "passive", side: "bottom", group: "drain", source_page: 1}
+package:
+  footprint_name: "SOT23_3_AOS_AO3401A"
+  family: "sot23"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "Pin 1 and PCB top-view orientation", page: 1, table_or_figure: "SOT23 Top View", note: "Library SOT-23 orientation places Gate (1) top-left, Source (2) bottom-left, Drain (3) right. STEP pin-1 dimple marks Gate 1."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.20, nom: 1.30, max: 1.40}
+    body_width: {min: 2.80, nom: 2.90, max: 3.04}
+    body_height: {min: 0.89, nom: 1.00, max: 1.15}
+    standoff: {min: 0.01, nom: 0.05, max: 0.10}
+    pitch: {min: 1.80, nom: 1.90, max: 2.00}
+    lead_span_x: {min: 2.20, nom: 2.40, max: 2.60}
+    lead_width: {min: 0.30, nom: 0.40, max: 0.50}
+    lead_length: {min: 0.30, nom: 0.40, max: 0.50}
+    lead_thickness: {min: 0.08, nom: 0.13, max: 0.20}
+    pin_count: 3
+  land_pattern:
+    source: "ipc_nominal"
+    no_recommended_pattern_reason: "Supplied 5-page AOS AO3401A Rev 3.1 PDF contains only electrical characteristics without mechanical/land pages; user confirmed standard AOS SOT-23-3 dimensions with IPC-7351B Density B nominal lands."
+    include_reference_outline: false
+  model3d:
+    generator: "freecad_parametric"

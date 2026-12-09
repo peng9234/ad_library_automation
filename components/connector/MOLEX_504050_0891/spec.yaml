@@ -1,0 +1,95 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: MOLEX_504050_0891
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 8P / 1.5 mm
+  description: Pico-Lock 8-circuit 1.50 mm right-angle SMT header
+  manufacturer: Molex
+  mpn: 504050-0891
+  datasheet_file: Datasheet/Connector_Electromechanical/504050_Molex.pdf
+  datasheet_revision: 5040500000-SD PSD 000 B
+  datasheet_text_mode: text
+  package_variant: '504050'
+  datasheet_mpn_match: '504050'
+sources:
+  - item: Ordering code and document identity
+    page: 3
+    table_or_figure: 5040500000-SD sheet 3, embossed tape table
+    note: Ordering number 5040500891 is listed for 8 circuits. Document Rev B appears below PSD 000 in the title block. The printed template carries a separate Rev H.
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: 5040500000-SD sheet 1, 8-circuit outline
+    note: A=15.75, B=10.50 and C=11.85. Molded depth 6.10, tail projection 0.34 at the rear, height 2.00 ±0.15. The body dimension records the 6.44 overall depth and the STEP housing is shifted +0.17 in
+      Y.
+  - item: Recommended PCB land pattern
+    page: 2
+    table_or_figure: 5040500000-SD sheet 2, Recommended Pattern Layout
+    note: The 1.68 dimension starts at the outer edge of the 0.60 signal land. The tab inner edge is at |X|=7.23. The tab-to-signal copper gap along Y is 3.79. The 0.51 dimension is from the signal land
+      inner edge to the rear housing edge.
+symbol:
+  name: MOLEX_504050_0891
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '6', name: P6, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 2}
+    - {designator: '8', name: P8, electrical_type: passive, side: left, group: contacts, source_page: 2}
+package:
+  footprint_name: PICOLOCK_150_8P_MOLEX_504050_0891
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_right
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 2
+    table_or_figure: 5040500000-SD sheet 2, Recommended Pattern Layout
+    note: Circuit 1 is the rightmost signal land in the lower row. The footprint datum is the center of the entire connector envelope.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 15.75}
+    body_width: {nom: 6.44}
+    body_height: {min: 1.85, nom: 2, max: 2.15}
+    pitch: {nom: 1.5}
+    pin_count: 8
+    rows: 1
+    cols: 8
+    lead_span_x: {nom: 16.55}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 2
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: 5.25, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 3.75, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 2.25, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: 0.75, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -0.75, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: -2.25, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: -3.75, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: -5.25, y_mm: -2.87, width_mm: 0.6, height_mm: 1.0, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -7.855, y_mm: 2.32, width_mm: 1.25, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 7.855, y_mm: 2.32, width_mm: 1.25, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

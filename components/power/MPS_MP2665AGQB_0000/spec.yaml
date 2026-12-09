@@ -1,0 +1,103 @@
+schema_version: 1
+part_id: MPS_MP2665AGQB_0000
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MP2665AGQB-0000
+  description: 1 A, one-cell charger with I2C, power path and shipping mode
+  manufacturer: Monolithic Power Systems
+  mpn: MP2665AGQB-0000
+  datasheet_file: Datasheet/Power/MP2665AGQB-0000-P_MPS.pdf
+  datasheet_revision: Rev. 1.1
+  package_variant: QFN-12
+  datasheet_manufacturer_match: MonolithicPower.com
+  datasheet_mpn_match: MP2665AGQB
+  datasheet_url: https://www.monolithicpower.com/en/mp2665a.html
+sources:
+- item: Orderable MPN and reel code
+  page: 3
+  table_or_figure: Ordering Information
+  note: MP2665AGQB plus factory default -0000 is the package and register order code in this revision. The filename specifies the -P reel, which
+    MPS lists on its product page for the same device and package.
+- item: Pin functions
+  page: 5
+  table_or_figure: Pin Functions, QFN-12
+- item: Mechanical dimensions and recommended lands
+  page: 40
+  table_or_figure: QFN-12 package drawing, JEDEC MO-220
+  note: Reflect the bottom view in X. The 0.70 mm Pin 1 terminal is longer than the other 0.60 mm leads. The native
+    copper keeps the drawn land envelopes with a rectangular Pin 1 corner; its 0.15 mm bevel is modeled in STEP.
+symbol:
+  name: MPS_MP2665AGQB_0000
+  style: ic_box
+  pins:
+  - {designator: '1', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '2', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '8', name: VDD, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '7', name: GND, electrical_type: power, side: bottom, group: return, source_page: 5}
+  - {designator: '3', name: NTC, electrical_type: input, side: left, group: sense, source_page: 5}
+  - {designator: '6', name: SCL, electrical_type: input, side: left, group: interface, source_page: 5}
+  - {designator: '5', name: SDA, electrical_type: io, side: left, group: interface, source_page: 5}
+  - {designator: '4', name: INT, electrical_type: io, side: left, group: interface, source_page: 5}
+  - {designator: '9', name: BATT, electrical_type: power, side: right, group: battery, source_page: 5}
+  - {designator: '10', name: BATT, electrical_type: power, side: right, group: battery, source_page: 5}
+  - {designator: '11', name: SYS, electrical_type: power, side: right, group: system, source_page: 5}
+  - {designator: '12', name: SYS, electrical_type: power, side: right, group: system, source_page: 5}
+package:
+  footprint_name: QFN_12_2P5X3_MPS_MP2665AGQB_0000
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 40
+    table_or_figure: Top view dimple and bottom-view terminal bevel
+  dimensions:
+    body_length: {min: 2.4, nom: 2.5, max: 2.6}
+    body_width: {min: 2.9, nom: 3.0, max: 3.1}
+    body_height: {min: 0.8, nom: 0.9, max: 1}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.55, nom: 0.6, max: 0.65}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.2}
+    pin_count: 12
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.9, y_mm: 0.75, width_mm: 0.7, height_mm: 0.25}
+      '2': {x_mm: -0.95, y_mm: 0.25, width_mm: 0.6, height_mm: 0.25}
+      '3': {x_mm: -0.95, y_mm: -0.25, width_mm: 0.6, height_mm: 0.25}
+      '4': {x_mm: -0.95, y_mm: -0.75, width_mm: 0.6, height_mm: 0.25}
+      '5': {x_mm: -0.25, y_mm: -1.2, width_mm: 0.25, height_mm: 0.6}
+      '6': {x_mm: 0.25, y_mm: -1.2, width_mm: 0.25, height_mm: 0.6}
+      '7': {x_mm: 0.95, y_mm: -0.75, width_mm: 0.6, height_mm: 0.25}
+      '8': {x_mm: 0.95, y_mm: -0.25, width_mm: 0.6, height_mm: 0.25}
+      '9': {x_mm: 0.95, y_mm: 0.25, width_mm: 0.6, height_mm: 0.25}
+      '10': {x_mm: 0.95, y_mm: 0.75, width_mm: 0.6, height_mm: 0.25}
+      '11': {x_mm: 0.25, y_mm: 1.2, width_mm: 0.25, height_mm: 0.6}
+      '12': {x_mm: -0.25, y_mm: 1.2, width_mm: 0.25, height_mm: 0.6}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 40
+    pads:
+    - {designator: '1', x_mm: -1.05, y_mm: 0.75, width_mm: 1.0, height_mm: 0.25}
+    - {designator: '2', x_mm: -1.1, y_mm: 0.25, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '3', x_mm: -1.1, y_mm: -0.25, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '4', x_mm: -1.1, y_mm: -0.75, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '5', x_mm: -0.25, y_mm: -1.35, width_mm: 0.25, height_mm: 0.9}
+    - {designator: '6', x_mm: 0.25, y_mm: -1.35, width_mm: 0.25, height_mm: 0.9}
+    - {designator: '7', x_mm: 1.1, y_mm: -0.75, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '8', x_mm: 1.1, y_mm: -0.25, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '9', x_mm: 1.1, y_mm: 0.25, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '10', x_mm: 1.1, y_mm: 0.75, width_mm: 0.9, height_mm: 0.25}
+    - {designator: '11', x_mm: 0.25, y_mm: 1.35, width_mm: 0.25, height_mm: 0.9}
+    - {designator: '12', x_mm: -0.25, y_mm: 1.35, width_mm: 0.25, height_mm: 0.9}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

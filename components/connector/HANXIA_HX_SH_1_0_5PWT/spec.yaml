@@ -1,0 +1,93 @@
+# PCB top view in millimetres. The simplified STEP uses the same datum.
+schema_version: 1
+part_id: HANXIA_HX_SH_1_0_5PWT
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 5P / 1.00 mm
+  description: 5-circuit 1.00 mm right-angle SMT wafer
+  manufacturer: Hanxia
+  mpn: HX-SH-1.0-5PWT
+  datasheet_file: Datasheet/Connector_Electromechanical/HX-SH-1.0-5PWT_Hanxia.pdf
+  datasheet_revision: A
+  datasheet_text_mode: hybrid_cad
+  package_variant: HX-SH-1.0-5PWT
+  datasheet_mpn_match: HX SH1.0-5PWT
+  datasheet_manufacturer_match: Shenzhen Hanxia Electronic Co., Ltd
+sources:
+  - item: Package dimensions and visual review of drawing identity
+    page: 1
+    table_or_figure: HX SH1.0-5PWT Rev A title block and five-position table row
+    note: Hanxia Rev A dated 2020.8.25. The five-position row gives A=7.00, B=6.24 and C=4.00 mm. The approval cover on p2 gives the English
+      manufacturer name. Housing depth 4.30 mm, overall depth 5.10 mm and mounted height 3.10 mm.
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: Recommended P.C.Board Layout
+    note: Copper Y envelope 5.550 mm is centered at zero. Signal pad depth is 5.550-4.000=1.550 mm. Fittings are 1.200 by 1.800 mm, each
+      inner edge 0.700 mm outside the outer signal center. STEP housing is shifted 0.40 mm away from the signal row and the fitting solids
+      use the PCB land centers.
+symbol:
+  name: HANXIA_HX_SH_1_0_5PWT
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: WAFER_SH100_5P_R_HANXIA_5PWT
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 and PCB top-view datum
+    page: 1
+    table_or_figure: Recommended P.C.Board Layout
+    note: 1 marks the top left datum.
+  polarity_mark_required: true
+  body_center_mm:
+    - 0
+    - -0.4
+  component_center_mm:
+    - 0
+    - 0
+  dimensions:
+    body_length: {min: 6.8, nom: 7, max: 7.2}
+    body_width: {min: 4.15, nom: 4.3, max: 4.45}
+    body_height: {min: 2.95, nom: 3.1, max: 3.25}
+    lead_span_x: {min: 6.8, nom: 7.0, max: 7.2}
+    lead_span_y: {min: 4.95, nom: 5.1, max: 5.25}
+    pitch: {min: 0.95, nom: 1, max: 1.05}
+    pin_count: 5
+    rows: 1
+    cols: 5
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: SMT mechanical solder fitting per the recommended P.C.Board layout}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: SMT mechanical solder fitting per the recommended P.C.Board layout}
+    pads:
+      - {designator: '1', x_mm: -2, y_mm: 2, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '2', x_mm: -1, y_mm: 2, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '3', x_mm: 0, y_mm: 2, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '4', x_mm: 1, y_mm: 2, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: '5', x_mm: 2, y_mm: 2, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP1, x_mm: -3.3, y_mm: -1.875, width_mm: 1.2, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.04}
+      - {designator: MP2, x_mm: 3.3, y_mm: -1.875, width_mm: 1.2, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.04}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.86
+      - 0.82
+      - 0.71

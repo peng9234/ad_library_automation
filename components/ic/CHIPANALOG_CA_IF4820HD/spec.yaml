@@ -1,0 +1,82 @@
+schema_version: 1
+part_id: CHIPANALOG_CA_IF4820HD
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: CA-IF4820HD
+  description: 20 Mbps half-duplex RS-485/RS-422 transceiver, DFN8
+  manufacturer: Chipanalog Incorporated
+  mpn: CA-IF4820HD
+  datasheet_file: Datasheet/Interface_Comm/CA-IF4820HD_Chipanalog.pdf
+  datasheet_revision: Version 1.02
+  package_variant: DFN8
+sources:
+- item: orderable model and revision
+  page: 2
+  table_or_figure: Table 4-1 (有效订购型号); header
+  note: CA-IF4820HD is the 20 Mbps half-duplex DFN8 variant, Version 1.02 dated 2022-12-22.
+- item: pin assignment and names
+  page: 4
+  table_or_figure: Figure 6-1 and Table 6-1
+  note: REB is active low and is spelled REB in the source. A and B are bidirectional bus signals.
+- item: mechanical package dimensions
+  page: 21
+  table_or_figure: 11.3 DFN8 外形尺寸; COMMON DIMENSIONS
+  note: Rotate the top outline to put the laser index upper-left and the pin rows along the left/right edges. D, D1 refer
+    to the long row axis (PCB Y), E, E1 to the axis across rows (PCB X). Exposed pad is shown on the outline without a number
+    or circuit tie. It is exposed as a separate passive EP terminal with its own PCB land.
+symbol:
+  name: CHIPANALOG_CA_IF4820HD
+  style: ic_box
+  pins:
+  - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '5', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 4}
+  - {designator: EP, name: EP, electrical_type: passive, side: bottom, group: thermal, source_page: 21}
+  - {designator: '2', name: REB, electrical_type: input, side: left, group: enable, source_page: 4}
+  - {designator: '3', name: DE, electrical_type: input, side: left, group: enable, source_page: 4}
+  - {designator: '4', name: DI, electrical_type: input, side: left, group: driver, source_page: 4}
+  - {designator: '1', name: RO, electrical_type: output, side: right, group: receiver, source_page: 4}
+  - {designator: '6', name: A, electrical_type: io, side: right, group: bus, source_page: 4}
+  - {designator: '7', name: B, electrical_type: io, side: right, group: bus, source_page: 4}
+package:
+  footprint_name: DFN65P300X300X75_CHIPANALOG_CA_IF4820HD
+  family: dfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.9, nom: 3, max: 3.1}
+    body_width: {min: 2.9, nom: 3, max: 3.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.65}
+    lead_width: {min: 0.3, nom: 0.35, max: 0.4}
+    lead_length: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_thickness: {nom: 0.203}
+    pin_count: 8
+    thermal_pad:
+      designator: EP
+      length: {min: 1.55, nom: 1.6, max: 1.65}
+      width: {min: 2.51, nom: 2.56, max: 2.61}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 3
+  land_pattern:
+    source: ipc_nominal
+    include_reference_outline: false
+    ipc_density: B
+    no_recommended_pattern_reason: PDF page 21 provides the DFN8 mechanical outline only. IPC-7351B Table 3-16 Density B uses
+      0.10 mm fabrication and 0.05 mm placement tolerance with E, L and b limits and a 0.20 mm exposed-pad copper clearance.
+  model3d:
+    generator: freecad_parametric
+  pin1_reference:
+    item: Pin 1 reference
+    page: 4
+    table_or_figure: Figure 6-1
+    note: DFN8 device drawing places RO pin 1 at the upper-left.

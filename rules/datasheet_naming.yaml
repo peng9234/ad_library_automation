@@ -1,0 +1,156 @@
+schema_version: 1
+path_grammar: 'Datasheet/<Category>/[<SubFolder>/]<PartNumber>_<Manufacturer>[_<Notes>].<ext>'
+naming_convention: '<PartNumber>_<Manufacturer>[_<Notes>].<ext>'
+field_delimiter: '_'
+segment_regex: '^[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?$'
+subfolder_regex: '^[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?$'
+forbidden_sequences: ['--', '..']
+allowed_extensions: [pdf, xlsx, xls, docx, doc, md, txt, csv]
+disallowed_manufacturer_suffixes:
+  [Semicon, Beijing, Elec, Electronic, Microelectronics, Crystal-Oscillators, Co-Ltd]
+
+# Use the canonical MPN or series ID. Normalize punctuation and spaces to hyphens
+# within a field. Keep the manufacturer in its own field and retain any brand
+# text that is part of the original manufacturer-issued MPN.
+# Use one optional part-family folder for related documents, including those
+# for a supporting part. Each file still uses its own part number and brand.
+# Omit Notes for the default primary datasheet. Join Notes tokens with hyphens.
+recommended_notes:
+  - Product-Brief
+  - Hardware-Design-Guide
+  - User-Manual
+  - Reference-Manual
+  - App-Note
+  - 2D-Drawing
+  - Pinmux
+  - Package-PinLength
+  - Power-Report
+  - Carrierboard-Checklist
+  - Carrierboard-Ref-SCH
+  - Carrierboard-PCB-Fab-Notes
+  - Errata
+
+# Keys are the exact, short English brand slugs used in filenames. Aliases
+# match case-insensitively after punctuation and whitespace are removed.
+# Use Unknown only when the source document does not identify a manufacturer.
+manufacturer_aliases:
+  3PEAK: [3PEAK, 思瑞浦]
+  ADI: [ADI, Analog Devices, 亚德诺]
+  AGM: [AGM, AGMSEMI]
+  AKM: [AKM]
+  Amass: [Changzhou Amass Elec, Changzhou-Amass-Elec, Amass, 常州艾迈斯]
+  AMPAK: [AMPAK, 正基科技]
+  AOS: [AOS, Alpha & Omega]
+  AUGO: [AUGO, AUGO Electronics, AUGO ELECTRONICS]
+  Awinic: [Awinic, AWINIC, 艾为, 上海艾为]
+  BATWireless: [BAT WIRELESS, BAT-WIRELESS, BATWireless, 蝙蝠无线]
+  Belling: [Belling, BL, Shanghai Belling, 上海贝岭]
+  BOOMELE: [BOOMELE]
+  BORN: [BORN, 伯恩半导体]
+  Bosch: [Bosch, Bosch Sensortec, 博世]
+  Bossie: [Bossie]
+  Bruckewell: [Bruckewell]
+  Chipanalog: [Chipanalog, 川土微]
+  Diodes: [Diodes, DIODES, Diodes Incorporated, 美台]
+  DIOO: [DIOO, Dioo, 帝奥微]
+  DORABO: [DORABO, 地博电气]
+  ElecSuper: [ElecSuper, 静芯]
+  Epson: [Epson, Seiko Epson, 爱普生]
+  ETA: [ETA, 钰泰]
+  FTR: [FTR, 乔光电子]
+  FUXINSEMI: [FUXINSEMI, 富芯森美]
+  GigaDevice: [GigaDevice, GigaDevice Semicon Beijing, GigaDevice-Semicon-Beijing, 兆易创新]
+  Hallwee: [Hallwee]
+  Hanbo: [Hanbo, HANBO, Hanbo Electronic, Hanbo-Electronic, 汉博]
+  Hanxia: [Hanxia, hanxia, 韩下]
+  HAOYU: [HAOYU, 昊昱]
+  HCTL: [HCTL, 华灿天禄]
+  HDGC: [HDGC, 华德共创]
+  HL: [HL, 富海微]
+  HongCheng: [Hong Cheng, Hong-Cheng, HongCheng]
+  Hroparts: [Korean Hroparts Elec, Korean-Hroparts-Elec, Hroparts]
+  HRS: [HRS, Hirose, 广濑]
+  Hynetek: [Hynetek, 慧能泰, 慧能泰半导体]
+  Industio: [Industio, IDO, 触觉智能, 深圳触觉智能科技有限公司]
+  Infineon: [Infineon, INFINEON, 英飞凌]
+  INGHAi: [INGHAi, INGHAI, 赢海, 赢海电子]
+  Innoscience: [Innoscience, INNOSCIENCE, 英诺赛科]
+  JILN: [JILN, 锦凌]
+  Jingdao: [Jingdao, Jingdao Microelectronics, Jingdao-Microelectronics]
+  JKSEMI: [JKSEMI, 金开盛]
+  JoulWatt: [JoulWatt, JoulWatt Tech, JoulWatt-Tech, 杰华特]
+  JSCJ: [JSCJ, CJ, 江苏长电, 长晶]
+  JSMSEMI: [JSMSEMI, 杰盛微]
+  JST: [JST]
+  JUSHUO: [JUSHUO, JS, 钜硕电子]
+  Kinghelm: [Kinghelm, kinghelm, 金航标]
+  KUU: [KUU]
+  Legend-Si: [Legend-Si, 棱晶半导体]
+  Lingdi: [Lingdi, 上海临滴科技, 上海临滴科技有限公司]
+  Lite-On: [Lite-On, LiteOn, 光宝]
+  Littelfuse: [Littelfuse, 美国力特]
+  LRC: [LRC, 乐山无线电]
+  LUTE: [LUTE, 陆特]
+  Matrixopto: [Matrixopto]
+  Maxinmicro: [Maxinmicro, Wuxi Maxinmicro, 无锡明芯微]
+  MDD: [MDD, Microdiode, 辰达半导体]
+  MDT: [MDT, MultiDimension, MultiDimension Technology, 多维科技, 江苏多维科技, 江苏多维科技有限公司]
+  Meraki: [Meraki, MERAKI INTEGRATED, MERAKI-INTEGRATED]
+  Microchip: [Microchip, Microchip Technology, 微芯科技]
+  Microne: [Microne, 南京微盟]
+  MindMotion: [MindMotion, 灵动微]
+  Molex: [Molex, 莫仕]
+  Motorcomm: [Motorcomm, 裕太微]
+  MPS: [MPS, Monolithic Power Systems]
+  MSKSEMI: [MSKSEMI, 美森科]
+  Murata: [Murata, 村田]
+  Nationstar: [Nationstar, 国星光电]
+  NCEPower: [NCEPower, NCE, 无锡新洁能]
+  Nexperia: [Nexperia, 安世]
+  Nordic: [Nordic, Nordic Semiconductor]
+  NXP: [NXP, NXP Semiconductors, 恩智浦]
+  onsemi: [onsemi, ONSEMI, ON Semiconductor, 安森美]
+  Panasonic: [Panasonic, PANASONIC, 松下]
+  Prisemi: [Prisemi, 芯导]
+  Quectel: [Quectel, 移远]
+  Renesas: [Renesas, Renesas Electronics, 瑞萨]
+  RO: [RO, R+O, R-O, 宏嘉诚, 宏迦橙]
+  Rockchip: [Rockchip, 瑞芯微]
+  ROHM: [ROHM, 罗姆]
+  RUILON: [RUILON, 瑞隆源]
+  Samsung: [Samsung, Samsung Electronics, 三星电子]
+  SCT: [SCT, 芯洲科技]
+  SCTF: [SCTF, 星通时频]
+  Semiment: [Semiment, 赛卓]
+  SGMICRO: [SGMICRO, 圣邦微]
+  Shikues: [Shikues, SHIKUES, 时科]
+  ShouHan: [ShouHan, SHOU HAN, SHOU-HAN, 首韩]
+  Silergy: [Silergy, 矽力杰]
+  Siliup: [Siliup, 矽普]
+  SIT: [SIT, 芯力特]
+  SMSwitch: [SMSwitch, SM-SWITCH, SM SWITCH]
+  Southchip: [Southchip, SOUTHCHIP, Southchip Semiconductor, 南芯, 南芯半导体, 上海南芯]
+  ST: [ST, STMicroelectronics, 意法半导体]
+  TDK: [TDK]
+  TDK-InvenSense: [TDK-InvenSense, TDK InvenSense, InvenSense, 应美盛]
+  TE: [TE, TE Connectivity, 泰科电子]
+  TechPublic: [TechPublic, TECH PUBLIC, TECH-PUBLIC, 台舟, 台州电子]
+  TI: [TI, Texas Instruments, 德州仪器]
+  Torex: [Torex, 特瑞仕]
+  Toshiba: [Toshiba, 东芝]
+  Unknown: [Unknown]
+  VBsemi: [VBsemi, VBsemi Elec, VBsemi-Elec, 微碧]
+  Vishay: [Vishay, VISHAY, 威世]
+  WCH: [WCH, 南京沁恒]
+  Worldsemi: [Worldsemi, worldsemi]
+  XFCN: [XFCN, 兴飞]
+  XINGLIGHT: [XINGLIGHT, 成兴光]
+  XINLAIYA: [XINLAIYA, 新莱亚]
+  XKB: [XKB, XKB Connection, XKB Connectivity, 中国星坤]
+  XNRUSEMI: [XNRUSEMI, 新锐]
+  XUNPU: [XUNPU, 讯普]
+  Yageo: [Yageo, 国巨]
+  YIYUAN: [YIYUAN, 怡远]
+  YTL: [YTL, 亚特联]
+  YXC: [YXC, YXC Crystal Oscillators, YXC-Crystal-Oscillators, 扬兴晶振]
+  YXT: [YXT, 益鑫通]

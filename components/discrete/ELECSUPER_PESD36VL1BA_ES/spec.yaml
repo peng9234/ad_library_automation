@@ -1,0 +1,66 @@
+schema_version: 1
+part_id: ELECSUPER_PESD36VL1BA_ES
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PESD36VL1BA-ES
+  description: 36 V bidirectional TVS diode
+  manufacturer: ElecSuper
+  mpn: PESD36VL1BA-ES
+  datasheet_file: Datasheet/Protection_ESD/PESD36VL1BA-ES_ElecSuper.pdf
+  datasheet_revision: Rev-1.5
+  datasheet_text_mode: text
+  package_variant: SOD-323
+sources:
+- {item: order and pinout, page: 2, table_or_figure: 'Table 2, Pin Configuration and Functions', note: 'Pin 1 IO1, Pin
+    2 IO2. Exact ordering and marking 2N in page 1 Table 1.'}
+- {item: mechanical dimensions, page: 5, table_or_figure: 'Dimension (SOD-323), POD(Z)', note: 'Mold E/D, package A,
+    standoff A1, terminal span E1, formed lead L1/b/c. Midpoint values where only limits are given.'}
+- {item: recommended copper, page: 6, table_or_figure: Recommended Soldering Footprint, note: 'Use hatched 0.60 mm square
+    copper, center distance 2.20 mm. The outer dashed outline is the occupied footprint marker.'}
+symbol:
+  name: ELECSUPER_PESD36VL1BA_ES
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: IO1, electrical_type: passive, side: left, group: terminals, source_page: 2}
+  - {designator: '2', name: IO2, electrical_type: passive, side: right, group: terminals, source_page: 2}
+package:
+  footprint_name: SOD323_ELECSUPER_PESD36VL1BA_ES
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 2, table_or_figure: 'Table 2, Pin Configuration and Functions',
+    note: Pin 1 on the left per Table 2. Body marking 2N is not a polarity stripe.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 1.55, nom: 1.675, max: 1.8}
+    body_width: {min: 1.2, nom: 1.3, max: 1.4}
+    body_height: {min: 0.8, nom: 0.9, max: 1}
+    standoff: {min: 0, nom: 0.07, max: 0.14}
+    lead_span_x: {min: 2.5, nom: 2.65, max: 2.8}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_length: {min: 0.25, nom: 0.325, max: 0.4}
+    lead_thickness: {min: 0.08, nom: 0.13, max: 0.18}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.1621743, y_mm: 0.0, width_mm: 0.3256516, height_mm: 0.3000002}
+      '2': {x_mm: 1.1621743, y_mm: 0.0, width_mm: 0.3256516, height_mm: 0.3000002}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 6
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.1, y_mm: 0.0, width_mm: 0.6, height_mm: 0.6, shape: rect,
+      solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+    - {designator: '2', x_mm: 1.1, y_mm: 0, width_mm: 0.6, height_mm: 0.6, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

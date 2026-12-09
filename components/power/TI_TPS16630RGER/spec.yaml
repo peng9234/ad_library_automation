@@ -1,0 +1,152 @@
+schema_version: 1
+part_id: TI_TPS16630RGER
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TPS16630RGER
+  description: 60 V, 6 A eFuse with adjustable overvoltage cutoff
+  manufacturer: Texas Instruments
+  mpn: TPS16630RGER
+  datasheet_file: Datasheet/Power/TPS16630RGER_TI.pdf
+  datasheet_revision: ZHCSIV1E
+  package_variant: RGE0024H
+sources:
+- item: Exact order code and RGE package
+  page: 35
+  table_or_figure: Package Option Addendum
+- item: Pin map and PowerPAD connection
+  page: 4
+  table_or_figure: TPS16630 RGE Package Top View
+  note: Use page 5 Pin Functions, TPS16630 VQFN column. Connect pad 25 to the ground plane and provide the separate
+    pin 8 ground connection.
+- item: Mechanical dimensions
+  page: 41
+  table_or_figure: RGE0024H Package Outline, 4219016/A
+  note: The 1.00 mm maximum is used for the 3D height envelope.
+- item: Copper land dimensions
+  page: 42
+  table_or_figure: RGE0024H Land Pattern Example, 4219016/A
+  note: 2.70 mm square exposed land. Optional PCB thermal vias are application layout features. With 0.05 mm NSMD
+    expansions, mask webs meet the project limits.
+- item: Stencil aperture locations
+  page: 43
+  table_or_figure: RGE0024H Solder Paste Example, 4219016/A
+  note: Use 2 × 2 stencil windows at 60% coverage under the project 50–70% limit.
+symbol:
+  name: TI_TPS16630RGER
+  style: ic_box
+  pins:
+  - {designator: '1', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '2', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '3', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '4', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '5', name: P_IN, electrical_type: power, side: top, group: supply, source_page: 5}
+  - {designator: '6', name: UVLO, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '7', name: OVP, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '8', name: GND, electrical_type: power, side: bottom, group: return, source_page: 5}
+  - {designator: '9', name: dVdT, electrical_type: io, side: left, group: control, source_page: 5}
+  - {designator: '10', name: ILIM, electrical_type: io, side: left, group: control, source_page: 5}
+  - {designator: '11', name: MODE, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '12', name: SHDN, electrical_type: input, side: left, group: control, source_page: 5}
+  - {designator: '13', name: IMON, electrical_type: output, side: right, group: outputs, source_page: 5}
+  - {designator: '14', name: FLT, electrical_type: open_drain, side: right, group: status, source_page: 5}
+  - {designator: '15', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '16', name: PGOOD, electrical_type: output, side: right, group: outputs, source_page: 5}
+  - {designator: '17', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 5}
+  - {designator: '18', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 5}
+  - {designator: '19', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '20', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '21', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '22', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '23', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '24', name: N.C, electrical_type: nc, side: bottom, group: unused, source_page: 5}
+  - {designator: '25', name: PowerPAD, electrical_type: power, side: bottom, group: return, source_page: 5}
+package:
+  footprint_name: VQFN50P400X400X100_25_TPS16630RGER
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at upper left
+    page: 41
+    table_or_figure: RGE0024H Package Outline
+  dimensions:
+    body_length: {min: 3.9, nom: 4.0, max: 4.1}
+    body_width: {min: 3.9, nom: 4.0, max: 4.1}
+    body_height: {nom: 1}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.28, nom: 0.38, max: 0.48}
+    lead_width: {min: 0.18, nom: 0.24, max: 0.3}
+    lead_thickness: {nom: 0.2}
+    pin_count: 24
+    thermal_pad:
+      designator: '25'
+      length: {min: 2.6, nom: 2.7, max: 2.8}
+      width: {min: 2.6, nom: 2.7, max: 2.8}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 42
+    pads:
+    - {designator: '1', x_mm: -1.9125, y_mm: 1.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '2', x_mm: -1.9125, y_mm: 0.75, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '3', x_mm: -1.9125, y_mm: 0.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '4', x_mm: -1.9125, y_mm: -0.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '5', x_mm: -1.9125, y_mm: -0.75, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '6', x_mm: -1.9125, y_mm: -1.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '7', x_mm: -1.25, y_mm: -1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '8', x_mm: -0.75, y_mm: -1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '9', x_mm: -0.25, y_mm: -1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '10', x_mm: 0.25, y_mm: -1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '11', x_mm: 0.75, y_mm: -1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '12', x_mm: 1.25, y_mm: -1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '13', x_mm: 1.9125, y_mm: -1.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '14', x_mm: 1.9125, y_mm: -0.75, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '15', x_mm: 1.9125, y_mm: -0.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '16', x_mm: 1.9125, y_mm: 0.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '17', x_mm: 1.9125, y_mm: 0.75, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '18', x_mm: 1.9125, y_mm: 1.25, width_mm: 0.58, height_mm: 0.24, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '19', x_mm: 1.25, y_mm: 1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '20', x_mm: 0.75, y_mm: 1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '21', x_mm: 0.25, y_mm: 1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '22', x_mm: -0.25, y_mm: 1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '23', x_mm: -0.75, y_mm: 1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '24', x_mm: -1.25, y_mm: 1.9125, width_mm: 0.24, height_mm: 0.58, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 42}
+    - {designator: '25', x_mm: 0, y_mm: 0, width_mm: 2.7, height_mm: 2.7, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.05, corner_radius_pct: 4}
+  model3d:
+    generator: freecad_parametric

@@ -1,0 +1,77 @@
+schema_version: 1
+part_id: LEGENDSI_LGS5145
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: LGS5145
+  description: 55 V, 1 A asynchronous buck converter
+  manufacturer: Legend-Si
+  mpn: LGS5145
+  datasheet_file: Datasheet/Power/LGS5145_Legend-Si.pdf
+  datasheet_revision: Rev.A V1.0
+  package_variant: SOT23-6
+  datasheet_url: https://www.legend-si.com/product
+sources:
+- item: Orderable device and package
+  page: 17
+  table_or_figure: Tape and Reel Information
+  note: LGS5145 is the orderable device. B6 denotes the package drawing.
+- item: Pin functions
+  page: 2
+  table_or_figure: Table 2.2
+- item: Mechanical dimensions
+  page: 15
+  table_or_figure: Package Description
+  note: Rotate the mechanical top view clockwise 90 degrees. Model height 1.25 mm combines the nominal 1.15 mm mold and the 0.10 mm standoff midpoint.
+- item: Recommended PCB lands
+  page: 16
+  table_or_figure: Example of Layout of Device Packaging Pads
+  note: 0.05 mm NSMD expansion uses the preferred positive opening allowance within the 0.07 mm maximum.
+symbol:
+  name: LEGENDSI_LGS5145
+  style: ic_box
+  pins:
+  - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '4', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '3', name: FB, electrical_type: input, side: right, group: feedback, source_page: 2}
+  - {designator: '1', name: BST, electrical_type: power, side: right, group: switch, source_page: 2}
+  - {designator: '6', name: SW, electrical_type: output, side: right, group: switch, source_page: 2}
+package:
+  footprint_name: SOT23_6_LEGENDSI_LGS5145
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 2
+    table_or_figure: Figure 2, top view
+  dimensions:
+    body_length: {min: 1.5, nom: 1.6, max: 1.7}
+    body_width: {min: 2.8, nom: 2.9, max: 3}
+    body_height: {min: 0.95, nom: 1.25, max: 1.45}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.35, nom: 0.45, max: 0.55}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_thickness: {min: 0.08, nom: 0.14, max: 0.2}
+    lead_span_x: {min: 2.6, nom: 2.8, max: 3}
+    pin_count: 6
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 16
+    pads:
+    - {designator: '1', x_mm: -1.3, y_mm: 0.95, width_mm: 1.1, height_mm: 0.6, shape: rounded_rect, corner_radius_pct: 17, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: -1.3, y_mm: 0.0, width_mm: 1.1, height_mm: 0.6, shape: rounded_rect, corner_radius_pct: 17, solder_mask_expansion_mm: 0.05}
+    - {designator: '3', x_mm: -1.3, y_mm: -0.95, width_mm: 1.1, height_mm: 0.6, shape: rounded_rect, corner_radius_pct: 17, solder_mask_expansion_mm: 0.05}
+    - {designator: '4', x_mm: 1.3, y_mm: -0.95, width_mm: 1.1, height_mm: 0.6, shape: rounded_rect, corner_radius_pct: 17, solder_mask_expansion_mm: 0.05}
+    - {designator: '5', x_mm: 1.3, y_mm: 0.0, width_mm: 1.1, height_mm: 0.6, shape: rounded_rect, corner_radius_pct: 17, solder_mask_expansion_mm: 0.05}
+    - {designator: '6', x_mm: 1.3, y_mm: 0.95, width_mm: 1.1, height_mm: 0.6, shape: rounded_rect, corner_radius_pct: 17, solder_mask_expansion_mm: 0.05}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

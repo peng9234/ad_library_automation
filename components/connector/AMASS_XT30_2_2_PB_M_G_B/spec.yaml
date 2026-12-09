@@ -1,0 +1,78 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same datum.
+# Full-feature multi-color CadQuery STEP (model3d.py) includes the keyed shroud, ribbed cavity,
+# cross-slotted bullet power contacts and square signal pins.
+schema_version: 1
+part_id: AMASS_XT30_2_2_PB_M_G_B
+category: connector
+metadata:
+  designator_prefix: "P"
+  component_type: "P:连接器"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "XT30 (2+2) / 15 A"
+  description: "XT30 2+2 straight PCB-mount male plug, gold-plated contacts and black housing"
+  manufacturer: "Amass"
+  mpn: "XT30(2+2)PB-M.G.B"
+  datasheet_file: "Datasheet/Connector_Electromechanical/XT30-2-2-PB-M.G.B_Amass.pdf"
+  datasheet_revision: "REV:A"
+  datasheet_text_mode: "visual_cad"
+  package_variant: "XT30PB(2+2)-M.G.* B black 2+2 straight PCB male plug"
+sources:
+  - item: "Visual CAD review of product identity and package dimensions"
+    page: 2
+    table_or_figure: "Product Model, Outline Drawing and Solder Tail Height"
+    note: "Amass lists family XT30PB(2+2)-M.G.* and identifies B as black. The ordering code and REV:A are supplied with the batch. The scanned pages have no visible revision marking. The outline gives 15.50 across X, 5.20 across Y and 11.30 from mating face to the power-tail tips. Subtracting the documented 2.50 tail gives an 8.80 mm body height above the PCB."
+  - item: "Visual CAD review of PCB drill centers, lead sections and copper selections"
+    page: 3
+    table_or_figure: "Installation Recommendation: side elevation and PCB Layout (Top View)"
+    note: "The centered footprint spans 15.50 across X and 5.20 across Y. The side elevation shows 13.90 along the main housing between the end features, not along Z. Power terminals are round 1.60 with recommended finished holes 1.80. The 0.60 x 0.60 marks describe square signal leads, with nominal insertion diagonal 0.848528 mm. The library uses 1.10 finished signal holes (0.251472 mm clearance) and copper diameters 2.80/1.70. The 3.10 signal tail is measured from the recessed body shoulder in the side view, and its tip is modeled about 0.25 above the power-tip plane."
+  - item: "Product naming and variant"
+    page: 1
+    table_or_figure: "Model Description of Amass Products"
+    note: "PB names the insulator specification, (2+2) the contact arrangement, M male, G gold plating and B black."
+symbol:
+  name: AMASS_XT30_2_2_PB_M_G_B
+  style: connector
+  pins:
+    - {designator: "1", name: "PWR+", electrical_type: "passive", side: "left", group: "power", source_page: 3}
+    - {designator: "2", name: "PWR-", electrical_type: "passive", side: "left", group: "power", source_page: 3}
+    - {designator: "3", name: "SIG1", electrical_type: "passive", side: "right", group: "signals", source_page: 3}
+    - {designator: "4", name: "SIG2", electrical_type: "passive", side: "right", group: "signals", source_page: 3}
+package:
+  footprint_name: PWR_XT30_2P2_R_THT_AMASS_PB_M
+  family: custom
+  mount_type: "tht"
+  pin1_quadrant: "left"
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_reference:
+    item: "Power contact mapping and PCB datum"
+    page: 3
+    table_or_figure: "PCB Layout (Top View)"
+    note: "The drawing is unnumbered. The supplied library map assigns PWR+ to the leftmost contact, PWR- to the other round contact and signals 3/4 to the top/bottom square contacts. A square copper land and the model mark identify the declared Pin 1."
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 15.5}
+    body_width: {nom: 5.2}
+    body_height: {nom: 8.8}
+    pin_count: 4
+    tht_pin_tail_length: {nom: 2.5}
+    tht_lead_diameter: {nom: 1.6}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    tht_lead_diameters:
+      "3": {nom: 0.848528}
+      "4": {nom: 0.848528}
+    pads:
+      - {designator: "1", x_mm: -4.25, y_mm: 0.0, width_mm: 2.8, height_mm: 2.8, shape: "rect", hole_mm: 1.8, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: "2", x_mm: 0.75, y_mm: 0.0, width_mm: 2.8, height_mm: 2.8, shape: "round", hole_mm: 1.8, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: "3", x_mm: 4.6, y_mm: 1.0, width_mm: 1.7, height_mm: 1.7, shape: "round", hole_mm: 1.1, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: "4", x_mm: 4.6, y_mm: -1.0, width_mm: 1.7, height_mm: 1.7, shape: "round", hole_mm: 1.1, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.13, 0.13, 0.13]

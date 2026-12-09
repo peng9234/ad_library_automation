@@ -1,0 +1,75 @@
+schema_version: 1
+part_id: SCTF_SX3B37_400F1610F30
+category: passive
+metadata:
+  designator_prefix: X
+  component_type: X:晶振
+  parameter_detail: 37.4MHz ±10ppm 16pF
+  comment: SX3B37.400F1610F30
+  description: 37.4MHz quartz crystal resonator, 3B 3225-4P
+  manufacturer: SCTF
+  mpn: SX3B37.400F1610F30
+  datasheet_file: Datasheet/Memory_Clock/SX3B37.400F1610F30_SCTF.pdf
+  datasheet_revision: 11/24/2026
+  datasheet_text_mode: visual_cad
+  package_variant: 3B 3225-4P
+sources:
+- {item: Ordering-code derivation, page: 4, table_or_figure: Part Numbering System, note: 'Visual CAD at 280 DPI. 3B is the 3225 four-pad package,
+    37.400 is MHz, F is AT fundamental, 16 is specified CL in pF, 10 is ±10 ppm, F is −40 to +85 °C, and 30 is drift in ppm. The p1 family capacitance
+    range includes 16 pF.'}
+- {item: Mechanical package dimensions and copper land pattern, page: 3, table_or_figure: '3X Dimensions, Pin Function and Solder pad layout',
+  note: Visual CAD at 280 DPI. Xtal connections are pins 1 and 3. Pin 1 is lower left. The underside drawing also shows outer wrap plating at
+    the castellations.}
+- {item: CAD seating contact and enclosure representation, page: 3, table_or_figure: '3X Dimensions, Pin Function and Solder pad layout', note: 'The
+    STEP uses a ceramic substrate, gold end terminations at Z=0, a welded rim and a metal lid. The nominal plated outlines follow the bottom view.
+    The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height, lid edge breaks and
+    added library index geometry are visual details where the manufacturer does not dimension them.'}
+symbol:
+  name: SCTF_SX3B37_400F1610F30
+  style: ic_box
+  graphic_template: crystal_4p
+  pins:
+  - {designator: '1', name: X1, electrical_type: passive, side: left, group: crystal, source_page: 3}
+  - {designator: '2', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 3}
+  - {designator: '3', name: X2, electrical_type: passive, side: right, group: crystal, source_page: 3}
+  - {designator: '4', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 3}
+package:
+  footprint_name: XTAL_3225_4P_SCTF_SX3B
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: Pin 1 location, page: 3, table_or_figure: '3X Dimensions, Pin Function and Solder pad layout', note: Pin 1 is lower left
+      in the datasheet top view.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.1, nom: 3.2, max: 3.3}
+    body_width: {min: 2.4, nom: 2.5, max: 2.6}
+    body_height: {min: 0.5, nom: 0.7, max: 0.9}
+    standoff: {nom: 0.025}
+    lead_length: {nom: 0.9}
+    lead_width: {nom: 0.8}
+    lead_thickness: {nom: 0.025}
+    pitch: {nom: 2.1}
+    pin_count: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    pads:
+    - {designator: '1', x_mm: -1.05, y_mm: -0.85, width_mm: 1.3, height_mm: 1.3, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: 1.05, y_mm: -0.85, width_mm: 1.3, height_mm: 1.3, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '3', x_mm: 1.05, y_mm: 0.85, width_mm: 1.3, height_mm: 1.3, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '4', x_mm: -1.05, y_mm: 0.85, width_mm: 1.3, height_mm: 1.3, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.84
+    - 0.79
+    - 0.65
+    lead_color:
+    - 0.78
+    - 0.53
+    - 0.2

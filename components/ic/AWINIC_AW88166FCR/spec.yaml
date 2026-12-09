@@ -1,0 +1,95 @@
+schema_version: 1
+part_id: "AWINIC_AW88166FCR"
+category: "ic"
+metadata:
+  designator_prefix: "U"
+  component_type: "U:集成电路"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "AW88166FCR"
+  description: "I2S/TDM Digital Smart K Audio Amplifier with 6.25V Boost, FCQFN-22L 2.0x2.5mm"
+  manufacturer: "Awinic"
+  mpn: "AW88166FCR"
+  datasheet_manufacturer_match: "Shanghai Awinic Technology Co., Ltd."
+  datasheet_file: "Datasheet/Analog_Logic/AW88166FCR_Awinic.pdf"
+  datasheet_revision: "V1.3"
+  package_variant: "FCQFN 2.0mmX2.5mmX0.55mm-22L"
+sources:
+  - {item: "manufacturer, revision and package designation", page: 1, table_or_figure: "FEATURES and DESCRIPTION", note: "The copyright line names Shanghai Awinic Technology Co., Ltd."}
+  - {item: "A1 orientation and pin definitions A1 through E1", page: 2, table_or_figure: "Figure 1. AW88166FCR pin diagram top view and device marking; PIN DESCRIPTION"}
+  - {item: "pin definitions E2 through F5", page: 3, table_or_figure: "PIN DESCRIPTION (continued from page 2)"}
+  - {item: "orderable part number", page: 6, table_or_figure: "ORDERING INFORMATION"}
+  - {item: "FCQFN package outline and contact dimensions", page: 45, table_or_figure: "PACKAGE DESCRIPTION, Top View, Side View and Bottom View", note: "Board top view mirrors the bottom view in Y. The 0.05 mm maximum standoff is used for the compact STEP contact and body split."}
+  - {item: "22 copper lands and solder mask", page: 46, table_or_figure: "LAND PATTERN DATA, NON SOLDER MASK DEFINED", note: "Use 0.04 mm radial mask expansion within the 0.05 mm maximum."}
+symbol:
+  name: "AWINIC_AW88166FCR"
+  style: "ic_box"
+  pins:
+    - {designator: "A1", name: "SCL", electrical_type: "input", side: "left", group: "control", source_page: 2}
+    - {designator: "A2", name: "SDA", electrical_type: "io", side: "left", group: "control", source_page: 2}
+    - {designator: "A3", name: "BCK", electrical_type: "input", side: "left", group: "audio_in", source_page: 2}
+    - {designator: "A4", name: "WCK", electrical_type: "input", side: "left", group: "audio_in", source_page: 2}
+    - {designator: "A5", name: "DATAO", electrical_type: "output", side: "right", group: "digital_out", source_page: 2}
+    - {designator: "B1", name: "DVLDO", electrical_type: "power", side: "right", group: "regulator", source_page: 2}
+    - {designator: "B5", name: "DATAI", electrical_type: "input", side: "left", group: "audio_in", source_page: 2}
+    - {designator: "C1", name: "DVDD", electrical_type: "power", side: "top", group: "supply", source_page: 2}
+    - {designator: "C5", name: "RSTN", electrical_type: "input", side: "left", group: "control", source_page: 2}
+    - {designator: "D1", name: "AD", electrical_type: "input", side: "left", group: "control", source_page: 2}
+    - {designator: "D3", name: "GND", electrical_type: "ground", side: "bottom", group: "ground", source_page: 2}
+    - {designator: "D5", name: "VBAT", electrical_type: "power", side: "top", group: "supply", source_page: 2}
+    - {designator: "E1", name: "INTN", electrical_type: "output", side: "right", group: "digital_out", source_page: 2}
+    - {designator: "E2", name: "BGND", electrical_type: "ground", side: "bottom", group: "ground", source_page: 3}
+    - {designator: "E3", name: "BGND", electrical_type: "ground", side: "bottom", group: "ground", source_page: 3}
+    - {designator: "E4", name: "PGND", electrical_type: "ground", side: "bottom", group: "ground", source_page: 3}
+    - {designator: "E5", name: "PGND", electrical_type: "ground", side: "bottom", group: "ground", source_page: 3}
+    - {designator: "F1", name: "SW", electrical_type: "io", side: "right", group: "boost", source_page: 3}
+    - {designator: "F2", name: "VBST", electrical_type: "power", side: "right", group: "boost", source_page: 3}
+    - {designator: "F3", name: "VOP", electrical_type: "output", side: "right", group: "speaker", source_page: 3}
+    - {designator: "F4", name: "PVDD", electrical_type: "power", side: "top", group: "supply", source_page: 3}
+    - {designator: "F5", name: "VON", electrical_type: "output", side: "right", group: "speaker", source_page: 3}
+package:
+  footprint_name: "FCQFN22_200X250X55_P40"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "A1 at the upper-left dot in PCB top view", page: 2, table_or_figure: "Figure 1. AW88166FCR pin diagram top view and device marking"}
+  dimensions:
+    body_length: {min: 1.95, nom: 2, max: 2.05}
+    body_width: {min: 2.45, nom: 2.5, max: 2.55}
+    body_height: {min: 0.5, nom: 0.55, max: 0.6}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.4}
+    lead_width: {min: 0.18, nom: 0.23, max: 0.28}
+    pin_count: 22
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 46
+    pads:
+      - {designator: "A1", x_mm: -0.8, y_mm: 1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "A2", x_mm: -0.4, y_mm: 1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "A3", x_mm: 0, y_mm: 1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "A4", x_mm: 0.4, y_mm: 1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "A5", x_mm: 0.8, y_mm: 1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "B1", x_mm: -0.8, y_mm: 0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "B5", x_mm: 0.8, y_mm: 0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "C1", x_mm: -0.8, y_mm: 0.2, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "C5", x_mm: 0.8, y_mm: 0.2, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "D1", x_mm: -0.8, y_mm: -0.2, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "D3", x_mm: 0, y_mm: -0.2, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "D5", x_mm: 0.8, y_mm: -0.2, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "E1", x_mm: -0.8, y_mm: -0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "E2", x_mm: -0.4, y_mm: -0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "E3", x_mm: 0, y_mm: -0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "E4", x_mm: 0.4, y_mm: -0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "E5", x_mm: 0.8, y_mm: -0.6, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "F1", x_mm: -0.8, y_mm: -1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "F2", x_mm: -0.4, y_mm: -1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "F3", x_mm: 0, y_mm: -1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "F4", x_mm: 0.4, y_mm: -1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+      - {designator: "F5", x_mm: 0.8, y_mm: -1, width_mm: 0.23, height_mm: 0.23, shape: "round", solder_mask_expansion_mm: 0.04, paste_mask_expansion_mm: 0}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

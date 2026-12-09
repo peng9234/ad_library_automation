@@ -1,0 +1,70 @@
+schema_version: 1
+part_id: LITEON_LTV_357T_C
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: LTV-357T-C
+  description: Phototransistor optocoupler, CTR rank C (200–400%), mini-flat SOP-4
+  manufacturer: Lite-On Technology Corporation
+  mpn: LTV-357T-C
+  datasheet_file: Datasheet/Interface_Comm/LTV-357T-C_Lite-On.pdf
+  datasheet_revision: August 5, 2013
+  datasheet_text_mode: text
+  datasheet_manufacturer_match: Lite-On Technology Corporation
+  datasheet_mpn_match: LTV-357T
+  package_variant: LTV-357T
+sources:
+- {item: series identity and document revision, page: 1, table_or_figure: Features and Part No. footer, note: 'Manufacturer revision
+    is printed as Rev.-, August 5, 2013.'}
+- {item: visual review of molded outline and terminal assignment, page: 2, table_or_figure: Outline Dimensions and Pin No. and Internal
+    Connection Diagram, note: 'Clockwise 90-degree rotation places pin 1 upper left. Molded thickness is 2.00 ±0.20 mm. CAD uses
+    0.10 mm nominal body clearance, 0.50 mm foot contact length and the 5.30 mm shoulder span to reproduce the drawn profile; clearance
+    and foot length are undimensioned local features.'}
+- {item: CTR bin identity, page: 6, table_or_figure: Rank Table of Current Transfer Ratio CTR, note: LTV-357T rank C is 200–400%
+    at IF=5 mA and VCE=5 V.}
+- {item: visual review of manufacturer copper, page: 11, table_or_figure: Recommended Foot Print Patterns (Mount Pad), note: 'Rotate
+    with the package. Lands are 1.00 mm along the lead span by 0.80 mm, on ±3.25 mm X centers and ±1.27 mm Y centers.'}
+symbol:
+  name: LITEON_LTV_357T_C
+  style: ic_box
+  pins:
+  - {designator: '1', name: Anode, electrical_type: passive, side: left, group: led, source_page: 2}
+  - {designator: '2', name: Cathode, electrical_type: passive, side: left, group: led, source_page: 2}
+  - {designator: '4', name: Collector, electrical_type: passive, side: right, group: phototransistor, source_page: 2}
+  - {designator: '3', name: Emitter, electrical_type: passive, side: right, group: phototransistor, source_page: 2}
+package:
+  footprint_name: SOP254P700X210-4N_LTV357T
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference: {item: molded circular pin 1 index, page: 2, table_or_figure: 'Outline Dimensions, LTV-357T top view'}
+  dimensions:
+    body_length: {min: 4.2, nom: 4.4, max: 4.6}
+    body_width: {min: 3.55, nom: 3.85, max: 4.15}
+    body_height: {nom: 2.1}
+    standoff: {nom: 0.1}
+    pitch: {min: 2.29, nom: 2.54, max: 2.79}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_length: {nom: 0.5}
+    lead_thickness: {min: 0.15, nom: 0.2, max: 0.25}
+    pin_count: 4
+    lead_span_x: {min: 6.3, nom: 7, max: 7.2}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 11
+    pads:
+    - {designator: '1', x_mm: -3.25, y_mm: 1.27, width_mm: 1, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '2', x_mm: -3.25, y_mm: -1.27, width_mm: 1, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '3', x_mm: 3.25, y_mm: -1.27, width_mm: 1, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '4', x_mm: 3.25, y_mm: 1.27, width_mm: 1, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

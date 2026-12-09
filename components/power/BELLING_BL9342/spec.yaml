@@ -1,0 +1,62 @@
+schema_version: 1
+part_id: BELLING_BL9342
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: BL9342
+  description: 40 V 600 mA 1.8 MHz asynchronous buck regulator, SOT23-6L
+  manufacturer: Shanghai Belling
+  mpn: BL9342
+  datasheet_file: Datasheet/Power/BL9342_Belling.pdf
+  datasheet_revision: V1.3
+  datasheet_manufacturer_match: belling.com.cn
+  package_variant: SOT23-6L
+sources:
+- {item: manufacturer model and package selection, page: 1, table_or_figure: Overview and Features, note: 'This revision identifies
+    BL9342 in SOT23-6L. Belling also lists the unsuffixed order model at https://mall.belling.com.cn/index/index/product_info.html?id=278.'}
+- {item: pin functions, page: 4, table_or_figure: 管脚功能}
+- {item: mechanical dimensions for IPC lands, page: 9, table_or_figure: 封装尺寸 / SOT23-6L, note: Orient the three-terminal rows on
+    the left and right. The 0.95 mm lead pitch is basic. Total nominal height is the 1.10 mm molded height plus the 0.075 mm nominal
+    standoff.}
+- {item: packaging, page: 10, table_or_figure: 编带信息, note: 'SOT23-6L, 3000 units per reel.'}
+symbol:
+  name: BELLING_BL9342
+  style: ic_box
+  pins:
+  - {designator: '1', name: BST, electrical_type: power, side: top, group: bootstrap, source_page: 4}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 4}
+  - {designator: '3', name: FB, electrical_type: input, side: right, group: feedback, source_page: 4}
+  - {designator: '4', name: EN, electrical_type: input, side: left, group: control, source_page: 4}
+  - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '6', name: SW, electrical_type: output, side: right, group: switch, source_page: 4}
+package:
+  footprint_name: SOT95P280X322X135-6N_BL9342
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 upper left after rotation, page: 2, table_or_figure: 外形图和丝印说明}
+  dimensions:
+    body_length: {min: 1.3, nom: 1.6, max: 1.9}
+    body_width: {min: 2.62, nom: 2.92, max: 3.22}
+    body_height: {min: 1.0, nom: 1.175, max: 1.35}
+    standoff: {min: 0, nom: 0.075, max: 0.15}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.45, max: 0.6}
+    lead_width: {min: 0.2, nom: 0.4, max: 0.6}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.3}
+    lead_span_x: {min: 2.5, nom: 2.8, max: 3.1}
+    pin_count: 6
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: PDF page 9 gives the mechanical outline only. Use IPC-7351B Table 3-2 Density B with fabrication
+      tolerance F=0.10 mm, placement tolerance P=0.05 mm, and RSS combination with the quoted package tolerances on lead span,
+      lead length and lead width.
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

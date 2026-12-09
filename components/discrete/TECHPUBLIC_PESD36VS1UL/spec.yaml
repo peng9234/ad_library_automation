@@ -1,0 +1,76 @@
+schema_version: 1
+part_id: TECHPUBLIC_PESD36VS1UL
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PESD36VS1UL
+  description: 36 V unidirectional TVS diode
+  manufacturer: Tech Public
+  mpn: PESD36VS1UL
+  datasheet_file: Datasheet/Protection_ESD/PESD36VS1UL_TechPublic.pdf
+  datasheet_revision: '2024-01-10'
+  datasheet_text_mode: visual_cad
+  package_variant: DFN1006-2
+sources:
+- {item: order and pinout, page: 1, table_or_figure: Title and Dimensions and Pin Configuration, note: '280 DPI visual
+    CAD. Cathode connects to the clipped terminal; assigned 1 in the top view, other end 2. Body code DS.'}
+- {item: mechanical dimensions and recommended copper, page: 4, table_or_figure: DFN1006-2 Package Outline Drawing and
+    Suggested Land Pattern, note: '280 DPI visual CAD. D/E/A give body, A1/c the standoff/lead section, e/L/b the bottom
+    contacts; h=0.12 mm on the cathode. Rotate the land pattern to X: Y1 by X, centers at +/-Y3/2.'}
+- {item: revision traceability, page: 1, table_or_figure: Datasheet title, note: No printed revision. Date is the PDF
+    creation date.}
+symbol:
+  name: TECHPUBLIC_PESD36VS1UL
+  style: two_pin_passive
+  graphic_template: tvs_uni
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: DFN1006_2_TECHPUBLIC_PESD36VS1UL
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: Title and Dimensions and Pin Configuration,
+    note: Left end in PCB top view; cathode band is a CAD orientation cue for the drawn clipped cathode.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 0.95, nom: 1, max: 1.05}
+    body_width: {min: 0.55, nom: 0.6, max: 0.65}
+    body_height: {min: 0.45, nom: 0.5, max: 0.55}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.65}
+    lead_width: {min: 0.45, nom: 0.5, max: 0.55}
+    lead_length: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {min: 0.12, nom: 0.15, max: 0.18}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.325, y_mm: 0.0, width_mm: 0.25, height_mm: 0.5}
+      '2': {x_mm: 0.325, y_mm: 0.0, width_mm: 0.25, height_mm: 0.5}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.4, y_mm: 0.0, width_mm: 0.5, height_mm: 0.6, shape: rect,
+      solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+    - {designator: '2', x_mm: 0.4, y_mm: 0, width_mm: 0.5, height_mm: 0.6, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -0.39
+      - -0.24
+      - 0.488
+      size_mm:
+      - 0.08
+      - 0.48
+      - 0.012

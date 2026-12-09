@@ -1,0 +1,78 @@
+# PCB top view in millimetres, with the 7.70 x 8.50 mm housing centered at (0, 0).
+# Both solder feet per pole share the same pad designator ('1' or '2') for direct AD23 net binding.
+schema_version: 1
+part_id: JILN_JL212V_SMT_35002BP1
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 2P / 3.50 mm SMT
+  description: 2-pole 3.50 mm vertical SMT spring terminal block, dual solder pads per pole
+  manufacturer: JILN
+  mpn: JL212V-SMT-35002BP1
+  datasheet_file: Datasheet/Connector_Electromechanical/JL212V-SMT-35002BP1_JILN.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: JL212V-SMT-350XXBP1, 2P, black, tube+cap
+sources:
+  - item: Package dimensions, ordering code and visual review of drawing identity
+    page: 1
+    table_or_figure: JL212V-SMT-350XXBP1 Rev A (22.5.30) outline views and Ordering Information
+    note: Visual review confirms DONGGUAN JINLING ELECTRONIC CO., LTD (JILN), PART NO. JL212V-SMT-350XXBP1, Rev A (22.5.30). For N=2 poles, body length is 3.5*(2-1)+4.2 = 7.70 mm, body depth is 8.50 mm, molded body height is 12.30 mm and total height with pusher is 13.80 mm. Lead width is 0.80 mm, thickness is 0.40 mm, outer lead span is 10.50 mm (1.10 mm past +Y edge, 0.90 mm past -Y edge), inner heel gap is 5.15 mm (foot length 2.675 mm).
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: PCB LAYOUT
+    note: PCB LAYOUT specifies 3.50 mm pitch (2.10 mm from body ends), 11.90 mm outer pad-to-pad Y span, and two rectangular pads per pole. Vector measurement of the 1:1 CAD PCB LAYOUT (scale 6.8914 pt/mm from 3.50 mm pitch = 24.12 pt and 0.80 mm lead = 5.52 pt) gives pad size 1.60 by 4.00 mm with 3.90 mm inner gap, centered at Y=+4.05 and Y=-3.85 mm relative to the 8.50 mm housing center (matching the 10.50 mm lead span center Y=+0.10 mm with 0.0375 mm contact-to-pad alignment).
+symbol:
+  name: JILN_JL212V_SMT_35002BP1
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: TERM_350_2P_V_SMT_JILN_JL212V
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: PCB LAYOUT
+    note: Pole 1 is assigned to the leftmost column (X=-1.75 mm), with the longer +1.10 mm overhang row on the +Y side.
+  polarity_mark_required: true
+  body_center_mm: [0.0, 0.0]
+  component_center_mm: [0.0, 0.10]
+  dimensions:
+    body_length: {nom: 7.70}
+    body_width: {nom: 8.50}
+    body_height: {nom: 13.80}
+    lead_span_y: {nom: 10.50}
+    lead_length: {nom: 2.675}
+    lead_width: {nom: 0.80}
+    lead_thickness: {nom: 0.40}
+    pitch: {nom: 3.50}
+    pin_count: 2
+    rows: 1
+    cols: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: multiple_pads, designator: '1', pad_designators: ['1'], reason: Two SMT solder pads per pole numbered 1 for direct AD23 net binding per p1 PCB LAYOUT}
+      - {kind: multiple_pads, designator: '2', pad_designators: ['2'], reason: Two SMT solder pads per pole numbered 2 for direct AD23 net binding per p1 PCB LAYOUT}
+    pads:
+      - {designator: '1', x_mm: -1.75, y_mm: 4.05, width_mm: 1.60, height_mm: 4.00, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '1', x_mm: -1.75, y_mm: -3.85, width_mm: 1.60, height_mm: 4.00, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 1.75, y_mm: 4.05, width_mm: 1.60, height_mm: 4.00, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 1.75, y_mm: -3.85, width_mm: 1.60, height_mm: 4.00, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.22, 0.22, 0.22]

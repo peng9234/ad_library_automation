@@ -1,0 +1,81 @@
+schema_version: 1
+part_id: VISHAY_VS_30BQ060_M3_9AT
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: VS-30BQ060-M3/9AT
+  description: 60 V 3 A high-performance Schottky rectifier, DO-214AB (SMC)
+  manufacturer: Vishay Semiconductors
+  mpn: VS-30BQ060-M3/9AT
+  datasheet_file: Datasheet/Discrete_Passive/VS-30BQ060-M3-9AT_Vishay.pdf
+  datasheet_revision: 'Revision: 13-Sep-10'
+  package_variant: DO-214AB (SMC)
+sources:
+- item: device and datasheet revision
+  page: 1
+  table_or_figure: Primary Characteristics and document 93330 footer
+- item: exact order code
+  page: 5
+  table_or_figure: Ordering Information Table
+  note: The slash before 9AT is the vendor order spelling. The input filename uses a hyphen.
+- item: mechanical package and polarity
+  page: 6
+  table_or_figure: Document 95402 Outline Dimensions, DO-214AB (SMC)
+  note: Mechanical document revision 09-Jul-10, printed page 1. CAD foot length 1.2415 mm and inside bend radius 0.060 mm.
+- item: recommended copper
+  page: 6
+  table_or_figure: Mounting Pad Layout
+  note: Use the 8.13 mm reference overall span and 4.69 mm maximum gap, giving 1.72 mm pad length. Use the 3.20 mm minimum
+    pad width.
+symbol:
+  name: VISHAY_VS_30BQ060_M3_9AT
+  style: two_pin_passive
+  graphic_template: diode_schottky
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 6}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 6}
+package:
+  footprint_name: DO214AB_SMC_VISHAY_VS30BQ060M39AT
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 6.6, nom: 6.855, max: 7.11}
+    body_width: {min: 5.59, nom: 5.905, max: 6.22}
+    body_height: {min: 2.06, nom: 2.34, max: 2.62}
+    standoff: {min: 0, nom: 0.1, max: 0.2}
+    lead_span_x: {min: 7.75, nom: 7.94, max: 8.13}
+    lead_width: {min: 2.9, nom: 3.05, max: 3.2}
+    lead_length: {min: 0.76, nom: 1.2415, max: 1.52}
+    lead_thickness: {min: 0.152, nom: 0.2285, max: 0.305}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    include_reference_outline: false
+    source_page: 6
+    pads:
+    - {designator: '1', x_mm: -3.205, y_mm: 0, width_mm: 1.72, height_mm: 3.2, shape: rect}
+    - {designator: '2', x_mm: 3.205, y_mm: 0, width_mm: 1.72, height_mm: 3.2, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -2.68
+      - -2.71
+      - 2.325
+      size_mm:
+      - 0.35
+      - 5.42
+      - 0.015
+  pin1_reference:
+    item: Pin 1 reference
+    page: 6
+    table_or_figure: Outline Dimensions, Cathode band
+    note: The band is the cathode. The library uses 1=K and 2=A.

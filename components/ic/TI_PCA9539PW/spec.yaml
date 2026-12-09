@@ -1,0 +1,135 @@
+schema_version: 1
+part_id: TI_PCA9539PW
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PCA9539PW
+  description: 16-bit I2C/SMBus I/O expander with interrupt and reset, TSSOP-24
+  manufacturer: Texas Instruments
+  mpn: PCA9539PW
+  datasheet_file: Datasheet/Interface_Comm/PCA9539PW_TI.pdf
+  datasheet_revision: SCPS130H
+  datasheet_text_mode: text
+  datasheet_manufacturer_match: Texas Instruments
+  datasheet_mpn_match: null
+  package_variant: PW0024A
+  datasheet_url: https://www.ti.com/lit/ds/symlink/pca9539.pdf
+sources:
+- {item: 'device family, revision, and PW package', page: 1, table_or_figure: 'Title, revision header and Device Information'}
+- {item: PW pinout, page: 4, table_or_figure: 'DB, DBQ, DGV, DW, or PW Package Top View; Table 5-1', note: INT and RESET are active
+    low.}
+- {item: PW drawing code and order-code context, page: 30, table_or_figure: 'Package Option Addendum, Packaging Information', note: The
+    local addendum lists current reel code PCA9539PWR. TI product discontinuance notice 20210315002.3 independently identifies historical
+    tube code PCA9539PW and lists PCA9539PWR as its replacement. https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5343/PCN20210315002.3.pdf}
+- {item: body and terminal dimensions, page: 36, table_or_figure: 'PW0024A Package Outline, 4220208/A', note: Drawing gives 1.20
+    mm maximum height; 1.05 mm is the CAD nominal.}
+- {item: copper and mask, page: 37, table_or_figure: 'PW0024A Example Board Layout, 4220208/A',
+    note: Native 22% rounded-rectangle setting gives R0.0495 mm for the drawing R0.05 mm.}
+- {item: peripheral paste, page: 38, table_or_figure: 'PW0024A Example Stencil Design, 4220208/A'}
+symbol:
+  name: TI_PCA9539PW
+  style: ic_box
+  pins:
+  - {designator: '24', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '12', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+  - {designator: '21', name: A0, electrical_type: input, side: left, group: address, source_page: 4}
+  - {designator: '2', name: A1, electrical_type: input, side: left, group: address, source_page: 4}
+  - {designator: '3', name: R\E\S\E\T\, electrical_type: input, side: left, group: reset, source_page: 4}
+  - {designator: '22', name: SCL, electrical_type: input, side: left, group: host, source_page: 4}
+  - {designator: '23', name: SDA, electrical_type: io, side: left, group: host, source_page: 4}
+  - {designator: '1', name: I\N\T\, electrical_type: open_drain, side: right, group: interrupt, source_page: 4}
+  - {designator: '4', name: P00, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '5', name: P01, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '6', name: P02, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '7', name: P03, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '8', name: P04, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '9', name: P05, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '10', name: P06, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '11', name: P07, electrical_type: io, side: right, group: port_0, source_page: 4}
+  - {designator: '13', name: P10, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '14', name: P11, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '15', name: P12, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '16', name: P13, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '17', name: P14, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '18', name: P15, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '19', name: P16, electrical_type: io, side: right, group: port_1, source_page: 4}
+  - {designator: '20', name: P17, electrical_type: io, side: right, group: port_1, source_page: 4}
+package:
+  footprint_name: SOP65P640X120-24N_PCA9539PW
+  family: soic
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference: {item: pin 1 index area, page: 36, table_or_figure: PW0024A Package Outline}
+  dimensions:
+    body_length: {min: 4.3, nom: 4.4, max: 4.5}
+    body_width: {min: 7.7, nom: 7.8, max: 7.9}
+    body_height: {nom: 1.05}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    pitch: {nom: 0.65}
+    lead_width: {min: 0.19, nom: 0.245, max: 0.3}
+    lead_length: {min: 0.5, nom: 0.625, max: 0.75}
+    lead_thickness: {nom: 0.15}
+    pin_count: 24
+    lead_span_x: {min: 6.2, nom: 6.4, max: 6.6}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 37
+    pads:
+    - {designator: '1', x_mm: -2.9, y_mm: 3.575, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '2', x_mm: -2.9, y_mm: 2.925, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '3', x_mm: -2.9, y_mm: 2.275, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '4', x_mm: -2.9, y_mm: 1.625, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '5', x_mm: -2.9, y_mm: 0.975, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '6', x_mm: -2.9, y_mm: 0.325, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '7', x_mm: -2.9, y_mm: -0.325, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '8', x_mm: -2.9, y_mm: -0.975, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '9', x_mm: -2.9, y_mm: -1.625, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '10', x_mm: -2.9, y_mm: -2.275, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '11', x_mm: -2.9, y_mm: -2.925, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '12', x_mm: -2.9, y_mm: -3.575, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '13', x_mm: 2.9, y_mm: -3.575, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '14', x_mm: 2.9, y_mm: -2.925, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '15', x_mm: 2.9, y_mm: -2.275, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '16', x_mm: 2.9, y_mm: -1.625, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '17', x_mm: 2.9, y_mm: -0.975, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '18', x_mm: 2.9, y_mm: -0.325, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '19', x_mm: 2.9, y_mm: 0.325, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '20', x_mm: 2.9, y_mm: 0.975, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '21', x_mm: 2.9, y_mm: 1.625, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '22', x_mm: 2.9, y_mm: 2.275, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '23', x_mm: 2.9, y_mm: 2.925, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    - {designator: '24', x_mm: 2.9, y_mm: 3.575, width_mm: 1.5, height_mm: 0.45, shape: rounded_rect, corner_radius_pct: 22,
+      solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

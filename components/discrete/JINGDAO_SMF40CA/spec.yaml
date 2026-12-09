@@ -1,0 +1,77 @@
+schema_version: 1
+part_id: JINGDAO_SMF40CA
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 40V 200W 64.5V bidirectional
+  do_not_populate: 否
+  comment: SMF40CA
+  description: 40 V VRWM bidirectional TVS diode, 200 W at 10/1000 us, SOD-123FL
+  manufacturer: Jingdao
+  mpn: SMF40CA
+  datasheet_file: Datasheet/Protection_ESD/SMF40CA_Jingdao.pdf
+  datasheet_revision: '2020.10'
+  datasheet_text_mode: text
+  package_variant: SOD-123FL
+sources:
+- item: MPN and electrical ratings
+  page: 2
+  table_or_figure: Electrical Characteristics, Bi-direction row
+  note: SMF40CA is bidirectional. VRWM 40 V, maximum VC 64.5 V at IPP 3.1 A.
+- item: pulse power
+  page: 1
+  table_or_figure: Maximum Ratings
+  note: 200 W for the 10/1000 us waveform.
+- item: mechanical package and terminals
+  page: 4
+  table_or_figure: SOD-123FL outline
+  note: Use A/D/E for seated height and body X/Y, HE/e/g/C for terminal span, width, length and thickness. Use the stated
+    7 degree mold draft. CAD uses the 3.80 mm span limit and 0.70 mm contact-length limit, placing the contact at 1.55
+    mm relative to the 1.60 mm land center. The top perimeter edge break is an undimensioned CAD detail.
+- item: recommended copper
+  page: 4
+  table_or_figure: Recommended mounting pad size
+  note: Identical 1.20 by 1.20 mm copper extents at 2.00 mm inner gap, centers ±1.60 mm. The series drawing has undimensioned
+    corner cuts on the left. Both CA pads use the same rectangular extent.
+symbol:
+  name: JINGDAO_SMF40CA
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 2}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 2}
+package:
+  footprint_name: SOD123FL_JINGDAO_SMF40CA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 2.6, nom: 2.75, max: 2.9}
+    body_width: {min: 1.7, nom: 1.8, max: 1.9}
+    body_height: {min: 0.9, nom: 1.0, max: 1.1}
+    lead_span_x: {min: 3.5, nom: 3.8, max: 3.8}
+    lead_width: {min: 0.8, nom: 0.95, max: 1.1}
+    lead_length: {min: 0.7, nom: 0.7, max: 0.9}
+    lead_thickness: {min: 0.12, nom: 0.16, max: 0.2}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.6, y_mm: 0, width_mm: 1.2, height_mm: 1.2, shape: rect}
+    - {designator: '2', x_mm: 1.6, y_mm: 0, width_mm: 1.2, height_mm: 1.2, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: symmetric terminal numbering
+    page: 2
+    table_or_figure: Electrical Characteristics, Bi-direction row
+    note: Both terminals are electrically interchangeable. Library pin 1 is on the left.

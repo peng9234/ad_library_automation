@@ -1,0 +1,86 @@
+schema_version: 1
+part_id: "TI_TLV9062IDSGR"
+category: "ic"
+metadata:
+  designator_prefix: "U"
+  component_type: "U:集成电路"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "TLV9062IDSGR"
+  description: "Dual 10MHz 1.8V-5.5V RRIO CMOS Operational Amplifier, WSON-8 (DSG)"
+  manufacturer: "Texas Instruments"
+  mpn: "TLV9062IDSGR"
+  datasheet_file: "Datasheet/Analog_Logic/TLV906x_TI.pdf"
+  datasheet_revision: "ZHCSGC0N"
+  package_variant: "DSG0008A"
+sources:
+  - {item: "pin functions and exposed-pad connection", page: 6, table_or_figure: "Figure 5-7 (Note A) and Table 5-3", note: "Connect thermal pad 9 to V-."}
+  - {item: "orderable part and DSG package code", page: 36, table_or_figure: "PACKAGE OPTION ADDENDUM, PACKAGING INFORMATION"}
+  - {item: "WSON package outline and exposed terminal dimensions", page: 86, table_or_figure: "DSG0008A PACKAGE OUTLINE, 4218900/E", note: "Thermal-pad length is X (0.9 +/- 0.1 mm); width is Y (1.6 +/- 0.1 mm)."}
+  - {item: "copper land pattern and solder mask", page: 87, table_or_figure: "DSG0008A LAND PATTERN EXAMPLE, 4218900/E", note: "The example shows optional thermal vias. The pads use 0.05 mm NSMD expansion."}
+  - {item: "two-window exposed pad stencil", page: 88, table_or_figure: "DSG0008A SOLDER PASTE EXAMPLE, 4218900/E", note: "TI labels the example 87% coverage with 0.90 x 0.70 mm windows at Y = +/-0.45 mm. Keep TI's centers; use 0.90 x 0.54 mm windows for about 67.6% coverage under the project 50-70% limit."}
+symbol:
+  name: "TI_TLV9062IDSGR"
+  style: "ic_box"
+  pins:
+    - {designator: "1", name: "OUT1", electrical_type: "output", side: "right", group: "outputs", source_page: 6}
+    - {designator: "2", name: "IN1-", electrical_type: "input", side: "left", group: "inputs", source_page: 6}
+    - {designator: "3", name: "IN1+", electrical_type: "input", side: "left", group: "inputs", source_page: 6}
+    - {designator: "4", name: "V-", electrical_type: "power", side: "bottom", group: "return", source_page: 6}
+    - {designator: "5", name: "IN2+", electrical_type: "input", side: "left", group: "inputs", source_page: 6}
+    - {designator: "6", name: "IN2-", electrical_type: "input", side: "left", group: "inputs", source_page: 6}
+    - {designator: "7", name: "OUT2", electrical_type: "output", side: "right", group: "outputs", source_page: 6}
+    - {designator: "8", name: "V+", electrical_type: "power", side: "top", group: "supply", source_page: 6}
+    - {designator: "9", name: "EP", electrical_type: "power", side: "bottom", group: "return", source_page: 6}
+package:
+  footprint_name: "WSON50P200X200X80-9N"
+  family: "dfn"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "upper-left terminal 1 and mold index area", page: 86, table_or_figure: "DSG0008A PACKAGE OUTLINE, 4218900/E"}
+  dimensions:
+    body_length: {min: 1.9, nom: 2, max: 2.1}
+    body_width: {min: 1.9, nom: 2, max: 2.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_width: {min: 0.18, nom: 0.25, max: 0.32}
+    lead_length: {min: 0.2, nom: 0.3, max: 0.4}
+    lead_thickness: {nom: 0.1}
+    thermal_pad:
+      designator: "9"
+      length: {min: 0.8, nom: 0.9, max: 1}
+      width: {min: 1.5, nom: 1.6, max: 1.7}
+      paste_coverage: 67.6
+      paste_grid: [2, 1]
+    pin_count: 8
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 87
+    pads:
+      - {designator: "1", x_mm: -0.95, y_mm: 0.75, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "2", x_mm: -0.95, y_mm: 0.25, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "3", x_mm: -0.95, y_mm: -0.25, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "4", x_mm: -0.95, y_mm: -0.75, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "5", x_mm: 0.95, y_mm: -0.75, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "6", x_mm: 0.95, y_mm: -0.25, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "7", x_mm: 0.95, y_mm: 0.25, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - {designator: "8", x_mm: 0.95, y_mm: 0.75, width_mm: 0.5, height_mm: 0.25, shape: "rounded_rect", corner_radius_pct: 40, solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0}
+      - designator: "9"
+        x_mm: 0
+        y_mm: 0
+        width_mm: 0.9
+        height_mm: 1.6
+        shape: "rounded_rect"
+        corner_radius_pct: 11
+        solder_mask_expansion_mm: 0.05
+        paste_mask_expansion_mm: 0
+        paste_mask_enabled: false
+        paste_windows:
+          - {x_mm: 0, y_mm: 0.45, width_mm: 0.9, height_mm: 0.54}
+          - {x_mm: 0, y_mm: -0.45, width_mm: 0.9, height_mm: 0.54}
+    include_reference_outline: false
+  model3d:
+    generator: "freecad_parametric"

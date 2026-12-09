@@ -1,0 +1,141 @@
+schema_version: 1
+part_id: INFINEON_BSC030N08NS5
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: BSC030N08NS5
+  description: 80 V 3.0 mOhm N-channel OptiMOS 5 power MOSFET, PG-TDSON-8
+  manufacturer: Infineon Technologies
+  mpn: BSC030N08NS5
+  datasheet_file: Datasheet/Discrete_Passive/BSC030N08NS5_Infineon.pdf
+  datasheet_revision: Rev. 2.3
+  datasheet_text_mode: text
+  package_variant: PG-TDSON-8
+  datasheet_manufacturer_match: Infineon
+sources:
+- item: orderable part and electrical pinout
+  page: 1
+  table_or_figure: Package photos, circuit and ordering table
+  note: S=1/2/3, G=4 and D=5/6/7/8 plus the exposed underside. The four drain fingers share the exposed leadframe.
+    Symbol pin 5 represents that common drain and maps by number to the single recommended PCB drain land.
+- item: mechanical and seating dimensions
+  page: 10
+  table_or_figure: Figure 1, Z8B00003332 rev. 07, 06.06.2019
+  note: D/E/A are molded X/Y and seated Z, A1 is leadframe thickness and mold-base height. Physical seating metal
+    is D1=4.25 mm wide and E2=4.105 mm long including drain fingers. E1=6.30 and L=0.574 give the source/gate
+    contact centers at Y=-2.863. D2=0.13 per side gives 5.335 mm overall X; lateral tie bars are shown separately
+    from the seating outline.
+- item: recommended copper and paste
+  page: 12
+  table_or_figure: 'Figure 3: Outline Boardpads (TDSON-8)'
+  note: X pitch 1.27 mm; lower copper lands 0.50 x 0.925 at Y=-2.863. Unified drain copper extends from Y=-1.130
+    to +3.325. Figure 3 vector edges calibrated with the 1.27 mm pitch give 4.40 mm width. The four outlined drain
+    finger seats lie on this copper. Paste follows the right-hand drawing with four 1.50 mm squares, four 0.50
+    x 0.75 mm upper windows and 0.40 x 0.825 mm lower apertures. Drain paste on copper is 10.50/19.602=53.566%.
+symbol:
+  name: INFINEON_BSC030N08NS5
+  style: discrete
+  graphic_template: mosfet_n
+  pins:
+  - {designator: '1', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '2', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '3', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '4', name: G, electrical_type: input, side: left, group: gate, source_page: 1}
+  - {designator: '5', name: D, electrical_type: passive, side: top, group: drain, source_page: 1}
+package:
+  footprint_name: PG_TDSON8_INFINEON_BSC030N08NS5
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1 viewed from the marking side
+    page: 10
+    table_or_figure: 'Figure 1: top view, index marking'
+    note: Pins 1-4 run left to right along the lower edge. Pins 8-5 run left to right along the upper edge. The
+      circular index is on the lower left.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.8, nom: 5.075, max: 5.35}
+    body_width: {min: 5.7, nom: 5.9, max: 6.1}
+    body_height: {min: 0.9, nom: 1.05, max: 1.2}
+    standoff: {min: 0.15, nom: 0.25, max: 0.35}
+    pitch: {nom: 1.27}
+    lead_width: {min: 0.34, nom: 0.44, max: 0.54}
+    lead_length: {min: 0.45, nom: 0.574, max: 0.71}
+    lead_span_x: {min: 4.86, nom: 5.335, max: 5.81}
+    lead_span_y: {min: 5.9, nom: 6.3, max: 6.42}
+    lead_thickness: {min: 0.15, nom: 0.25, max: 0.35}
+    pin_count: 8
+    thermal_pad:
+      designator: '5'
+      length: 4.25
+      width: 4.105
+      paste_coverage: 53.566
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 12
+    include_reference_outline: false
+    pads:
+    - designator: '1'
+      x_mm: -1.905
+      y_mm: -2.863
+      width_mm: 0.5
+      height_mm: 0.925
+      shape: rect
+      paste_windows:
+      - {x_mm: -1.905, y_mm: -2.863, width_mm: 0.4, height_mm: 0.825}
+      paste_mask_enabled: false
+    - designator: '2'
+      x_mm: -0.635
+      y_mm: -2.863
+      width_mm: 0.5
+      height_mm: 0.925
+      shape: rect
+      paste_windows:
+      - {x_mm: -0.635, y_mm: -2.863, width_mm: 0.4, height_mm: 0.825}
+      paste_mask_enabled: false
+    - designator: '3'
+      x_mm: 0.635
+      y_mm: -2.863
+      width_mm: 0.5
+      height_mm: 0.925
+      shape: rect
+      paste_windows:
+      - {x_mm: 0.635, y_mm: -2.863, width_mm: 0.4, height_mm: 0.825}
+      paste_mask_enabled: false
+    - designator: '4'
+      x_mm: 1.905
+      y_mm: -2.863
+      width_mm: 0.5
+      height_mm: 0.925
+      shape: rect
+      paste_windows:
+      - {x_mm: 1.905, y_mm: -2.863, width_mm: 0.4, height_mm: 0.825}
+      paste_mask_enabled: false
+    - designator: '5'
+      x_mm: 0
+      y_mm: 1.0975
+      width_mm: 4.4
+      height_mm: 4.455
+      shape: rect
+      paste_windows:
+      - {x_mm: -0.85, y_mm: -0.125, width_mm: 1.5, height_mm: 1.5}
+      - {x_mm: 0.85, y_mm: -0.125, width_mm: 1.5, height_mm: 1.5}
+      - {x_mm: -0.85, y_mm: 1.575, width_mm: 1.5, height_mm: 1.5}
+      - {x_mm: 0.85, y_mm: 1.575, width_mm: 1.5, height_mm: 1.5}
+      - {x_mm: -1.905, y_mm: 2.9, width_mm: 0.5, height_mm: 0.75}
+      - {x_mm: -0.635, y_mm: 2.9, width_mm: 0.5, height_mm: 0.75}
+      - {x_mm: 0.635, y_mm: 2.9, width_mm: 0.5, height_mm: 0.75}
+      - {x_mm: 1.905, y_mm: 2.9, width_mm: 0.5, height_mm: 0.75}
+      paste_mask_enabled: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

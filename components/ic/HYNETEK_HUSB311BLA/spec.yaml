@@ -1,0 +1,85 @@
+schema_version: 1
+part_id: HYNETEK_HUSB311BLA
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: HUSB311_BLA
+  description: USB Type-C port controller with I2C, sink default 0x4E, QFN-14L
+  manufacturer: Hynetek Semiconductor Co., Ltd.
+  mpn: HUSB311_BLA
+  datasheet_file: Datasheet/Interface_Comm/HUSB311BLA_Hynetek.pdf
+  datasheet_revision: Rev. 2.6
+  datasheet_text_mode: text
+  datasheet_manufacturer_match: Hynetek Semiconductor Co., Ltd.
+  datasheet_mpn_match: HUSB311_BLA
+  package_variant: QFN-14L
+sources:
+- {item: document revision, page: 1, table_or_figure: HUSB311 title and revision footer}
+- {item: BLA pin assignment and pin functions, page: 4, table_or_figure: Figure 3 and Table 2, note: 'The duplicate CC2, CC1, VDD
+    and VCONN pins retain their separate physical numbers. Pin 8 may float or connect directly to GND.'}
+- {item: BLA package outline, page: 24, table_or_figure: Figure 7. HUSB311_BLA & HUSB311_ELA Dimension, note: Three lands per left/right
+    edge and four per top/bottom edge. The unnumbered exposed land is assigned EP; the datasheet does not specify its electrical
+    connection.}
+- {item: full order code and BLA configuration, page: 26, table_or_figure: Ordering Guide, note: Manufacturer spelling HUSB311_BLA;
+    the archive filename omits the underscore.}
+symbol:
+  name: HYNETEK_HUSB311BLA
+  style: ic_box
+  pins:
+  - {designator: '3', name: VDD, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '4', name: VDD, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '12', name: VCONN, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '13', name: VCONN, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '9', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+  - {designator: '15', name: EP, electrical_type: passive, side: bottom, group: exposed_pad, source_page: 24}
+  - {designator: '2', name: VBUS, electrical_type: input, side: left, group: sense, source_page: 4}
+  - {designator: '6', name: SCL, electrical_type: input, side: left, group: host, source_page: 4}
+  - {designator: '7', name: SDA, electrical_type: io, side: left, group: host, source_page: 4}
+  - {designator: '8', name: NC, electrical_type: passive, side: left, group: unused, source_page: 4}
+  - {designator: '5', name: INT_N, electrical_type: open_drain, side: right, group: interrupt, source_page: 4}
+  - {designator: '10', name: CC1, electrical_type: io, side: right, group: configuration_channel, source_page: 4}
+  - {designator: '11', name: CC1, electrical_type: io, side: right, group: configuration_channel, source_page: 4}
+  - {designator: '1', name: CC2, electrical_type: io, side: right, group: configuration_channel, source_page: 4}
+  - {designator: '14', name: CC2, electrical_type: io, side: right, group: configuration_channel, source_page: 4}
+package:
+  footprint_name: QFN50P250X250X80-15N_HUSB311BLA
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference: {item: pin 1 corner, page: 24, table_or_figure: 'Figure 7, top view and mirrored bottom view'}
+  dimensions:
+    body_length: {min: 2.4, nom: 2.5, max: 2.6}
+    body_width: {min: 2.4, nom: 2.5, max: 2.6}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.02, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_length: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_thickness: {nom: 0.2}
+    pin_count: 14
+    rows: 3
+    cols: 4
+    thermal_pad:
+      designator: '15'
+      length: {min: 1.3, nom: 1.4, max: 1.5}
+      width: {min: 1.3, nom: 1.4, max: 1.5}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: ipc_nominal
+    ipc_density: B
+    no_recommended_pattern_reason: No recommended PCB land pattern is supplied. IPC-7351B Table 3-15, Density B, uses the cited
+      D/E, L and b with 0.10 mm fabrication and 0.05 mm placement tolerance; the copper heel retains a minimum 0.20 mm clearance
+      to the nominal exposed pad.
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

@@ -1,0 +1,115 @@
+schema_version: 1
+part_id: SEMIMENT_ZH639D0NU_OPT1
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ZH639D0NU (QFN-24 Option 1)
+  description: 100 V three-phase half-bridge gate driver, QFN-24 Option 1, 2.7 mm square EP, 0.775 mm nominal
+    height
+  manufacturer: Semiment
+  mpn: ZH639D0NU
+  datasheet_file: Datasheet/Motor_Driver/ZH639D0NU_Semiment.pdf
+  datasheet_revision: V1.5
+  datasheet_text_mode: hybrid_cad
+  package_variant: QFN-24 Option 1
+  datasheet_manufacturer_logo:
+    page: 17
+    sha256: 316d38808ab86d5bc51ae8e9c126e5b9ec7dbec90310857773f9540a21df3b32
+sources:
+  - item: Order number and package
+    page: 4
+    table_or_figure: 订购信息
+    note: ZH639D0NU is the reel order number for QFN24.
+  - item: Electrical pin definitions
+    page: 4
+    table_or_figure: QFN24 引脚定义
+    note: COM is logic ground and LSS is power ground.
+  - item: Visual review of manufacturer logo and package dimensions
+    page: 17
+    table_or_figure: Semiment logo and QFN24 Option1
+    note: D and E are exposed metal extents. A is package height and A3 is leadframe thickness. Detail A allows
+      undimensioned EP key profiles. The STEP uses the dimensioned nominal envelope.
+  - item: Unnumbered exposed pad
+    page: 17
+    table_or_figure: QFN24 bottom view
+    note: Use matching pin and pad 25 for EP. The manual gives no electrical tie.
+  - item: Datasheet revision
+    page: 18
+    table_or_figure: 修改历史
+    note: V1.5 dated 2024-04-12.
+symbol:
+  name: SEMIMENT_ZH639D0NU_OPT1
+  style: ic_box
+  pins:
+    - {designator: '4', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}
+    - {designator: '20', name: HB1, electrical_type: power, side: top, group: bootstrap, source_page: 4}
+    - {designator: '17', name: HB2, electrical_type: power, side: top, group: bootstrap, source_page: 4}
+    - {designator: '14', name: HB3, electrical_type: power, side: top, group: bootstrap, source_page: 4}
+    - {designator: '22', name: HIN1, electrical_type: input, side: left, group: high_side_control, source_page: 4}
+    - {designator: '23', name: HIN2, electrical_type: input, side: left, group: high_side_control, source_page: 4}
+    - {designator: '24', name: HIN3, electrical_type: input, side: left, group: high_side_control, source_page: 4}
+    - {designator: '1', name: LIN1, electrical_type: input, side: left, group: low_side_control, source_page: 4}
+    - {designator: '2', name: LIN2, electrical_type: input, side: left, group: low_side_control, source_page: 4}
+    - {designator: '3', name: LIN3, electrical_type: input, side: left, group: low_side_control, source_page: 4}
+    - {designator: '19', name: HO1, electrical_type: output, side: right, group: high_side_gate, source_page: 4}
+    - {designator: '16', name: HO2, electrical_type: output, side: right, group: high_side_gate, source_page: 4}
+    - {designator: '13', name: HO3, electrical_type: output, side: right, group: high_side_gate, source_page: 4}
+    - {designator: '11', name: LO1, electrical_type: output, side: right, group: low_side_gate, source_page: 4}
+    - {designator: '10', name: LO2, electrical_type: output, side: right, group: low_side_gate, source_page: 4}
+    - {designator: '9', name: LO3, electrical_type: output, side: right, group: low_side_gate, source_page: 4}
+    - {designator: '18', name: HS1, electrical_type: output, side: right, group: floating_returns, source_page: 4}
+    - {designator: '15', name: HS2, electrical_type: output, side: right, group: floating_returns, source_page: 4}
+    - {designator: '12', name: HS3, electrical_type: output, side: right, group: floating_returns, source_page: 4}
+    - {designator: '5', name: COM, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+    - {designator: '6', name: LSS, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+    - {designator: '7', name: NC, electrical_type: nc, side: bottom, group: no_connect, source_page: 4}
+    - {designator: '8', name: NC, electrical_type: nc, side: bottom, group: no_connect, source_page: 4}
+    - {designator: '21', name: NC, electrical_type: nc, side: bottom, group: no_connect, source_page: 4}
+    - {designator: '25', name: EP, electrical_type: passive, side: bottom, group: thermal, source_page: 17}
+package:
+  footprint_name: QFN24_4X4_ZH639D0NU_OPT1
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Upper-left Pin 1
+    page: 4
+    table_or_figure: QFN24 top-view pin assignment
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.9, nom: 4, max: 4.1}
+    body_width: {min: 3.9, nom: 4, max: 4.1}
+    body_height: {min: 0.7, nom: 0.775, max: 0.85}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.18, nom: 0.24, max: 0.3}
+    lead_thickness: {min: 0.153, nom: 0.203, max: 0.253}
+    pin_count: 24
+    rows: 6
+    cols: 6
+    thermal_pad:
+      designator: '25'
+      length: {min: 2.6, nom: 2.7, max: 2.8}
+      width: {min: 2.6, nom: 2.7, max: 2.8}
+      paste_coverage: 60
+      paste_grid:
+        - 2
+        - 2
+  land_pattern:
+    include_reference_outline: false
+    source: ipc_nominal
+    ipc_density: B
+    courtyard_excess_mm: 0.2501
+    no_recommended_pattern_reason: The manufacturer package drawing has no PCB land pattern. Apply IPC-7351B
+      Table 3-15 Density B with 0.10 mm fabrication and 0.05 mm placement allowances. Keep the EP land at its
+      nominal size, 0.20 mm or more from signal lands, with four paste apertures at 60% coverage.
+  model3d:
+    generator: freecad_parametric

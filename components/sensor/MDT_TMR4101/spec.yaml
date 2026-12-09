@@ -1,0 +1,77 @@
+schema_version: 1
+part_id: MDT_TMR4101
+category: sensor
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  comment: TMR4101
+  description: TMR magnetic scale sensor with analog quadrature outputs, DFN4L
+  manufacturer: MultiDimension Technology
+  mpn: TMR4101
+  datasheet_file: Datasheet/Sensor/TMR4101_MDT_App-Note-AN-040001.pdf
+  datasheet_revision: Version1.0
+  package_variant: DFN4L
+sources:
+- item: Pin and exposed-pad definitions
+  page: 4
+  table_or_figure: Figure 5 and Section 2.3
+  note: PCB top view. Pin 1 VA at bottom left, 2 GND at bottom right, 3 VB at top right, 4 VCC at top left. The application note identifies
+    the EP separately without assigning a net.
+- item: Package dimensions
+  page: 5
+  table_or_figure: Figure 8
+  note: 1.32 x 0.66 x 0.30 mm body, 0.82 mm X pitch and 0.365 mm nominal Y contact pitch. Physical contacts 0.20 x 0.225 mm, Pin 1 inner
+    chamfer 0.07 mm, exposed pad 0.24 x 0.33 mm. The middle of the 0.005-0.02 mm seating gap is modeled. Metal extends 0.025 mm into the
+    mold and the laser mark is modeled as a shallow circular recess.
+- item: Manufacturer recommended copper
+  page: 5
+  table_or_figure: Figure 6
+  note: Four rectangular 0.25 x 0.35 mm copper lands on 0.82 mm X and 0.49 mm Y centers, with 0.14 mm Y gap. The outline within Pad 1 depicts
+    the physical contact chamfer. Center pad 0.24 x 0.33 mm. Positive 0.025 mm mask expansion and two paste windows at 60% on the EP.
+symbol:
+  name: MDT_TMR4101
+  style: ic_box
+  pins:
+  - {designator: '4', name: VCC, electrical_type: power, side: top, group: power, source_page: 4}
+  - {designator: '2', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+  - {designator: '1', name: VA, electrical_type: output, side: right, group: analog_outputs, source_page: 4}
+  - {designator: '3', name: VB, electrical_type: output, side: right, group: analog_outputs, source_page: 4}
+  - {designator: EP, name: EP, electrical_type: passive, side: bottom, group: exposed_pad, source_page: 4}
+package:
+  footprint_name: DFN49P132X66X30-5_TMR4101
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1 at lower left of the PCB top view
+    page: 4
+    table_or_figure: Figure 5
+  dimensions:
+    body_length: {min: 1.29, nom: 1.32, max: 1.35}
+    body_width: {min: 0.63, nom: 0.66, max: 0.69}
+    body_height: {min: 0.27, nom: 0.3, max: 0.33}
+    standoff: {min: 0.005, nom: 0.0125, max: 0.02}
+    pin_count: 4
+    physical_terminals:
+      '1': {x_mm: -0.41, y_mm: -0.1825, width_mm: 0.2, height_mm: 0.225}
+      '2': {x_mm: 0.41, y_mm: -0.1825, width_mm: 0.2, height_mm: 0.225}
+      '3': {x_mm: 0.41, y_mm: 0.1825, width_mm: 0.2, height_mm: 0.225}
+      '4': {x_mm: -0.41, y_mm: 0.1825, width_mm: 0.2, height_mm: 0.225}
+    thermal_pad: {designator: EP, width: {min: 0.28, nom: 0.33, max: 0.38}, length: {min: 0.19, nom: 0.24, max: 0.29}, paste_grid: [2, 1],
+      paste_coverage: 60}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    pads:
+    - {designator: '1', x_mm: -0.41, y_mm: -0.245, width_mm: 0.25, height_mm: 0.35, solder_mask_expansion_mm: 0.025}
+    - {designator: '2', x_mm: 0.41, y_mm: -0.245, width_mm: 0.25, height_mm: 0.35, solder_mask_expansion_mm: 0.025}
+    - {designator: '3', x_mm: 0.41, y_mm: 0.245, width_mm: 0.25, height_mm: 0.35, solder_mask_expansion_mm: 0.025}
+    - {designator: '4', x_mm: -0.41, y_mm: 0.245, width_mm: 0.25, height_mm: 0.35, solder_mask_expansion_mm: 0.025}
+    - {designator: EP, x_mm: 0, y_mm: 0, width_mm: 0.24, height_mm: 0.33, solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: cadquery_script
+audit_waivers:
+- rule_id: R3-PCB-004
+  reason: 'Group B #285 user approval retains AN-040001 Figure 6 (PDF p5). Copper clearance is 0.140 mm against the 0.150 mm process target.'
+  approved_by: user

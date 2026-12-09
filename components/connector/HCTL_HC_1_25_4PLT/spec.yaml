@@ -1,0 +1,81 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: HCTL_HC_1_25_4PLT
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 4P / 1.25 mm
+  description: 4-circuit 1.25 mm vertical SMT wafer
+  manufacturer: HCTL
+  mpn: HC-1.25-4PLT
+  datasheet_file: Datasheet/Connector_Electromechanical/HC-1.25-4PLT_HCTL.pdf
+  datasheet_revision: A
+  datasheet_text_mode: text
+  package_variant: HC-1.25-NPLT
+  datasheet_mpn_match: HC-1.25-NPLT
+  datasheet_manufacturer_match: ShenzhenhuacantianluELECTRONICS CO.,LTD
+sources:
+  - item: Package outline and dimensions
+    page: 19
+    table_or_figure: HC-1.25-NPLT external dimensions and circuit table
+    note: Uses table dimensions A=3.75, B=5.60, and C=9.80. The drawing calls out 5.55 mm overall height including the raised feature.
+  - item: Recommended PCB land pattern
+    page: 19
+    table_or_figure: HC-1.25-NPLT PCB layout
+    note: Signal lands are 0.80 × 1.60. Fittings are 2.35 × 2.50, centered at X=±4.225.
+symbol:
+  name: HCTL_HC_1_25_4PLT
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 19}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 19}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 19}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 19}
+package:
+  footprint_name: WAFER_125_4P_HCTL_PLT
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 19
+    table_or_figure: HC-1.25-NPLT PCB layout
+    note: The signal row is at the top. Circuit 1 is shown at the right in the opposite elevation view and maps to the left in the PCB orientation.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 9.8}
+    body_width: {nom: 4.2}
+    body_height: {nom: 5.55}
+    pitch: {nom: 1.25}
+    pin_count: 4
+    rows: 1
+    cols: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 19
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -1.875, y_mm: 1.6, width_mm: 0.8, height_mm: 1.6, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -0.625, y_mm: 1.6, width_mm: 0.8, height_mm: 1.6, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 0.625, y_mm: 1.6, width_mm: 0.8, height_mm: 1.6, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: 1.875, y_mm: 1.6, width_mm: 0.8, height_mm: 1.6, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -4.225, y_mm: -1.15, width_mm: 2.35, height_mm: 2.5, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 4.225, y_mm: -1.15, width_mm: 2.35, height_mm: 2.5, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

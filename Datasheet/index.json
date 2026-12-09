@@ -1,0 +1,5109 @@
+{
+  "schema_version": "1.0",
+  "root": "Datasheet",
+  "naming_convention": "<PartNumber>_<Manufacturer>[_<Notes>].<ext>",
+  "categories": [
+    {
+      "id": "MCU_SoC",
+      "path": "Datasheet/MCU_SoC",
+      "name_zh": "微控制器与处理器",
+      "name_en": "MCU / SoC / FPGA",
+      "description": "微控制器、处理器、片上系统和可编程逻辑器件",
+      "keywords": [
+        "MCU",
+        "SoC",
+        "MPU",
+        "DSP",
+        "FPGA",
+        "STM32",
+        "ESP32",
+        "ARM",
+        "RISC-V",
+        "微控制器",
+        "处理器"
+      ],
+      "count": 9
+    },
+    {
+      "id": "Power",
+      "path": "Datasheet/Power",
+      "name_zh": "电源管理",
+      "name_en": "Power Management",
+      "description": "电源转换、稳压、电池管理、电源切换与监控",
+      "keywords": [
+        "DC-DC",
+        "Buck",
+        "Boost",
+        "LDO",
+        "PMIC",
+        "BMS",
+        "电池管理",
+        "理想二极管",
+        "负载开关",
+        "电源监控"
+      ],
+      "count": 56
+    },
+    {
+      "id": "Motor_Driver",
+      "path": "Datasheet/Motor_Driver",
+      "name_zh": "电机驱动与功率级",
+      "name_en": "Motor Drivers and Power Stages",
+      "description": "电机驱动器、功率开关及电机控制用电流采样器件",
+      "keywords": [
+        "栅极驱动",
+        "Gate Driver",
+        "H-Bridge",
+        "三相驱动",
+        "MOSFET",
+        "GaN",
+        "IGBT",
+        "电流采样放大器"
+      ],
+      "count": 5
+    },
+    {
+      "id": "Sensor",
+      "path": "Datasheet/Sensor",
+      "name_zh": "传感器",
+      "name_en": "Sensors",
+      "description": "运动、位置、电气量、环境、测距及力学传感器",
+      "keywords": [
+        "IMU",
+        "陀螺仪",
+        "加速度计",
+        "编码器",
+        "磁传感器",
+        "电流传感器",
+        "电压传感器",
+        "温湿度",
+        "ToF",
+        "LiDAR",
+        "超声波",
+        "力传感器",
+        "压力传感器"
+      ],
+      "count": 10
+    },
+    {
+      "id": "Interface_Comm",
+      "path": "Datasheet/Interface_Comm",
+      "name_zh": "通信与接口",
+      "name_en": "Interfaces and Communications",
+      "description": "有线总线、网络接口、接口扩展、隔离和无线通信器件",
+      "keywords": [
+        "CAN",
+        "CAN-FD",
+        "RS485",
+        "RS232",
+        "Ethernet PHY",
+        "Ethernet Switch",
+        "USB",
+        "I2C 扩展",
+        "SPI 扩展",
+        "隔离器",
+        "Wi-Fi",
+        "BLE",
+        "UWB"
+      ],
+      "count": 18
+    },
+    {
+      "id": "Analog_Logic",
+      "path": "Datasheet/Analog_Logic",
+      "name_zh": "模拟与逻辑器件",
+      "name_en": "Analog and Logic",
+      "description": "模拟信号调理、数据转换、逻辑与电压基准",
+      "keywords": [
+        "运放",
+        "Op-Amp",
+        "比较器",
+        "ADC",
+        "DAC",
+        "电平转换",
+        "逻辑门",
+        "模拟开关",
+        "电压基准"
+      ],
+      "count": 5
+    },
+    {
+      "id": "Memory_Clock",
+      "path": "Datasheet/Memory_Clock",
+      "name_zh": "存储与时钟",
+      "name_en": "Memory and Clocks",
+      "description": "易失与非易失存储器、振荡源、时钟分配及实时时钟",
+      "keywords": [
+        "NOR Flash",
+        "NAND Flash",
+        "EEPROM",
+        "FRAM",
+        "SRAM",
+        "晶振",
+        "振荡器",
+        "时钟缓冲",
+        "时钟发生器",
+        "RTC"
+      ],
+      "count": 14
+    },
+    {
+      "id": "Protection_ESD",
+      "path": "Datasheet/Protection_ESD",
+      "name_zh": "保护器件",
+      "name_en": "Protection and ESD",
+      "description": "浪涌、静电、反接、过压和过流保护器件",
+      "keywords": [
+        "TVS",
+        "ESD",
+        "eFuse",
+        "保险丝",
+        "热敏电阻",
+        "NTC",
+        "PTC",
+        "防反接",
+        "过压保护",
+        "过流保护"
+      ],
+      "count": 34
+    },
+    {
+      "id": "Discrete_Passive",
+      "path": "Datasheet/Discrete_Passive",
+      "name_zh": "分立与无源器件",
+      "name_en": "Discrete and Passive Components",
+      "description": "分立半导体和需要单独归档资料的无源元件",
+      "keywords": [
+        "二极管",
+        "肖特基",
+        "稳压管",
+        "三极管",
+        "BJT",
+        "电感",
+        "电容",
+        "磁珠",
+        "电阻"
+      ],
+      "count": 44
+    },
+    {
+      "id": "Connector_Electromechanical",
+      "path": "Datasheet/Connector_Electromechanical",
+      "name_zh": "连接器与机电元件",
+      "name_en": "Connectors and Electromechanical Components",
+      "description": "互连、机电开关、光电元件及声光提示器件",
+      "keywords": [
+        "板对板",
+        "线对板",
+        "连接器",
+        "接插件",
+        "继电器",
+        "开关",
+        "光耦",
+        "LED",
+        "蜂鸣器"
+      ],
+      "count": 88
+    },
+    {
+      "id": "Other",
+      "path": "Datasheet/Other",
+      "name_zh": "其他器件与通用资料",
+      "name_en": "Other Components and General References",
+      "description": "通用技术文档、模块资料和未归入其他分类的器件资料",
+      "keywords": [
+        "模块",
+        "参考设计",
+        "应用笔记",
+        "App Note"
+      ],
+      "count": 18
+    }
+  ],
+  "datasheets": [
+    {
+      "part_number": "GD32E512CXYX",
+      "manufacturer": "GigaDevice",
+      "category": "MCU_SoC",
+      "filename": "GD32E512CXYX_GigaDevice.pdf",
+      "path": "Datasheet/MCU_SoC/GD32E512CXYX_GigaDevice.pdf",
+      "format": "pdf",
+      "size_bytes": 3030945,
+      "description": "MCU/SoC/处理器",
+      "tags": [
+        "GD32E512CXYX",
+        "FCCSP49_3X3X0.65",
+        "local"
+      ]
+    },
+    {
+      "part_number": "GD32E513CCO6",
+      "manufacturer": "GigaDevice",
+      "category": "MCU_SoC",
+      "filename": "GD32E513CCO6_GigaDevice.pdf",
+      "path": "Datasheet/MCU_SoC/GD32E513CCO6_GigaDevice.pdf",
+      "format": "pdf",
+      "size_bytes": 1897339,
+      "description": "MCU/SoC/处理器 · GigaDevice official GD32E513xx Rev 1.4 datasheet (115 pages)",
+      "tags": [
+        "GD32E513CCO6",
+        "QFN-48",
+        "LCSC:C48542823"
+      ]
+    },
+    {
+      "part_number": "GD32F503CEO7",
+      "manufacturer": "GigaDevice",
+      "category": "MCU_SoC",
+      "filename": "GD32F503CEO7_GigaDevice.pdf",
+      "path": "Datasheet/MCU_SoC/GD32F503CEO7_GigaDevice.pdf",
+      "format": "pdf",
+      "size_bytes": 3291128,
+      "description": "MCU/SoC/处理器",
+      "tags": [
+        "GD32F503CEO7",
+        "QFN-48",
+        "local"
+      ]
+    },
+    {
+      "part_number": "MM32SPIN580C",
+      "manufacturer": "MindMotion",
+      "category": "MCU_SoC",
+      "filename": "MM32SPIN580C_MindMotion.pdf",
+      "path": "Datasheet/MCU_SoC/MM32SPIN580C_MindMotion.pdf",
+      "format": "pdf",
+      "size_bytes": 4605798,
+      "description": "MCU/SoC/处理器",
+      "tags": [
+        "MM32SPIN580C",
+        "QFN-48",
+        "local"
+      ]
+    },
+    {
+      "part_number": "RK3576",
+      "manufacturer": "Rockchip",
+      "category": "MCU_SoC",
+      "filename": "RK3576_Rockchip.pdf",
+      "path": "Datasheet/MCU_SoC/RK3576_Rockchip.pdf",
+      "format": "pdf",
+      "size_bytes": 2509967,
+      "description": "MCU/SoC · Rockchip RK3576 官方数据手册 Rev 1.1（47 页，配套 IDO-SOM7609 与 LKD3576 核心板）",
+      "tags": [
+        "RK3576",
+        "SoC",
+        "IDO-SOM7609",
+        "LKD3576",
+        "瑞芯微",
+        "local",
+        "Datasheet",
+        "Rev1.1"
+      ]
+    },
+    {
+      "part_number": "STM32G031G8U6",
+      "manufacturer": "ST",
+      "category": "MCU_SoC",
+      "filename": "STM32G031G8U6_ST.pdf",
+      "path": "Datasheet/MCU_SoC/STM32G031G8U6_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 1907432,
+      "description": "MCU/SoC/处理器",
+      "tags": [
+        "STM32G031G8U6",
+        "UFQFPN-28_L4.0-W4.0-P0.50-BL",
+        "LCSC:C432211"
+      ]
+    },
+    {
+      "part_number": "STM32G473",
+      "manufacturer": "ST",
+      "category": "MCU_SoC",
+      "filename": "STM32G473_ST.pdf",
+      "path": "Datasheet/MCU_SoC/STM32G473_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 3026102,
+      "description": "MCU/SoC/处理器 · Covers STM32G473MEY3TR, STM32G473QET6, STM32G473VET6",
+      "tags": [
+        "STM32G473MEY3TR",
+        "STM32G473QET6",
+        "STM32G473VET6",
+        "LQFP-100",
+        "WLCSP-81",
+        "local"
+      ]
+    },
+    {
+      "part_number": "STM32H523RCT6",
+      "manufacturer": "ST",
+      "category": "MCU_SoC",
+      "filename": "STM32H523RCT6_ST.pdf",
+      "path": "Datasheet/MCU_SoC/STM32H523RCT6_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 4767083,
+      "description": "MCU/SoC/处理器",
+      "tags": [
+        "STM32H523RCT6",
+        "QFP50P1200X1200X160-64N",
+        "LCSC:C26125142"
+      ]
+    },
+    {
+      "part_number": "STM32H723VGT6",
+      "manufacturer": "ST",
+      "category": "MCU_SoC",
+      "filename": "STM32H723VGT6_ST.pdf",
+      "path": "Datasheet/MCU_SoC/STM32H723VGT6_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 3058405,
+      "description": "MCU/SoC/处理器",
+      "tags": [
+        "STM32H723VGT6",
+        "LQFP-100",
+        "LCSC:C730142"
+      ]
+    },
+    {
+      "part_number": "AP74502HQTA8-7",
+      "manufacturer": "Diodes",
+      "category": "Power",
+      "filename": "AP74502HQTA8-7_Diodes.pdf",
+      "path": "Datasheet/Power/AP74502HQTA8-7_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 1187870,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "AP74502HQTA8-7",
+        "SOT-23-8",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BL8072CLTR33",
+      "manufacturer": "Belling",
+      "category": "Power",
+      "filename": "BL8072CLTR33_Belling.pdf",
+      "path": "Datasheet/Power/BL8072CLTR33_Belling.pdf",
+      "format": "pdf",
+      "size_bytes": 1023660,
+      "description": "电源管理 (DC-DC/LDO/PMIC) · Shanghai Belling BL8072 2A LDO datasheet",
+      "tags": [
+        "BL8072CLTR33",
+        "SOT-223",
+        "LCSC:C843780"
+      ]
+    },
+    {
+      "part_number": "BL8079AGCB5TR",
+      "manufacturer": "Belling",
+      "category": "Power",
+      "filename": "BL8079AGCB5TR_Belling.pdf",
+      "path": "Datasheet/Power/BL8079AGCB5TR_Belling.pdf",
+      "format": "pdf",
+      "size_bytes": 1304287,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "BL8079AGCB5TR",
+        "SOT-23-5",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BL9342",
+      "manufacturer": "Belling",
+      "category": "Power",
+      "filename": "BL9342_Belling.pdf",
+      "path": "Datasheet/Power/BL9342_Belling.pdf",
+      "format": "pdf",
+      "size_bytes": 743665,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "BL9342",
+        "SOT-23-6",
+        "LCSC:C93176"
+      ]
+    },
+    {
+      "part_number": "DIO5010",
+      "manufacturer": "DIOO",
+      "category": "Power",
+      "filename": "DIO5010_DIOO.pdf",
+      "path": "Datasheet/Power/DIO5010_DIOO.pdf",
+      "format": "pdf",
+      "size_bytes": 916690,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "DIO5010",
+        "SON-6",
+        "local"
+      ]
+    },
+    {
+      "part_number": "ETA6280S2F",
+      "manufacturer": "ETA",
+      "category": "Power",
+      "filename": "ETA6280S2F_ETA.pdf",
+      "path": "Datasheet/Power/ETA6280S2F_ETA.pdf",
+      "format": "pdf",
+      "size_bytes": 1012529,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "ETA6280S2F",
+        "SOT-23-5",
+        "local"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice.pdf",
+      "format": "pdf",
+      "size_bytes": 1448654,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 数据手册中文版 Rev1.5（Covers GD30BM2016CTTY-I02, GDE30BM2016）",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "Datasheet",
+        "Rev1.5"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_App-Note-Commands-RevB.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_App-Note-Commands-RevB.pdf",
+      "format": "pdf",
+      "size_bytes": 1636012,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 命令与子命令应用笔记 Rev.B",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "App-Note",
+        "Commands",
+        "Subcommands",
+        "RevB"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_App-Note-Migration-RevD.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_App-Note-Migration-RevD.pdf",
+      "format": "pdf",
+      "size_bytes": 1046551,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 移植注意事项应用笔记 Rev.D",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "App-Note",
+        "Migration",
+        "移植事项",
+        "RevD"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_App-Note-Register-Maps-RevC.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_App-Note-Register-Maps-RevC.pdf",
+      "format": "pdf",
+      "size_bytes": 1937979,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 寄存器映射应用笔记 Rev.C",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "App-Note",
+        "Register-Maps",
+        "RevC"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_Doc-Manifest.xlsx",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_Doc-Manifest.xlsx",
+      "format": "xlsx",
+      "size_bytes": 12371,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 客户资料包文件说明清单",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "Manifest",
+        "文件说明"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_EVB-User-Guide-RevA.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_EVB-User-Guide-RevA.pdf",
+      "format": "pdf",
+      "size_bytes": 16065000,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 评估板 EVB 用户指南 Rev.A",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "User-Manual",
+        "EVB",
+        "RevA"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_EVB-User-Guide-RevB-Sch-PCB.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_EVB-User-Guide-RevB-Sch-PCB.pdf",
+      "format": "pdf",
+      "size_bytes": 17550605,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 评估板 EVB Rev.B 用户指南（含参考原理图与 PCB）",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "User-Manual",
+        "EVB",
+        "Ref-SCH",
+        "PCB",
+        "RevB"
+      ]
+    },
+    {
+      "part_number": "GD30BM2016",
+      "manufacturer": "GigaDevice",
+      "category": "Power",
+      "filename": "GD30BM2016_GigaDevice_Software-User-Guide-RevC.pdf",
+      "path": "Datasheet/Power/GD30BM2016/GD30BM2016_GigaDevice_Software-User-Guide-RevC.pdf",
+      "format": "pdf",
+      "size_bytes": 2522258,
+      "description": "BMS/AFE/充放电管理 · GD30BM2016 软件用户指南 Rev.C",
+      "tags": [
+        "GD30BM2016",
+        "GD30BM2016CTTY-I02",
+        "GDE30BM2016",
+        "LQFP-48",
+        "BMS",
+        "AFE",
+        "兆易创新",
+        "local",
+        "User-Manual",
+        "Software",
+        "RevC"
+      ]
+    },
+    {
+      "part_number": "JW5026",
+      "manufacturer": "JoulWatt",
+      "category": "Power",
+      "filename": "JW5026_JoulWatt.pdf",
+      "path": "Datasheet/Power/JW5026_JoulWatt.pdf",
+      "format": "pdf",
+      "size_bytes": 1195712,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "JW5026",
+        "SOT-23-6",
+        "LCSC:C185109"
+      ]
+    },
+    {
+      "part_number": "LGS5145",
+      "manufacturer": "Legend-Si",
+      "category": "Power",
+      "filename": "LGS5145_Legend-Si.pdf",
+      "path": "Datasheet/Power/LGS5145_Legend-Si.pdf",
+      "format": "pdf",
+      "size_bytes": 1417613,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "LGS5145",
+        "SOT-23-6",
+        "LCSC:C5123971"
+      ]
+    },
+    {
+      "part_number": "LM5122MHX/NOPB",
+      "manufacturer": "TI",
+      "category": "Power",
+      "filename": "LM5122MHX-NOPB_TI.pdf",
+      "path": "Datasheet/Power/LM5122MHX-NOPB_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 2710066,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "LM5122MHX/NOPB",
+        "HTSSOP-20",
+        "LCSC:C77241"
+      ]
+    },
+    {
+      "part_number": "LM5164DDAR",
+      "manufacturer": "TI",
+      "category": "Power",
+      "filename": "LM5164DDAR_TI.pdf",
+      "path": "Datasheet/Power/LM5164DDAR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 1680678,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "LM5164DDAR",
+        "ESOP-8",
+        "LCSC:C477928"
+      ]
+    },
+    {
+      "part_number": "ME6211C33M5G-N",
+      "manufacturer": "Microne",
+      "category": "Power",
+      "filename": "ME6211C33M5G-N_Microne.pdf",
+      "path": "Datasheet/Power/ME6211C33M5G-N_Microne.pdf",
+      "format": "pdf",
+      "size_bytes": 1202499,
+      "description": "电源管理 (DC-DC/LDO/PMIC) · Microne ME6211 series LDO datasheet",
+      "tags": [
+        "ME6211C33M5G-N",
+        "SOT-23-5",
+        "LCSC:C82942"
+      ]
+    },
+    {
+      "part_number": "MK9019GAD",
+      "manufacturer": "Meraki",
+      "category": "Power",
+      "filename": "MK9019GAD_Meraki.pdf",
+      "path": "Datasheet/Power/MK9019GAD_Meraki.pdf",
+      "format": "pdf",
+      "size_bytes": 1425587,
+      "description": "BMS/AFE/充放电管理",
+      "tags": [
+        "MK9019GAD",
+        "ESOP-8",
+        "LCSC:C5213432"
+      ]
+    },
+    {
+      "part_number": "MP2459",
+      "manufacturer": "MPS",
+      "category": "Power",
+      "filename": "MP2459_MPS.pdf",
+      "path": "Datasheet/Power/MP2459_MPS.pdf",
+      "format": "pdf",
+      "size_bytes": 718646,
+      "description": "电源/DC-DC · 0.5A 55V 480kHz 降压开关稳压器（TSOT23-6，覆盖 MP2459GJ / MP2459GJ-Z），Datasheet Rev.1.1（15 页）",
+      "tags": [
+        "MP2459",
+        "MP2459GJ",
+        "MP2459GJ-Z",
+        "TSOT23-6",
+        "DC-DC",
+        "Buck",
+        "55V",
+        "0.5A",
+        "local",
+        "Rev1.1"
+      ]
+    },
+    {
+      "part_number": "MP2665AGQB-0000-P",
+      "manufacturer": "MPS",
+      "category": "Power",
+      "filename": "MP2665AGQB-0000-P_MPS.pdf",
+      "path": "Datasheet/Power/MP2665AGQB-0000-P_MPS.pdf",
+      "format": "pdf",
+      "size_bytes": 1032529,
+      "description": "BMS/AFE/充放电管理 · MPS MP2665A battery charger datasheet",
+      "tags": [
+        "MP2665AGQB-0000-P",
+        "QFN-12",
+        "LCSC:C5776038"
+      ]
+    },
+    {
+      "part_number": "MP2797",
+      "manufacturer": "MPS",
+      "category": "Power",
+      "filename": "MP2797_MPS.pdf",
+      "path": "Datasheet/Power/MP2797_MPS.pdf",
+      "format": "pdf",
+      "size_bytes": 2732786,
+      "description": "BMS/AFE · 7~16 节高精度电池监控与保护 IC（含库仑计数，I2C/SPI，TQFP-48 7x7mm，覆盖 MP2797DFP-xxxx），中文数据手册 Rev.1.0（124 页）",
+      "tags": [
+        "MP2797",
+        "MP2797DFP",
+        "MP2797DFP-0000",
+        "MP2797DFP-0001",
+        "MP2797DFP-0002",
+        "TQFP-48",
+        "BMS",
+        "AFE",
+        "7-16S",
+        "I2C",
+        "SPI",
+        "local",
+        "Rev1.0"
+      ]
+    },
+    {
+      "part_number": "MP4201",
+      "manufacturer": "MPS",
+      "category": "Power",
+      "filename": "MP4201_MPS.pdf",
+      "path": "Datasheet/Power/MP4201_MPS.pdf",
+      "format": "pdf",
+      "size_bytes": 2008625,
+      "description": "电源/充放电管理 · 100V 同步双向升降压充放电控制器（I2C/PMBus，支持 GaN 驱动，QFN-32 5×6mm，覆盖 MP4201GQJ-0000 / xxxx-Z），Preliminary Datasheet Rev.0.6（46 页）",
+      "tags": [
+        "MP4201",
+        "MP4201GQJ-0000",
+        "MP4201GQJ",
+        "QFN-32",
+        "QFN32-5x6",
+        "Buck-Boost",
+        "100V",
+        "I2C",
+        "PMBus",
+        "Charger",
+        "GaN-Driver",
+        "local",
+        "Rev0.6"
+      ]
+    },
+    {
+      "part_number": "MP4582",
+      "manufacturer": "MPS",
+      "category": "Power",
+      "filename": "MP4582_MPS.pdf",
+      "path": "Datasheet/Power/MP4582_MPS.pdf",
+      "format": "pdf",
+      "size_bytes": 996610,
+      "description": "电源/DC-DC · 100V 2A 8μA 静态电流同步降压 DC/DC 转换器（QFN-19 3×5mm，覆盖 MP4582GQVE / MP4582GQVE-Z），Datasheet Rev.1.0（20 页）",
+      "tags": [
+        "MP4582",
+        "MP4582GQVE",
+        "MP4582GQVE-Z",
+        "C44282285",
+        "QFN-19",
+        "100V",
+        "2A",
+        "Buck",
+        "DC-DC",
+        "szlcsc",
+        "Rev1.0"
+      ]
+    },
+    {
+      "part_number": "MPM4710GPA-P",
+      "manufacturer": "MPS",
+      "category": "Power",
+      "filename": "MPM4710GPA-P_MPS.pdf",
+      "path": "Datasheet/Power/MPM4710GPA-P_MPS.pdf",
+      "format": "pdf",
+      "size_bytes": 647903,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "MPM4710GPA-P",
+        "ECLGA-14",
+        "local"
+      ]
+    },
+    {
+      "part_number": "MX74700T",
+      "manufacturer": "Maxinmicro",
+      "category": "Power",
+      "filename": "MX74700T_Maxinmicro.pdf",
+      "path": "Datasheet/Power/MX74700T_Maxinmicro.pdf",
+      "format": "pdf",
+      "size_bytes": 614271,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "MX74700T",
+        "SOT-23-6",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SC88040",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC88040_Southchip.pdf",
+      "path": "Datasheet/Power/SC8808/SC88040_Southchip.pdf",
+      "format": "pdf",
+      "size_bytes": 1371769,
+      "description": "电源/充放电管理 · 40V 同步双向升降压充放电控制器（SC8808 同系列，I2C + MPPT，QFN 5x6-36，SC88040QDGR），Preliminary Datasheet v0.1.0（57 页）",
+      "tags": [
+        "SC88040",
+        "SC88040QDGR",
+        "SC8808",
+        "QFN-36",
+        "QFN5x6-36",
+        "Buck-Boost",
+        "Charger",
+        "40V",
+        "I2C",
+        "MPPT",
+        "南芯",
+        "local",
+        "Datasheet",
+        "v0.1.0"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip.pdf",
+      "format": "pdf",
+      "size_bytes": 1886866,
+      "description": "电源/充放电管理 · 80V 同步双向升降压充放电控制器（I2C + MPPT，QFN 5x6-36，SC8808QDGR），Preliminary Datasheet v0.2.0（59 页）",
+      "tags": [
+        "SC8808",
+        "SC8808QDGR",
+        "QFN-36",
+        "QFN5x6-36",
+        "Buck-Boost",
+        "Charger",
+        "80V",
+        "I2C",
+        "MPPT",
+        "南芯",
+        "local",
+        "Datasheet",
+        "v0.2.0"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_App-Note-v0.0.4.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_App-Note-v0.0.4.pdf",
+      "format": "pdf",
+      "size_bytes": 1420956,
+      "description": "电源/充放电管理 · SC8808 通用应用笔记 v0.0.4（10 页）",
+      "tags": [
+        "SC8808",
+        "QFN-36",
+        "Buck-Boost",
+        "南芯",
+        "local",
+        "App-Note",
+        "v0.0.4"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_Doc-Manifest.xlsx",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_Doc-Manifest.xlsx",
+      "format": "xlsx",
+      "size_bytes": 24615,
+      "description": "电源/充放电管理 · SC8808 客户资料包封面与版本说明清单",
+      "tags": [
+        "SC8808",
+        "Manifest",
+        "南芯",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_EVM-C198-PDFN5x6-BOM.xlsx",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_EVM-C198-PDFN5x6-BOM.xlsx",
+      "format": "xlsx",
+      "size_bytes": 12496,
+      "description": "电源/充放电管理 · SC8808 EVM C198（PDFN5x6 MOS 版）物料清单 BOM",
+      "tags": [
+        "SC8808",
+        "EVM",
+        "C198",
+        "PDFN5x6",
+        "BOM",
+        "南芯",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_EVM-C198-PDFN5x6-Ref-SCH.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_EVM-C198-PDFN5x6-Ref-SCH.pdf",
+      "format": "pdf",
+      "size_bytes": 778302,
+      "description": "电源/充放电管理 · SC8808 EVM C198（PDFN5x6 MOS 版）参考原理图",
+      "tags": [
+        "SC8808",
+        "EVM",
+        "C198",
+        "PDFN5x6",
+        "Ref-SCH",
+        "南芯",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_EVM-C198.1-TOLL-BOM.xlsx",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_EVM-C198.1-TOLL-BOM.xlsx",
+      "format": "xlsx",
+      "size_bytes": 12556,
+      "description": "电源/充放电管理 · SC8808 EVM C198.1（TOLL MOS 版）物料清单 BOM",
+      "tags": [
+        "SC8808",
+        "EVM",
+        "C198.1",
+        "TOLL",
+        "BOM",
+        "南芯",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_EVM-C198.1-TOLL-Ref-SCH.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_EVM-C198.1-TOLL-Ref-SCH.pdf",
+      "format": "pdf",
+      "size_bytes": 798414,
+      "description": "电源/充放电管理 · SC8808 EVM C198.1（TOLL MOS 版）参考原理图",
+      "tags": [
+        "SC8808",
+        "EVM",
+        "C198.1",
+        "TOLL",
+        "Ref-SCH",
+        "南芯",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_EVM-User-Guide-v0.0.3.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_EVM-User-Guide-v0.0.3.pdf",
+      "format": "pdf",
+      "size_bytes": 2449987,
+      "description": "电源/充放电管理 · SC8808 EVM C198 评估板中文使用指南 v0.0.3（21 页）",
+      "tags": [
+        "SC8808",
+        "QFN-36",
+        "EVM",
+        "C198",
+        "User-Manual",
+        "南芯",
+        "local",
+        "v0.0.3"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_I2C-Guide-v0.1.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_I2C-Guide-v0.1.pdf",
+      "format": "pdf",
+      "size_bytes": 822890,
+      "description": "电源/充放电管理 · SC8808 I2C 调试工具（CH341）简易使用教程 V0.1（5 页）",
+      "tags": [
+        "SC8808",
+        "I2C",
+        "CH341",
+        "User-Manual",
+        "南芯",
+        "local",
+        "v0.1"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_Promotion-Slides-v1.1.5.pdf",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_Promotion-Slides-v1.1.5.pdf",
+      "format": "pdf",
+      "size_bytes": 2206036,
+      "description": "电源/充放电管理 · SC8808 产品宣讲与方案介绍 V1.1.5（30 页）",
+      "tags": [
+        "SC8808",
+        "QFN-36",
+        "Buck-Boost",
+        "Promotion-Slides",
+        "南芯",
+        "local",
+        "v1.1.5"
+      ]
+    },
+    {
+      "part_number": "SC8808",
+      "manufacturer": "Southchip",
+      "category": "Power",
+      "filename": "SC8808_Southchip_Register-Map-v0.2.2.xlsx",
+      "path": "Datasheet/Power/SC8808/SC8808_Southchip_Register-Map-v0.2.2.xlsx",
+      "format": "xlsx",
+      "size_bytes": 40103,
+      "description": "电源/充放电管理 · SC8808 寄存器映射表 V0.2.2",
+      "tags": [
+        "SC8808",
+        "Register-Map",
+        "I2C",
+        "南芯",
+        "local",
+        "v0.2.2"
+      ]
+    },
+    {
+      "part_number": "SCT2400TVBR",
+      "manufacturer": "SCT",
+      "category": "Power",
+      "filename": "SCT2400TVBR_SCT.pdf",
+      "path": "Datasheet/Power/SCT2400TVBR_SCT.pdf",
+      "format": "pdf",
+      "size_bytes": 1545452,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SCT2400TVBR",
+        "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SGM2036S-ADJXN5G/TR",
+      "manufacturer": "SGMICRO",
+      "category": "Power",
+      "filename": "SGM2036S-ADJXN5G-TR_SGMICRO.pdf",
+      "path": "Datasheet/Power/SGM2036S-ADJXN5G-TR_SGMICRO.pdf",
+      "format": "pdf",
+      "size_bytes": 942554,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SGM2036S-ADJXN5G/TR",
+        "SOT-23-5",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SGM2047A-3.3XN5G/TR",
+      "manufacturer": "SGMICRO",
+      "category": "Power",
+      "filename": "SGM2047A-3.3XN5G-TR_SGMICRO.pdf",
+      "path": "Datasheet/Power/SGM2047A-3.3XN5G-TR_SGMICRO.pdf",
+      "format": "pdf",
+      "size_bytes": 1383736,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SGM2047A-3.3XN5G/TR",
+        "SOT-23-5",
+        "LCSC:C5152644"
+      ]
+    },
+    {
+      "part_number": "SGM6061XTD10G/TR",
+      "manufacturer": "SGMICRO",
+      "category": "Power",
+      "filename": "SGM6061XTD10G-TR_SGMICRO.pdf",
+      "path": "Datasheet/Power/SGM6061XTD10G-TR_SGMICRO.pdf",
+      "format": "pdf",
+      "size_bytes": 1222414,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SGM6061XTD10G/TR",
+        "TDFN-10",
+        "LCSC:C5153655"
+      ]
+    },
+    {
+      "part_number": "SGM61163XTRI14G/TR",
+      "manufacturer": "SGMICRO",
+      "category": "Power",
+      "filename": "SGM61163XTRI14G-TR_SGMICRO.pdf",
+      "path": "Datasheet/Power/SGM61163XTRI14G-TR_SGMICRO.pdf",
+      "format": "pdf",
+      "size_bytes": 1077455,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SGM61163XTRI14G/TR",
+        "VQFN-14",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SGM61235",
+      "manufacturer": "SGMICRO",
+      "category": "Power",
+      "filename": "SGM61235_SGMICRO.pdf",
+      "path": "Datasheet/Power/SGM61235_SGMICRO.pdf",
+      "format": "pdf",
+      "size_bytes": 1243091,
+      "description": "电源管理 (DC-DC/LDO/PMIC) · Covers SGM61235, SGM61235BXTN6G/TR",
+      "tags": [
+        "SGM61235",
+        "SGM61235BXTN6G/TR",
+        "TSOT-23-6",
+        "LCSC:C7496900"
+      ]
+    },
+    {
+      "part_number": "SGM61720",
+      "manufacturer": "SGMICRO",
+      "category": "Power",
+      "filename": "SGM61720_SGMICRO.pdf",
+      "path": "Datasheet/Power/SGM61720_SGMICRO.pdf",
+      "format": "pdf",
+      "size_bytes": 1139648,
+      "description": "电源管理 (DC-DC/LDO/PMIC) · Covers SGM61720, SGM61720YPS8G/TR",
+      "tags": [
+        "SGM61720",
+        "SGM61720YPS8G/TR",
+        "SOIC-8",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SP1117V33TC",
+      "manufacturer": "Siliup",
+      "category": "Power",
+      "filename": "SP1117V33TC_Siliup.pdf",
+      "path": "Datasheet/Power/SP1117V33TC_Siliup.pdf",
+      "format": "pdf",
+      "size_bytes": 1016033,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SP1117V33TC",
+        "SOT-223",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SQ27000SXC",
+      "manufacturer": "Silergy",
+      "category": "Power",
+      "filename": "SQ27000SXC_Silergy.pdf",
+      "path": "Datasheet/Power/SQ27000SXC_Silergy.pdf",
+      "format": "pdf",
+      "size_bytes": 1637502,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SQ27000SXC",
+        "DFN-8",
+        "LCSC:C7427221"
+      ]
+    },
+    {
+      "part_number": "SY6280AAC",
+      "manufacturer": "Silergy",
+      "category": "Power",
+      "filename": "SY6280AAC_Silergy.pdf",
+      "path": "Datasheet/Power/SY6280AAC_Silergy.pdf",
+      "format": "pdf",
+      "size_bytes": 300786,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SY6280AAC",
+        "SOT-23-5",
+        "LCSC:C55136"
+      ]
+    },
+    {
+      "part_number": "SY8089A1AAC",
+      "manufacturer": "Silergy",
+      "category": "Power",
+      "filename": "SY8089A1AAC_Silergy.pdf",
+      "path": "Datasheet/Power/SY8089A1AAC_Silergy.pdf",
+      "format": "pdf",
+      "size_bytes": 878056,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "SY8089A1AAC",
+        "TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR",
+        "LCSC:C479074"
+      ]
+    },
+    {
+      "part_number": "SY8511B",
+      "manufacturer": "Silergy",
+      "category": "Power",
+      "filename": "SY8511B_Silergy.pdf",
+      "path": "Datasheet/Power/SY8511B_Silergy.pdf",
+      "format": "pdf",
+      "size_bytes": 839449,
+      "description": "电源管理 (DC-DC/LDO/PMIC) · Covers SY8511B, SY8511BADC",
+      "tags": [
+        "SY8511B",
+        "SY8511BADC",
+        "SOT-23-6",
+        "TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+        "LCSC:C4944084"
+      ]
+    },
+    {
+      "part_number": "TPL903233-DF1R",
+      "manufacturer": "3PEAK",
+      "category": "Power",
+      "filename": "TPL903233-DF1R_3PEAK.pdf",
+      "path": "Datasheet/Power/TPL903233-DF1R_3PEAK.pdf",
+      "format": "pdf",
+      "size_bytes": 1839200,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "TPL903233-DF1R",
+        "X2SON",
+        "LCSC:C39366537"
+      ]
+    },
+    {
+      "part_number": "TPS16630RGER",
+      "manufacturer": "TI",
+      "category": "Power",
+      "filename": "TPS16630RGER_TI.pdf",
+      "path": "Datasheet/Power/TPS16630RGER_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 3951264,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "TPS16630RGER",
+        "VFQFPN-24",
+        "LCSC:C1850279"
+      ]
+    },
+    {
+      "part_number": "TPS7A2033PDQNR",
+      "manufacturer": "TI",
+      "category": "Power",
+      "filename": "TPS7A2033PDQNR_TI.pdf",
+      "path": "Datasheet/Power/TPS7A2033PDQNR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 8985666,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "TPS7A2033PDQNR",
+        "X2SON-4",
+        "local"
+      ]
+    },
+    {
+      "part_number": "XC6503D331MR-G",
+      "manufacturer": "Torex",
+      "category": "Power",
+      "filename": "XC6503D331MR-G_Torex.pdf",
+      "path": "Datasheet/Power/XC6503D331MR-G_Torex.pdf",
+      "format": "pdf",
+      "size_bytes": 963204,
+      "description": "电源管理 (DC-DC/LDO/PMIC) · Torex XC6503 series 500mA LDO datasheet",
+      "tags": [
+        "XC6503D331MR-G",
+        "SOT-23-5",
+        "LCSC:C2891277"
+      ]
+    },
+    {
+      "part_number": "YX59012",
+      "manufacturer": "Belling",
+      "category": "Power",
+      "filename": "YX59012_Belling.pdf",
+      "path": "Datasheet/Power/YX59012_Belling.pdf",
+      "format": "pdf",
+      "size_bytes": 1680983,
+      "description": "电源管理 (DC-DC/LDO/PMIC)",
+      "tags": [
+        "YX59012",
+        "SOT-23-6",
+        "local"
+      ]
+    },
+    {
+      "part_number": "DRV8311PQRRWRQ1",
+      "manufacturer": "TI",
+      "category": "Motor_Driver",
+      "filename": "DRV8311PQRRWRQ1_TI.pdf",
+      "path": "Datasheet/Motor_Driver/DRV8311PQRRWRQ1_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 3272423,
+      "description": "电机驱动/栅极驱动",
+      "tags": [
+        "DRV8311PQRRWRQ1",
+        "QFN-24",
+        "local"
+      ]
+    },
+    {
+      "part_number": "DRV8316RRGFR",
+      "manufacturer": "TI",
+      "category": "Motor_Driver",
+      "filename": "DRV8316RRGFR_TI.pdf",
+      "path": "Datasheet/Motor_Driver/DRV8316RRGFR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 4491156,
+      "description": "电机驱动/栅极驱动",
+      "tags": [
+        "DRV8316RRGFR",
+        "VQFN-40",
+        "local"
+      ]
+    },
+    {
+      "part_number": "DRV8328BRUYR",
+      "manufacturer": "TI",
+      "category": "Motor_Driver",
+      "filename": "DRV8328BRUYR_TI.pdf",
+      "path": "Datasheet/Motor_Driver/DRV8328BRUYR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 3374697,
+      "description": "电机驱动/栅极驱动",
+      "tags": [
+        "DRV8328BRUYR",
+        "QFN-28",
+        "LCSC:C5218864"
+      ]
+    },
+    {
+      "part_number": "MX27517",
+      "manufacturer": "Maxinmicro",
+      "category": "Motor_Driver",
+      "filename": "MX27517_Maxinmicro.pdf",
+      "path": "Datasheet/Motor_Driver/MX27517_Maxinmicro.pdf",
+      "format": "pdf",
+      "size_bytes": 470990,
+      "description": "电机驱动/栅极驱动",
+      "tags": [
+        "MX27517",
+        "SOT-23-6",
+        "local"
+      ]
+    },
+    {
+      "part_number": "ZH639D0NU",
+      "manufacturer": "Semiment",
+      "category": "Motor_Driver",
+      "filename": "ZH639D0NU_Semiment.pdf",
+      "path": "Datasheet/Motor_Driver/ZH639D0NU_Semiment.pdf",
+      "format": "pdf",
+      "size_bytes": 1006106,
+      "description": "电机驱动/栅极驱动",
+      "tags": [
+        "ZH639D0NU",
+        "QFN-24",
+        "local"
+      ]
+    },
+    {
+      "part_number": "AK09919C",
+      "manufacturer": "AKM",
+      "category": "Sensor",
+      "filename": "AK09919C_AKM.pdf",
+      "path": "Datasheet/Sensor/AK09919C_AKM.pdf",
+      "format": "pdf",
+      "size_bytes": 789821,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "AK09919C",
+        "WLCSP-4",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BMM350",
+      "manufacturer": "Bosch",
+      "category": "Sensor",
+      "filename": "BMM350_Bosch.pdf",
+      "path": "Datasheet/Sensor/BMM350_Bosch.pdf",
+      "format": "pdf",
+      "size_bytes": 1411269,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "BMM350",
+        "WLCSP-9",
+        "LCSC:C17225907"
+      ]
+    },
+    {
+      "part_number": "HAL4903SO",
+      "manufacturer": "Hallwee",
+      "category": "Sensor",
+      "filename": "HAL4903SO_Hallwee.pdf",
+      "path": "Datasheet/Sensor/HAL4903SO_Hallwee.pdf",
+      "format": "pdf",
+      "size_bytes": 671176,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "HAL4903SO",
+        "SOT-23-3",
+        "local"
+      ]
+    },
+    {
+      "part_number": "ICM-42688-P",
+      "manufacturer": "TDK-InvenSense",
+      "category": "Sensor",
+      "filename": "ICM-42688-P_TDK-InvenSense.pdf",
+      "path": "Datasheet/Sensor/ICM-42688-P_TDK-InvenSense.pdf",
+      "format": "pdf",
+      "size_bytes": 1379864,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "ICM-42688-P",
+        "QFN_DHCXTR_STM-M",
+        "LCSC:C1850418"
+      ]
+    },
+    {
+      "part_number": "LSM6DSV16X",
+      "manufacturer": "ST",
+      "category": "Sensor",
+      "filename": "LSM6DSV16X_ST.pdf",
+      "path": "Datasheet/Sensor/LSM6DSV16X_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 5112242,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等) · Covers LSM6DSV16X, LSM6DSV16XTR",
+      "tags": [
+        "LSM6DSV16X",
+        "LSM6DSV16XTR",
+        "LGA-14",
+        "QFN_DHCXTR_STM-M",
+        "local"
+      ]
+    },
+    {
+      "part_number": "MLS3042-B27-DF08",
+      "manufacturer": "Matrixopto",
+      "category": "Sensor",
+      "filename": "MLS3042-B27-DF08_Matrixopto.pdf",
+      "path": "Datasheet/Sensor/MLS3042-B27-DF08_Matrixopto.pdf",
+      "format": "pdf",
+      "size_bytes": 674235,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "MLS3042-B27-DF08",
+        "DFN-5",
+        "local"
+      ]
+    },
+    {
+      "part_number": "NCP03XH103F05RL",
+      "manufacturer": "Murata",
+      "category": "Sensor",
+      "filename": "NCP03XH103F05RL_Murata.pdf",
+      "path": "Datasheet/Sensor/NCP03XH103F05RL_Murata.pdf",
+      "format": "pdf",
+      "size_bytes": 723743,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等) · Murata NCP series SMD NTC thermistor datasheet",
+      "tags": [
+        "NCP03XH103F05RL",
+        "0201",
+        "LCSC:C98098"
+      ]
+    },
+    {
+      "part_number": "TMR4101",
+      "manufacturer": "MDT",
+      "category": "Sensor",
+      "filename": "TMR4101_MDT_App-Note-AN-040001.pdf",
+      "path": "Datasheet/Sensor/TMR4101_MDT_App-Note-AN-040001.pdf",
+      "format": "pdf",
+      "size_bytes": 2025032,
+      "description": "传感器 · 多维科技 TMR4101 磁栅传感器芯片应用手册 AN-040001 V1.0（17 页，含 DFN4L 1.32×0.66×0.3mm 引脚定义、PCB 封装与外观尺寸、MLT1080 配套磁栅及推荐电路）",
+      "tags": [
+        "TMR4101",
+        "MLT1080",
+        "DFN-4",
+        "DFN4L",
+        "TMR",
+        "磁栅传感器",
+        "SIN-COS",
+        "多维科技",
+        "MDT",
+        "App-Note",
+        "AN-040001",
+        "local",
+        "V1.0"
+      ]
+    },
+    {
+      "part_number": "VEML6030",
+      "manufacturer": "Vishay",
+      "category": "Sensor",
+      "filename": "VEML6030_Vishay.pdf",
+      "path": "Datasheet/Sensor/VEML6030_Vishay.pdf",
+      "format": "pdf",
+      "size_bytes": 226126,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "VEML6030",
+        "SENSORS-SMD_VEML6030",
+        "LCSC:C132182"
+      ]
+    },
+    {
+      "part_number": "VL53L9CXV0VE/1",
+      "manufacturer": "ST",
+      "category": "Sensor",
+      "filename": "VL53L9CXV0VE-1_ST.pdf",
+      "path": "Datasheet/Sensor/VL53L9CXV0VE-1_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 3378596,
+      "description": "传感器 (IMU/编码器/电流/温湿度/相机等)",
+      "tags": [
+        "VL53L9CXV0VE/1",
+        "TOF",
+        "LCSC:C52174842"
+      ]
+    },
+    {
+      "part_number": "AP6256",
+      "manufacturer": "AMPAK",
+      "category": "Interface_Comm",
+      "filename": "AP6256_AMPAK.pdf",
+      "path": "Datasheet/Interface_Comm/AP6256_AMPAK.pdf",
+      "format": "pdf",
+      "size_bytes": 2975245,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "AP6256",
+        "QFN-44",
+        "LCSC:C5248079"
+      ]
+    },
+    {
+      "part_number": "CA-IF4820HD",
+      "manufacturer": "Chipanalog",
+      "category": "Interface_Comm",
+      "filename": "CA-IF4820HD_Chipanalog.pdf",
+      "path": "Datasheet/Interface_Comm/CA-IF4820HD_Chipanalog.pdf",
+      "format": "pdf",
+      "size_bytes": 1763364,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "CA-IF4820HD",
+        "DFN-8",
+        "LCSC:C6055596"
+      ]
+    },
+    {
+      "part_number": "CH482D",
+      "manufacturer": "WCH",
+      "category": "Interface_Comm",
+      "filename": "CH482D_WCH.pdf",
+      "path": "Datasheet/Interface_Comm/CH482D_WCH.pdf",
+      "format": "pdf",
+      "size_bytes": 408727,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "CH482D",
+        "VFQFN-20",
+        "LCSC:C2913009"
+      ]
+    },
+    {
+      "part_number": "FCS960KAAMD",
+      "manufacturer": "Quectel",
+      "category": "Interface_Comm",
+      "filename": "FCS960KAAMD_Quectel.pdf",
+      "path": "Datasheet/Interface_Comm/FCS960KAAMD_Quectel.pdf",
+      "format": "pdf",
+      "size_bytes": 1643298,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "FCS960KAAMD",
+        "SMD,12X12MM",
+        "local"
+      ]
+    },
+    {
+      "part_number": "HUSB253",
+      "manufacturer": "Hynetek",
+      "category": "Interface_Comm",
+      "filename": "HUSB253_Hynetek.pdf",
+      "path": "Datasheet/Interface_Comm/HUSB253_Hynetek.pdf",
+      "format": "pdf",
+      "size_bytes": 1170191,
+      "description": "通信/接口/隔离/无线 · USB Type-C PD 3.1 DRP 控制器（支持 48V EPR，QFN4x4-24），Preliminary Datasheet Rev.0.1（9 页含引脚/典型电路/封装图）",
+      "tags": [
+        "HUSB253",
+        "QFN4x4-24",
+        "QFN-4X4-24",
+        "USB-PD",
+        "PD3.1",
+        "48V-EPR",
+        "DRP",
+        "Type-C",
+        "慧能泰",
+        "local",
+        "Rev0.1"
+      ]
+    },
+    {
+      "part_number": "HUSB253",
+      "manufacturer": "Hynetek",
+      "category": "Interface_Comm",
+      "filename": "HUSB253_Hynetek_Product-Brief.pdf",
+      "path": "Datasheet/Interface_Comm/HUSB253_Hynetek_Product-Brief.pdf",
+      "format": "pdf",
+      "size_bytes": 292430,
+      "description": "通信/接口/隔离/无线 · HUSB253 官方 1 页产品简介（完整数据手册见 HUSB253_Hynetek.pdf）",
+      "tags": [
+        "HUSB253",
+        "QFN-4X4-24",
+        "USB-PD",
+        "48V-EPR",
+        "Product-Brief",
+        "official"
+      ]
+    },
+    {
+      "part_number": "HUSB311BLA",
+      "manufacturer": "Hynetek",
+      "category": "Interface_Comm",
+      "filename": "HUSB311BLA_Hynetek.pdf",
+      "path": "Datasheet/Interface_Comm/HUSB311BLA_Hynetek.pdf",
+      "format": "pdf",
+      "size_bytes": 1801162,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "HUSB311BLA",
+        "QFN-14",
+        "local"
+      ]
+    },
+    {
+      "part_number": "LSF0102DQER",
+      "manufacturer": "TI",
+      "category": "Interface_Comm",
+      "filename": "LSF0102DQER_TI.pdf",
+      "path": "Datasheet/Interface_Comm/LSF0102DQER_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 3651560,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "LSF0102DQER",
+        "X2SON-8",
+        "LCSC:C2652940"
+      ]
+    },
+    {
+      "part_number": "LTV-357T-C",
+      "manufacturer": "Lite-On",
+      "category": "Interface_Comm",
+      "filename": "LTV-357T-C_Lite-On.pdf",
+      "path": "Datasheet/Interface_Comm/LTV-357T-C_Lite-On.pdf",
+      "format": "pdf",
+      "size_bytes": 377144,
+      "description": "通信/接口/隔离/无线 · Lite-On LTV-357T optocoupler datasheet",
+      "tags": [
+        "LTV-357T-C",
+        "SO-4C",
+        "LCSC:C119091"
+      ]
+    },
+    {
+      "part_number": "PCA9539",
+      "manufacturer": "NXP",
+      "category": "Interface_Comm",
+      "filename": "PCA9539_NXP.pdf",
+      "path": "Datasheet/Interface_Comm/PCA9539_NXP.pdf",
+      "format": "pdf",
+      "size_bytes": 521216,
+      "description": "通信/接口/隔离/无线 · NXP 原厂 PCA9539 / PCA9539PW / PCA9539R 16-bit I2C GPIO 扩展器数据手册 Rev.9（39 页）",
+      "tags": [
+        "PCA9539",
+        "PCA9539PW",
+        "PCA9539R",
+        "I2C",
+        "GPIO-Expander",
+        "TSSOP-24",
+        "NXP",
+        "恩智浦",
+        "local",
+        "Rev9"
+      ]
+    },
+    {
+      "part_number": "PCA9539PW",
+      "manufacturer": "TI",
+      "category": "Interface_Comm",
+      "filename": "PCA9539PW_TI.pdf",
+      "path": "Datasheet/Interface_Comm/PCA9539PW_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 2759840,
+      "description": "通信/接口/隔离/无线 · TI 官方 PCA9539 数据手册（与 NXP PCA9539PW 引脚兼容；NXP 原厂版见 PCA9539_NXP.pdf）",
+      "tags": [
+        "PCA9539",
+        "PCA9539PW",
+        "I2C",
+        "GPIO-Expander",
+        "TI",
+        "compatible"
+      ]
+    },
+    {
+      "part_number": "SIT1044TK/3",
+      "manufacturer": "SIT",
+      "category": "Interface_Comm",
+      "filename": "SIT1044TK-3_SIT.pdf",
+      "path": "Datasheet/Interface_Comm/SIT1044TK-3_SIT.pdf",
+      "format": "pdf",
+      "size_bytes": 1684369,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "SIT1044TK/3",
+        "DFN-3X3",
+        "LCSC:C2972660"
+      ]
+    },
+    {
+      "part_number": "TP75176E-FR",
+      "manufacturer": "3PEAK",
+      "category": "Interface_Comm",
+      "filename": "TP75176E-FR_3PEAK.pdf",
+      "path": "Datasheet/Interface_Comm/TP75176E-FR_3PEAK.pdf",
+      "format": "pdf",
+      "size_bytes": 1528500,
+      "description": "通信/接口/隔离/无线 · 3PEAK official TP75176E RS-485 transceiver datasheet",
+      "tags": [
+        "TP75176E-FR",
+        "DFN-8",
+        "LCSC:C94207"
+      ]
+    },
+    {
+      "part_number": "TPI3USB4000AZMEX",
+      "manufacturer": "TechPublic",
+      "category": "Interface_Comm",
+      "filename": "TPI3USB4000AZMEX_TechPublic.pdf",
+      "path": "Datasheet/Interface_Comm/TPI3USB4000AZMEX_TechPublic.pdf",
+      "format": "pdf",
+      "size_bytes": 3358554,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "TPI3USB4000AZMEX",
+        "XQFN-10",
+        "LCSC:C47117618"
+      ]
+    },
+    {
+      "part_number": "TPT75176H",
+      "manufacturer": "3PEAK",
+      "category": "Interface_Comm",
+      "filename": "TPT75176H_3PEAK.pdf",
+      "path": "Datasheet/Interface_Comm/TPT75176H_3PEAK.pdf",
+      "format": "pdf",
+      "size_bytes": 1656611,
+      "description": "通信/接口/隔离/无线 · Covers TPT75176HL1-DF6R, TPT75176HLI-DF6R",
+      "tags": [
+        "TPT75176HL1-DF6R",
+        "TPT75176HLI-DF6R",
+        "DFN-8",
+        "local"
+      ]
+    },
+    {
+      "part_number": "TUSB211RWBR",
+      "manufacturer": "TI",
+      "category": "Interface_Comm",
+      "filename": "TUSB211RWBR_TI.pdf",
+      "path": "Datasheet/Interface_Comm/TUSB211RWBR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 1404919,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "TUSB211RWBR",
+        "X2QFN-12",
+        "LCSC:C702370"
+      ]
+    },
+    {
+      "part_number": "TUSB501DRFR",
+      "manufacturer": "TI",
+      "category": "Interface_Comm",
+      "filename": "TUSB501DRFR_TI.pdf",
+      "path": "Datasheet/Interface_Comm/TUSB501DRFR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 1467291,
+      "description": "通信/接口/隔离/无线",
+      "tags": [
+        "TUSB501DRFR",
+        "WFDFN-8",
+        "LCSC:C702379"
+      ]
+    },
+    {
+      "part_number": "YT8531C",
+      "manufacturer": "Motorcomm",
+      "category": "Interface_Comm",
+      "filename": "YT8531C_Motorcomm.pdf",
+      "path": "Datasheet/Interface_Comm/YT8531C_Motorcomm.pdf",
+      "format": "pdf",
+      "size_bytes": 1882440,
+      "description": "通信/接口/隔离/无线 · Covers YT8531C, YT8531C-CA",
+      "tags": [
+        "YT8531C",
+        "YT8531C-CA",
+        "QFN-40",
+        "LCSC:C22472312"
+      ]
+    },
+    {
+      "part_number": "74HC14D,653",
+      "manufacturer": "Nexperia",
+      "category": "Analog_Logic",
+      "filename": "74HC14D-653_Nexperia.pdf",
+      "path": "Datasheet/Analog_Logic/74HC14D-653_Nexperia.pdf",
+      "format": "pdf",
+      "size_bytes": 276232,
+      "description": "模拟/运放/比较器/ADC/逻辑",
+      "tags": [
+        "74HC14D,653",
+        "SOIC-14",
+        "local"
+      ]
+    },
+    {
+      "part_number": "AW88166FCR",
+      "manufacturer": "Awinic",
+      "category": "Analog_Logic",
+      "filename": "AW88166FCR_Awinic.pdf",
+      "path": "Datasheet/Analog_Logic/AW88166FCR_Awinic.pdf",
+      "format": "pdf",
+      "size_bytes": 1463292,
+      "description": "LED/指示灯/显示/声学",
+      "tags": [
+        "AW88166FCR",
+        "AW88166",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SN74LVC2T45DCUR",
+      "manufacturer": "TI",
+      "category": "Analog_Logic",
+      "filename": "SN74LVC2T45DCUR_TI.pdf",
+      "path": "Datasheet/Analog_Logic/SN74LVC2T45DCUR_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 942386,
+      "description": "模拟/运放/比较器/ADC/逻辑",
+      "tags": [
+        "SN74LVC2T45DCUR",
+        "VSSOP-8",
+        "LCSC:C15741"
+      ]
+    },
+    {
+      "part_number": "TLV906x",
+      "manufacturer": "TI",
+      "category": "Analog_Logic",
+      "filename": "TLV906x_TI.pdf",
+      "path": "Datasheet/Analog_Logic/TLV906x_TI.pdf",
+      "format": "pdf",
+      "size_bytes": 8483640,
+      "description": "模拟/运放/比较器/ADC/逻辑 · Covers TLV9062IDSGR, TLV9064IPWR, TLV9064IRUCR",
+      "tags": [
+        "TLV9062IDSGR",
+        "TLV9064IPWR",
+        "TLV9064IRUCR",
+        "QFN-14",
+        "WSON-8",
+        "local"
+      ]
+    },
+    {
+      "part_number": "TPA6582-DF4R",
+      "manufacturer": "3PEAK",
+      "category": "Analog_Logic",
+      "filename": "TPA6582-DF4R_3PEAK.pdf",
+      "path": "Datasheet/Analog_Logic/TPA6582-DF4R_3PEAK.pdf",
+      "format": "pdf",
+      "size_bytes": 2801136,
+      "description": "LED/指示灯/显示/声学",
+      "tags": [
+        "TPA6582-DF4R",
+        "WSON-8",
+        "LCSC:C38347102"
+      ]
+    },
+    {
+      "part_number": "GD25Q32E",
+      "manufacturer": "GigaDevice",
+      "category": "Memory_Clock",
+      "filename": "GD25Q32E_GigaDevice.pdf",
+      "path": "Datasheet/Memory_Clock/GD25Q32E_GigaDevice.pdf",
+      "format": "pdf",
+      "size_bytes": 3180105,
+      "description": "存储/时钟/晶振 · Covers GD25Q32EEIGR, GD25Q32EEJGR",
+      "tags": [
+        "GD25Q32EEIGR",
+        "GD25Q32EEJGR",
+        "USON-8",
+        "LCSC:C2973794"
+      ]
+    },
+    {
+      "part_number": "HYM8563S",
+      "manufacturer": "HAOYU",
+      "category": "Memory_Clock",
+      "filename": "HYM8563S_HAOYU.pdf",
+      "path": "Datasheet/Memory_Clock/HYM8563S_HAOYU.pdf",
+      "format": "pdf",
+      "size_bytes": 354853,
+      "description": "存储/时钟/晶振 · Haoyu HYM8563 I2C RTC datasheet",
+      "tags": [
+        "HYM8563S",
+        "MSOP-8",
+        "LCSC:C155754"
+      ]
+    },
+    {
+      "part_number": "M24C64-DFCT6TP/K",
+      "manufacturer": "ST",
+      "category": "Memory_Clock",
+      "filename": "M24C64-DFCT6TP-K_ST.pdf",
+      "path": "Datasheet/Memory_Clock/M24C64-DFCT6TP-K_ST.pdf",
+      "format": "pdf",
+      "size_bytes": 800314,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "M24C64-DFCT6TP/K",
+        "WLCSP-8",
+        "LCSC:C2971450"
+      ]
+    },
+    {
+      "part_number": "OT2EL4C4JI-111OLP-16M",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "OT2EL4C4JI-111OLP-16M_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/OT2EL4C4JI-111OLP-16M_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 1869841,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "OT2EL4C4JI-111OLP-16M",
+        "OSC-SMD_4P-L3.2-W2.5-BL",
+        "LCSC:C5189452"
+      ]
+    },
+    {
+      "part_number": "OT3EL89CJI-111YLC-12M",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "OT3EL89CJI-111YLC-12M_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/OT3EL89CJI-111YLC-12M_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 1869841,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "OT3EL89CJI-111YLC-12M",
+        "OSC-SMD_4P-L2.5-W2.0-BL",
+        "LCSC:C7425459"
+      ]
+    },
+    {
+      "part_number": "SX1M32.768KM10F30TNN",
+      "manufacturer": "SCTF",
+      "category": "Memory_Clock",
+      "filename": "SX1M32.768KM10F30TNN_SCTF.pdf",
+      "path": "Datasheet/Memory_Clock/SX1M32.768KM10F30TNN_SCTF.pdf",
+      "format": "pdf",
+      "size_bytes": 1795448,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "SX1M32.768KM10F30TNN",
+        "OSC-SMD_4P-L2.0-W1.6-BL",
+        "LCSC:C2901615"
+      ]
+    },
+    {
+      "part_number": "SX3B37.400F1610F30",
+      "manufacturer": "SCTF",
+      "category": "Memory_Clock",
+      "filename": "SX3B37.400F1610F30_SCTF.pdf",
+      "path": "Datasheet/Memory_Clock/SX3B37.400F1610F30_SCTF.pdf",
+      "format": "pdf",
+      "size_bytes": 1294280,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "SX3B37.400F1610F30",
+        "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "LCSC:C2901710"
+      ]
+    },
+    {
+      "part_number": "X322520MSB4SI",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "X322520MSB4SI_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/X322520MSB4SI_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 507889,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "X322520MSB4SI",
+        "CRYSTAL-SMD_4P-L3.2-W2.5-BL-2",
+        "LCSC:C9004"
+      ]
+    },
+    {
+      "part_number": "X322525MOB4SI",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "X322525MOB4SI_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/X322525MOB4SI_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 507889,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "X322525MOB4SI",
+        "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "LCSC:C9006"
+      ]
+    },
+    {
+      "part_number": "XKXGI-SUA-32.768K",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "XKXGI-SUA-32.768K_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/XKXGI-SUA-32.768K_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 305061,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "XKXGI-SUA-32.768K",
+        "CRYSTAL-SMD_L3.2-W1.5-1",
+        "LCSC:C5213671"
+      ]
+    },
+    {
+      "part_number": "XL2EL89CSI-111YLC-25M",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "XL2EL89CSI-111YLC-25M_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/XL2EL89CSI-111YLC-25M_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 2102746,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "XL2EL89CSI-111YLC-25M",
+        "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "LCSC:C5280577"
+      ]
+    },
+    {
+      "part_number": "XL2EL89CSI-KPIYLC-8M",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "XL2EL89CSI-KPIYLC-8M_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/XL2EL89CSI-KPIYLC-8M_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 507889,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "XL2EL89CSI-KPIYLC-8M",
+        "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "LCSC:C42400161"
+      ]
+    },
+    {
+      "part_number": "XL2SI-111-20M",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "XL2SI-111-20M_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/XL2SI-111-20M_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 507889,
+      "description": "存储/时钟/晶振",
+      "tags": [
+        "XL2SI-111-20M",
+        "CRYSTAL-SMD_4P-L3.2-W2.5-BL-2",
+        "LCSC:C20617584"
+      ]
+    },
+    {
+      "part_number": "XL7LI-111-20M",
+      "manufacturer": "YXC",
+      "category": "Memory_Clock",
+      "filename": "XL7LI-111-20M_YXC.pdf",
+      "path": "Datasheet/Memory_Clock/XL7LI-111-20M_YXC.pdf",
+      "format": "pdf",
+      "size_bytes": 768208,
+      "description": "存储/时钟 · 扬兴晶振（YXC）SMD2016-4P（2.05×1.65×0.45mm）16~54MHz 贴片无源晶振规格书（YSX211SL，立创对应料号 XL7LI-111-20M，1 页含外形与推荐焊盘）",
+      "tags": [
+        "XL7LI-111-20M",
+        "YSX211SL",
+        "SMD2016-4P",
+        "20MHz",
+        "Crystal",
+        "晶振",
+        "扬兴晶振",
+        "YXC",
+        "szlcsc"
+      ]
+    },
+    {
+      "part_number": "0452-Series",
+      "manufacturer": "Littelfuse",
+      "category": "Protection_ESD",
+      "filename": "0452-Series_Littelfuse.pdf",
+      "path": "Datasheet/Protection_ESD/0452-Series_Littelfuse.pdf",
+      "format": "pdf",
+      "size_bytes": 1598270,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏) · Covers 0452003.MRL, 0452012.MRL",
+      "tags": [
+        "0452003.MRL",
+        "0452012.MRL",
+        "FUSE-SMD_L6.1-W2.6",
+        "FUSE-SMD_L6.1-W2.7",
+        "local",
+        "0452_Series"
+      ]
+    },
+    {
+      "part_number": "0603L005/60AR",
+      "manufacturer": "LUTE",
+      "category": "Protection_ESD",
+      "filename": "0603L005-60AR_LUTE.pdf",
+      "path": "Datasheet/Protection_ESD/0603L005-60AR_LUTE.pdf",
+      "format": "pdf",
+      "size_bytes": 1141484,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "0603L005/60AR",
+        "0603",
+        "local"
+      ]
+    },
+    {
+      "part_number": "0603L010/40XR",
+      "manufacturer": "LUTE",
+      "category": "Protection_ESD",
+      "filename": "0603L010-40XR_LUTE.pdf",
+      "path": "Datasheet/Protection_ESD/0603L010-40XR_LUTE.pdf",
+      "format": "pdf",
+      "size_bytes": 1127729,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "0603L010/40XR",
+        "0603",
+        "local"
+      ]
+    },
+    {
+      "part_number": "0805L001/60V",
+      "manufacturer": "YTL",
+      "category": "Protection_ESD",
+      "filename": "0805L001-60V_YTL.pdf",
+      "path": "Datasheet/Protection_ESD/0805L001-60V_YTL.pdf",
+      "format": "pdf",
+      "size_bytes": 17629777,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "0805L001/60V",
+        "0805",
+        "LCSC:C49318289"
+      ]
+    },
+    {
+      "part_number": "1032 F30A/250V",
+      "manufacturer": "JKSEMI",
+      "category": "Protection_ESD",
+      "filename": "1032-F30A-250V_JKSEMI.pdf",
+      "path": "Datasheet/Protection_ESD/1032-F30A-250V_JKSEMI.pdf",
+      "format": "pdf",
+      "size_bytes": 505972,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏) · Covers 1032 F30A/250V, 1032 f30a/250v · JKSEMI 1032 DBF SMD fuse series datasheet",
+      "tags": [
+        "1032 F30A/250V",
+        "1032 f30a/250v",
+        "FUSE-SMD_L10.3-W3.2",
+        "LCSC:C5220756"
+      ]
+    },
+    {
+      "part_number": "1206L016/60NR",
+      "manufacturer": "LUTE",
+      "category": "Protection_ESD",
+      "filename": "1206L016-60NR_LUTE.pdf",
+      "path": "Datasheet/Protection_ESD/1206L016-60NR_LUTE.pdf",
+      "format": "pdf",
+      "size_bytes": 1103593,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "1206L016/60NR",
+        "1206",
+        "LCSC:C22435906"
+      ]
+    },
+    {
+      "part_number": "ESD36VF1",
+      "manufacturer": "JSCJ",
+      "category": "Protection_ESD",
+      "filename": "ESD36VF1_JSCJ.pdf",
+      "path": "Datasheet/Protection_ESD/ESD36VF1_JSCJ.pdf",
+      "format": "pdf",
+      "size_bytes": 1337031,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "ESD36VF1",
+        "DFN-1006",
+        "LCSC:C5295651"
+      ]
+    },
+    {
+      "part_number": "ESD5341N",
+      "manufacturer": "TechPublic",
+      "category": "Protection_ESD",
+      "filename": "ESD5341N_TechPublic.pdf",
+      "path": "Datasheet/Protection_ESD/ESD5341N_TechPublic.pdf",
+      "format": "pdf",
+      "size_bytes": 2159478,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "ESD5341N",
+        "0201",
+        "DFN-1006",
+        "LCSC:C3021106"
+      ]
+    },
+    {
+      "part_number": "ESDM3551N2T5G",
+      "manufacturer": "onsemi",
+      "category": "Protection_ESD",
+      "filename": "ESDM3551N2T5G_onsemi.pdf",
+      "path": "Datasheet/Protection_ESD/ESDM3551N2T5G_onsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 304860,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "ESDM3551N2T5G",
+        "0201",
+        "LCSC:C896241"
+      ]
+    },
+    {
+      "part_number": "FTR0603-004",
+      "manufacturer": "FTR",
+      "category": "Protection_ESD",
+      "filename": "FTR0603-004_FTR.pdf",
+      "path": "Datasheet/Protection_ESD/FTR0603-004_FTR.pdf",
+      "format": "pdf",
+      "size_bytes": 329677,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "FTR0603-004",
+        "0603",
+        "LCSC:C882998"
+      ]
+    },
+    {
+      "part_number": "IP4283CZ10-TBA,115",
+      "manufacturer": "Nexperia",
+      "category": "Protection_ESD",
+      "filename": "IP4283CZ10-TBA-115_Nexperia.pdf",
+      "path": "Datasheet/Protection_ESD/IP4283CZ10-TBA-115_Nexperia.pdf",
+      "format": "pdf",
+      "size_bytes": 1219157,
+      "description": "MOSFET/晶体管/二极管 · Nexperia IP4283CZ10-TBA ESD protection datasheet",
+      "tags": [
+        "IP4283CZ10-TBA,115",
+        "DFN-3810",
+        "LCSC:C551513"
+      ]
+    },
+    {
+      "part_number": "LTC2410-2150TSK",
+      "manufacturer": "LUTE",
+      "category": "Protection_ESD",
+      "filename": "LTC2410-2150TSK_LUTE.pdf",
+      "path": "Datasheet/Protection_ESD/LTC2410-2150TSK_LUTE.pdf",
+      "format": "pdf",
+      "size_bytes": 1099046,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "LTC2410-2150TSK",
+        "FUSE-SMD_L6.1-W2.5_SST0500",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PESD0402MS05-MS",
+      "manufacturer": "MSKSEMI",
+      "category": "Protection_ESD",
+      "filename": "PESD0402MS05-MS_MSKSEMI.pdf",
+      "path": "Datasheet/Protection_ESD/PESD0402MS05-MS_MSKSEMI.pdf",
+      "format": "pdf",
+      "size_bytes": 546370,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PESD0402MS05-MS",
+        "0402",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PESD2USB3UV/TR",
+      "manufacturer": "TechPublic",
+      "category": "Protection_ESD",
+      "filename": "PESD2USB3UV-TR_TechPublic.pdf",
+      "path": "Datasheet/Protection_ESD/PESD2USB3UV-TR_TechPublic.pdf",
+      "format": "pdf",
+      "size_bytes": 1266892,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PESD2USB3UV/TR",
+        "SOT-23-3",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PESD36VL1BA-ES",
+      "manufacturer": "ElecSuper",
+      "category": "Protection_ESD",
+      "filename": "PESD36VL1BA-ES_ElecSuper.pdf",
+      "path": "Datasheet/Protection_ESD/PESD36VL1BA-ES_ElecSuper.pdf",
+      "format": "pdf",
+      "size_bytes": 221143,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PESD36VL1BA-ES",
+        "SOD-323",
+        "LCSC:C5180224"
+      ]
+    },
+    {
+      "part_number": "PESD36VL1BA",
+      "manufacturer": "FUXINSEMI",
+      "category": "Protection_ESD",
+      "filename": "PESD36VL1BA_FUXINSEMI.pdf",
+      "path": "Datasheet/Protection_ESD/PESD36VL1BA_FUXINSEMI.pdf",
+      "format": "pdf",
+      "size_bytes": 575915,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PESD36VL1BA",
+        "SOD-323",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PESD36VS1UL",
+      "manufacturer": "TechPublic",
+      "category": "Protection_ESD",
+      "filename": "PESD36VS1UL_TechPublic.pdf",
+      "path": "Datasheet/Protection_ESD/PESD36VS1UL_TechPublic.pdf",
+      "format": "pdf",
+      "size_bytes": 2092680,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PESD36VS1UL",
+        "DFN-1006",
+        "LCSC:C19829481"
+      ]
+    },
+    {
+      "part_number": "PESD5V0S1BB",
+      "manufacturer": "KUU",
+      "category": "Protection_ESD",
+      "filename": "PESD5V0S1BB_KUU.pdf",
+      "path": "Datasheet/Protection_ESD/PESD5V0S1BB_KUU.pdf",
+      "format": "pdf",
+      "size_bytes": 1200918,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PESD5V0S1BB",
+        "SOD-523",
+        "LCSC:C2934890"
+      ]
+    },
+    {
+      "part_number": "PTVS30VZ1UPAZ",
+      "manufacturer": "Nexperia",
+      "category": "Protection_ESD",
+      "filename": "PTVS30VZ1UPAZ_Nexperia.pdf",
+      "path": "Datasheet/Protection_ESD/PTVS30VZ1UPAZ_Nexperia.pdf",
+      "format": "pdf",
+      "size_bytes": 235354,
+      "description": "MOSFET/晶体管/二极管 · Nexperia PTVS30VZ1UPA TVS datasheet",
+      "tags": [
+        "PTVS30VZ1UPAZ",
+        "DFN-2020",
+        "LCSC:C22421832"
+      ]
+    },
+    {
+      "part_number": "PTVSHC2EN4V8UF",
+      "manufacturer": "Prisemi",
+      "category": "Protection_ESD",
+      "filename": "PTVSHC2EN4V8UF_Prisemi.pdf",
+      "path": "Datasheet/Protection_ESD/PTVSHC2EN4V8UF_Prisemi.pdf",
+      "format": "pdf",
+      "size_bytes": 263497,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PTVSHC2EN4V8UF",
+        "DFN-1610",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PTVSHC2EN7VU",
+      "manufacturer": "Prisemi",
+      "category": "Protection_ESD",
+      "filename": "PTVSHC2EN7VU_Prisemi.pdf",
+      "path": "Datasheet/Protection_ESD/PTVSHC2EN7VU_Prisemi.pdf",
+      "format": "pdf",
+      "size_bytes": 249794,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "PTVSHC2EN7VU",
+        "DFN-2",
+        "local"
+      ]
+    },
+    {
+      "part_number": "RCLAMP0524P-N",
+      "manufacturer": "BORN",
+      "category": "Protection_ESD",
+      "filename": "RCLAMP0524P-N_BORN.pdf",
+      "path": "Datasheet/Protection_ESD/RCLAMP0524P-N_BORN.pdf",
+      "format": "pdf",
+      "size_bytes": 989047,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "RCLAMP0524P-N",
+        "DFN-10",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SMAJ30CA",
+      "manufacturer": "RUILON",
+      "category": "Protection_ESD",
+      "filename": "SMAJ30CA_RUILON.pdf",
+      "path": "Datasheet/Protection_ESD/SMAJ30CA_RUILON.pdf",
+      "format": "pdf",
+      "size_bytes": 452532,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMAJ30CA",
+        "SMA DO-214AC",
+        "LCSC:C10755"
+      ]
+    },
+    {
+      "part_number": "SMAJ33CA",
+      "manufacturer": "RO",
+      "category": "Protection_ESD",
+      "filename": "SMAJ33CA_RO.pdf",
+      "path": "Datasheet/Protection_ESD/SMAJ33CA_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 500192,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMAJ33CA",
+        "SMA_L4.3-W2.6-LS5.1-BI",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SMAJ5.0A",
+      "manufacturer": "Littelfuse",
+      "category": "Protection_ESD",
+      "filename": "SMAJ5.0A_Littelfuse.pdf",
+      "path": "Datasheet/Protection_ESD/SMAJ5.0A_Littelfuse.pdf",
+      "format": "pdf",
+      "size_bytes": 1009698,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMAJ5.0A",
+        "SMA_L4.3-W2.6-LS5.2-RD",
+        "LCSC:C83329"
+      ]
+    },
+    {
+      "part_number": "SMBJ48CA",
+      "manufacturer": "Littelfuse",
+      "category": "Protection_ESD",
+      "filename": "SMBJ48CA_Littelfuse.pdf",
+      "path": "Datasheet/Protection_ESD/SMBJ48CA_Littelfuse.pdf",
+      "format": "pdf",
+      "size_bytes": 947504,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMBJ48CA",
+        "SMB_L4.6-W3.6-LS5.3-BI",
+        "LCSC:C151264"
+      ]
+    },
+    {
+      "part_number": "SMBJ54A",
+      "manufacturer": "RO",
+      "category": "Protection_ESD",
+      "filename": "SMBJ54A_RO.pdf",
+      "path": "Datasheet/Protection_ESD/SMBJ54A_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 326191,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMBJ54A",
+        "SMB_L4.6-W3.6-LS5.3-RD",
+        "LCSC:C49066951"
+      ]
+    },
+    {
+      "part_number": "SMCJ43A",
+      "manufacturer": "MDD",
+      "category": "Protection_ESD",
+      "filename": "SMCJ43A_MDD.pdf",
+      "path": "Datasheet/Protection_ESD/SMCJ43A_MDD.pdf",
+      "format": "pdf",
+      "size_bytes": 7160964,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMCJ43A",
+        "SMC_L6.9-W5.9-LS7.9-RD",
+        "local"
+      ]
+    },
+    {
+      "part_number": "SMCJ48CA",
+      "manufacturer": "RO",
+      "category": "Protection_ESD",
+      "filename": "SMCJ48CA_RO.pdf",
+      "path": "Datasheet/Protection_ESD/SMCJ48CA_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 320276,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMCJ48CA",
+        "SMC_L6.9-W5.9-LS7.9-BI",
+        "LCSC:C41411765"
+      ]
+    },
+    {
+      "part_number": "SMCJ54CA",
+      "manufacturer": "Jingdao",
+      "category": "Protection_ESD",
+      "filename": "SMCJ54CA_Jingdao.pdf",
+      "path": "Datasheet/Protection_ESD/SMCJ54CA_Jingdao.pdf",
+      "format": "pdf",
+      "size_bytes": 142182,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMCJ54CA",
+        "SMC_L6.9-W5.9-LS7.9-BI",
+        "LCSC:C438219"
+      ]
+    },
+    {
+      "part_number": "SMD1206-150-16",
+      "manufacturer": "RO",
+      "category": "Protection_ESD",
+      "filename": "SMD1206-150-16_RO.pdf",
+      "path": "Datasheet/Protection_ESD/SMD1206-150-16_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 317347,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMD1206-150-16",
+        "1206",
+        "LCSC:C46641031"
+      ]
+    },
+    {
+      "part_number": "SMF200CA",
+      "manufacturer": "Jingdao",
+      "category": "Protection_ESD",
+      "filename": "SMF200CA_Jingdao.pdf",
+      "path": "Datasheet/Protection_ESD/SMF200CA_Jingdao.pdf",
+      "format": "pdf",
+      "size_bytes": 97783,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMF200CA",
+        "DFN-0603",
+        "LCSC:C353299"
+      ]
+    },
+    {
+      "part_number": "SMF40CA",
+      "manufacturer": "Jingdao",
+      "category": "Protection_ESD",
+      "filename": "SMF40CA_Jingdao.pdf",
+      "path": "Datasheet/Protection_ESD/SMF40CA_Jingdao.pdf",
+      "format": "pdf",
+      "size_bytes": 97783,
+      "description": "保护器件 (TVS/ESD/保险丝/压敏)",
+      "tags": [
+        "SMF40CA",
+        "SOD-123FL",
+        "LCSC:C353283"
+      ]
+    },
+    {
+      "part_number": "TPESD7538P",
+      "manufacturer": "TechPublic",
+      "category": "Protection_ESD",
+      "filename": "TPESD7538P_TechPublic.pdf",
+      "path": "Datasheet/Protection_ESD/TPESD7538P_TechPublic.pdf",
+      "format": "pdf",
+      "size_bytes": 2243930,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "TPESD7538P",
+        "DFN-3810",
+        "LCSC:C970014"
+      ]
+    },
+    {
+      "part_number": "1N4148W-7-F",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "1N4148W-7-F_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/1N4148W-7-F_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 319838,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "1N4148W-7-F",
+        "SOD-123",
+        "LCSC:C83528"
+      ]
+    },
+    {
+      "part_number": "1N4148WS-7-F",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "1N4148WS-7-F_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/1N4148WS-7-F_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 297618,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "1N4148WS-7-F",
+        "SOD-323",
+        "LCSC:C60580"
+      ]
+    },
+    {
+      "part_number": "1N4148WT",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "1N4148WT_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/1N4148WT_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 182398,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "1N4148WT",
+        "SOD-323",
+        "SOD-523",
+        "LCSC:C7420320"
+      ]
+    },
+    {
+      "part_number": "2N7002KT1G",
+      "manufacturer": "onsemi",
+      "category": "Discrete_Passive",
+      "filename": "2N7002KT1G_onsemi.pdf",
+      "path": "Datasheet/Discrete_Passive/2N7002KT1G_onsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 94164,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "2N7002KT1G",
+        "SOT-23-3",
+        "LCSC:C116584"
+      ]
+    },
+    {
+      "part_number": "AGM1030MBP",
+      "manufacturer": "AGM",
+      "category": "Discrete_Passive",
+      "filename": "AGM1030MBP_AGM.pdf",
+      "path": "Datasheet/Discrete_Passive/AGM1030MBP_AGM.pdf",
+      "format": "pdf",
+      "size_bytes": 1717576,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "AGM1030MBP",
+        "PDFN-8",
+        "local"
+      ]
+    },
+    {
+      "part_number": "AO3400A",
+      "manufacturer": "BORN",
+      "category": "Discrete_Passive",
+      "filename": "AO3400A_BORN.pdf",
+      "path": "Datasheet/Discrete_Passive/AO3400A_BORN.pdf",
+      "format": "pdf",
+      "size_bytes": 2098577,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "AO3400A",
+        "SOP-8",
+        "SOT-23",
+        "local"
+      ]
+    },
+    {
+      "part_number": "AO3401A",
+      "manufacturer": "AOS",
+      "category": "Discrete_Passive",
+      "filename": "AO3401A_AOS.pdf",
+      "path": "Datasheet/Discrete_Passive/AO3401A_AOS.pdf",
+      "format": "pdf",
+      "size_bytes": 326568,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "AO3401A",
+        "SOT-23",
+        "LCSC:C15127"
+      ]
+    },
+    {
+      "part_number": "AOD2610",
+      "manufacturer": "VBsemi",
+      "category": "Discrete_Passive",
+      "filename": "AOD2610_VBsemi.pdf",
+      "path": "Datasheet/Discrete_Passive/AOD2610_VBsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 269817,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "AOD2610",
+        "TO-252",
+        "LCSC:C724968"
+      ]
+    },
+    {
+      "part_number": "B16WS",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "B16WS_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/B16WS_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 227982,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "B16WS",
+        "SOD-323",
+        "LCSC:C7420327"
+      ]
+    },
+    {
+      "part_number": "B340A",
+      "manufacturer": "MDD",
+      "category": "Discrete_Passive",
+      "filename": "B340A_MDD.pdf",
+      "path": "Datasheet/Discrete_Passive/B340A_MDD.pdf",
+      "format": "pdf",
+      "size_bytes": 715933,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "B340A",
+        "SMA_L4.3-W2.6-LS5.1-RD",
+        "LCSC:C64982"
+      ]
+    },
+    {
+      "part_number": "B5819W",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "B5819W_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/B5819W_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 208249,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "B5819W",
+        "SOD-123",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BAS316,115",
+      "manufacturer": "Nexperia",
+      "category": "Discrete_Passive",
+      "filename": "BAS316-115_Nexperia.pdf",
+      "path": "Datasheet/Discrete_Passive/BAS316-115_Nexperia.pdf",
+      "format": "pdf",
+      "size_bytes": 201173,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "BAS316,115",
+        "SOD-323",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BSC030N08NS5",
+      "manufacturer": "Infineon",
+      "category": "Discrete_Passive",
+      "filename": "BSC030N08NS5_Infineon.pdf",
+      "path": "Datasheet/Discrete_Passive/BSC030N08NS5_Infineon.pdf",
+      "format": "pdf",
+      "size_bytes": 1360185,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "BSC030N08NS5",
+        "DFN-8",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BZT52C15",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "BZT52C15_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/BZT52C15_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 232345,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "BZT52C15",
+        "SOD-123",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BZT52C16-7-F",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "BZT52C16-7-F_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/BZT52C16-7-F_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 395331,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "BZT52C16-7-F",
+        "SOD-123",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BZT52C16-E8-08",
+      "manufacturer": "Vishay",
+      "category": "Discrete_Passive",
+      "filename": "BZT52C16-E8-08_Vishay.pdf",
+      "path": "Datasheet/Discrete_Passive/BZT52C16-E8-08_Vishay.pdf",
+      "format": "pdf",
+      "size_bytes": 133785,
+      "description": "MOSFET/晶体管/二极管 · Vishay official BZT52 series Zener diode datasheet",
+      "tags": [
+        "BZT52C16-E8-08",
+        "SOD-123",
+        "official"
+      ]
+    },
+    {
+      "part_number": "BZT52C3V3S",
+      "manufacturer": "BORN",
+      "category": "Discrete_Passive",
+      "filename": "BZT52C3V3S_BORN.pdf",
+      "path": "Datasheet/Discrete_Passive/BZT52C3V3S_BORN.pdf",
+      "format": "pdf",
+      "size_bytes": 1069719,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "BZT52C3V3S",
+        "SOD-323",
+        "LCSC:C266576"
+      ]
+    },
+    {
+      "part_number": "BZT52C4V7SQ-7-F",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "BZT52C4V7SQ-7-F_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/BZT52C4V7SQ-7-F_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 286474,
+      "description": "MOSFET/晶体管/二极管 · Diodes BZT52C2V0S-BZT52C39S series datasheet",
+      "tags": [
+        "BZT52C4V7SQ-7-F",
+        "SOD-323",
+        "LCSC:C507915"
+      ]
+    },
+    {
+      "part_number": "CJAC70P06",
+      "manufacturer": "JSCJ",
+      "category": "Discrete_Passive",
+      "filename": "CJAC70P06_JSCJ.pdf",
+      "path": "Datasheet/Discrete_Passive/CJAC70P06_JSCJ.pdf",
+      "format": "pdf",
+      "size_bytes": 1090766,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "CJAC70P06",
+        "DFN-8",
+        "LCSC:C2898279"
+      ]
+    },
+    {
+      "part_number": "DSK110",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "DSK110_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/DSK110_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 226158,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "DSK110",
+        "SOD-123FL",
+        "LCSC:C22466354"
+      ]
+    },
+    {
+      "part_number": "INN100EBD035DAD",
+      "manufacturer": "Innoscience",
+      "category": "Discrete_Passive",
+      "filename": "INN100EBD035DAD_Innoscience.pdf",
+      "path": "Datasheet/Discrete_Passive/INN100EBD035DAD_Innoscience.pdf",
+      "format": "pdf",
+      "size_bytes": 1689367,
+      "description": "分立/功率器件 · 100V 增强型 GaN 功率晶体管（RDS(on) max 3.5mΩ，En-FCLGA 5.0×6.0mm，Product Code J52），Datasheet Rev.1.1（17 页，含封装与焊盘图）",
+      "tags": [
+        "INN100EBD035DAD",
+        "GaN",
+        "HEMT",
+        "100V",
+        "3.5mOhm",
+        "En-FCLGA-8",
+        "EN-FCLGA-8_L6.0-W5.0-P1.27-BL-EP",
+        "J52",
+        "英诺赛科",
+        "local",
+        "Rev1.1"
+      ]
+    },
+    {
+      "part_number": "IRFR3607TRPBF",
+      "manufacturer": "VBsemi",
+      "category": "Discrete_Passive",
+      "filename": "IRFR3607TRPBF_VBsemi.pdf",
+      "path": "Datasheet/Discrete_Passive/IRFR3607TRPBF_VBsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 232767,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "IRFR3607TRPBF",
+        "TO-252",
+        "LCSC:C5137441"
+      ]
+    },
+    {
+      "part_number": "IRFR5410TRPBF",
+      "manufacturer": "VBsemi",
+      "category": "Discrete_Passive",
+      "filename": "IRFR5410TRPBF_VBsemi.pdf",
+      "path": "Datasheet/Discrete_Passive/IRFR5410TRPBF_VBsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 235428,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "IRFR5410TRPBF",
+        "TO-252",
+        "LCSC:C6705282"
+      ]
+    },
+    {
+      "part_number": "ISC0702NLSATMA1",
+      "manufacturer": "Infineon",
+      "category": "Discrete_Passive",
+      "filename": "ISC0702NLSATMA1_Infineon.pdf",
+      "path": "Datasheet/Discrete_Passive/ISC0702NLSATMA1_Infineon.pdf",
+      "format": "pdf",
+      "size_bytes": 1238933,
+      "description": "MOSFET/晶体管/二极管 · Infineon OptiMOS 5 ISC0702NLS datasheet",
+      "tags": [
+        "ISC0702NLSATMA1",
+        "PG-TDSON-8-1_V",
+        "LCSC:C3278628"
+      ]
+    },
+    {
+      "part_number": "LRB520S-30T1G",
+      "manufacturer": "LRC",
+      "category": "Discrete_Passive",
+      "filename": "LRB520S-30T1G_LRC.pdf",
+      "path": "Datasheet/Discrete_Passive/LRB520S-30T1G_LRC.pdf",
+      "format": "pdf",
+      "size_bytes": 431948,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "LRB520S-30T1G",
+        "SOD-523",
+        "local"
+      ]
+    },
+    {
+      "part_number": "MMBT5401",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "MMBT5401_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/MMBT5401_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 257300,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "MMBT5401",
+        "SOT-23-3",
+        "LCSC:C7420356"
+      ]
+    },
+    {
+      "part_number": "MMBT5551LT1G",
+      "manufacturer": "onsemi",
+      "category": "Discrete_Passive",
+      "filename": "MMBT5551LT1G_onsemi.pdf",
+      "path": "Datasheet/Discrete_Passive/MMBT5551LT1G_onsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 182231,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "MMBT5551LT1G",
+        "SOT-23-3",
+        "LCSC:C41095"
+      ]
+    },
+    {
+      "part_number": "MMSZ4685T1G",
+      "manufacturer": "onsemi",
+      "category": "Discrete_Passive",
+      "filename": "MMSZ4685T1G_onsemi.pdf",
+      "path": "Datasheet/Discrete_Passive/MMSZ4685T1G_onsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 122324,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "MMSZ4685T1G",
+        "SOD-123",
+        "LCSC:C66886"
+      ]
+    },
+    {
+      "part_number": "MSHM60N29D",
+      "manufacturer": "Bruckewell",
+      "category": "Discrete_Passive",
+      "filename": "MSHM60N29D_Bruckewell.pdf",
+      "path": "Datasheet/Discrete_Passive/MSHM60N29D_Bruckewell.pdf",
+      "format": "pdf",
+      "size_bytes": 1265574,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "MSHM60N29D",
+        "PDFN-8",
+        "LCSC:C42407744"
+      ]
+    },
+    {
+      "part_number": "MSK4005",
+      "manufacturer": "Shikues",
+      "category": "Discrete_Passive",
+      "filename": "MSK4005_Shikues.pdf",
+      "path": "Datasheet/Discrete_Passive/MSK4005_Shikues.pdf",
+      "format": "pdf",
+      "size_bytes": 568663,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "MSK4005",
+        "SOD-523",
+        "LCSC:C345957"
+      ]
+    },
+    {
+      "part_number": "MSK4010",
+      "manufacturer": "Shikues",
+      "category": "Discrete_Passive",
+      "filename": "MSK4010_Shikues.pdf",
+      "path": "Datasheet/Discrete_Passive/MSK4010_Shikues.pdf",
+      "format": "pdf",
+      "size_bytes": 596112,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "MSK4010",
+        "SOD-523",
+        "LCSC:C345958"
+      ]
+    },
+    {
+      "part_number": "NCEP6090AGU",
+      "manufacturer": "NCEPower",
+      "category": "Discrete_Passive",
+      "filename": "NCEP6090AGU_NCEPower.pdf",
+      "path": "Datasheet/Discrete_Passive/NCEP6090AGU_NCEPower.pdf",
+      "format": "pdf",
+      "size_bytes": 360782,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "NCEP6090AGU",
+        "PG-TDSON-8-1_V",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PMEG6030ELPX-JSM",
+      "manufacturer": "JSMSEMI",
+      "category": "Discrete_Passive",
+      "filename": "PMEG6030ELPX-JSM_JSMSEMI.pdf",
+      "path": "Datasheet/Discrete_Passive/PMEG6030ELPX-JSM_JSMSEMI.pdf",
+      "format": "pdf",
+      "size_bytes": 1508321,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "PMEG6030ELPX-JSM",
+        "SMAF_L3.5-W2.6-LS4.7-RD",
+        "LCSC:C53114036"
+      ]
+    },
+    {
+      "part_number": "RB521SM-60FHT2R",
+      "manufacturer": "ROHM",
+      "category": "Discrete_Passive",
+      "filename": "RB521SM-60FHT2R_ROHM.pdf",
+      "path": "Datasheet/Discrete_Passive/RB521SM-60FHT2R_ROHM.pdf",
+      "format": "pdf",
+      "size_bytes": 1004387,
+      "description": "MOSFET/晶体管/二极管 · ROHM RB521SM-60FH Schottky diode datasheet",
+      "tags": [
+        "RB521SM-60FHT2R",
+        "SOD-523",
+        "LCSC:C510338"
+      ]
+    },
+    {
+      "part_number": "S25V06D",
+      "manufacturer": "HL",
+      "category": "Discrete_Passive",
+      "filename": "S25V06D_HL.pdf",
+      "path": "Datasheet/Discrete_Passive/S25V06D_HL.pdf",
+      "format": "pdf",
+      "size_bytes": 454912,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "S25V06D",
+        "PDFN-8",
+        "LCSC:C42461020"
+      ]
+    },
+    {
+      "part_number": "SMAZ15-13-F",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "SMAZ15-13-F_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/SMAZ15-13-F_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 372310,
+      "description": "MOSFET/晶体管/二极管 · Diodes SMAZ5V1-SMAZ39 Zener diode series datasheet",
+      "tags": [
+        "SMAZ15-13-F",
+        "SMA_L4.3-W2.6-LS5.2-RD",
+        "LCSC:C110524"
+      ]
+    },
+    {
+      "part_number": "SS210",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "SS210_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/SS210_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 260689,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "SS210",
+        "SMA_L4.3-W2.6-LS5.0-RD",
+        "LCSC:C18199175"
+      ]
+    },
+    {
+      "part_number": "SS34",
+      "manufacturer": "MDD",
+      "category": "Discrete_Passive",
+      "filename": "SS34_MDD.pdf",
+      "path": "Datasheet/Discrete_Passive/SS34_MDD.pdf",
+      "format": "pdf",
+      "size_bytes": 1300729,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "SS34",
+        "SMA_L4.3-W2.6-LS5.0-FD",
+        "SMC_L6.9-W5.9-LS7.9-RD",
+        "LCSC:C8678"
+      ]
+    },
+    {
+      "part_number": "SS8050",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "SS8050_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/SS8050_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 261971,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "SS8050",
+        "SOT-23-3",
+        "LCSC:C7420370"
+      ]
+    },
+    {
+      "part_number": "SS8550",
+      "manufacturer": "RO",
+      "category": "Discrete_Passive",
+      "filename": "SS8550_RO.pdf",
+      "path": "Datasheet/Discrete_Passive/SS8550_RO.pdf",
+      "format": "pdf",
+      "size_bytes": 277803,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "SS8550",
+        "LCSC:C7420371"
+      ]
+    },
+    {
+      "part_number": "ST56C",
+      "manufacturer": "MDD",
+      "category": "Discrete_Passive",
+      "filename": "ST56C_MDD.pdf",
+      "path": "Datasheet/Discrete_Passive/ST56C_MDD.pdf",
+      "format": "pdf",
+      "size_bytes": 1351348,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "ST56C",
+        "SMC_L6.9-W5.9-LS7.9-RD",
+        "LCSC:C414012"
+      ]
+    },
+    {
+      "part_number": "VS-30BQ060-M3/9AT",
+      "manufacturer": "Vishay",
+      "category": "Discrete_Passive",
+      "filename": "VS-30BQ060-M3-9AT_Vishay.pdf",
+      "path": "Datasheet/Discrete_Passive/VS-30BQ060-M3-9AT_Vishay.pdf",
+      "format": "pdf",
+      "size_bytes": 135103,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "VS-30BQ060-M3/9AT",
+        "SMC_L6.9-W5.9-LS7.9-RD",
+        "LCSC:C413473"
+      ]
+    },
+    {
+      "part_number": "XRS100N06LD",
+      "manufacturer": "XNRUSEMI",
+      "category": "Discrete_Passive",
+      "filename": "XRS100N06LD_XNRUSEMI.pdf",
+      "path": "Datasheet/Discrete_Passive/XRS100N06LD_XNRUSEMI.pdf",
+      "format": "pdf",
+      "size_bytes": 1471403,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "XRS100N06LD",
+        "DFN-8",
+        "LCSC:C42457038"
+      ]
+    },
+    {
+      "part_number": "ZXTN10150DZTA",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "ZXTN10150DZTA_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/ZXTN10150DZTA_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 247117,
+      "description": "MOSFET/晶体管/二极管",
+      "tags": [
+        "ZXTN10150DZTA",
+        "SOT-89",
+        "LCSC:C264110"
+      ]
+    },
+    {
+      "part_number": "0.5K-A-60PBF",
+      "manufacturer": "HDGC",
+      "category": "Connector_Electromechanical",
+      "filename": "0.5K-A-60PBF_HDGC.pdf",
+      "path": "Datasheet/Connector_Electromechanical/0.5K-A-60PBF_HDGC.pdf",
+      "format": "pdf",
+      "size_bytes": 1158714,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C2914229 CAD drawing",
+      "tags": [
+        "0.5K-A-60PBF",
+        "FPC-SMD_60P-P0.50_HDGC_0.5K-A-60PBF",
+        "LCSC:C2914229"
+      ]
+    },
+    {
+      "part_number": "504050",
+      "manufacturer": "Molex",
+      "category": "Connector_Electromechanical",
+      "filename": "504050_Molex.pdf",
+      "path": "Datasheet/Connector_Electromechanical/504050_Molex.pdf",
+      "format": "pdf",
+      "size_bytes": 440175,
+      "description": "连接器/机电 · Molex Pico-Lock 1.5mm 间距单排卧贴针座（H=2.0mm，5040500000-SD Rev.B，覆盖 4~8/10/12P 含 8P 504050-0891），客户规格图（6 页）",
+      "tags": [
+        "504050",
+        "MOLEX 504050",
+        "504050-0891",
+        "5040500891",
+        "C587992",
+        "Pico-Lock",
+        "1.5mm",
+        "8P",
+        "SMD",
+        "Molex",
+        "official",
+        "RevB"
+      ]
+    },
+    {
+      "part_number": "AFC01-S24FCA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC01-S24FCA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC01-S24FCA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 5695537,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C262669 Jushuo approval spec",
+      "tags": [
+        "AFC01-S24FCA-00",
+        "FPC-SMD_24P-P0.50_AFC01-S24FCA-00",
+        "LCSC:C262669"
+      ]
+    },
+    {
+      "part_number": "AFC07-S24ECA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC07-S24ECA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC07-S24ECA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 3784563,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C262643 Jushuo approval spec",
+      "tags": [
+        "AFC07-S24ECA-00",
+        "FPC-SMD_AFC07-S24ECA-00",
+        "LCSC:C262643"
+      ]
+    },
+    {
+      "part_number": "AFC07-S32ECA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC07-S32ECA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC07-S32ECA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 244245,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "AFC07-S32ECA-00",
+        "FPC-SMD_AFC07-S32ECA-00",
+        "LCSC:C262646"
+      ]
+    },
+    {
+      "part_number": "AFC24-S04FIA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC24-S04FIA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC24-S04FIA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 307520,
+      "description": "连接器/接插件/排针/端子 · Jushuo AFC24-S**F**-00 series drawing",
+      "tags": [
+        "AFC24-S04FIA-00",
+        "FPC-SMD_AFC24-S04FIA-00",
+        "LCSC:C6709461"
+      ]
+    },
+    {
+      "part_number": "AFC24-S08FIA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC24-S08FIA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC24-S08FIA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 307520,
+      "description": "连接器/接插件/排针/端子 · Jushuo AFC24-S**F**-00 series drawing",
+      "tags": [
+        "AFC24-S08FIA-00",
+        "FPC-SMD_AFC24-S08FIA-00",
+        "LCSC:C2764272"
+      ]
+    },
+    {
+      "part_number": "AFC24-S10FIA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC24-S10FIA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC24-S10FIA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 308973,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "AFC24-S10FIA-00",
+        "FPC-SMD_P0.50-10P_QCHF-SM-H2.0",
+        "LCSC:C262680"
+      ]
+    },
+    {
+      "part_number": "AFC24-S20FIA-00",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFC24-S20FIA-00_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFC24-S20FIA-00_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 307520,
+      "description": "连接器/接插件/排针/端子 · Jushuo AFC24-S**F**-00 series drawing",
+      "tags": [
+        "AFC24-S20FIA-00",
+        "FPC-SMD_20P-P0.50-W4.9-L13.6",
+        "LCSC:C2908588"
+      ]
+    },
+    {
+      "part_number": "AFH34-S08FIA-1H",
+      "manufacturer": "JUSHUO",
+      "category": "Connector_Electromechanical",
+      "filename": "AFH34-S08FIA-1H_JUSHUO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AFH34-S08FIA-1H_JUSHUO.pdf",
+      "format": "pdf",
+      "size_bytes": 1533459,
+      "description": "连接器/接插件/排针/端子 · Jushuo AFH34-S**FIA-1H series spec",
+      "tags": [
+        "AFH34-S08FIA-1H",
+        "FPC-SMD_8P-P0.50_JS_AFH34-S08FIA-1H",
+        "LCSC:C5139822"
+      ]
+    },
+    {
+      "part_number": "AUGO-B01F-X-10P",
+      "manufacturer": "AUGO",
+      "category": "Connector_Electromechanical",
+      "filename": "AUGO-B01F-X-10P_AUGO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AUGO-B01F-X-10P_AUGO.pdf",
+      "format": "pdf",
+      "size_bytes": 304401,
+      "description": "连接器/机电 · AUGO 2.5mm 间距板对板电池母座（AUGO-B01F-X-xP 系列，覆盖 03~12P 含 10P，5A/20V，含尺寸表与推荐 PCB 焊盘），Rev.01",
+      "tags": [
+        "AUGO-B01F-X-10P",
+        "AUGO-B01F-X-xP",
+        "2.5mm",
+        "10P",
+        "Battery-Connector",
+        "Female",
+        "B2B",
+        "5A",
+        "local",
+        "Rev01"
+      ]
+    },
+    {
+      "part_number": "AUGO-B01M-R1-10P",
+      "manufacturer": "AUGO",
+      "category": "Connector_Electromechanical",
+      "filename": "AUGO-B01M-R1-10P_AUGO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AUGO-B01M-R1-10P_AUGO.pdf",
+      "format": "pdf",
+      "size_bytes": 327853,
+      "description": "连接器/机电 · AUGO 2.5mm 间距板对板电池公座（AUGO-B01M-R1-A 系列，覆盖 02~12P 含 10P，5A/瞬时 7A/30V，含尺寸表与推荐 PCB 焊盘），Rev.01",
+      "tags": [
+        "AUGO-B01M-R1-10P",
+        "AUGO-B01M-R1-A",
+        "2.5mm",
+        "10P",
+        "Battery-Connector",
+        "Male",
+        "B2B",
+        "5A",
+        "local",
+        "Rev01"
+      ]
+    },
+    {
+      "part_number": "AXE530127",
+      "manufacturer": "Panasonic",
+      "category": "Connector_Electromechanical",
+      "filename": "AXE530127_Panasonic.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AXE530127_Panasonic.pdf",
+      "format": "pdf",
+      "size_bytes": 1498325,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "AXE530127",
+        "CONN-SMD_30P-P0.40-AXE530127",
+        "LCSC:C2885692"
+      ]
+    },
+    {
+      "part_number": "AXE530127D",
+      "manufacturer": "Panasonic",
+      "category": "Connector_Electromechanical",
+      "filename": "AXE530127D_Panasonic.pdf",
+      "path": "Datasheet/Connector_Electromechanical/AXE530127D_Panasonic.pdf",
+      "format": "pdf",
+      "size_bytes": 587879,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "AXE530127D",
+        "CONN-SMD_30P-P0.40-OK_14GM030_04_SOCKET",
+        "LCSC:C425103"
+      ]
+    },
+    {
+      "part_number": "BTB0.408-10PLBDR-G41",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "BTB0.408-10PLBDR-G41_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/BTB0.408-10PLBDR-G41_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 107734,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "BTB0.408-10PLBDR-G41",
+        "CONN-SMD_10P-P0.40_XKB_X0400WVS-10-LPSN",
+        "LCSC:C42420580"
+      ]
+    },
+    {
+      "part_number": "BTB0.408-10PLBDR-M41",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "BTB0.408-10PLBDR-M41_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/BTB0.408-10PLBDR-M41_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 120451,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "BTB0.408-10PLBDR-M41",
+        "CONN-SMD_10P-P0.40_XUNPU_BTB0.408-10PLBDR-M41",
+        "LCSC:C42420570"
+      ]
+    },
+    {
+      "part_number": "BWIPX-1-001E",
+      "manufacturer": "BATWireless",
+      "category": "Connector_Electromechanical",
+      "filename": "BWIPX-1-001E_BATWireless.pdf",
+      "path": "Datasheet/Connector_Electromechanical/BWIPX-1-001E_BATWireless.pdf",
+      "format": "pdf",
+      "size_bytes": 1010868,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "BWIPX-1-001E",
+        "IPEX-SMD_BWIPX-1-001E",
+        "local"
+      ]
+    },
+    {
+      "part_number": "BX-PM2.54-1-22PY",
+      "manufacturer": "Bossie",
+      "category": "Connector_Electromechanical",
+      "filename": "BX-PM2.54-1-22PY_Bossie.pdf",
+      "path": "Datasheet/Connector_Electromechanical/BX-PM2.54-1-22PY_Bossie.pdf",
+      "format": "pdf",
+      "size_bytes": 50826,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "BX-PM2.54-1-22PY",
+        "HDR-TH_22P-P2.54-V-F",
+        "LCSC:C18078140"
+      ]
+    },
+    {
+      "part_number": "DB250S-3.5-2P-GY",
+      "manufacturer": "DORABO",
+      "category": "Connector_Electromechanical",
+      "filename": "DB250S-3.5-2P-GY_DORABO.pdf",
+      "path": "Datasheet/Connector_Electromechanical/DB250S-3.5-2P-GY_DORABO.pdf",
+      "format": "pdf",
+      "size_bytes": 281871,
+      "description": "连接器/接插件/排针/端子 · DORABO DB250S-3.5-XXP series drawing",
+      "tags": [
+        "DB250S-3.5-2P-GY",
+        "CONN-TH_DB250S-3.5-2P-GY",
+        "LCSC:C48689469"
+      ]
+    },
+    {
+      "part_number": "DF12-Series",
+      "manufacturer": "HRS",
+      "category": "Connector_Electromechanical",
+      "filename": "DF12-Series_HRS.pdf",
+      "path": "Datasheet/Connector_Electromechanical/DF12-Series_HRS.pdf",
+      "format": "pdf",
+      "size_bytes": 283637,
+      "description": "连接器/接插件/排针/端子 · Covers DF12NB(4.0)-20DP-0.5V(51), DF12NB(4.0)-40DP-0.5V(51), DF12NB-20DS-0.5V(51), DF12NB-40DS-0.5V(51)",
+      "tags": [
+        "DF12NB(4.0)-20DP-0.5V(51)",
+        "DF12NB(4.0)-40DP-0.5V(51)",
+        "DF12NB-20DS-0.5V(51)",
+        "DF12NB-40DS-0.5V(51)",
+        "CONN-SMD_20P-P0.50_DF12NB-20DP-0.5V",
+        "CONN-SMD_20P-P0.50_HRS_DF12NB-20DS-0.5V-51",
+        "CONN-SMD_40P-P0.50_DF12NB-4.0-40DP-0.5V",
+        "CONN-SMD_40P-P0.50_HRS_DF12NB-40DS-0.5V-51",
+        "LCSC:C3652531"
+      ]
+    },
+    {
+      "part_number": "DP-02RP",
+      "manufacturer": "Hroparts",
+      "category": "Connector_Electromechanical",
+      "filename": "DP-02RP_Hroparts.pdf",
+      "path": "Datasheet/Connector_Electromechanical/DP-02RP_Hroparts.pdf",
+      "format": "pdf",
+      "size_bytes": 93761,
+      "description": "开关/按键/蜂鸣器/机电",
+      "tags": [
+        "DP-02RP",
+        "SW-TH_DP-02XP",
+        "LCSC:C129041"
+      ]
+    },
+    {
+      "part_number": "FH34SRJ-8S-0.5SH",
+      "manufacturer": "HRS",
+      "category": "Connector_Electromechanical",
+      "filename": "FH34SRJ-8S-0.5SH_HRS.pdf",
+      "path": "Datasheet/Connector_Electromechanical/FH34SRJ-8S-0.5SH_HRS.pdf",
+      "format": "pdf",
+      "size_bytes": 596499,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "FH34SRJ-8S-0.5SH",
+        "SMD,P=0.5MM,8P,FPC",
+        "LCSC:C88372"
+      ]
+    },
+    {
+      "part_number": "FPC-0.5AD-20PB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "FPC-0.5AD-20PB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/FPC-0.5AD-20PB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 137151,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "FPC-0.5AD-20PB",
+        "FPC-SMD_20P-P0.50_XUNPU_FPC-0.5AD-20PB",
+        "LCSC:C3446061"
+      ]
+    },
+    {
+      "part_number": "FPC-0.5AD-24PB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "FPC-0.5AD-24PB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/FPC-0.5AD-24PB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 137151,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "FPC-0.5AD-24PB",
+        "FPC-SMD_24P-P0.50_XUNPU_FPC-0.5AD-24PB-DUPLICATE",
+        "LCSC:C3446062"
+      ]
+    },
+    {
+      "part_number": "FPC-0.5AL-10PB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "FPC-0.5AL-10PB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/FPC-0.5AL-10PB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 523707,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "FPC-0.5AL-10PB",
+        "SMD,P=0.5MM",
+        "local"
+      ]
+    },
+    {
+      "part_number": "FPC-05FB-NPH20",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "FPC-05FB-NPH20_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/FPC-05FB-NPH20_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 320151,
+      "description": "连接器/机电 · 讯普 0.5mm 间距 H2.0 后翻双面接触卧贴 FPC 连接器系列规格书（覆盖 FPC-05FB-20PH20 / FPC-05FB-60PH20 等 6P~60P，50V 0.5A，含外形与推荐 PCB 焊盘，Rev.A，5 页）",
+      "tags": [
+        "FPC-05FB-NPH20",
+        "FPC-05FB-20PH20",
+        "FPC-05FB-60PH20",
+        "C2856830",
+        "C2856839",
+        "FPC",
+        "0.5mm",
+        "20P",
+        "60P",
+        "讯普",
+        "szlcsc",
+        "RevA"
+      ]
+    },
+    {
+      "part_number": "GH-Series",
+      "manufacturer": "JST",
+      "category": "Connector_Electromechanical",
+      "filename": "GH-Series_JST.pdf",
+      "path": "Datasheet/Connector_Electromechanical/GH-Series_JST.pdf",
+      "format": "pdf",
+      "size_bytes": 146619,
+      "description": "连接器/接插件/排针/端子 · Covers BM02B-GHS-TBT(LF)(SN), BM04B-GHS-TB, BM04B-GHS-TBT(LF)(SN), BM05B-GHS-TBT(LF)(SN)(N), SM04B-GHS-TB(LF)(SN)",
+      "tags": [
+        "BM02B-GHS-TBT(LF)(SN)",
+        "BM04B-GHS-TB",
+        "BM04B-GHS-TBT(LF)(SN)",
+        "BM05B-GHS-TBT(LF)(SN)(N)",
+        "SM04B-GHS-TB(LF)(SN)",
+        "CONN-SMD_2P-P1.25_BM02B-GHS-TBT-LF-SN",
+        "CONN-SMD_4P-P1.25_BM04B-GHS-TBT-LF-SN",
+        "SMD,P=1.25MM",
+        "local",
+        "JST_GH_Series"
+      ]
+    },
+    {
+      "part_number": "GH1.25-4PWB",
+      "manufacturer": "BOOMELE",
+      "category": "Connector_Electromechanical",
+      "filename": "GH1.25-4PWB_BOOMELE.pdf",
+      "path": "Datasheet/Connector_Electromechanical/GH1.25-4PWB_BOOMELE.pdf",
+      "format": "pdf",
+      "size_bytes": 5828859,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "GH1.25-4PWB",
+        "GH1.25-4AWB",
+        "LCSC:C2829253"
+      ]
+    },
+    {
+      "part_number": "GSA3526H10-B26-4P",
+      "manufacturer": "INGHAi",
+      "category": "Connector_Electromechanical",
+      "filename": "GSA3526H10-B26-4P_INGHAi.pdf",
+      "path": "Datasheet/Connector_Electromechanical/GSA3526H10-B26-4P_INGHAi.pdf",
+      "format": "pdf",
+      "size_bytes": 508249,
+      "description": "连接器/机电 · 赢海（INGHAi）底部收音数字 PDM 硅麦克风（MIC-SMD_5P-L3.5-W2.7-TL，C5142168），产品规格书（14 页）",
+      "tags": [
+        "GSA3526H10-B26-4P",
+        "C5142168",
+        "MEMS-MIC",
+        "PDM",
+        "MIC-SMD_5P-L3.5-W2.7-TL",
+        "硅麦",
+        "赢海",
+        "INGHAi",
+        "szlcsc"
+      ]
+    },
+    {
+      "part_number": "GSA4030H10-F26-4P",
+      "manufacturer": "INGHAi",
+      "category": "Connector_Electromechanical",
+      "filename": "GSA4030H10-F26-4P_INGHAi.pdf",
+      "path": "Datasheet/Connector_Electromechanical/GSA4030H10-F26-4P_INGHAi.pdf",
+      "format": "pdf",
+      "size_bytes": 677803,
+      "description": "连接器/机电 · 赢海（INGHAi）全向型贴片硅麦克风（GSA4030H10-F26-4P，C5142169），产品规格书（12 页）",
+      "tags": [
+        "GSA4030H10-F26-4P",
+        "C5142169",
+        "MEMS-MIC",
+        "硅麦",
+        "赢海",
+        "INGHAi",
+        "szlcsc"
+      ]
+    },
+    {
+      "part_number": "HC-1.25-2PWT",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-1.25-2PWT_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-1.25-2PWT_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 1495906,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-1.25-2PWT",
+        "CONN-SMD_2P-P1.25-HC-1.25-2PWT",
+        "LCSC:C2845379"
+      ]
+    },
+    {
+      "part_number": "HC-1.25-4PLT",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-1.25-4PLT_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-1.25-4PLT_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 1495906,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C2845390 HCTL approval spec",
+      "tags": [
+        "HC-1.25-4PLT",
+        "CONN-SMD_4P-P1.25_HCTL_HC-1.25-4PLT",
+        "LCSC:C2845390"
+      ]
+    },
+    {
+      "part_number": "HC-1.25-5PLT",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-1.25-5PLT_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-1.25-5PLT_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 1098328,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-1.25-5PLT",
+        "CONN-SMD_5P-P1.25_HCTL_HC-1.25-5PLT",
+        "LCSC:C5372878"
+      ]
+    },
+    {
+      "part_number": "HC-1.25-6PWT",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-1.25-6PWT_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-1.25-6PWT_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 1495906,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-1.25-6PWT",
+        "CONN-SMD_6P-P1.25_HC-1.25-6PWT",
+        "LCSC:C2845383"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-0.3-15P-FHH10",
+      "manufacturer": "HongCheng",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-0.3-15P-FHH10_HongCheng.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-0.3-15P-FHH10_HongCheng.pdf",
+      "format": "pdf",
+      "size_bytes": 239992,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-0.3-15P-FHH10",
+        "LCSC:C49166942"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-0.3-25P-FHH10",
+      "manufacturer": "HongCheng",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-0.3-25P-FHH10_HongCheng.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-0.3-25P-FHH10_HongCheng.pdf",
+      "format": "pdf",
+      "size_bytes": 240945,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-0.3-25P-FHH10",
+        "FPC-SMD_25P-P0.60_HC-FPC-0.3-25P-FHH10",
+        "LCSC:C49166945"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-0.5-40P-CSH20",
+      "manufacturer": "HongCheng",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-0.5-40P-CSH20_HongCheng.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-0.5-40P-CSH20_HongCheng.pdf",
+      "format": "pdf",
+      "size_bytes": 216886,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-0.5-40P-CSH20",
+        "FPC-SMD_40P-P0.50_HC-FPC-0.5-40P-CSH20",
+        "LCSC:C19273956"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-05-09-10RLTAG",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-05-09-10RLTAG_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-05-09-10RLTAG_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 332227,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-05-09-10RLTAG",
+        "FPC-SMD_24P-P0.50_HC-FPC-05-09-24RLTAG",
+        "LCSC:C5213750"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-05-09-12RLTAG",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-05-09-12RLTAG_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-05-09-12RLTAG_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 332227,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-05-09-12RLTAG",
+        "CONN-SMD_12P-P0.50_HCTL_HC-FPC-05-09-12RLTAG",
+        "LCSC:C5213751"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-05-09-24RLTAG",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-05-09-24RLTAG_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-05-09-24RLTAG_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 332227,
+      "description": "连接器/接插件/排针/端子 · Covers FPC-SMD_24P-P0.50_HC-FPC-05-09-24RLTAG, HC-FPC-05-09-24RLTAG",
+      "tags": [
+        "FPC-SMD_24P-P0.50_HC-FPC-05-09-24RLTAG",
+        "HC-FPC-05-09-24RLTAG",
+        "LCSC:C5213757"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-05-09-30RLTAG",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-05-09-30RLTAG_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-05-09-30RLTAG_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 332227,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-05-09-30RLTAG",
+        "CONN-SMD_30P-P0.50_HCTL_HC-FPC-05-09-30RLTAG",
+        "LCSC:C5213760"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-05-09-5RLTAG",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-05-09-5RLTAG_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-05-09-5RLTAG_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 332227,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-FPC-05-09-5RLTAG",
+        "CONN-SMD_5P-P0.50_HCTL_HC-FPC-05-09-5RLTAG",
+        "LCSC:C5213747"
+      ]
+    },
+    {
+      "part_number": "HC-FPC-05-10-30RLTAG",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-FPC-05-10-30RLTAG_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-FPC-05-10-30RLTAG_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 499427,
+      "description": "连接器/接插件/排针/端子 · HCTL HC-FPC-05-10-NRLTAG series drawing",
+      "tags": [
+        "HC-FPC-05-10-30RLTAG",
+        "FPC-SMD_30P-P0.50_HCTL_HC-FPC-05-10-30RLTAG",
+        "LCSC:C5213742"
+      ]
+    },
+    {
+      "part_number": "HC-RJ45-055-7",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-RJ45-055-7_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-RJ45-055-7_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 183602,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-RJ45-055-7",
+        "RJ45-SMD_HC-RJ45-055-7_1",
+        "LCSC:C3000213"
+      ]
+    },
+    {
+      "part_number": "HC-RJ45-5224-1-6",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-RJ45-5224-1-6_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-RJ45-5224-1-6_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 437846,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-RJ45-5224-1-6",
+        "RJ45-TH_HCTL_HC-RJ45-5224-1-6",
+        "LCSC:C3010562"
+      ]
+    },
+    {
+      "part_number": "HC-XH-4A-G",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "HC-XH-4A-G_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HC-XH-4A-G_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 312087,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "HC-XH-4A-G",
+        "CONN-TH_4P-P2.50_HC-XH-4A-G",
+        "LCSC:C5341203"
+      ]
+    },
+    {
+      "part_number": "HX-SH-1.0-5PLT",
+      "manufacturer": "Hanxia",
+      "category": "Connector_Electromechanical",
+      "filename": "HX-SH-1.0-5PLT_Hanxia.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HX-SH-1.0-5PLT_Hanxia.pdf",
+      "format": "pdf",
+      "size_bytes": 1049955,
+      "description": "连接器/接插件/排针/端子 · Covers 1.25mm 5P, HX SH-1.0-5PLT, HX-SH-1.0-5PLT",
+      "tags": [
+        "1.25mm 5P",
+        "HX SH-1.0-5PLT",
+        "HX-SH-1.0-5PLT",
+        "CONN-SMD_5P-P1.00_HX-SH-1.0-5PLT",
+        "LCSC:C22461267"
+      ]
+    },
+    {
+      "part_number": "HX-SH-1.0-5PWT",
+      "manufacturer": "Hanxia",
+      "category": "Connector_Electromechanical",
+      "filename": "HX-SH-1.0-5PWT_Hanxia.pdf",
+      "path": "Datasheet/Connector_Electromechanical/HX-SH-1.0-5PWT_Hanxia.pdf",
+      "format": "pdf",
+      "size_bytes": 1704848,
+      "description": "连接器/接插件/排针/端子 · Covers HX-SH-1.0-5PWT, HXSH-1.0-5PWT, hx sh-1.0-5pwt",
+      "tags": [
+        "HX-SH-1.0-5PWT",
+        "HXSH-1.0-5PWT",
+        "hx sh-1.0-5pwt",
+        "CONN-SMD_HX-SH-1.0-5PWT",
+        "LCSC:C22461260"
+      ]
+    },
+    {
+      "part_number": "JL212R-35002B01",
+      "manufacturer": "JILN",
+      "category": "Connector_Electromechanical",
+      "filename": "JL212R-35002B01_JILN.pdf",
+      "path": "Datasheet/Connector_Electromechanical/JL212R-35002B01_JILN.pdf",
+      "format": "pdf",
+      "size_bytes": 180550,
+      "description": "连接器/接插件/排针/端子 · JILN JL212R-350XXB01 series drawing",
+      "tags": [
+        "JL212R-35002B01",
+        "CONN-TH_2P-P3.50_JILN_JL212R-35002B01",
+        "LCSC:C2962950"
+      ]
+    },
+    {
+      "part_number": "JL212V-35002B01",
+      "manufacturer": "JILN",
+      "category": "Connector_Electromechanical",
+      "filename": "JL212V-35002B01_JILN.pdf",
+      "path": "Datasheet/Connector_Electromechanical/JL212V-35002B01_JILN.pdf",
+      "format": "pdf",
+      "size_bytes": 182088,
+      "description": "",
+      "tags": []
+    },
+    {
+      "part_number": "JL212V-SMT-35002BP1",
+      "manufacturer": "JILN",
+      "category": "Connector_Electromechanical",
+      "filename": "JL212V-SMT-35002BP1_JILN.pdf",
+      "path": "Datasheet/Connector_Electromechanical/JL212V-SMT-35002BP1_JILN.pdf",
+      "format": "pdf",
+      "size_bytes": 186106,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "JL212V-SMT-35002BP1",
+        "SMD,P=3.5MM",
+        "local"
+      ]
+    },
+    {
+      "part_number": "KH-BM2.54-2P",
+      "manufacturer": "Kinghelm",
+      "category": "Connector_Electromechanical",
+      "filename": "KH-BM2.54-2P_Kinghelm.pdf",
+      "path": "Datasheet/Connector_Electromechanical/KH-BM2.54-2P_Kinghelm.pdf",
+      "format": "pdf",
+      "size_bytes": 1343658,
+      "description": "开关/按键/蜂鸣器/机电",
+      "tags": [
+        "KH-BM2.54-2P",
+        "SW-TH_KINGHELM_KH-BM2.54-2P",
+        "LCSC:C2842894"
+      ]
+    },
+    {
+      "part_number": "MC-107DMS",
+      "manufacturer": "Hanbo",
+      "category": "Connector_Electromechanical",
+      "filename": "MC-107DMS_Hanbo.pdf",
+      "path": "Datasheet/Connector_Electromechanical/MC-107DMS_Hanbo.pdf",
+      "format": "pdf",
+      "size_bytes": 351257,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "MC-107DMS",
+        "USB-C-SMD_MC-107DMS",
+        "LCSC:C3039295"
+      ]
+    },
+    {
+      "part_number": "MC-403L68-Z10",
+      "manufacturer": "Hanbo",
+      "category": "Connector_Electromechanical",
+      "filename": "MC-403L68-Z10_Hanbo.pdf",
+      "path": "Datasheet/Connector_Electromechanical/MC-403L68-Z10_Hanbo.pdf",
+      "format": "pdf",
+      "size_bytes": 434497,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C47326496 Hanbo Type-C drawing",
+      "tags": [
+        "MC-403L68-Z10",
+        "USB-TYPE-C-SMD_MC-403L68-Z10",
+        "LCSC:C47326496"
+      ]
+    },
+    {
+      "part_number": "NCD0603B1",
+      "manufacturer": "Nationstar",
+      "category": "Connector_Electromechanical",
+      "filename": "NCD0603B1_Nationstar.pdf",
+      "path": "Datasheet/Connector_Electromechanical/NCD0603B1_Nationstar.pdf",
+      "format": "pdf",
+      "size_bytes": 601867,
+      "description": "LED/指示灯/显示/声学",
+      "tags": [
+        "NCD0603B1",
+        "LED0603-RD",
+        "local"
+      ]
+    },
+    {
+      "part_number": "PCIE-52P52H",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "PCIE-52P52H_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/PCIE-52P52H_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 148924,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "PCIE-52P52H",
+        "CONN-SMD_PCIE-52P52H",
+        "LCSC:C266899"
+      ]
+    },
+    {
+      "part_number": "PZ254V-12-4P",
+      "manufacturer": "XFCN",
+      "category": "Connector_Electromechanical",
+      "filename": "PZ254V-12-4P_XFCN.pdf",
+      "path": "Datasheet/Connector_Electromechanical/PZ254V-12-4P_XFCN.pdf",
+      "format": "pdf",
+      "size_bytes": 142195,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C492419 XFCN drawing",
+      "tags": [
+        "PZ254V-12-4P",
+        "HDR-TH_4P-P2.54-V-M-R2-C2-S2.54",
+        "LCSC:C492419"
+      ]
+    },
+    {
+      "part_number": "RS601HL-1010011BB",
+      "manufacturer": "HCTL",
+      "category": "Connector_Electromechanical",
+      "filename": "RS601HL-1010011BB_HCTL.pdf",
+      "path": "Datasheet/Connector_Electromechanical/RS601HL-1010011BB_HCTL.pdf",
+      "format": "pdf",
+      "size_bytes": 552214,
+      "description": "开关/按键/蜂鸣器/机电",
+      "tags": [
+        "RS601HL-1010011BB",
+        "SW-TH_RS601HL-1010011BB",
+        "LCSC:C2885782"
+      ]
+    },
+    {
+      "part_number": "SH-Series",
+      "manufacturer": "JST",
+      "category": "Connector_Electromechanical",
+      "filename": "SH-Series_JST.pdf",
+      "path": "Datasheet/Connector_Electromechanical/SH-Series_JST.pdf",
+      "format": "pdf",
+      "size_bytes": 153968,
+      "description": "连接器/接插件/排针/端子 · Covers 4PIN, 6 Pin, BM06B-SRSS-TB(LF)(SN), SM02B-SRSS-TB(LF)(SN), SM06B-SRSS-TB(LF)(SN)",
+      "tags": [
+        "4PIN",
+        "6 Pin",
+        "BM06B-SRSS-TB(LF)(SN)",
+        "SM02B-SRSS-TB(LF)(SN)",
+        "SM06B-SRSS-TB(LF)(SN)",
+        "CONN-SMD-6P-P1.00_BM06B-SRSS-TB-LF-SN",
+        "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN",
+        "JST SM06B-SRSS-TB",
+        "LCSC:C160392",
+        "JST_SH_Series"
+      ]
+    },
+    {
+      "part_number": "SMN-303",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "SMN-303_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/SMN-303_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 296257,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "SMN-303",
+        "SIM-SMD_SMN-303",
+        "LCSC:C266888"
+      ]
+    },
+    {
+      "part_number": "SMQP-04B-TP",
+      "manufacturer": "SMSwitch",
+      "category": "Connector_Electromechanical",
+      "filename": "SMQP-04B-TP_SMSwitch.pdf",
+      "path": "Datasheet/Connector_Electromechanical/SMQP-04B-TP_SMSwitch.pdf",
+      "format": "pdf",
+      "size_bytes": 813937,
+      "description": "开关/按键/蜂鸣器/机电 · SM SWITCH SMQP series DIP switch spec",
+      "tags": [
+        "SMQP-04B-TP",
+        "SW-TH_8P-P2.54_SMQP-04R-TP",
+        "LCSC:C5299494"
+      ]
+    },
+    {
+      "part_number": "SUR-Series",
+      "manufacturer": "JST",
+      "category": "Connector_Electromechanical",
+      "filename": "SUR-Series_JST.pdf",
+      "path": "Datasheet/Connector_Electromechanical/SUR-Series_JST.pdf",
+      "format": "pdf",
+      "size_bytes": 157287,
+      "description": "连接器/接插件/排针/端子 · Covers SM06B-SURS-TF-6P, SM08B-SURS-TF-8P · JST official SUR 0.8mm pitch connector datasheet",
+      "tags": [
+        "SM06B-SURS-TF-6P",
+        "SM08B-SURS-TF-8P",
+        "SMD,P=0.8MM,6P-PAD,SURS",
+        "SMD,P=0.8MM,8P,SURS",
+        "official",
+        "JST_SUR_Series"
+      ]
+    },
+    {
+      "part_number": "TS-1101-C-W",
+      "manufacturer": "XKB",
+      "category": "Connector_Electromechanical",
+      "filename": "TS-1101-C-W_XKB.pdf",
+      "path": "Datasheet/Connector_Electromechanical/TS-1101-C-W_XKB.pdf",
+      "format": "pdf",
+      "size_bytes": 80899,
+      "description": "开关/按键/蜂鸣器/机电 · Verified exact LCSC C318938 XKB tactile switch drawing",
+      "tags": [
+        "TS-1101-C-W",
+        "SW-SMD_L6.0-W3.3-LS8.0",
+        "LCSC:C318938"
+      ]
+    },
+    {
+      "part_number": "TS3315A",
+      "manufacturer": "ShouHan",
+      "category": "Connector_Electromechanical",
+      "filename": "TS3315A_ShouHan.pdf",
+      "path": "Datasheet/Connector_Electromechanical/TS3315A_ShouHan.pdf",
+      "format": "pdf",
+      "size_bytes": 738906,
+      "description": "开关/按键/蜂鸣器/机电",
+      "tags": [
+        "TS3315A",
+        "SW-SMD_4P-L3.4-W3.4-P2.00-LS4.0",
+        "local"
+      ]
+    },
+    {
+      "part_number": "TYPE-C6P(073)",
+      "manufacturer": "ShouHan",
+      "category": "Connector_Electromechanical",
+      "filename": "TYPE-C6P-073_ShouHan.pdf",
+      "path": "Datasheet/Connector_Electromechanical/TYPE-C6P-073_ShouHan.pdf",
+      "format": "pdf",
+      "size_bytes": 1461907,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C668623 SHOU HAN Type-C 6P spec",
+      "tags": [
+        "TYPE-C6P(073)",
+        "TYPE-C-SMD_TYPE-C-6P-073",
+        "LCSC:C668623"
+      ]
+    },
+    {
+      "part_number": "TYPEC-303-ACP16",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "TYPEC-303-ACP16_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/TYPEC-303-ACP16_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 228698,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "TYPEC-303-ACP16",
+        "USB-C-SMD_TYPEC-303-ACP16",
+        "local"
+      ]
+    },
+    {
+      "part_number": "TYPEC-501S-ACP24H92",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "TYPEC-501S-ACP24H92_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/TYPEC-501S-ACP24H92_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 233934,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "TYPEC-501S-ACP24H92",
+        "USB-C-SMD_TYPEC-501S-ACP24H92",
+        "local"
+      ]
+    },
+    {
+      "part_number": "TYPEC-503DSL-ACP24",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "TYPEC-503DSL-ACP24_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/TYPEC-503DSL-ACP24_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 259539,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "TYPEC-503DSL-ACP24",
+        "USB-C-SMD_TYPEC-503DSL-ACP24",
+        "LCSC:C2840387"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-10PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-10PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-10PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 121655,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-10PLB",
+        "CONN-SMD_10P-P1.25_XUNPU_WAFER-GH1.25-10PLB",
+        "LCSC:C3029376"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-10PWB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-10PWB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-10PWB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 120409,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-10PWB",
+        "CONN-SMD_10P-P1.25_XUNPU_WAFER-GH1.25-10PWB",
+        "LCSC:C3029385"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-2PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-2PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-2PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 121655,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-2PLB",
+        "CONN-SMD_2P-P1.25_BM02B-GHS-TBT-LF-SN",
+        "LCSC:C3029368"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-3PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-3PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-3PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 121655,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-3PLB",
+        "CONN-SMD_3P-P1.25_XUNPU_WAFER-GH1.25-3PLB",
+        "local"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-4PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-4PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-4PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 121655,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-4PLB",
+        "CONN-SMD_4P-P1.25_BM04B-GHS-TBT-LF-SN",
+        "LCSC:C3029370"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-4PWB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-4PWB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-4PWB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 120409,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-4PWB",
+        "SMD,P=1.25MM,4P,PWB",
+        "LCSC:C3029379"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-5PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-5PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-5PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 121655,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-5PLB",
+        "CONN-SMD_5P-P1.25_XUNPU_WAFER-GH1.25-5PLB",
+        "LCSC:C3029371"
+      ]
+    },
+    {
+      "part_number": "WAFER-GH1.25-5PWB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-GH1.25-5PWB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-GH1.25-5PWB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 120409,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-GH1.25-5PWB",
+        "CONN-SMD_5P-P1.25_XUNPU_WAFER-GH1.25-5PWB",
+        "LCSC:C3029380"
+      ]
+    },
+    {
+      "part_number": "WAFER-SH1.0-2PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-SH1.0-2PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-SH1.0-2PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 157520,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-SH1.0-2PLB",
+        "CONN-SMD_2P-P1.00_WAFER-SH1.0-2PLB",
+        "LCSC:C3029332"
+      ]
+    },
+    {
+      "part_number": "WAFER-SH1.0-2PWB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-SH1.0-2PWB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-SH1.0-2PWB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 147184,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-SH1.0-2PWB",
+        "CONN-SMD_2P-P1.00_XUNPU_WAFER-SH1.0-2PWB",
+        "LCSC:C3029341"
+      ]
+    },
+    {
+      "part_number": "WAFER-SH1.0-3PLB",
+      "manufacturer": "XUNPU",
+      "category": "Connector_Electromechanical",
+      "filename": "WAFER-SH1.0-3PLB_XUNPU.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WAFER-SH1.0-3PLB_XUNPU.pdf",
+      "format": "pdf",
+      "size_bytes": 157520,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "WAFER-SH1.0-3PLB",
+        "CONN-SMD_3P-P1.00_XUNPU_WAFER-SH1.0-3PLB",
+        "LCSC:C3029333"
+      ]
+    },
+    {
+      "part_number": "WS2812B-2020",
+      "manufacturer": "Worldsemi",
+      "category": "Connector_Electromechanical",
+      "filename": "WS2812B-2020_Worldsemi.pdf",
+      "path": "Datasheet/Connector_Electromechanical/WS2812B-2020_Worldsemi.pdf",
+      "format": "pdf",
+      "size_bytes": 778314,
+      "description": "LED/指示灯/显示/声学",
+      "tags": [
+        "WS2812B-2020",
+        "SMD,1X1MM-WS2812B",
+        "LCSC:C965555"
+      ]
+    },
+    {
+      "part_number": "XKB5858-W-TP-75",
+      "manufacturer": "XKB",
+      "category": "Connector_Electromechanical",
+      "filename": "XKB5858-W-TP-75_XKB.pdf",
+      "path": "Datasheet/Connector_Electromechanical/XKB5858-W-TP-75_XKB.pdf",
+      "format": "pdf",
+      "size_bytes": 73300,
+      "description": "开关/按键/蜂鸣器/机电 · Verified exact LCSC C692488 XKB switch drawing",
+      "tags": [
+        "XKB5858-W-TP-75",
+        "YTS58L250DWS",
+        "LCSC:C692488"
+      ]
+    },
+    {
+      "part_number": "XL-1010RGBC-WS2812B",
+      "manufacturer": "XINGLIGHT",
+      "category": "Connector_Electromechanical",
+      "filename": "XL-1010RGBC-WS2812B_XINGLIGHT.pdf",
+      "path": "Datasheet/Connector_Electromechanical/XL-1010RGBC-WS2812B_XINGLIGHT.pdf",
+      "format": "pdf",
+      "size_bytes": 1653478,
+      "description": "LED/指示灯/显示/声学 · Xinglight XL-1010RGBC-WS2812B technical datasheet",
+      "tags": [
+        "XL-1010RGBC-WS2812B",
+        "SMD,1X1MM-WS2812B",
+        "LCSC:C5349953"
+      ]
+    },
+    {
+      "part_number": "XL-2020RGBC-2812B",
+      "manufacturer": "XINGLIGHT",
+      "category": "Connector_Electromechanical",
+      "filename": "XL-2020RGBC-2812B_XINGLIGHT.pdf",
+      "path": "Datasheet/Connector_Electromechanical/XL-2020RGBC-2812B_XINGLIGHT.pdf",
+      "format": "pdf",
+      "size_bytes": 1722369,
+      "description": "LED/指示灯/显示/声学 · Xinglight XL-2020RGBC-WS2812B technical datasheet",
+      "tags": [
+        "XL-2020RGBC-2812B",
+        "LED-SMD_4P-L2.0-W2.0-BR-1",
+        "LCSC:C5349955"
+      ]
+    },
+    {
+      "part_number": "XL-5050RGBC-WS2812B",
+      "manufacturer": "XINGLIGHT",
+      "category": "Connector_Electromechanical",
+      "filename": "XL-5050RGBC-WS2812B_XINGLIGHT.pdf",
+      "path": "Datasheet/Connector_Electromechanical/XL-5050RGBC-WS2812B_XINGLIGHT.pdf",
+      "format": "pdf",
+      "size_bytes": 1441474,
+      "description": "LED/指示灯/显示/声学 · Xinglight XL-5050RGBC-WS2812B technical datasheet",
+      "tags": [
+        "XL-5050RGBC-WS2812B",
+        "LED-SMD_4P-L5.0-W5.0-BL_XL-5050RGBC",
+        "LCSC:C2843785"
+      ]
+    },
+    {
+      "part_number": "XT30(2+2)PB-M.G.B",
+      "manufacturer": "Amass",
+      "category": "Connector_Electromechanical",
+      "filename": "XT30-2-2-PB-M.G.B_Amass.pdf",
+      "path": "Datasheet/Connector_Electromechanical/XT30-2-2-PB-M.G.B_Amass.pdf",
+      "format": "pdf",
+      "size_bytes": 3902575,
+      "description": "连接器/接插件/排针/端子",
+      "tags": [
+        "XT30(2+2)PB-M.G.B",
+        "CONN-TH_XT30PB-M",
+        "LCSC:C19268029"
+      ]
+    },
+    {
+      "part_number": "XY2500R-G-3.5-3P",
+      "manufacturer": "XINLAIYA",
+      "category": "Connector_Electromechanical",
+      "filename": "XY2500R-G-3.5-3P_XINLAIYA.pdf",
+      "path": "Datasheet/Connector_Electromechanical/XY2500R-G-3.5-3P_XINLAIYA.pdf",
+      "format": "pdf",
+      "size_bytes": 52797,
+      "description": "连接器/接插件/排针/端子 · Verified exact LCSC C880573 Xinlaiya drawing",
+      "tags": [
+        "XY2500R-G-3.5-3P",
+        "LCSC:C880573"
+      ]
+    },
+    {
+      "part_number": "YTS58L250DWS",
+      "manufacturer": "YIYUAN",
+      "category": "Connector_Electromechanical",
+      "filename": "YTS58L250DWS_YIYUAN.pdf",
+      "path": "Datasheet/Connector_Electromechanical/YTS58L250DWS_YIYUAN.pdf",
+      "format": "pdf",
+      "size_bytes": 122352,
+      "description": "开关/按键/蜂鸣器/机电 · Verified exact LCSC C5180137 Yiyuan switch drawing",
+      "tags": [
+        "YTS58L250DWS",
+        "LCSC:C5180137"
+      ]
+    },
+    {
+      "part_number": "YXT-BB10-24S-02",
+      "manufacturer": "YXT",
+      "category": "Connector_Electromechanical",
+      "filename": "YXT-BB10-24S-02_YXT.pdf",
+      "path": "Datasheet/Connector_Electromechanical/YXT-BB10-24S-02_YXT.pdf",
+      "format": "pdf",
+      "size_bytes": 624928,
+      "description": "连接器/接插件/排针/端子 · Covers CONN-SMD_YXT-BB10-24S-02, YXT-BB10-24S-02",
+      "tags": [
+        "CONN-SMD_YXT-BB10-24S-02",
+        "YXT-BB10-24S-02",
+        "LCSC:C2763965"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio.pdf",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio.pdf",
+      "format": "pdf",
+      "size_bytes": 4492579,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1（RK3576，SOM7609-300P，覆盖 S1(4+64G) / S2-D4E64-C）核心板规格书 V1.0（73 页）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "IDO-SOM7609-S1(4+64G)",
+        "IDO-SOM7609-S2-D4E64-C",
+        "SOM7609",
+        "SOM7609-300P",
+        "RK3576",
+        "触觉智能",
+        "local",
+        "Datasheet",
+        "V1.0"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_2D-Drawing.pdf",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_2D-Drawing.pdf",
+      "format": "pdf",
+      "size_bytes": 71512,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 核心板 2D 结构与封装尺寸图（3 页）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "SOM7609-300P",
+        "2D-Drawing",
+        "触觉智能",
+        "local"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_Carrierboard-2D-Drawing.pdf",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_Carrierboard-2D-Drawing.pdf",
+      "format": "pdf",
+      "size_bytes": 124822,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 官方底板（Purple Pi OH2-V1）2D 结构尺寸图（2 页）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "Purple-Pi-OH2",
+        "Carrierboard",
+        "2D-Drawing",
+        "触觉智能",
+        "local"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_Carrierboard-Ref-SCH-V1A.pdf",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_Carrierboard-Ref-SCH-V1A.pdf",
+      "format": "pdf",
+      "size_bytes": 566962,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 官方底板（Purple Pi OH2-V1A）参考原理图（16 页）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "Purple-Pi-OH2",
+        "Carrierboard-Ref-SCH",
+        "触觉智能",
+        "local",
+        "V1A"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_Hardware-Design-Guide.pdf",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_Hardware-Design-Guide.pdf",
+      "format": "pdf",
+      "size_bytes": 18189812,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 核心板硬件设计指南（96 页，电源/调试/USB/GMAC/显示/PCIe/CAN/I2C 等）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "SOM7609-300P",
+        "RK3576",
+        "Hardware-Design-Guide",
+        "触觉智能",
+        "local"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_Package-PinLength-V1.0.xlsx",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_Package-PinLength-V1.0.xlsx",
+      "format": "xlsx",
+      "size_bytes": 30369,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 核心板封装内走线等长表 V1.0",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "SOM7609-300P",
+        "Package-PinLength",
+        "触觉智能",
+        "local",
+        "V1.0"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_Pinmux.xlsx",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_Pinmux.xlsx",
+      "format": "xlsx",
+      "size_bytes": 96658,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 核心板引脚定义与复用表（Pinout / Pinmux）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "SOM7609-300P",
+        "Pinmux",
+        "Pinout",
+        "触觉智能",
+        "local"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_SMT-Production-Guide.pdf",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_SMT-Production-Guide.pdf",
+      "format": "pdf",
+      "size_bytes": 4214256,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 使用和量产指引 V1.0（9 页，存储/阶梯钢网/SMT 炉温/拆焊）",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "SOM7609-300P",
+        "SMT",
+        "User-Manual",
+        "触觉智能",
+        "local",
+        "V1.0"
+      ]
+    },
+    {
+      "part_number": "IDO-SOM7609-S1",
+      "manufacturer": "Industio",
+      "category": "Other",
+      "filename": "IDO-SOM7609-S1_Industio_Unused-Pins-Guide-V1.0.xlsx",
+      "path": "Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio_Unused-Pins-Guide-V1.0.xlsx",
+      "format": "xlsx",
+      "size_bytes": 22035,
+      "description": "核心板/模组 · 触觉智能 IDO-SOM7609-S1 未使用引脚处理方法 V1.0",
+      "tags": [
+        "IDO-SOM7609",
+        "IDO-SOM7609-S1",
+        "SOM7609-300P",
+        "Unused-Pins",
+        "触觉智能",
+        "local",
+        "V1.0"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_2D-Drawing-LCH201-V01.pdf",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_2D-Drawing-LCH201-V01.pdf",
+      "format": "pdf",
+      "size_bytes": 342860,
+      "description": "LKD3576 (LCH3576-LC201) 核心板 2D 结构与封装尺寸图纸",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "LC201_331P_BASE",
+        "2D结构图",
+        "封装尺寸",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Carrierboard-Checklist-V1.0-CN.xlsx",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Carrierboard-Checklist-V1.0-CN.xlsx",
+      "format": "xlsx",
+      "size_bytes": 5055090,
+      "description": "LKD3576 (LCH3576) 底板原理图与 PCB 审查清单 V1.0",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "RK3576",
+        "底板审查清单",
+        "Checklist",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Carrierboard-PCB-Fab-Notes.xlsx",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Carrierboard-PCB-Fab-Notes.xlsx",
+      "format": "xlsx",
+      "size_bytes": 2585705,
+      "description": "LKD3576 (LCH3576) 底板制板说明与叠层阻抗要求",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "制板说明",
+        "PCB",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Carrierboard-Ref-SCH-V1.0.pdf",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Carrierboard-Ref-SCH-V1.0.pdf",
+      "format": "pdf",
+      "size_bytes": 10430362,
+      "description": "LKD3576 (LCH3576) 底板参考原理图 V1.0",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "RK3576",
+        "底板参考原理图",
+        "REF_SCH",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Hardware-Design-Guide-V1.0-CN.pdf",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Hardware-Design-Guide-V1.0-CN.pdf",
+      "format": "pdf",
+      "size_bytes": 2077046,
+      "description": "LKD3576 (LCH3576 / RK3576-2+32G) 核心板硬件设计指南 V1.0",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "RK3576",
+        "RK3576-2+32G",
+        "LC201_331P_BASE",
+        "硬件设计指南",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Package-PinLength-V1.0-EN.xlsx",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Package-PinLength-V1.0-EN.xlsx",
+      "format": "xlsx",
+      "size_bytes": 61641,
+      "description": "LKD3576 (LCH3576) 核心板封装内走线等长表 (Package Pin Length)",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "RK3576",
+        "等长表",
+        "PinLength",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Pinmux-V1.0.xlsx",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Pinmux-V1.0.xlsx",
+      "format": "xlsx",
+      "size_bytes": 504308,
+      "description": "LKD3576 (LCH3576) 核心板引脚定义与复用表 (Pinmux)",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "RK3576",
+        "LC201_331P_BASE",
+        "Pinmux",
+        "引脚定义",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "LKD3576",
+      "manufacturer": "Lingdi",
+      "category": "Other",
+      "filename": "LKD3576_Lingdi_Power-Report-V1.1-EN.xlsx",
+      "path": "Datasheet/Other/LKD3576/LKD3576_Lingdi_Power-Report-V1.1-EN.xlsx",
+      "format": "xlsx",
+      "size_bytes": 604600,
+      "description": "LKD3576 (LCH3576) 核心板功耗测试报告 V1.1",
+      "tags": [
+        "LKD3576",
+        "LCH3576",
+        "RK3576",
+        "功耗测试",
+        "local",
+        "上海临滴科技"
+      ]
+    },
+    {
+      "part_number": "RK3576",
+      "manufacturer": "Rockchip",
+      "category": "Other",
+      "filename": "RK3576_Rockchip_Hardware-Design-Guide-V1.3-CN.pdf",
+      "path": "Datasheet/Other/LKD3576/RK3576_Rockchip_Hardware-Design-Guide-V1.3-CN.pdf",
+      "format": "pdf",
+      "size_bytes": 24689027,
+      "description": "Rockchip RK3576 芯片硬件设计指南 V1.3（LKD3576 主控配套）",
+      "tags": [
+        "RK3576",
+        "LKD3576",
+        "LCH3576",
+        "Rockchip",
+        "硬件设计指南",
+        "local"
+      ]
+    }
+  ],
+  "naming_rules_path": "rules/datasheet_naming.yaml"
+}

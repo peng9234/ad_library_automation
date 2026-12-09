@@ -1,0 +1,74 @@
+schema_version: 1
+part_id: YXC_XL7LI_111_20M
+category: passive
+metadata:
+  designator_prefix: X
+  component_type: X:晶振
+  parameter_detail: 20MHz ±10ppm 9pF
+  comment: XL7LI-111-20M
+  description: 20MHz quartz crystal resonator, YSX211SL 2016-4P
+  manufacturer: YXC
+  mpn: XL7LI-111-20M
+  datasheet_file: Datasheet/Memory_Clock/XL7LI-111-20M_YXC.pdf
+  datasheet_revision: Unmarked (PDF dated 2024-03-01)
+  datasheet_text_mode: visual_cad
+  package_variant: YSX211SL 2016-4P
+sources:
+- {item: 'Order-specific frequency, tolerance and load', page: 1, table_or_figure: YSX211SL Small Size Specifications, note: 'Visual CAD at 300
+    DPI. The 20M order suffix identifies 20 MHz. The exact YXC order entry lists 9 pF and ±10 ppm initial tolerance at https://www.zaikostore.com/zaikostore/cn1/cStockSpecList?cid1=ct100038&cid2=ct200815&pv2=YSX211SL.'}
+- {item: Mechanical package dimensions and copper land pattern, page: 1, table_or_figure: YSX211SL Small Size / Dimensions and Recommended Land
+    Pattern, note: 'Visual CAD at 300 DPI. Use the dimensioned outline (2.00±0.10 by 1.60±0.10 mm), which encompasses the 2.05×1.65 mm overview
+    size. Pin 1 is lower left in the marking-side view. The bottom view shows the asymmetric relief on pin 4. Pins 2 and 4 are case grounds.'}
+- {item: CAD seating contact and enclosure representation, page: 1, table_or_figure: YSX211SL Small Size / Dimensions and Recommended Land Pattern,
+  note: 'The STEP uses a ceramic substrate, gold end terminations at Z=0, a welded rim and a metal lid. The nominal plated outlines follow the
+    bottom view. The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height, lid edge
+    breaks and added library index geometry are visual details where the manufacturer does not dimension them.'}
+symbol:
+  name: YXC_XL7LI_111_20M
+  style: ic_box
+  graphic_template: crystal_4p
+  pins:
+  - {designator: '1', name: X1, electrical_type: passive, side: left, group: crystal, source_page: 1}
+  - {designator: '2', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 1}
+  - {designator: '3', name: X2, electrical_type: passive, side: right, group: crystal, source_page: 1}
+  - {designator: '4', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 1}
+package:
+  footprint_name: XTAL_2016_4P_YXC_XL7LI
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: Pin 1 location, page: 1, table_or_figure: YSX211SL Small Size / Dimensions and Recommended Land Pattern, note: Pin 1
+      is lower left in the datasheet top view.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.9, nom: 2.0, max: 2.1}
+    body_width: {min: 1.5, nom: 1.6, max: 1.7}
+    body_height: {min: 0.35, nom: 0.45, max: 0.55}
+    standoff: {nom: 0.025}
+    lead_length: {nom: 0.575}
+    lead_width: {nom: 0.475}
+    lead_thickness: {nom: 0.025}
+    pitch: {nom: 1.4}
+    pin_count: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    pads:
+    - {designator: '1', x_mm: -0.7, y_mm: -0.55, width_mm: 0.9, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: 0.7, y_mm: -0.55, width_mm: 0.9, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '3', x_mm: 0.7, y_mm: 0.55, width_mm: 0.9, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '4', x_mm: -0.7, y_mm: 0.55, width_mm: 0.9, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.84
+    - 0.79
+    - 0.65
+    lead_color:
+    - 0.78
+    - 0.53
+    - 0.2

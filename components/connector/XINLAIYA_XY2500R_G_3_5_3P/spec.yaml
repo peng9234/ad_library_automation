@@ -1,0 +1,81 @@
+# PCB top view in millimetres. The simplified STEP uses the same datum.
+schema_version: 1
+part_id: XINLAIYA_XY2500R_G_3_5_3P
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 3P / 3.50 mm
+  description: 3-pole 3.50 mm pluggable terminal header, right angle
+  manufacturer: XINLAIYA
+  mpn: XY2500R-G-3.5-3P
+  datasheet_file: Datasheet/Connector_Electromechanical/XY2500R-G-3.5-3P_XINLAIYA.pdf
+  datasheet_revision: Unmarked
+  datasheet_text_mode: hybrid_cad
+  package_variant: XY2500R-G 3.50 mm 3P
+sources:
+  - item: Package dimensions and visual review of drawing identity
+    page: 1
+    table_or_figure: XINLAIYA XY2500R-F/G title block and outline
+    note: The title block names XINLAIYA and lists XY2500R-G in Remark. The revision table is blank. Select the 3.50 mm / 3-pole variant
+      from the dimensional formula B = pitch x poles + 1.00 mm. Depth 9.10 mm and height 7.30 mm include the 0.30 mm rib.
+  - item: IPC Nominal calculation
+    page: 1
+    table_or_figure: IPC-7351B nominal, p1 terminal projection and side elevation
+    note: Y=+3.15 mm follows the 1.40 mm rear setback. Library drill 1.45 mm gives 0.2479 mm diametral allowance assuming 0.80 +/-0.05 mm
+      square pin stock as requested, and 2.25 mm copper gives 0.40 mm ring. The drawing prints 0.8 mm with general .x tolerance +/-0.10 mm.
+      Supplier confirmation of the assumed stock tolerance is pending.
+symbol:
+  name: XINLAIYA_XY2500R_G_3_5_3P
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: TERM_350_3P_R_THT_XINLAIYA_XY2500R
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 and PCB top-view datum
+    page: 1
+    table_or_figure: IPC-7351B nominal, p1 terminal projection and side elevation
+    note: The leftmost pole is numbered 1 in the library. The plug opening faces negative Y.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 11.5}
+    body_width: {nom: 9.1}
+    body_height: {nom: 7.3}
+    pitch: {nom: 3.5}
+    pin_count: 3
+    rows: 1
+    cols: 3
+    tht_pin_tail_length: {nom: 3.5}
+    tht_lead_diameter: {min: 1.06066017, nom: 1.13137085, max: 1.20208153}
+  land_pattern:
+    source: ipc_nominal
+    source_page: 1
+    include_reference_outline: false
+    no_recommended_pattern_reason: The drawing dimensions the terminal centers and pin cross-section without a finished-hole or copper land
+      pattern.
+    pads:
+      - {designator: '1', x_mm: -3.5, y_mm: 3.15, width_mm: 2.25, height_mm: 2.25, shape: rect, solder_mask_expansion_mm: 0.04, hole_mm: 1.45,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: '2', x_mm: 0, y_mm: 3.15, width_mm: 2.25, height_mm: 2.25, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 1.45,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+      - {designator: '3', x_mm: 3.5, y_mm: 3.15, width_mm: 2.25, height_mm: 2.25, shape: round, solder_mask_expansion_mm: 0.04, hole_mm: 1.45,
+        plated: true, solder_mask_enabled: true, paste_mask_enabled: false}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.23
+      - 0.49
+      - 0.25

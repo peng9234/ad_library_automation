@@ -1,0 +1,16 @@
+/README.md text eol=lf
+/AGENTS.md text eol=lf
+/Datasheet/INDEX.md text eol=lf
+/Datasheet/index.json text eol=lf
+/scripts/update_datasheet_index.py text eol=lf
+/docs/*.md text eol=lf
+/scripts/*.bat text eol=crlf
+
+# Track binary AD23 libraries and compact reference PDFs with Git LFS.
+/library/Common.SchLib filter=lfs diff=lfs merge=lfs -text lockable
+/library/Common.PcbLib filter=lfs diff=lfs merge=lfs -text lockable
+/library/*.IntLib filter=lfs diff=lfs merge=lfs -text lockable
+/datasheets/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+
+# Small test fixture remains standard non-LFS binary for offline pytest.
+/tests/fixtures/ad23_sot23_6/SOT23_6.step -text

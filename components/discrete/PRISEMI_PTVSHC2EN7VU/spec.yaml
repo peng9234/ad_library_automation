@@ -1,0 +1,75 @@
+schema_version: 1
+part_id: PRISEMI_PTVSHC2EN7VU
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: PTVSHC2EN7VU
+  description: Unidirectional high-current TVS diode, 7 V
+  manufacturer: Prisemi
+  mpn: PTVSHC2EN7VU
+  datasheet_file: Datasheet/Protection_ESD/PTVSHC2EN7VU_Prisemi.pdf
+  datasheet_revision: Rev.06.7
+  datasheet_text_mode: text
+  package_variant: DFN1610-2L
+sources:
+- {item: identity and pinout, page: 1, table_or_figure: Circuit Diagram and Marking (Top View), note: Pin 1 cathode
+    and Pin 2 anode. Pin 1 band appears beside top marking H7N.}
+- {item: mechanical dimensions and recommended copper, page: 5, table_or_figure: Product dimension and Recommended Soldering
+    Pad, note: 'D/E/A are body envelope; L/b contacts, e pitch, h=0.20 nominal cathode chamfer. A1 upper limit 0.05
+    mm, CAD model at half the allowance. Copper pads 0.625 x 1.00 mm, gap 0.60 mm; metal centers at +/-0.55. The two
+    drawings rotate the bottom view; the clipped outer cathode corner is on the same end as the top band.'}
+symbol:
+  name: PRISEMI_PTVSHC2EN7VU
+  style: two_pin_passive
+  graphic_template: tvs_uni
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: DFN1610_2L_PRISEMI_PTVSHC2EN7VU
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: Circuit Diagram and Marking (Top View), note: Pin
+      1 is the left cathode in the datasheet top marking view.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.55, nom: 1.6, max: 1.65}
+    body_width: {min: 0.95, nom: 1.0, max: 1.05}
+    body_height: {min: 0.4, nom: 0.5, max: 0.6}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 1.1}
+    lead_length: {min: 0.35, nom: 0.4, max: 0.45}
+    lead_width: {min: 0.75, nom: 0.8, max: 0.85}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.2}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.55, y_mm: 0.0, width_mm: 0.4, height_mm: 0.8}
+      '2': {x_mm: 0.55, y_mm: 0.0, width_mm: 0.4, height_mm: 0.8}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.6125, y_mm: 0.0, width_mm: 0.625, height_mm: 1.0, shape: rect,
+      solder_mask_expansion_mm: 0, paste_mask_enabled: true}
+    - {designator: '2', x_mm: 0.6125, y_mm: 0, width_mm: 0.625, height_mm: 1, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -0.63
+      - -0.4
+      - 0.488
+      size_mm:
+      - 0.1
+      - 0.8
+      - 0.012

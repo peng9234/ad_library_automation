@@ -1,0 +1,95 @@
+schema_version: 1
+part_id: TI_LM5164DDAR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: LM5164DDAR
+  description: 100 V, 1 A synchronous buck converter, 8-pin DDA PowerPAD
+  manufacturer: Texas Instruments
+  mpn: LM5164DDAR
+  datasheet_file: Datasheet/Power/LM5164DDAR_TI.pdf
+  datasheet_revision: SNVSAU4A
+  package_variant: SO PowerPAD
+sources:
+- item: Orderable MPN
+  page: 28
+  table_or_figure: Package Option Addendum
+- item: Pin functions and EP connection
+  page: 3
+  table_or_figure: DDA Pin Functions
+  note: Solder EP to the GND plane.
+- item: Mechanical dimensions
+  page: 32
+  table_or_figure: DDA mechanical drawing 4202561/F
+  note: Rotate the drawing clockwise 90 degrees. A=1.70 mm is the published maximum height.
+- item: Exposed paddle dimensions
+  page: 33
+  table_or_figure: DDA thermal pad drawing 4206322-6/L
+- item: Recommended PCB lands
+  page: 34
+  table_or_figure: DDA land pattern 4208951-6/D
+  note: Use the dimensioned 2.40 x 3.10 mm solderable PowerPAD rectangle. The example shows a larger mask-covered heat spreader and vias that
+    are PCB-layout-dependent (notes C and D). Signal lands retain 0.07 mm NSMD expansion.
+symbol:
+  name: TI_LM5164DDAR
+  style: ic_box
+  pins:
+  - {designator: '2', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '1', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: EP, name: EP, electrical_type: passive, side: bottom, group: return, source_page: 3}
+  - {designator: '3', name: EN/UVLO, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '4', name: RON, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '5', name: FB, electrical_type: input, side: right, group: feedback, source_page: 3}
+  - {designator: '6', name: PGOOD, electrical_type: open_drain, side: right, group: feedback, source_page: 3}
+  - {designator: '7', name: BST, electrical_type: power, side: right, group: switch, source_page: 3}
+  - {designator: '8', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+package:
+  footprint_name: SOIC_8_EP_TI_LM5164DDAR
+  family: soic
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 3
+    table_or_figure: DDA 8-Pin SO PowerPAD Top View
+  dimensions:
+    body_length: {min: 3.8, nom: 3.9, max: 4}
+    body_width: {min: 4.8, nom: 4.9, max: 5}
+    body_height: {nom: 1.7}
+    standoff: {min: 0, nom: 0.075, max: 0.15}
+    pitch: {nom: 1.27}
+    lead_length: {min: 0.4, nom: 0.835, max: 1.27}
+    lead_width: {min: 0.31, nom: 0.41, max: 0.51}
+    lead_thickness: {nom: 0.2}
+    lead_span_x: {min: 5.8, nom: 6, max: 6.2}
+    pin_count: 8
+    thermal_pad:
+      designator: EP
+      length: {min: 1.65, nom: 2.025, max: 2.4}
+      width: {min: 2.65, nom: 2.875, max: 3.1}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 34
+    pads:
+    - {designator: '1', x_mm: -2.875, y_mm: 1.905, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '2', x_mm: -2.875, y_mm: 0.635, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '3', x_mm: -2.875, y_mm: -0.635, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '4', x_mm: -2.875, y_mm: -1.905, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '5', x_mm: 2.875, y_mm: -1.905, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '6', x_mm: 2.875, y_mm: -0.635, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '7', x_mm: 2.875, y_mm: 0.635, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: '8', x_mm: 2.875, y_mm: 1.905, width_mm: 2.2, height_mm: 0.5, solder_mask_expansion_mm: 0.07}
+    - {designator: EP, x_mm: 0, y_mm: 0, width_mm: 2.4, height_mm: 3.1}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

@@ -1,0 +1,167 @@
+schema_version: 1
+part_id: MPS_MP2797DFP_0000_T
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MP2797DFP-0000-T
+  description: 7- to 16-cell battery monitor and protector with coulomb counter, I2C, CRC disabled
+  manufacturer: Monolithic Power Systems
+  mpn: MP2797DFP-0000-T
+  datasheet_file: Datasheet/Power/MP2797_MPS.pdf
+  datasheet_revision: Rev. 1.0
+  package_variant: TQFP-48
+  datasheet_manufacturer_match: MonolithicPower.com
+  datasheet_mpn_match: MP2797DFP-0000
+  datasheet_url: https://www.monolithicpower.com/en/products/mp2797.html
+sources:
+- item: Orderable MPN and interface
+  page: 3
+  table_or_figure: Ordering Information
+  note: Select the documented 0000 I2C/CRC-disabled configuration. 0001 I2C/CRC-enabled and 0002 SPI/CRC-disabled use the same package. Tray suffix
+    is -T.
+- item: Pin functions
+  page: 6
+  table_or_figure: Pin Functions, TQFP-48
+- item: Pin functions continued
+  page: 7
+  table_or_figure: Pin Functions continued
+- item: Mechanical dimensions and recommended lands
+  page: 122
+  table_or_figure: TQFP-48 (7 mm x 7 mm), JEDEC MO-143
+  note: Model height 1.075 mm uses midpoint mold thickness and midpoint standoff; overall maximum is 1.20 mm.
+- item: Tray order suffix
+  page: 123
+  table_or_figure: Carrier Information
+symbol:
+  name: MPS_MP2797DFP_0000_T
+  style: ic_box
+  pins:
+  - {designator: '45', name: VTOP, electrical_type: power, side: top, group: supply, source_page: 6}
+  - {designator: '25', name: REGIN, electrical_type: power, side: top, group: supply, source_page: 6}
+  - {designator: '26', name: 3V3, electrical_type: power, side: top, group: supply, source_page: 6}
+  - {designator: '27', name: VDD, electrical_type: power, side: top, group: supply, source_page: 6}
+  - {designator: '22', name: VREF, electrical_type: power, side: top, group: supply, source_page: 7}
+  - {designator: '23', name: AGND, electrical_type: power, side: bottom, group: return, source_page: 6}
+  - {designator: '46', name: C16, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '47', name: C15, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '48', name: C14, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '1', name: C13, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '2', name: C12, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '3', name: C11, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '4', name: C10, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '5', name: C9, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '6', name: C8, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '7', name: C7, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '8', name: C6, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '9', name: C5, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '10', name: C4, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '11', name: C3, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '12', name: C2, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '13', name: C1, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '14', name: C0, electrical_type: input, side: left, group: cell-sense, source_page: 6}
+  - {designator: '15', name: SRP, electrical_type: input, side: left, group: current-sense, source_page: 6}
+  - {designator: '16', name: SRN, electrical_type: input, side: left, group: current-sense, source_page: 6}
+  - {designator: '38', name: PACKP, electrical_type: io, side: left, group: current-sense, source_page: 6}
+  - {designator: '20', name: NTC1, electrical_type: input, side: left, group: temperature-sense, source_page: 6}
+  - {designator: '19', name: NTC2, electrical_type: input, side: left, group: temperature-sense, source_page: 6}
+  - {designator: '18', name: NTC3, electrical_type: input, side: left, group: temperature-sense, source_page: 6}
+  - {designator: '17', name: NTC4, electrical_type: input, side: left, group: temperature-sense, source_page: 6}
+  - {designator: '30', name: NSHDN, electrical_type: input, side: left, group: control, source_page: 6}
+  - {designator: '29', name: WDT, electrical_type: io, side: left, group: control, source_page: 6}
+  - {designator: '31', name: SCL/SCK, electrical_type: input, side: left, group: host-interface, source_page: 7}
+  - {designator: '32', name: SDA/SDI, electrical_type: io, side: left, group: host-interface, source_page: 7}
+  - {designator: '34', name: GPIO3/nCS, electrical_type: io, side: left, group: host-interface, source_page: 7}
+  - {designator: '33', name: SDO, electrical_type: output, side: right, group: host-interface, source_page: 7}
+  - {designator: '28', name: xALERT, electrical_type: output, side: right, group: host-interface, source_page: 6}
+  - {designator: '36', name: GPIO1, electrical_type: io, side: right, group: host-interface, source_page: 6}
+  - {designator: '35', name: GPIO2, electrical_type: io, side: right, group: host-interface, source_page: 6}
+  - {designator: '37', name: GPIOHV1, electrical_type: io, side: right, group: host-interface, source_page: 6}
+  - {designator: '44', name: CHG, electrical_type: output, side: right, group: protection-drivers, source_page: 6}
+  - {designator: '39', name: DSG, electrical_type: output, side: right, group: protection-drivers, source_page: 6}
+  - {designator: '41', name: SBYDSG, electrical_type: output, side: right, group: protection-drivers, source_page: 6}
+  - {designator: '42', name: VCP, electrical_type: power, side: right, group: protection-drivers, source_page: 6}
+  - {designator: '43', name: VMID, electrical_type: power, side: right, group: protection-drivers, source_page: 6}
+  - {designator: '24', name: REGCTRL, electrical_type: output, side: right, group: bias, source_page: 6}
+  - {designator: '21', name: NTCB, electrical_type: output, side: right, group: bias, source_page: 6}
+  - {designator: '40', name: N/C, electrical_type: no_connect, side: right, group: unused, source_page: 6}
+package:
+  footprint_name: TQFP_48_7X7_MPS_MP2797DFP_0000_T
+  family: qfp
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 122
+    table_or_figure: TQFP-48 package outline, top view
+  dimensions:
+    body_length: {min: 6.85, nom: 7, max: 7.05}
+    body_width: {min: 6.85, nom: 7, max: 7.05}
+    body_height: {nom: 1.075}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.45, nom: 0.6, max: 0.75}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {min: 0.09, nom: 0.145, max: 0.2}
+    lead_span_x: {min: 8.8, nom: 9.0, max: 9.2}
+    lead_span_y: {min: 8.8, nom: 9.0, max: 9.2}
+    pin_count: 48
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 122
+    pads:
+    - {designator: '1', x_mm: -4.1, y_mm: 2.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '2', x_mm: -4.1, y_mm: 2.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '3', x_mm: -4.1, y_mm: 1.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '4', x_mm: -4.1, y_mm: 1.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '5', x_mm: -4.1, y_mm: 0.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '6', x_mm: -4.1, y_mm: 0.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '7', x_mm: -4.1, y_mm: -0.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '8', x_mm: -4.1, y_mm: -0.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '9', x_mm: -4.1, y_mm: -1.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '10', x_mm: -4.1, y_mm: -1.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '11', x_mm: -4.1, y_mm: -2.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '12', x_mm: -4.1, y_mm: -2.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '13', x_mm: -2.75, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '14', x_mm: -2.25, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '15', x_mm: -1.75, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '16', x_mm: -1.25, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '17', x_mm: -0.75, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '18', x_mm: -0.25, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '19', x_mm: 0.25, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '20', x_mm: 0.75, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '21', x_mm: 1.25, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '22', x_mm: 1.75, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '23', x_mm: 2.25, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '24', x_mm: 2.75, y_mm: -4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '25', x_mm: 4.1, y_mm: -2.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '26', x_mm: 4.1, y_mm: -2.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '27', x_mm: 4.1, y_mm: -1.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '28', x_mm: 4.1, y_mm: -1.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '29', x_mm: 4.1, y_mm: -0.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '30', x_mm: 4.1, y_mm: -0.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '31', x_mm: 4.1, y_mm: 0.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '32', x_mm: 4.1, y_mm: 0.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '33', x_mm: 4.1, y_mm: 1.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '34', x_mm: 4.1, y_mm: 1.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '35', x_mm: 4.1, y_mm: 2.25, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '36', x_mm: 4.1, y_mm: 2.75, width_mm: 1.6, height_mm: 0.2}
+    - {designator: '37', x_mm: 2.75, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '38', x_mm: 2.25, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '39', x_mm: 1.75, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '40', x_mm: 1.25, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '41', x_mm: 0.75, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '42', x_mm: 0.25, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '43', x_mm: -0.25, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '44', x_mm: -0.75, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '45', x_mm: -1.25, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '46', x_mm: -1.75, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '47', x_mm: -2.25, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    - {designator: '48', x_mm: -2.75, y_mm: 4.1, width_mm: 0.2, height_mm: 1.6}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

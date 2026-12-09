@@ -1,0 +1,92 @@
+schema_version: 1
+part_id: DIODES_ZXTN10150DZTA
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:三极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ZXTN10150DZTA
+  description: 150 V 1 A NPN LED-driving transistor, SOT-89
+  manufacturer: Diodes Incorporated
+  mpn: ZXTN10150DZTA
+  datasheet_file: Datasheet/Discrete_Passive/ZXTN10150DZTA_Diodes.pdf
+  datasheet_revision: 'Rev: 1 - 2'
+  package_variant: SOT89-3L
+sources:
+- item: orderable code, revision and terminal functions
+  page: 1
+  table_or_figure: Ordering Information; Pinout - top view; DS35096 footer
+  note: With the collector tab up, the three leads are B, C, E from left to right. Library numbers 1=B, 2=C including the
+    integral tab, and 3=E.
+- item: mechanical package and pad layout
+  page: 6
+  table_or_figure: Package Outline Dimensions; Suggested Pad Layout
+  note: Body and full seating span are measured from the body center. H=4.095 mm, L=1.045 mm, E=2.445 mm, so outer
+    toes are at -2.2675 mm and collector tab ends at +1.8275 mm. D1=1.675 mm, B=0.53 mm and the tab corner is R0.20
+    mm. PCB lands use the 4.600 mm outline from the recommended layout. Pin 2 uses one T-shaped outline with a 1.733
+    mm head and 0.901 mm stem.
+symbol:
+  name: DIODES_ZXTN10150DZTA
+  style: discrete
+  graphic_template: bjt_npn
+  pins:
+  - {designator: '1', name: B, electrical_type: input, side: left, group: base, source_page: 1}
+  - {designator: '2', name: C, electrical_type: passive, side: top, group: collector, source_page: 1}
+  - {designator: '3', name: E, electrical_type: passive, side: bottom, group: emitter, source_page: 1}
+package:
+  footprint_name: SOT89_3_DIODES_ZXTN10150DZTA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.4, nom: 4.5, max: 4.6}
+    body_width: {min: 2.29, nom: 2.445, max: 2.6}
+    body_height: {min: 1.4, nom: 1.5, max: 1.6}
+    standoff: {min: 0.35, nom: 0.39, max: 0.43}
+    pitch: {nom: 1.5}
+    lead_span_y: {min: 3.94, nom: 4.095, max: 4.25}
+    lead_width: {min: 0.35, nom: 0.445, max: 0.54}
+    lead_length: {min: 0.89, nom: 1.045, max: 1.2}
+    lead_thickness: {min: 0.35, nom: 0.39, max: 0.43}
+    pin_count: 3
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.5, y_mm: -1.65, width_mm: 0.445, height_mm: 1.235}
+      '2': {x_mm: 0.0, y_mm: -0.22, width_mm: 1.675, height_mm: 4.095}
+      '3': {x_mm: 1.5, y_mm: -1.65, width_mm: 0.445, height_mm: 1.235}
+  land_pattern:
+    source: datasheet_recommended
+    include_reference_outline: false
+    source_page: 6
+    pads:
+    - {designator: '1', x_mm: -1.5, y_mm: -1.65, width_mm: 0.9, height_mm: 1.3, shape: rect}
+    - designator: '2'
+      x_mm: 0.0
+      y_mm: 1.3425
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm:
+      - [-0.8665, -0.825]
+      - [-0.4505, -0.825]
+      - [-0.4505, -2.3]
+      - [0.4505, -2.3]
+      - [0.4505, -0.825]
+      - [0.8665, -0.825]
+      - [0.8665, 2.3]
+      - [-0.8665, 2.3]
+    - {designator: '3', x_mm: 1.5, y_mm: -1.65, width_mm: 0.9, height_mm: 1.3, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: Pin 1 reference
+    page: 1
+    table_or_figure: Pinout - top view; Marking Information
+    note: Rotate the electrical view clockwise to tab-up. The bottom-left base is the library Pin 1.
+  component_center_mm:
+  - 0
+  - -0.22

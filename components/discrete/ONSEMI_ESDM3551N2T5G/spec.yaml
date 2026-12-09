@@ -1,0 +1,61 @@
+schema_version: 1
+part_id: ONSEMI_ESDM3551N2T5G
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ESDM3551N2T5G
+  description: 5.5 V bidirectional ESD protection diode
+  manufacturer: onsemi
+  mpn: ESDM3551N2T5G
+  datasheet_file: Datasheet/Protection_ESD/ESDM3551N2T5G_onsemi.pdf
+  datasheet_revision: Rev. 5
+  datasheet_text_mode: text
+  package_variant: X2DFN2
+sources:
+- {item: exact order and pinout, page: 1, table_or_figure: Ordering Information and Marking Diagrams, note: ESDM3551N2T5G
+    uses X2DFN2 CASE 714AB. The opposed diodes make the two I/O terminals electrically symmetric.}
+- {item: mechanical dimensions and recommended copper, page: 8, table_or_figure: Case 714AB Issue B and Recommended
+    Solder Footprint, note: 'D/E/A are envelope, A1 is standoff, b/L are terminals and e is pitch. Overall land span
+    1.20 minus width 0.47 gives center pitch 0.73. Bottom Pin 1 shaped corner, side-exposed metal and top Pin 1 dot
+    per the Case 714AB drawing.'}
+symbol:
+  name: ONSEMI_ESDM3551N2T5G
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: IO1, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: IO2, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: X2DFN2_714AB_ONSEMI_ESDM3551N2T5G
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference: {item: terminal 1 orientation, page: 1, table_or_figure: Ordering Information and Marking Diagrams,
+    note: Recommended footprint on PDF page 8 puts Pin 1 on the left. Top dot marks orientation only.}
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 0.95, nom: 1, max: 1.05}
+    body_width: {min: 0.55, nom: 0.6, max: 0.65}
+    body_height: {min: 0.34, nom: 0.37, max: 0.4}
+    standoff: {min: 0, nom: 0.03, max: 0.05}
+    pitch: {nom: 0.65}
+    lead_width: {min: 0.45, nom: 0.5, max: 0.55}
+    lead_length: {min: 0.2, nom: 0.25, max: 0.3}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 8
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.365, y_mm: 0, width_mm: 0.47, height_mm: 0.6, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+    - {designator: '2', x_mm: 0.365, y_mm: 0, width_mm: 0.47, height_mm: 0.6, shape: rect, solder_mask_expansion_mm: 0,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

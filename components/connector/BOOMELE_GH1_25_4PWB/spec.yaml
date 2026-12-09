@@ -1,0 +1,80 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: BOOMELE_GH1_25_4PWB
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 4P / 1.25 mm
+  description: GH 4-circuit 1.25 mm right-angle SMT wafer
+  manufacturer: BOOMELE
+  mpn: GH1.25-4PWB
+  datasheet_file: Datasheet/Connector_Electromechanical/GH1.25-4PWB_BOOMELE.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: GH1.25-NPWB 4P
+  datasheet_mpn_match: GH1.25-NPWB
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: GH1.25-NPWB outline and 4P dimension row
+    note: A=3.75, B=8.25 and C=7.45. Plastic depth 4.35, total depth 4.80, height 4.10. The STEP places the housing toward the mating edge within the overall envelope.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: GH1.25-NPWB PCB LAYOUT
+    note: Visual CAD review confirmed the first-page pin-count table and title-block revision A. Copper outer span Y=5.40. Mounting lands use 1.35 inner-to-outer-pin-center spacing.
+symbol:
+  name: BOOMELE_GH1_25_4PWB
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: GH_125_4P_BOOMELE_4PWB
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: GH1.25-NPWB PCB LAYOUT
+    note: The PCB drawing does not number circuit lands. The library chooses the left end, consistent with the side-entry GH convention.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.25}
+    body_width: {nom: 4.8}
+    body_height: {nom: 4.1}
+    pitch: {nom: 1.25}
+    pin_count: 4
+    rows: 1
+    cols: 4
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Non-electrical metal solder fitting per the PCB drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Non-electrical metal solder fitting per the PCB drawing}
+    pads:
+      - {designator: '1', x_mm: -1.875, y_mm: 1.85, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -0.625, y_mm: 1.85, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 0.625, y_mm: 1.85, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: 1.875, y_mm: 1.85, width_mm: 0.6, height_mm: 1.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -3.725, y_mm: -1.35, width_mm: 1.0, height_mm: 2.7, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 3.725, y_mm: -1.35, width_mm: 1.0, height_mm: 2.7, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.84
+      - 0.8
+      - 0.68

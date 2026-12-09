@@ -1,0 +1,94 @@
+schema_version: 1
+part_id: SILERGY_SQ27000SXC
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SQ27000SXC
+  description: 100 V, 0.6 A synchronous step-down regulator
+  manufacturer: Silergy Corp.
+  mpn: SQ27000SXC
+  datasheet_file: Datasheet/Power/SQ27000SXC_Silergy.pdf
+  datasheet_revision: Rev. 0.9
+  package_variant: DFN4×4-8
+sources:
+- item: Exact order code and package
+  page: 1
+  table_or_figure: Ordering Information
+- item: Pin functions and exposed ground pad
+  page: 3
+  table_or_figure: Pinout (top view) and Pin Description
+  note: The unnumbered exposed pad is designated EP in the library and connects to GND.
+- item: Mechanical dimensions and reference lands
+  page: 12
+  table_or_figure: DFN4×4-8 Package Outline & PCB Layout
+  note: Use the PCB top view and center the 1.98 × 3.00 mm exposed land. 4.70 mm outside span with 0.80 mm pad length
+    gives 3.90 mm row centers. Terminal thickness uses 0.203 mm REF. Use a 2 × 2 stencil at 60% coverage.
+symbol:
+  name: SILERGY_SQ27000SXC
+  style: ic_box
+  pins:
+  - {designator: '1', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '2', name: IN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '4', name: RON, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '5', name: FB, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '6', name: VCC, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '7', name: BS, electrical_type: passive, side: right, group: switch, source_page: 3}
+  - {designator: '8', name: LX, electrical_type: output, side: right, group: outputs, source_page: 3}
+  - {designator: EP, name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+package:
+  footprint_name: DFN80P400X400X75_9_SQ27000SXC
+  family: dfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at upper left
+    page: 3
+    table_or_figure: Pinout (top view)
+  dimensions:
+    body_length: {min: 3.9, nom: 4.0, max: 4.1}
+    body_width: {min: 3.9, nom: 4.0, max: 4.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.8}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_thickness: {nom: 0.203}
+    pin_count: 8
+    thermal_pad:
+      designator: EP
+      length: {min: 1.88, nom: 1.98, max: 2.08}
+      width: {min: 2.9, nom: 3.0, max: 3.1}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 12
+    pads:
+    - {designator: '1', x_mm: -1.95, y_mm: 1.2, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '2', x_mm: -1.95, y_mm: 0.4, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '3', x_mm: -1.95, y_mm: -0.4, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '4', x_mm: -1.95, y_mm: -1.2, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '5', x_mm: 1.95, y_mm: -1.2, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '6', x_mm: 1.95, y_mm: -0.4, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '7', x_mm: 1.95, y_mm: 0.4, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '8', x_mm: 1.95, y_mm: 1.2, width_mm: 0.8, height_mm: 0.3, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: EP, x_mm: 0, y_mm: 0, width_mm: 1.98, height_mm: 3, shape: rect, solder_mask_enabled: true, solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: freecad_parametric

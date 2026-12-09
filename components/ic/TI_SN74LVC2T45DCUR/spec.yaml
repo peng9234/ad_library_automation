@@ -1,0 +1,65 @@
+schema_version: 1
+part_id: "TI_SN74LVC2T45DCUR"
+category: "ic"
+metadata:
+  designator_prefix: "U"
+  component_type: "U:集成电路"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "SN74LVC2T45DCUR"
+  description: "Dual-bit dual-supply bus transceiver with configurable voltage translation, VSSOP-8 (DCU)"
+  manufacturer: "Texas Instruments"
+  mpn: "SN74LVC2T45DCUR"
+  datasheet_file: "Datasheet/Analog_Logic/SN74LVC2T45DCUR_TI.pdf"
+  datasheet_revision: "SCES516I"
+  package_variant: "DCU"
+sources:
+  - {item: "device identity, revision, pinning and orderable part", page: 1, table_or_figure: "DCT OR DCU PACKAGE (TOP VIEW); ORDERING INFORMATION"}
+  - {item: "DCU package outline and mechanical dimensions", page: 23, table_or_figure: "MECHANICAL DATA, DCU (R-PDSO-G8), 4200503/F", note: "The drawing specifies 0.13 mm nominal lead thickness."}
+  - {item: "DCU land, mask and stencil geometry", page: 24, table_or_figure: "LAND PATTERN DATA, Example Board Layout and Example Stencil Design, 4210064/C"}
+symbol:
+  name: "TI_SN74LVC2T45DCUR"
+  style: "ic_box"
+  pins:
+    - {designator: "1", name: "VCCA", electrical_type: "power", side: "top", group: "supply", source_page: 1}
+    - {designator: "2", name: "A1", electrical_type: "io", side: "left", group: "port_a", source_page: 1}
+    - {designator: "3", name: "A2", electrical_type: "io", side: "left", group: "port_a", source_page: 1}
+    - {designator: "4", name: "GND", electrical_type: "ground", side: "bottom", group: "ground", source_page: 1}
+    - {designator: "5", name: "DIR", electrical_type: "input", side: "left", group: "control", source_page: 1}
+    - {designator: "6", name: "B2", electrical_type: "io", side: "right", group: "port_b", source_page: 1}
+    - {designator: "7", name: "B1", electrical_type: "io", side: "right", group: "port_b", source_page: 1}
+    - {designator: "8", name: "VCCB", electrical_type: "power", side: "top", group: "supply", source_page: 1}
+package:
+  footprint_name: "SOP50P310X90-8N"
+  family: "soic"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "pin 1 index area in functional top-view orientation", page: 1, table_or_figure: "DCT OR DCU PACKAGE (TOP VIEW)"}
+  dimensions:
+    body_length: {min: 2.2, nom: 2.3, max: 2.4}
+    body_width: {min: 1.9, nom: 2, max: 2.1}
+    body_height: {min: 0.6, nom: 0.75, max: 0.9}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {nom: 0.5}
+    lead_span_x: {min: 3, nom: 3.1, max: 3.2}
+    lead_width: {min: 0.17, nom: 0.21, max: 0.25}
+    lead_length: {min: 0.2, nom: 0.275, max: 0.35}
+    lead_thickness: {nom: 0.13}
+    pin_count: 8
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 24
+    pads:
+      - {designator: "1", x_mm: -1.55, y_mm: 0.75, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "2", x_mm: -1.55, y_mm: 0.25, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "3", x_mm: -1.55, y_mm: -0.25, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "4", x_mm: -1.55, y_mm: -0.75, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "5", x_mm: 1.55, y_mm: -0.75, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "6", x_mm: 1.55, y_mm: -0.25, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "7", x_mm: 1.55, y_mm: 0.25, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+      - {designator: "8", x_mm: 1.55, y_mm: 0.75, width_mm: 0.8, height_mm: 0.3, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.025}
+    include_reference_outline: false
+  model3d:
+    generator: "freecad_parametric"

@@ -1,0 +1,103 @@
+schema_version: 1
+part_id: WCH_CH482D
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: CH482D
+  description: Two-channel differential 2:1 super-speed analog switch, QFN20
+  manufacturer: WCH
+  mpn: CH482D
+  datasheet_file: Datasheet/Interface_Comm/CH482D_WCH.pdf
+  datasheet_revision: 'Version: 1C'
+  package_variant: QFN20-2.5X4.5
+  datasheet_manufacturer_match: wch.cn
+sources:
+- item: device identity and revision
+  page: 1
+  table_or_figure: 'Datasheet title, Version: 1C, and 1. Overview'
+- item: pinout and functional multiplexer
+  page: 2
+  table_or_figure: 3. Package, CH482D pin diagram
+  note: Center exposed pad is terminal 0 (GND).
+- item: orderable package and control, power and ground pins
+  page: 3
+  table_or_figure: Package / Part No. table; 4.1 CH482D and CH482X
+- item: differential signal pins
+  page: 4
+  table_or_figure: 4.1 CH482D and CH482X, continued
+- item: mechanical package dimensions
+  page: 19
+  table_or_figure: 8.1 QFN20-2.5X4.5
+  note: Rotate the package drawing 90 degrees clockwise to put pin 1 upper-left. Eight leads per long side, two per short
+    side, 0.50 mm pitch. Center exposed pad is nominal 1.10 mm X by 3.10 mm Y, keyed toward Pin 1. The package-wide +/-0.2
+    mm drawing note is not a pin-width-specific tolerance; IPC layout uses the plotted nominal b, L and body values.
+symbol:
+  name: WCH_CH482D
+  style: ic_box
+  pins:
+  - {designator: '5', name: VDD, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '9', name: VDD, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '20', name: VDD, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '4', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 3}
+  - {designator: '10', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 3}
+  - {designator: '19', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 3}
+  - {designator: '0', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 3}
+  - {designator: '1', name: EN#, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '8', name: SEL, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '2', name: SSAX, electrical_type: io, side: left, group: common_differential, source_page: 4}
+  - {designator: '3', name: SSAY, electrical_type: io, side: left, group: common_differential, source_page: 4}
+  - {designator: '6', name: SSBX, electrical_type: io, side: left, group: common_differential, source_page: 4}
+  - {designator: '7', name: SSBY, electrical_type: io, side: left, group: common_differential, source_page: 4}
+  - {designator: '18', name: SSA0X, electrical_type: io, side: right, group: throw_0, source_page: 4}
+  - {designator: '17', name: SSA0Y, electrical_type: io, side: right, group: throw_0, source_page: 4}
+  - {designator: '16', name: SSB0X, electrical_type: io, side: right, group: throw_0, source_page: 4}
+  - {designator: '15', name: SSB0Y, electrical_type: io, side: right, group: throw_0, source_page: 4}
+  - {designator: '14', name: SSA1X, electrical_type: io, side: right, group: throw_1, source_page: 4}
+  - {designator: '13', name: SSA1Y, electrical_type: io, side: right, group: throw_1, source_page: 4}
+  - {designator: '12', name: SSB1X, electrical_type: io, side: right, group: throw_1, source_page: 4}
+  - {designator: '11', name: SSB1Y, electrical_type: io, side: right, group: throw_1, source_page: 4}
+package:
+  footprint_name: QFN50P250X450X75_WCH_CH482D
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 2.5}
+    body_width: {nom: 4.5}
+    body_height: {nom: 0.75}
+    standoff: {nom: 0.01}
+    pitch: {nom: 0.5}
+    lead_width: {nom: 0.25}
+    lead_length: {nom: 0.4}
+    lead_thickness: {nom: 0.2}
+    pin_count: 20
+    rows: 8
+    cols: 2
+    thermal_pad:
+      designator: '0'
+      length: 1.1
+      width: 3.1
+      paste_coverage: 60
+      paste_grid:
+      - 1
+      - 3
+  land_pattern:
+    source: ipc_nominal
+    include_reference_outline: false
+    ipc_density: B
+    no_recommended_pattern_reason: PDF page 19 provides a package outline only. IPC-7351B Table 3-15 Density B uses 0.10 mm
+      fabrication and 0.05 mm placement tolerance and a 0.20 mm exposed-pad copper clearance. Calculate both row axes using
+      the nominal dimensions on the drawing.
+  model3d:
+    generator: freecad_parametric
+  pin1_reference:
+    item: Pin 1 reference
+    page: 19
+    table_or_figure: 8.1 QFN20-2.5X4.5, Top View
+    note: The dot by pin 1 is at upper-left after clockwise rotation.

@@ -1,0 +1,134 @@
+schema_version: 1
+part_id: ST_STM32G031G8U6
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  comment: STM32G031G8U6
+  description: Arm Cortex-M0+ MCU, 64 KB Flash, UFQFPN28
+  manufacturer: STMicroelectronics
+  mpn: STM32G031G8U6
+  datasheet_file: Datasheet/MCU_SoC/STM32G031G8U6_ST.pdf
+  datasheet_revision: DS12992 Rev 1
+  package_variant: UFQFPN28
+  datasheet_mpn_tokens:
+  - STM32G031
+  - G
+  - '8'
+  - U
+  - '6'
+sources:
+- item: Orderable code fields
+  page: 115
+  table_or_figure: Section 7 ordering information
+  note: STM32G031 device subfamily, G=28 pins, 8=64 KB Flash, U=UFQFPN, 6=-40 to +85 C, blank packing code.
+- item: UFQFPN28 pinout
+  page: 33
+  table_or_figure: Figure 7 and Table 12
+  note: Top view. PDF pp35-38 identify pin names in brackets as remapped alternatives.
+- item: Package dimensions
+  page: 104
+  table_or_figure: Figure 44 and Table 75
+  note: 4 x 4 mm UFQFPN with no exposed pad. The physical contacts have 0.125 mm inner end radius. Pin 1 has the specified short 0.35 mm
+    nominal length and C0.130 x 45 degrees corner.
+- item: Manufacturer recommended copper
+  page: 105
+  table_or_figure: Figure 45
+  note: Overall 4.30 mm and opposed inner span 3.20 mm, 0.50 mm pitch, 0.30 mm tangential width. Ordinary lands are 0.55 mm radially and
+    eight corner lands are 0.50 mm radially. The single-corner chamfers are represented by native end-rounded pads with the printed centers
+    and envelopes. Mask expansion 0.02 mm maintains the 0.075 mm required web.
+symbol:
+  name: ST_STM32G031G8U6
+  style: ic_box
+  pins:
+  - {designator: '4', name: VSS/VSSA, electrical_type: ground, side: bottom, group: ground, source_page: 33}
+  - {designator: '6', name: PA0, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '7', name: PA1, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '8', name: PA2, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '9', name: PA3, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '10', name: PA4, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '11', name: PA5, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '12', name: PA6, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '13', name: PA7, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '16', name: PA8, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '18', name: 'PA11[PA9]', electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '19', name: 'PA12[PA10]', electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '20', name: PA13, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '22', name: PA15, electrical_type: io, side: left, group: port_a, source_page: 33}
+  - {designator: '1', name: PC14-OSC32_IN, electrical_type: io, side: left, group: system, source_page: 33}
+  - {designator: '2', name: PC15-OSC32_OUT, electrical_type: io, side: left, group: system, source_page: 33}
+  - {designator: '5', name: PF2-NRST, electrical_type: io, side: left, group: system, source_page: 33}
+  - {designator: '21', name: PA14-BOOT0, electrical_type: io, side: left, group: system, source_page: 33}
+  - {designator: '14', name: PB0, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '15', name: PB1, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '23', name: PB3, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '24', name: PB4, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '25', name: PB5, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '26', name: PB6, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '27', name: PB7, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '28', name: PB8, electrical_type: io, side: right, group: port_b, source_page: 33}
+  - {designator: '17', name: PC6, electrical_type: io, side: right, group: port_c, source_page: 33}
+  - {designator: '3', name: VDD/VDDA, electrical_type: power, side: top, group: power, source_page: 33}
+package:
+  footprint_name: UFQFPN50P400X400X55-28_STM32G031G8U6
+  family: qfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at upper left of the PCB top view
+    page: 104
+    table_or_figure: Figure 44
+  dimensions:
+    body_length: {min: 3.9, nom: 4.0, max: 4.1}
+    body_width: {min: 3.9, nom: 4.0, max: 4.1}
+    body_height: {min: 0.5, nom: 0.55, max: 0.6}
+    pitch: {nom: 0.5}
+    pin_count: 28
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.2, nom: 0.25, max: 0.3}
+    lead_thickness: {nom: 0.152}
+    rows: 7
+    cols: 7
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 105
+    fine_pitch_copper_clearance_mm: 0.12
+    fine_pitch_clearance_reason: User approved retaining the manufacturer lands in Figure 45, PDF page 105, under ADR-015. The 0.12 mm floor
+      applies to this footprint.
+    pads:
+    - {designator: '1', x_mm: -1.9, y_mm: 1.5, width_mm: 0.5, height_mm: 0.3, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '2', x_mm: -1.875, y_mm: 1.0, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '3', x_mm: -1.875, y_mm: 0.5, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '4', x_mm: -1.875, y_mm: 0.0, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '5', x_mm: -1.875, y_mm: -0.5, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '6', x_mm: -1.875, y_mm: -1.0, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '7', x_mm: -1.9, y_mm: -1.5, width_mm: 0.5, height_mm: 0.3, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '8', x_mm: -1.5, y_mm: -1.9, width_mm: 0.3, height_mm: 0.5, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '9', x_mm: -1.0, y_mm: -1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '10', x_mm: -0.5, y_mm: -1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '11', x_mm: 0.0, y_mm: -1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '12', x_mm: 0.5, y_mm: -1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '13', x_mm: 1.0, y_mm: -1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '14', x_mm: 1.5, y_mm: -1.9, width_mm: 0.3, height_mm: 0.5, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '15', x_mm: 1.9, y_mm: -1.5, width_mm: 0.5, height_mm: 0.3, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '16', x_mm: 1.875, y_mm: -1.0, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '17', x_mm: 1.875, y_mm: -0.5, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '18', x_mm: 1.875, y_mm: 0.0, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '19', x_mm: 1.875, y_mm: 0.5, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '20', x_mm: 1.875, y_mm: 1.0, width_mm: 0.55, height_mm: 0.3, solder_mask_expansion_mm: 0.02}
+    - {designator: '21', x_mm: 1.9, y_mm: 1.5, width_mm: 0.5, height_mm: 0.3, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '22', x_mm: 1.5, y_mm: 1.9, width_mm: 0.3, height_mm: 0.5, solder_mask_expansion_mm: 0.02, shape: oval}
+    - {designator: '23', x_mm: 1.0, y_mm: 1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '24', x_mm: 0.5, y_mm: 1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '25', x_mm: 0.0, y_mm: 1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '26', x_mm: -0.5, y_mm: 1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '27', x_mm: -1.0, y_mm: 1.875, width_mm: 0.3, height_mm: 0.55, solder_mask_expansion_mm: 0.02}
+    - {designator: '28', x_mm: -1.5, y_mm: 1.9, width_mm: 0.3, height_mm: 0.5, solder_mask_expansion_mm: 0.02, shape: oval}
+  model3d:
+    generator: cadquery_script
+audit_waivers:
+- rule_id: R3-PCB-004
+  reason: 'Group B #160 user approval retains the Figure 45 nominal envelopes and centers (PDF p105), using native ovals at the eight chamfered
+    lands. Corner clearance is about 0.1243 mm against the 0.150 mm process target.'
+  approved_by: user

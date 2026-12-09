@@ -1,0 +1,148 @@
+schema_version: 1
+part_id: BRUCKEWELL_MSHM60N29D
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MSHM60N29D
+  description: 60 V dual N-channel power MOSFET, split-drain PDFN
+  manufacturer: Bruckewell Technology Corporation
+  mpn: MSHM60N29D
+  datasheet_file: Datasheet/Discrete_Passive/MSHM60N29D_Bruckewell.pdf
+  datasheet_revision: Rev. A -2023
+  datasheet_text_mode: text
+  package_variant: PDFN 3.3X3.3 Dual
+sources:
+- item: orderable part, revision and terminal mapping
+  page: 1
+  table_or_figure: Ordering and physical pin assignment
+  note: 'Marked top view and circuit agree: 1=S1, 2=G1, 3=S2, 4=G2, 5/6=D2, 7/8=D1.'
+- item: mechanical package
+  page: 1
+  table_or_figure: PDFN top, side and bottom outline and dimension table
+  note: E1/D1/A are molded X/Y and seated height. E/D are full spans. Pitch e=0.65. C is 0.15 nominal gauge. L=0.40
+    sets the signal seating length. At each drain the toe is Y=+1.675; H=0.39, D2=1.88 and E2=2.49 locate the two
+    shoulders and slug halves. The 0.30 mm split and 0.13 mm side tie-bar widths follow the bottom view. The 0.025
+    mm mold-side clearance and tie-bar underside recess are local CAD details. The nominal lateral mold-to-toe protrusion
+    is 0.075 mm and the 10° draft is nominal.
+- item: IPC nominal calculation
+  page: 1
+  table_or_figure: IPC-7351B Table 3-16, Density B with split drain slugs
+  note: F=0.10, P=0.05 mm. Total pad span Z=3.25+2(0.30)+RSS(0.20,F,P)=4.079 mm, so outer edges are ±2.040. Finger
+    width=0.25+2(-0.04)+RSS(0.10,F,P)=0.320 mm. Use 0.42 mm lands to cover the 0.35 mm maximum plus assembly margin;
+    the 0.65 mm pitch leaves 0.23 mm between lands. Lower lands stay centered on the 1.475 mm seating offset with
+    length 1.130. For each drain, the body rectangle reaches from inner X=0.13 to outer X=1.30 mm and Y=-0.68 to 1.325
+    mm; 0.42 mm fingers reach Y=+2.04. These edges enclose the nominal physical shoulders and 1.295 mm maximum E2
+    half-width. Central copper gap is 0.23 mm at the fingers and 0.26 mm at the slugs. Four windows per drain give
+    1.7736 mm² paste over 2.946825 mm² copper, about 60.2%. Courtyard 0.25 mm.
+symbol:
+  name: BRUCKEWELL_MSHM60N29D
+  style: discrete
+  graphic_template: mosfet_n
+  part_count: 2
+  part_names: {'1': Q1, '2': Q2}
+  pins:
+  - {designator: '1', name: S1, electrical_type: passive, side: bottom, group: source 1, part_id: 1, source_page: 1}
+  - {designator: '2', name: G1, electrical_type: input, side: left, group: gate 1, part_id: 1, source_page: 1}
+  - {designator: '3', name: S2, electrical_type: passive, side: bottom, group: source 2, part_id: 2, source_page: 1}
+  - {designator: '4', name: G2, electrical_type: input, side: left, group: gate 2, part_id: 2, source_page: 1}
+  - {designator: '5', name: D2, electrical_type: passive, side: top, group: drain 2, part_id: 2, source_page: 1}
+  - {designator: '7', name: D1, electrical_type: passive, side: top, group: drain 1, part_id: 1, source_page: 1}
+package:
+  footprint_name: PDFN3P3_DUAL_8L_BRUCKEWELL_MSHM60N29D
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1 index
+    page: 1
+    table_or_figure: Marked top package view and pin assignment
+    note: Pin 1 is S1, lower left with the drain row above. The dot on the marking face sets the rotation.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3, nom: 3.15, max: 3.2}
+    body_width: {min: 3, nom: 3.1, max: 3.2}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {nom: 0.025}
+    lead_span_x: {min: 3.2, nom: 3.3, max: 3.4}
+    lead_span_y: {min: 3.25, nom: 3.35, max: 3.45}
+    pitch: {nom: 0.65}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.25}
+    pin_count: 8
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.975, y_mm: -1.475, width_mm: 0.3, height_mm: 0.4}
+      '2': {x_mm: -0.325, y_mm: -1.475, width_mm: 0.3, height_mm: 0.4}
+      '3': {x_mm: 0.325, y_mm: -1.475, width_mm: 0.3, height_mm: 0.4}
+      '4': {x_mm: 0.975, y_mm: -1.475, width_mm: 0.3, height_mm: 0.4}
+      '7': {x_mm: -0.6975, y_mm: 0.54, width_mm: 1.095, height_mm: 2.27}
+      '5': {x_mm: 0.6975, y_mm: 0.54, width_mm: 1.095, height_mm: 2.27}
+  land_pattern:
+    source: ipc_nominal
+    source_page: 1
+    include_reference_outline: false
+    ipc_density: B
+    no_recommended_pattern_reason: The supplied PDF shows the split-drain package outline and seating metal without
+      a recommended PCB pattern.
+    pads:
+    - {designator: '1', x_mm: -0.975, y_mm: -1.475, width_mm: 0.42, height_mm: 1.13, shape: rect}
+    - {designator: '2', x_mm: -0.325, y_mm: -1.475, width_mm: 0.42, height_mm: 1.13, shape: rect}
+    - {designator: '3', x_mm: 0.325, y_mm: -1.475, width_mm: 0.42, height_mm: 1.13, shape: rect}
+    - {designator: '4', x_mm: 0.975, y_mm: -1.475, width_mm: 0.42, height_mm: 1.13, shape: rect}
+    - designator: '7'
+      x_mm: -0.715
+      y_mm: 0.54
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm:
+      - [-1.3, -0.68]
+      - [-0.13, -0.68]
+      - [-0.13, 1.3]
+      - [-0.115, 1.3]
+      - [-0.115, 2.04]
+      - [-0.535, 2.04]
+      - [-0.535, 1.325]
+      - [-0.765, 1.325]
+      - [-0.765, 2.04]
+      - [-1.185, 2.04]
+      - [-1.185, 1.325]
+      - [-1.3, 1.325]
+      paste_polygons_mm:
+      - [[-1.175, -0.595], [-0.255, -0.595], [-0.255, 0.195], [-1.175, 0.195]]
+      - [[-1.175, 0.375], [-0.255, 0.375], [-0.255, 1.165], [-1.175, 1.165]]
+      - [[-1.135, 1.35], [-0.815, 1.35], [-0.815, 1.85], [-1.135, 1.85]]
+      - [[-0.485, 1.35], [-0.165, 1.35], [-0.165, 1.85], [-0.485, 1.85]]
+    - designator: '5'
+      x_mm: 0.715
+      y_mm: 0.54
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm:
+      - [0.115, 1.3]
+      - [0.13, 1.3]
+      - [0.13, -0.68]
+      - [1.3, -0.68]
+      - [1.3, 1.325]
+      - [1.185, 1.325]
+      - [1.185, 2.04]
+      - [0.765, 2.04]
+      - [0.765, 1.325]
+      - [0.535, 1.325]
+      - [0.535, 2.04]
+      - [0.115, 2.04]
+      paste_polygons_mm:
+      - [[0.255, -0.595], [1.175, -0.595], [1.175, 0.195], [0.255, 0.195]]
+      - [[0.255, 0.375], [1.175, 0.375], [1.175, 1.165], [0.255, 1.165]]
+      - [[0.815, 1.35], [1.135, 1.35], [1.135, 1.85], [0.815, 1.85]]
+      - [[0.165, 1.35], [0.485, 1.35], [0.485, 1.85], [0.165, 1.85]]
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

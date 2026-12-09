@@ -1,0 +1,58 @@
+schema_version: 1
+part_id: "RO_1N4148WT"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "1N4148WT"
+  description: "Surface-mount fast switching diode, SOD-523"
+  manufacturer: "RO"
+  mpn: "1N4148WT"
+  datasheet_file: "Datasheet/Discrete_Passive/1N4148WT_RO.pdf"
+  datasheet_revision: "Rev:2.0"
+  datasheet_text_mode: "text"
+  datasheet_manufacturer_match: "Hongjiacheng"
+  package_variant: "SOD-523"
+sources:
+  - {item: "orderable part, revision and pinout", page: 1, table_or_figure: "Device marking and document footer", note: "Left band identifies the cathode. Pin 1 = K, pin 2 = A follows the series diode convention."}
+  - {item: "mechanical package and lead dimensions", page: 3, table_or_figure: "Package Outline Dimensions", note: "A/E/D are molded X/Y/total height; C/B/F are lead span/width/thickness. The modeled 0.20 mm exposed flat extends from the body edge at +/-0.60 mm to the end at +/-0.80 mm. The shaded cathode feature is visible on the outline."}
+  - {item: "recommended copper", page: 3, table_or_figure: "Suggested Pad Layout", note: "X=0.60 mm (0.55 to 0.65), Y=0.70 mm (0.65 to 0.75), and Z=1.42 mm center distance (1.37 to 1.47) give center offsets of 0.71 mm."}
+symbol:
+  name: "RO_1N4148WT"
+  style: "two_pin_passive"
+  graphic_template: diode
+  pins:
+    - {designator: "1", name: "K", electrical_type: "passive", side: "left", group: "terminals", source_page: 1}
+    - {designator: "2", name: "A", electrical_type: "passive", side: "right", group: "terminals", source_page: 1}
+package:
+  footprint_name: "SOD523_RO_1N4148WT"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "left"
+  pin1_reference: {item: "Pin 1 and cathode band", page: 1, table_or_figure: "Polarity and marking", note: "Pin 1 is the left cathode. LL-0017 flush rectangular STEP inlay; the band cosmetic dimensions are CAD choices."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.1, nom: 1.2, max: 1.3}
+    body_width: {min: 0.7, nom: 0.8, max: 0.9}
+    body_height: {min: 0.5, nom: 0.6, max: 0.7}
+    lead_span_x: {min: 1.5, nom: 1.6, max: 1.7}
+    lead_width: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_thickness: {min: 0.05, nom: 0.125, max: 0.2}
+    pin_count: 2
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 3
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: -0.71, y_mm: 0.0, width_mm: 0.6, height_mm: 0.7, shape: "rect"}
+      - {designator: "2", x_mm: 0.71, y_mm: 0.0, width_mm: 0.6, height_mm: 0.7, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm: [-0.49, -0.3, 0.59]
+      size_mm: [0.065, 0.6, 0.01]

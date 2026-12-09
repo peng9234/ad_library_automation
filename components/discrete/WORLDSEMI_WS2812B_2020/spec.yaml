@@ -1,0 +1,54 @@
+schema_version: 1
+part_id: "WORLDSEMI_WS2812B_2020"
+category: "discrete"
+metadata:
+  designator_prefix: "D"
+  component_type: "D:二极管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "WS2812B-2020"
+  description: "Addressable RGB surface-mount LED, 2020"
+  manufacturer: "Worldsemi"
+  mpn: "WS2812B-2020"
+  datasheet_file: "Datasheet/Connector_Electromechanical/WS2812B-2020_Worldsemi.pdf"
+  datasheet_revision: "V1.5"
+  datasheet_text_mode: "text"
+  package_variant: "2020"
+sources:
+  - {item: "orderable part and revision", page: 10, table_or_figure: "Version history", note: "V1.5, 2022-08-23."}
+  - {item: "mechanical dimensions and pinout", page: 2, table_or_figure: "Mechanical Dimensions and PIN Configuration", note: "Back view gives 2.20 mm X and 2.00 mm Y. Side view gives 0.28 mm substrate plus 0.56 mm optical body. Page 3 PIN Function confirms the four numbered signals."}
+  - {item: "recommended copper", page: 2, table_or_figure: "PCB Solder Pad", note: "Four 0.70 mm square pads; X gap 1.13 mm and Y gap 0.40 mm give +/-0.915 mm X and +/-0.55 mm Y."}
+symbol:
+  name: "WORLDSEMI_WS2812B_2020"
+  style: "discrete"
+  pins:
+    - {designator: "1", name: "DO", electrical_type: "output", side: "right", group: "data", source_page: 3}
+    - {designator: "2", name: "GND", electrical_type: "power", side: "bottom", group: "supply", source_page: 3}
+    - {designator: "3", name: "DI", electrical_type: "input", side: "left", group: "data", source_page: 3}
+    - {designator: "4", name: "VDD", electrical_type: "power", side: "top", group: "supply", source_page: 3}
+package:
+  footprint_name: "LED_RGB_2020_WS2812B_WORLDSEMI"
+  family: "custom"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "bottom_right"
+  pin1_reference: {item: "Pin 1 and package polarity", page: 2, table_or_figure: "Top View and PIN Configuration", note: "Pin 1 DO lies at lower right and GND is upper right. The top-view drawing calls out a rectangular polarity feature, and the GND-side contact has an edge notch. The small circular STEP fiducial at lower right is a CAD orientation aid."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 2.2}
+    body_width: {nom: 2.0}
+    body_height: {nom: 0.84}
+    pin_count: 4
+  land_pattern:
+    source: "datasheet_recommended"
+    source_page: 2
+    include_reference_outline: false
+    pads:
+      - {designator: "1", x_mm: 0.915, y_mm: -0.55, width_mm: 0.7, height_mm: 0.7, shape: "rect"}
+      - {designator: "2", x_mm: 0.915, y_mm: 0.55, width_mm: 0.7, height_mm: 0.7, shape: "rect"}
+      - {designator: "3", x_mm: -0.915, y_mm: 0.55, width_mm: 0.7, height_mm: 0.7, shape: "rect"}
+      - {designator: "4", x_mm: -0.915, y_mm: -0.55, width_mm: 0.7, height_mm: 0.7, shape: "rect"}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

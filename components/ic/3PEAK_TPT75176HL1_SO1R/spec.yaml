@@ -1,0 +1,79 @@
+schema_version: 1
+part_id: 3PEAK_TPT75176HL1_SO1R
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TPT75176HL1-SO1R
+  description: 10 Mbps fail-safe RS-485 transceiver, 3 to 5.5 V, SOP8
+  manufacturer: 3PEAK
+  mpn: TPT75176HL1-SO1R
+  datasheet_file: Datasheet/Interface_Comm/TPT75176H_3PEAK.pdf
+  datasheet_revision: Rev.C.1
+  datasheet_text_mode: text
+  package_variant: SOP8
+sources:
+  - item: Datasheet revision
+    page: 3
+    table_or_figure: Revision History
+    note: Rev.C.1 dated 2024-12-24, document code CA20241223C1
+  - item: Pin names, numbers and functions
+    page: 4
+    table_or_figure: Top View and Tables 1–2
+    note: R is the high-impedance-capable receiver output, D is driver data input, and RE is active low.
+  - item: Exact order number and package variant
+    page: 18
+    table_or_figure: Order Information
+  - item: Package outline and nominal terminal dimensions
+    page: 15
+    table_or_figure: SO1 (SOP-8-A)
+    note: Rotate the outline so the opposite lead rows run along Y. Use E for X lead span, E1 for body X, D
+      for body Y, A for height, A1 for standoff, and b, c, e and L for contacts.
+symbol:
+  name: 3PEAK_TPT75176HL1_SO1R
+  style: ic_box
+  pins:
+    - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}
+    - {designator: '5', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+    - {designator: '4', name: D, electrical_type: input, side: left, group: driver, source_page: 4}
+    - {designator: '3', name: DE, electrical_type: input, side: left, group: enables, source_page: 4}
+    - {designator: '2', name: R\E\, electrical_type: input, side: left, group: enables, source_page: 4}
+    - {designator: '1', name: R, electrical_type: hi_z, side: right, group: receiver, source_page: 4}
+    - {designator: '6', name: A, electrical_type: io, side: right, group: bus, source_page: 4}
+    - {designator: '7', name: B, electrical_type: io, side: right, group: bus, source_page: 4}
+package:
+  footprint_name: SOP8_3P9X4P9_TPT75176HL1_SO1R
+  family: soic
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Upper-left Pin 1
+    page: 4
+    table_or_figure: SOP8 Top View
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.8, nom: 3.9, max: 4}
+    body_width: {min: 4.7, nom: 4.9, max: 5.1}
+    body_height: {min: 1.35, nom: 1.55, max: 1.75}
+    standoff: {min: 0.05, nom: 0.15, max: 0.25}
+    pitch: {nom: 1.27}
+    lead_span_x: {min: 5.8, nom: 6, max: 6.2}
+    lead_length: {min: 0.4, nom: 0.7, max: 1}
+    lead_width: {min: 0.33, nom: 0.42, max: 0.51}
+    lead_thickness: {min: 0.17, nom: 0.21, max: 0.25}
+    pin_count: 8
+  land_pattern:
+    include_reference_outline: false
+    source: ipc_nominal
+    ipc_density: B
+    courtyard_excess_mm: 0.2501
+    no_recommended_pattern_reason: The manufacturer package drawing has no PCB land pattern. Apply IPC-7351B
+      Table 3-2 Density B with 0.10 mm fabrication and 0.05 mm placement allowances.
+  model3d:
+    generator: freecad_parametric

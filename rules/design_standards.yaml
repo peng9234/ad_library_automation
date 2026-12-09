@@ -1,0 +1,232 @@
+schema_version: 1
+library_files:
+  schematic: library/Common.SchLib
+  pcb: library/Common.PcbLib
+  models_3d: library/3d_models
+  backups: library/backups
+
+tools:
+  ad23:
+    default_path: 'D:\Altium\AD23\X2.EXE'
+    env_var: AD23_EXECUTABLE
+  freecad_python:
+    default_path: 'C:\Program Files\FreeCAD 1.0\bin\python.exe'
+    env_var: FREECAD_PYTHON_EXECUTABLE
+
+datasheet:
+  visual_cad_text_limit: 200  # visual_cad 核对引用的每个图页，非空白文本字符数须低于此值
+
+schematic:
+  grid_mil: 100
+  default_pin_length_mil: 200
+  default_font:
+    family: Arial
+    size_pt: 10
+  body_style:
+    is_solid: true
+    fill_color_bgr: 11599871
+    fill_color_hex: "#FFFFB0"
+    line_color_bgr: 128
+    line_color_hex: "#800000"
+  required_parameters:
+    - Designator
+    - Comment
+    - Description
+    - 类型
+    - 物料编码
+    - 参数
+    - 规格型号
+    - 封装
+    - 厂家
+    - 是否空贴
+    - Datasheet
+  visible_parameters: [Designator, Comment, 规格型号]
+  mpn_body_gap_mil: 180
+  mpn_bottom_pin_gap_mil: 160
+  allow_empty_parameters: [物料编码, 参数]
+  # 参数条目始终存在。仅下列类型要求按模板填写，其余类型可留空或保留原文。
+  parameter_detail_rules:
+    "R:普通电阻":
+      template: "<阻值> <精度> <功率>"
+      examples: ["10kΩ ±1% 1/10W", "0Ω 0% 1/10W", "4.7kΩ ±5% 0.1W", "220Ω ±1% 250mW"]
+      regex: '(?:0Ω 0%|[0-9]+(?:\.[0-9]+)?[mkM]?Ω ±[0-9]+(?:\.[0-9]+)?%) (?:[0-9]+(?:\.[0-9]+)?m?W|[1-9][0-9]*/[1-9][0-9]*W)'
+    "R:检流电阻":
+      template: "<阻值> <精度> <功率> <温漂>"
+      examples: ["10mΩ ±1% 1W ±50ppm/℃"]
+      regex: '[0-9]+(?:\.[0-9]+)?[mkM]?Ω ±[0-9]+(?:\.[0-9]+)?% (?:[0-9]+(?:\.[0-9]+)?m?W|[1-9][0-9]*/[1-9][0-9]*W) ±[0-9]+(?:\.[0-9]+)?ppm/℃'
+    "R:NTC电阻":
+      template: "<R25阻值> <精度> <B值>"
+      examples: ["10kΩ ±1% B3950"]
+      regex: '[0-9]+(?:\.[0-9]+)?[mkM]?Ω ±[0-9]+(?:\.[0-9]+)?% B[1-9][0-9]*'
+    "C:贴片电容":
+      template: "<容值> <耐压> <精度> <材质>"
+      examples: ["100nF 50V ±10% X7R", "22pF 50V ±5% C0G", "4.7pF 50V ±0.25pF NP0"]
+      regex: '[0-9]+(?:\.[0-9]+)?[pnum]F [0-9]+(?:\.[0-9]+)?V ±[0-9]+(?:\.[0-9]+)?(?:%|pF) [A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*'
+    "C:铝电解电容":
+      template: "<容值> <耐压> <精度> <耐温>"
+      examples: ["100uF 35V ±20% 105℃"]
+      regex: '[0-9]+(?:\.[0-9]+)?[pnum]F [0-9]+(?:\.[0-9]+)?V ±[0-9]+(?:\.[0-9]+)?% [0-9]+(?:\.[0-9]+)?℃'
+    "C:钽电容":
+      template: "<容值> <耐压> <精度> <ESR>"
+      examples: ["10uF 16V ±10% 1.5Ω"]
+      regex: '[0-9]+(?:\.[0-9]+)?[pnum]F [0-9]+(?:\.[0-9]+)?V ±[0-9]+(?:\.[0-9]+)?% [0-9]+(?:\.[0-9]+)?[mkM]?Ω'
+    "L:电感":
+      template: "<感值> <精度> <饱和电流> <DCR>"
+      examples: ["4.7uH ±20% 3.5A 45mΩ"]
+      regex: '[0-9]+(?:\.[0-9]+)?[num]H ±[0-9]+(?:\.[0-9]+)?% [0-9]+(?:\.[0-9]+)?m?A [0-9]+(?:\.[0-9]+)?[mkM]?Ω'
+    "L:磁珠":
+      template: "<100MHz阻抗> <精度> <额定电流> <DCR>"
+      examples: ["600Ω@100MHz ±25% 2A 80mΩ"]
+      regex: '[0-9]+(?:\.[0-9]+)?[mkM]?Ω@100MHz ±[0-9]+(?:\.[0-9]+)?% [0-9]+(?:\.[0-9]+)?m?A [0-9]+(?:\.[0-9]+)?[mkM]?Ω'
+    "F:保险丝":
+      template: "<额定电流> <额定电压> <熔断特性>"
+      examples: ["2A 32V 慢断", "1.5A 24V 自恢复", "5A 32V 快断"]
+      regex: '[0-9]+(?:\.[0-9]+)?m?A [0-9]+(?:\.[0-9]+)?V (?:慢断|快断|自恢复)'
+    "X:晶振":
+      template: "<频率> <精度> <负载电容或供电电压>"
+      examples: ["25MHz ±10ppm 18pF", "25MHz ±25ppm 3.3V", "32.768kHz ±20ppm 12.5pF"]
+      regex: '[0-9]+(?:\.[0-9]+)?[kM]Hz ±[0-9]+(?:\.[0-9]+)?ppm [0-9]+(?:\.[0-9]+)?(?:pF|V)'
+  component_types:
+    "R:普通电阻": R
+    "R:检流电阻": R
+    "R:NTC电阻": R
+    "C:贴片电容": C
+    "C:铝电解电容": C
+    "C:钽电容": C
+    "L:电感": L
+    "L:磁珠": L
+    "D:二极管": D
+    "Q:三极管": Q
+    "Q:场效应管": Q
+    "U:集成电路": U
+    "F:保险丝": F
+    "P:连接器": P
+    "X:晶振": X
+    "S:开关": S
+  dnp_values: ["否", "是"]
+  default_dnp: "否"
+  pin_naming: 保留手册的物理脚号、功能名和低有效标记。脚号按字符串比较，保留字母、前导零和 BGA 坐标。NC、保留脚和裸露焊盘按手册明确标识。
+  pin_grouping: 同类功能相邻，输入偏左、输出偏右、电源在上、地在下。多单元器件按手册功能分组。隐藏、堆叠或共享引脚须在 Spec 中逐项声明。
+
+pcb:
+  coordinates:
+    reference: IPC-7351B
+    units: mm
+    view: 从 PCB 顶面观察，+X 向右，+Y 向上，绕 +Z 逆时针为正角度。
+    allowed_origins: [geometric_center, tht_pin_1]
+    origin_policy: 默认封装几何中心。THT 可在 Spec 明确采用 Pin 1 原点。自定义封装可采用手册定位特征定义几何中心，并记录本体及整件包络相对此基准的偏移。PCB 和 STEP 必须使用同一物理基准。
+    pin_1_orientation: Pin 1 默认位于左上或左端。特殊封装须在 Spec 注明手册依据和实际方向。
+  mechanical_layers:
+    # Mechanical 1 预留给 PCB 板级板框，不属于器件翻面层对。
+    mechanical_outline: 1
+    # 封装仅可在 Spec 明确记录板边或槽口工程依据后使用该层。
+    allow_outline_in_footprint_by_default: false
+    mechanical_assembly_3d: 13
+    mechanical_courtyard: 15
+    layer_pairs:
+      assembly_3d: {top: 13, bottom: 12}
+      courtyard: {top: 15, bottom: 14}
+  process:
+    min_copper_clearance_mm: 0.127
+    warn_copper_clearance_below_mm: 0.15
+    min_solder_mask_web_mm: 0.075
+    min_silkscreen_line_width_mm: 0.15
+    min_silkscreen_clearance_mm: 0.15
+    min_tht_annular_ring_mm: 0.15
+    tht_drill_allowance_mm: {min: 0.20, max: 0.30}
+    thermal_pad_paste_coverage_percent: {min: 50, max: 70}
+  model_3d:
+    # ADR-014。自第三批 #101 起全工作区默认强制执行以下选型优先级。
+    # 同手册版次的官方或立创原厂 STEP 优先（external_step）。用 align-step --apply --bake
+    # 搜索 24 种姿态并配准着座面和焊盘，保留 XCAF 色彩。
+    # 标准封装族（chip、sot23、soic、qfp、qfn、dfn、pin_header 等）沿用 freecad_parametric。
+    # 复杂 custom 无官方 STEP 时必须用 cadquery_script + model3d.py 输出分色全特征 STEP AP214。
+    # 禁止用单方块外包络或 custom_primitives 简化堆叠方块取代复杂器件模型。
+    # CadQuery 和配准后的外部 STEP 均由独立 FreeCAD 1.0 量测并复核 R4-3D-001–005。
+    # CadQuery 2.8.0 使用 E:\ 盘项目 .venv，禁止向 C:\ 安装依赖或写入大型缓存。
+    max_bbox_error_mm: 0.05
+    seating_plane_z_mm: 0.0
+    max_seating_plane_error_mm: 0.02
+    max_pin_to_pad_xy_error_mm: 0.05
+    bbox_reference: 按 Spec 确定与手册对应的主体和整件包络，分别比较各轴标称尺寸。
+    seating_plane_reference: 以手册的器件安装基准面为准。THT 引脚允许穿过安装面。
+    pin_projection_reference: 对比 STEP 端子投影或 THT 引脚中心与对应焊盘的 Spec 对齐基准，预定焊脚偏置应计入基准。
+  land_pattern:
+    source_priority: [datasheet_recommended, ipc_nominal]
+    ipc_nominal:
+      standard: IPC-7351B
+      density: B
+      units: mm
+      tolerance_basis: Fabrication 和 Placement 是项目初始计算值。实际取值按工艺能力校准并逐项记录在 Spec。
+      fabrication_tolerance_mm: 0.10
+      placement_tolerance_mm: 0.05
+      source_url: https://www.ipc.org/TOC/IPC-7351B.pdf
+      profiles:
+        gull_wing_coarse:
+          applies_to: Gull-wing 或 Flat Ribbon L，节距大于 0.625 mm。按表注核对短引脚焊踵特例。
+          table_ref: IPC-7351B 表 3-2
+          toe_mm: 0.35
+          heel_mm: 0.35
+          side_mm: 0.03
+          courtyard_excess_mm: 0.25
+        gull_wing_fine:
+          applies_to: Gull-wing 或 Flat Ribbon L，节距小于等于 0.625 mm。按表注核对短引脚焊踵特例。
+          table_ref: IPC-7351B 表 3-3
+          toe_mm: 0.35
+          heel_mm: 0.35
+          side_mm: -0.02
+          courtyard_excess_mm: 0.25
+        chip_1608_and_larger:
+          applies_to: 不小于 1608（EIA 0603）的矩形或方形端接片式封装。
+          table_ref: IPC-7351B 表 3-5
+          toe_mm: 0.35
+          heel_mm: 0.0
+          side_mm: 0.0
+          courtyard_excess_mm: 0.25
+        chip_smaller_than_1608:
+          applies_to: 小于 1608（EIA 0603）的矩形或方形端接片式封装。
+          table_ref: IPC-7351B 表 3-6
+          toe_mm: 0.20
+          heel_mm: 0.0
+          side_mm: 0.0
+          courtyard_excess_mm: 0.15
+        quad_flat_no_lead:
+          applies_to: 标准 QFN 周边端接，带散热片时按表注核对焊踵间距。
+          table_ref: IPC-7351B 表 3-15
+          toe_mm: 0.30
+          heel_mm: 0.0
+          side_mm: -0.04
+          courtyard_excess_mm: 0.25
+        small_outline_no_lead:
+          applies_to: 双列无引脚封装，周边端接延伸至本体边缘。
+          table_ref: IPC-7351B 表 3-16
+          toe_mm: 0.30
+          heel_mm: 0.0
+          side_mm: -0.04
+          courtyard_excess_mm: 0.25
+        pullback_no_lead:
+          applies_to: QFN 和 DFN 内缩端接。
+          table_ref: IPC-7351B 表 3-18
+          toe_mm: 0.0
+          heel_mm: 0.0
+          side_mm: 0.0
+          courtyard_excess_mm: 0.25
+      short_gull_wing_heel_mm: {A: 0.25, B: 0.15, C: 0.05}
+      qfn_ep_min_clearance_mm: 0.20  # QFN 表 3-15 目标，同样用于项目的 IPC Nominal DFN。
+      alternate_densities:
+        A:
+          gull_wing_coarse: {toe_mm: 0.55, heel_mm: 0.45, side_mm: 0.05, courtyard_excess_mm: 0.50}
+          gull_wing_fine: {toe_mm: 0.55, heel_mm: 0.45, side_mm: 0.01, courtyard_excess_mm: 0.50}
+          chip_1608_and_larger: {toe_mm: 0.55, heel_mm: 0.0, side_mm: 0.05, courtyard_excess_mm: 0.50}
+          chip_smaller_than_1608: {toe_mm: 0.30, heel_mm: 0.0, side_mm: 0.05, courtyard_excess_mm: 0.20}
+          quad_flat_no_lead: {toe_mm: 0.40, heel_mm: 0.0, side_mm: -0.04, courtyard_excess_mm: 0.50}
+          small_outline_no_lead: {toe_mm: 0.40, heel_mm: 0.0, side_mm: -0.04, courtyard_excess_mm: 0.50}
+          pullback_no_lead: {toe_mm: 0.05, heel_mm: 0.05, side_mm: 0.05, courtyard_excess_mm: 0.50}
+        C:
+          gull_wing_coarse: {toe_mm: 0.15, heel_mm: 0.25, side_mm: 0.01, courtyard_excess_mm: 0.10}
+          gull_wing_fine: {toe_mm: 0.15, heel_mm: 0.25, side_mm: -0.04, courtyard_excess_mm: 0.10}
+          chip_1608_and_larger: {toe_mm: 0.15, heel_mm: 0.0, side_mm: -0.05, courtyard_excess_mm: 0.10}
+          chip_smaller_than_1608: {toe_mm: 0.10, heel_mm: 0.0, side_mm: -0.05, courtyard_excess_mm: 0.10}
+          quad_flat_no_lead: {toe_mm: 0.20, heel_mm: 0.0, side_mm: -0.04, courtyard_excess_mm: 0.10}
+          small_outline_no_lead: {toe_mm: 0.20, heel_mm: 0.0, side_mm: -0.04, courtyard_excess_mm: 0.10}
+          pullback_no_lead: {toe_mm: -0.05, heel_mm: -0.05, side_mm: -0.05, courtyard_excess_mm: 0.10}

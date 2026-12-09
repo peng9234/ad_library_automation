@@ -1,0 +1,114 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: BOSSIE_BX_PM2_54_1_22PY
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 22P / 2.54 mm
+  description: 1×22 vertical through-hole female header, 2.54 mm pitch
+  manufacturer: Bossie
+  mpn: BX-PM2.54-1-22PY
+  datasheet_file: Datasheet/Connector_Electromechanical/BX-PM2.54-1-22PY_Bossie.pdf
+  datasheet_revision: A
+  datasheet_text_mode: visual_cad
+  package_variant: BX-PM2.54-1-NPY 22P vertical female
+  datasheet_mpn_match: BX-PM2.54-1-NPY
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: BX-PM2.54-1-NPY, outline and P/N dimension table
+    note: A=(22−1)×2.54=53.34. B=22×2.54=55.88. Molded length is B+0.50. The tail is 3.20 ±0.20, nominal section 0.64 × 0.40. Title-block general linear tolerances are applied to the insertion diagonal.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: RECOMMEND P.C.B. LAYOUT (TOP VIEW)
+    note: Visual CAD review confirmed Rev A and Ø1.02 recommended finished holes. Copper is selected as 1.75 mm, with a square pin-1 land. The recommended drill is retained and checked against the process
+      allowance.
+symbol:
+  name: BOSSIE_BX_PM2_54_1_22PY
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: P6, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '7', name: P7, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '8', name: P8, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '9', name: P9, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '10', name: P10, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '11', name: P11, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '12', name: P12, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '13', name: P13, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '14', name: P14, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '15', name: P15, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '16', name: P16, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '17', name: P17, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '18', name: P18, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '19', name: P19, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '20', name: P20, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '21', name: P21, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '22', name: P22, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: HDR_F_254_1X22_BOSSIE_BX_PM
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: RECOMMEND P.C.B. LAYOUT (TOP VIEW)
+    note: The drawing does not identify a keyed end. The library follows the leftmost-contact pin-1 convention.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 56.08, nom: 56.38, max: 56.68}
+    body_width: {min: 2.35, nom: 2.5, max: 2.65}
+    body_height: {min: 8.35, nom: 8.5, max: 8.65}
+    pitch: {nom: 2.54}
+    pin_count: 22
+    rows: 1
+    cols: 22
+    tht_pin_tail_length: {min: 3.0, nom: 3.2, max: 3.4}
+    tht_lead_diameter: {min: 0.575847, nom: 0.754718, max: 0.95268}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -26.67, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: rect, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -24.13, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -21.59, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -19.05, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -16.51, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: -13.97, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: -11.43, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: -8.89, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '9', x_mm: -6.35, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '10', x_mm: -3.81, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '11', x_mm: -1.27, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '12', x_mm: 1.27, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '13', x_mm: 3.81, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '14', x_mm: 6.35, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '15', x_mm: 8.89, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '16', x_mm: 11.43, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '17', x_mm: 13.97, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '18', x_mm: 16.51, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '19', x_mm: 19.05, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '20', x_mm: 21.59, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '21', x_mm: 24.13, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: '22', x_mm: 26.67, y_mm: 0.0, width_mm: 1.75, height_mm: 1.75, shape: round, hole_mm: 1.02, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.2
+      - 0.2
+      - 0.21

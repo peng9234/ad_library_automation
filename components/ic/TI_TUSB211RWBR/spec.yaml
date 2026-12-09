@@ -1,0 +1,128 @@
+schema_version: 1
+part_id: TI_TUSB211RWBR
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TUSB211RWBR
+  description: USB 2.0 high-speed signal conditioner, X2QFN-12
+  manufacturer: Texas Instruments
+  mpn: TUSB211RWBR
+  datasheet_file: Datasheet/Interface_Comm/TUSB211RWBR_TI.pdf
+  datasheet_revision: ZHCSDS6D
+  package_variant: RWB0012A
+sources:
+- item: orderable identity
+  page: 14
+  table_or_figure: Package Option Addendum
+  note: Consumer TUSB211RWBR uses drawing RWB0012A. Datasheet revision October 2017.
+- item: pin functions
+  page: 3
+  table_or_figure: Section 5
+  note: Rotate the functional top view 90 degrees counterclockwise to match the board land drawing. TEST remains unconnected
+    in the application.
+- item: mechanical geometry
+  page: 18
+  table_or_figure: 4221631/B, RWB0012A
+  note: Terminal lengths are 0.40–0.60 mm at ±X and 0.20–0.40 mm at ±Y. Pin 1 has a keyed inner corner. Use 0.40 mm
+    for the maximum-only height and the drawing's 0.13 mm typical leadframe.
+- item: recommended land
+  page: 19
+  table_or_figure: Example Board Layout
+  note: Keep the four 0.70 mm and eight 0.50 mm lands at the printed row spacings, R0.05 corners and 0.04 mm NSMD
+    expansion. The physical terminal field records the independent STEP contact centers.
+- item: stencil
+  page: 20
+  table_or_figure: Example Stencil Design
+  note: Use peripheral copper-size apertures. The package has no exposed center pad.
+symbol:
+  name: TI_TUSB211RWBR
+  style: ic_box
+  pins:
+  - {designator: '12', name: VCC, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '11', name: VREG, electrical_type: power_out, side: top, group: regulator, source_page: 3}
+  - {designator: '10', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 3}
+  - {designator: '5', name: RSTN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '6', name: EQ, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '3', name: TEST, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '2', name: D1P, electrical_type: io, side: right, group: usb_port_1, source_page: 3}
+  - {designator: '1', name: D1M, electrical_type: io, side: right, group: usb_port_1, source_page: 3}
+  - {designator: '7', name: D2P, electrical_type: io, side: right, group: usb_port_2, source_page: 3}
+  - {designator: '8', name: D2M, electrical_type: io, side: right, group: usb_port_2, source_page: 3}
+  - {designator: '4', name: CD, electrical_type: output, side: right, group: status, source_page: 3}
+  - {designator: '9', name: ENA_HS, electrical_type: output, side: right, group: status, source_page: 3}
+package:
+  footprint_name: X2QFN40P160X160X40-12N_TUSB211RWBR
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  units: mm
+  mounting_plane_z_mm: 0
+  polarity_mark_required: true
+  pin1_reference:
+    item: top pin-one index
+    page: 18
+    table_or_figure: RWB0012A
+    note: Board top view on page 19, with Pin 1 left upper.
+  dimensions:
+    body_length: {min: 1.55, nom: 1.6, max: 1.65}
+    body_width: {min: 1.55, nom: 1.6, max: 1.65}
+    body_height: {nom: 0.4}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.4}
+    lead_length: {min: 0.2, nom: 0.3, max: 0.4}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {nom: 0.13}
+    pin_count: 12
+    rows: 2
+    cols: 4
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -0.55, y_mm: 0.2, width_mm: 0.5, height_mm: 0.2}
+      '2': {x_mm: -0.55, y_mm: -0.2, width_mm: 0.5, height_mm: 0.2}
+      '3': {x_mm: -0.6, y_mm: -0.65, width_mm: 0.2, height_mm: 0.3}
+      '4': {x_mm: -0.2, y_mm: -0.65, width_mm: 0.2, height_mm: 0.3}
+      '5': {x_mm: 0.2, y_mm: -0.65, width_mm: 0.2, height_mm: 0.3}
+      '6': {x_mm: 0.6, y_mm: -0.65, width_mm: 0.2, height_mm: 0.3}
+      '7': {x_mm: 0.55, y_mm: -0.2, width_mm: 0.5, height_mm: 0.2}
+      '8': {x_mm: 0.55, y_mm: 0.2, width_mm: 0.5, height_mm: 0.2}
+      '9': {x_mm: 0.6, y_mm: 0.65, width_mm: 0.2, height_mm: 0.3}
+      '10': {x_mm: 0.2, y_mm: 0.65, width_mm: 0.2, height_mm: 0.3}
+      '11': {x_mm: -0.2, y_mm: 0.65, width_mm: 0.2, height_mm: 0.3}
+      '12': {x_mm: -0.6, y_mm: 0.65, width_mm: 0.2, height_mm: 0.3}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 19
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -0.65, y_mm: 0.2, width_mm: 0.7, height_mm: 0.2, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '2', x_mm: -0.65, y_mm: -0.2, width_mm: 0.7, height_mm: 0.2, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '3', x_mm: -0.6, y_mm: -0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '4', x_mm: -0.2, y_mm: -0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '5', x_mm: 0.2, y_mm: -0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '6', x_mm: 0.6, y_mm: -0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '7', x_mm: 0.65, y_mm: -0.2, width_mm: 0.7, height_mm: 0.2, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '8', x_mm: 0.65, y_mm: 0.2, width_mm: 0.7, height_mm: 0.2, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '9', x_mm: 0.6, y_mm: 0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '10', x_mm: 0.2, y_mm: 0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '11', x_mm: -0.2, y_mm: 0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+    - {designator: '12', x_mm: -0.6, y_mm: 0.75, width_mm: 0.2, height_mm: 0.5, shape: rounded_rect, solder_mask_expansion_mm: 0.04,
+      corner_radius_pct: 50}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

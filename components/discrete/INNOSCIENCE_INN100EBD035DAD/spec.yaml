@@ -1,0 +1,116 @@
+schema_version: 1
+part_id: INNOSCIENCE_INN100EBD035DAD
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: INN100EBD035DAD
+  description: 100 V enhancement-mode GaN power HEMT
+  manufacturer: Innoscience
+  mpn: INN100EBD035DAD
+  datasheet_file: Datasheet/Discrete_Passive/INN100EBD035DAD_Innoscience.pdf
+  datasheet_revision: Rev. 1.1
+  datasheet_text_mode: text
+  package_variant: En-FCLGA 5.0 x 6.0
+sources:
+- item: identity and physical pinout
+  page: 1
+  table_or_figure: Table 2 Pin information and Table 3 Ordering information
+  note: Rev. 1.1, 2025/08/06, orderable product code J52. 1–3 source, 4 gate, 5–8 common drain.
+- item: mechanical package
+  page: 13
+  table_or_figure: 10. Package Outlines, Package Reference
+  note: Read the reflected bottom view as PCB top view. Coordinates are relative to the mold center. The 0.374–0.474
+    side-view split gives the nominal 0.424 substrate height. Central drain and wings sit at seating Z. Pin 4 has
+    an outboard metal extension. The top marking rectangle and molded/laser index are approximated cosmetically.
+- item: recommended copper and stencil
+  page: 15
+  table_or_figure: 12. Land Pattern
+  note: Use PCB top view. Drain core X width 3.72 and Y -1.19 to +2.46, 0.565 × 0.46 wings and four 0.41 × 0.465
+    fingers. Signal toes at Y=-2.925. Preserve the larger pin 4 copper outline while using a 0.41 × 0.465 aperture.
+    Drain stencil uses four 1.30 × 1.30 windows, wing and finger apertures, for about 54.1% of the drain copper.
+symbol:
+  name: INNOSCIENCE_INN100EBD035DAD
+  style: discrete
+  graphic_template: mosfet_n
+  pins:
+  - {designator: '1', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '2', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '3', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '4', name: G, electrical_type: input, side: left, group: gate, source_page: 1}
+  - {designator: '5', name: D, electrical_type: passive, side: top, group: drain, source_page: 1}
+package:
+  footprint_name: EN_FCLGA_5X6_INN100EBD035DAD
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1
+    page: 13
+    table_or_figure: Pin Configuration and Marking Reference
+    note: Top view source 1 bottom left.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.9, nom: 5.0, max: 5.1}
+    body_width: {min: 5.9, nom: 6.0, max: 6.1}
+    body_height: {min: 0.774, nom: 0.874, max: 0.974}
+    pitch: {nom: 1.27}
+    lead_width: {nom: 0.41}
+    lead_length: {min: 0.415, nom: 0.465, max: 0.515}
+    pin_count: 8
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.905, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465}
+      '2': {x_mm: -0.635, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465}
+      '3': {x_mm: 0.635, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465}
+      '4': {x_mm: 2.0625, y_mm: -2.6925, width_mm: 0.725, height_mm: 0.465}
+      '5': {x_mm: 0.0, y_mm: 0.8675, width_mm: 4.85, height_mm: 4.115}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 15
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.905, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465, shape: rect}
+    - {designator: '2', x_mm: -0.635, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465, shape: rect}
+    - {designator: '3', x_mm: 0.635, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465, shape: rect}
+    - designator: '4'
+      x_mm: 2.0625
+      y_mm: -2.6925
+      width_mm: 0.725
+      height_mm: 0.465
+      shape: rect
+      paste_mask_enabled: false
+      paste_windows:
+      - {x_mm: 1.905, y_mm: -2.6925, width_mm: 0.41, height_mm: 0.465}
+    - designator: '5'
+      x_mm: 0.0
+      y_mm: 0.8675
+      width_mm: 0.8
+      height_mm: 0.8
+      custom_outline_mm: [
+        [-2.425, -0.92], [-1.86, -0.92], [-1.86, -1.19], [1.86, -1.19], [1.86, -0.92],
+        [2.425, -0.92], [2.425, -0.46], [1.86, -0.46], [1.86, 2.46], [2.11, 2.46],
+        [2.11, 2.925], [1.7, 2.925], [1.7, 2.46], [0.84, 2.46], [0.84, 2.925],
+        [0.43, 2.925], [0.43, 2.46], [-0.43, 2.46], [-0.43, 2.925], [-0.84, 2.925],
+        [-0.84, 2.46], [-1.7, 2.46], [-1.7, 2.925], [-2.11, 2.925], [-2.11, 2.46],
+        [-1.86, 2.46], [-1.86, -0.46], [-2.425, -0.46]]
+      paste_polygons_mm:
+      - [[-1.5, -0.9], [-0.2, -0.9], [-0.2, 0.4], [-1.5, 0.4]]
+      - [[-1.5, 0.8], [-0.2, 0.8], [-0.2, 2.1], [-1.5, 2.1]]
+      - [[0.2, -0.9], [1.5, -0.9], [1.5, 0.4], [0.2, 0.4]]
+      - [[0.2, 0.8], [1.5, 0.8], [1.5, 2.1], [0.2, 2.1]]
+      - [[-2.425, -0.92], [-1.86, -0.92], [-1.86, -0.46], [-2.425, -0.46]]
+      - [[1.86, -0.92], [2.425, -0.92], [2.425, -0.46], [1.86, -0.46]]
+      - [[-0.84, 2.46], [-0.43, 2.46], [-0.43, 2.925], [-0.84, 2.925]]
+      - [[0.43, 2.46], [0.84, 2.46], [0.84, 2.925], [0.43, 2.925]]
+      - [[-2.11, 2.46], [-1.7, 2.46], [-1.7, 2.925], [-2.11, 2.925]]
+      - [[1.7, 2.46], [2.11, 2.46], [2.11, 2.925], [1.7, 2.925]]
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

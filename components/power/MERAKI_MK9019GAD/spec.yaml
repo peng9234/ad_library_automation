@@ -1,0 +1,84 @@
+schema_version: 1
+part_id: MERAKI_MK9019GAD
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: MK9019GAD
+  description: 100 V, 1 A synchronous buck converter with grounded exposed pad
+  manufacturer: Meraki IC
+  mpn: MK9019GAD
+  datasheet_file: Datasheet/Power/MK9019GAD_Meraki.pdf
+  datasheet_revision: Rev. 1.21
+  package_variant: ESOP-8
+sources:
+- item: Orderable MPN and pin functions
+  page: 2
+  table_or_figure: Section 5, ESOP8 top view and pin function table
+- item: Mechanical dimensions and recommended lands
+  page: 12
+  table_or_figure: Section 14, Figures 17-20
+  note: Rotate drawings clockwise 90 degrees. The mechanical table gives MIN and NOM columns; the model uses the printed NOM values. The EP land
+    is 2.55 x 3.40 mm.
+symbol:
+  name: MERAKI_MK9019GAD
+  style: ic_box
+  pins:
+  - {designator: '2', name: VIN, electrical_type: power, side: top, group: supply, source_page: 2}
+  - {designator: '1', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: EP, name: Thermal PAD, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '4', name: RT, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '5', name: FB, electrical_type: input, side: right, group: feedback, source_page: 2}
+  - {designator: '6', name: PGOOD, electrical_type: open_drain, side: right, group: feedback, source_page: 2}
+  - {designator: '7', name: BOOT, electrical_type: power, side: right, group: switch, source_page: 2}
+  - {designator: '8', name: SW, electrical_type: output, side: right, group: switch, source_page: 2}
+package:
+  footprint_name: ESOP_8_EP_MERAKI_MK9019GAD
+  family: soic
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1
+    page: 2
+    table_or_figure: ESOP8 top view
+  dimensions:
+    body_length: {nom: 4.0}
+    body_width: {nom: 5.1}
+    body_height: {nom: 1.7}
+    standoff: {nom: 0.1}
+    pitch: {nom: 1.27}
+    lead_length: {nom: 1.27}
+    lead_width: {nom: 0.51}
+    lead_thickness: {nom: 0.25}
+    lead_span_x: {nom: 6.2}
+    pin_count: 8
+    thermal_pad:
+      designator: EP
+      length: 2.36
+      width: 3.25
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 12
+    pads:
+    - {designator: '1', x_mm: -2.7, y_mm: 1.905, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '2', x_mm: -2.7, y_mm: 0.635, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '3', x_mm: -2.7, y_mm: -0.635, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '4', x_mm: -2.7, y_mm: -1.905, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '5', x_mm: 2.7, y_mm: -1.905, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '6', x_mm: 2.7, y_mm: -0.635, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '7', x_mm: 2.7, y_mm: 0.635, width_mm: 1.55, height_mm: 0.6}
+    - {designator: '8', x_mm: 2.7, y_mm: 1.905, width_mm: 1.55, height_mm: 0.6}
+    - {designator: EP, x_mm: 0, y_mm: 0, width_mm: 2.55, height_mm: 3.4}
+    include_reference_outline: false
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

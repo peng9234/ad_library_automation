@@ -1,0 +1,161 @@
+schema_version: 1
+part_id: INFINEON_ISC0702NLSATMA1
+category: discrete
+metadata:
+  designator_prefix: Q
+  component_type: Q:场效应管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: ISC0702NLSATMA1
+  description: 60 V N-channel OptiMOS 5 power transistor
+  manufacturer: Infineon
+  mpn: ISC0702NLS
+  datasheet_file: Datasheet/Discrete_Passive/ISC0702NLSATMA1_Infineon.pdf
+  datasheet_revision: '2021-03-08'
+  datasheet_text_mode: text
+  package_variant: PG-TDSON-8-U08
+sources:
+- item: identity and physical pinout
+  page: 1
+  table_or_figure: Type / Ordering Code and device pinout
+  note: Rev. 2.0, 2021-03-08. PDF lists base type ISC0702NLS. Infineon's product page confirms full order code ISC0702NLSATMA1,
+    retained in Comment and the part ID. 1–3 source, 4 gate, 5–8 common drain. https://www.infineon.com/part/ISC0702NLS
+- item: mechanical package
+  page: 10
+  table_or_figure: Figure 1 Outline PG-TDSON-8, group PG-TDSON-8-U08 Rev. 01
+  note: Infineon material sheet MA005423122 identifies this orderable device as variant PG-TDSON-8-46. The associated
+    package outline resolves nominal mold D/E=5.15/5.90, terminal span 6.15, D1=4.30 and exposed drain length 4.155
+    with 0.25 Y-wide side tie bars. Model selects L1=0.45 within the PDF tolerance to center the signal foot within
+    0.03 of its land. Tie bars use D2=0.11 nominal within the PDF range. https://www.infineon.com/assets/row/public/documents/24/71/infineon-ma005423122-materialcontentsheet-en.pdf
+    https://assets.infineon.com/is/image/infineon/infineon-pg-tdson-8-46-spo-png-package-en.png
+- item: recommended copper and stencil
+  page: 10
+  table_or_figure: Figure 1 package reference and Infineon PG-TDSON-8-46 Footprint Drawing
+  note: The PDF has the part package reference. The dimensioned land and stencil drawing is supplied separately
+    by Infineon for the verified -46 variant. Drain extends Y -1.13 to +3.29, with 0.765 fingers and 4.31 total
+    width. Signal lands 0.50 × 0.815 at Y=-2.88. The published stencil uses 0.40 × 0.715 terminal apertures and
+    four 1.70 × 1.50 drain windows, 65.64% of the composite drain copper. The drawing calls for solder-mask-defined
+    pads and gives no overlap tolerance. Use a 0.025 mm mask inset per side on the complete drain outline. https://assets.infineon.com/is/image/infineon/infineon-pg-tdson-8-46-fpd-png-footprint-en.png
+symbol:
+  name: INFINEON_ISC0702NLSATMA1
+  style: discrete
+  graphic_template: mosfet_n
+  pins:
+  - {designator: '1', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '2', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '3', name: S, electrical_type: passive, side: bottom, group: source, source_page: 1}
+  - {designator: '4', name: G, electrical_type: input, side: left, group: gate, source_page: 1}
+  - {designator: '5', name: D, electrical_type: passive, side: top, group: drain, source_page: 1}
+package:
+  footprint_name: TDSON8_46_ISC0702NLSATMA1
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Pin 1
+    page: 1
+    table_or_figure: Package perspective
+    note: Source pin 1 is lower left in PCB top view.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4.95, nom: 5.15, max: 5.35}
+    body_width: {min: 5.7, nom: 5.9, max: 6.1}
+    body_height: {min: 0.9, nom: 1.0, max: 1.2}
+    lead_span_x: {nom: 5.37}
+    lead_span_y: {min: 5.95, nom: 6.15, max: 6.35}
+    pitch: {nom: 1.27}
+    lead_width: {min: 0.34, nom: 0.44, max: 0.54}
+    lead_length: {min: 0.45, nom: 0.45, max: 0.65}
+    lead_thickness: {min: 0.15, nom: 0.25, max: 0.35}
+    pin_count: 8
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.905, y_mm: -2.85, width_mm: 0.56, height_mm: 0.45}
+      '2': {x_mm: -0.635, y_mm: -2.85, width_mm: 0.56, height_mm: 0.45}
+      '3': {x_mm: 0.635, y_mm: -2.85, width_mm: 0.56, height_mm: 0.45}
+      '4': {x_mm: 1.905, y_mm: -2.85, width_mm: 0.56, height_mm: 0.45}
+      '5': {x_mm: 0.0, y_mm: 0.9975, width_mm: 5.37, height_mm: 4.155}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 10
+    include_reference_outline: false
+    pads:
+    - designator: '1'
+      x_mm: -1.905
+      y_mm: -2.88
+      width_mm: 0.5
+      height_mm: 0.815
+      shape: rect
+      paste_mask_enabled: false
+      paste_windows:
+      - {x_mm: -1.905, y_mm: -2.88, width_mm: 0.4, height_mm: 0.715}
+      solder_mask_expansion_mm: -0.025
+    - designator: '2'
+      x_mm: -0.635
+      y_mm: -2.88
+      width_mm: 0.5
+      height_mm: 0.815
+      shape: rect
+      paste_mask_enabled: false
+      paste_windows:
+      - {x_mm: -0.635, y_mm: -2.88, width_mm: 0.4, height_mm: 0.715}
+      solder_mask_expansion_mm: -0.025
+    - designator: '3'
+      x_mm: 0.635
+      y_mm: -2.88
+      width_mm: 0.5
+      height_mm: 0.815
+      shape: rect
+      paste_mask_enabled: false
+      paste_windows:
+      - {x_mm: 0.635, y_mm: -2.88, width_mm: 0.4, height_mm: 0.715}
+      solder_mask_expansion_mm: -0.025
+    - designator: '4'
+      x_mm: 1.905
+      y_mm: -2.88
+      width_mm: 0.5
+      height_mm: 0.815
+      shape: rect
+      paste_mask_enabled: false
+      paste_windows:
+      - {x_mm: 1.905, y_mm: -2.88, width_mm: 0.4, height_mm: 0.715}
+      solder_mask_expansion_mm: -0.025
+    - designator: '5'
+      x_mm: 0.0
+      y_mm: 0.9975
+      width_mm: 0.8
+      height_mm: 0.8
+      solder_mask_expansion_mm: -0.025
+      custom_outline_mm:
+      - [-2.155, -1.13]
+      - [2.155, -1.13]
+      - [2.155, 3.29]
+      - [1.655, 3.29]
+      - [1.655, 2.525]
+      - [0.885, 2.525]
+      - [0.885, 3.29]
+      - [0.385, 3.29]
+      - [0.385, 2.525]
+      - [-0.385, 2.525]
+      - [-0.385, 3.29]
+      - [-0.885, 3.29]
+      - [-0.885, 2.525]
+      - [-1.655, 2.525]
+      - [-1.655, 3.29]
+      - [-2.155, 3.29]
+      paste_polygons_mm:
+      - [[-1.8, 0.825], [-0.1, 0.825], [-0.1, 2.325], [-1.8, 2.325]]
+      - [[0.1, 0.825], [1.8, 0.825], [1.8, 2.325], [0.1, 2.325]]
+      - [[-1.8, -0.875], [-0.1, -0.875], [-0.1, 0.625], [-1.8, 0.625]]
+      - [[0.1, -0.875], [1.8, -0.875], [1.8, 0.625], [0.1, 0.625]]
+      - [[-0.835, 2.5225], [-0.435, 2.5225], [-0.435, 3.2375], [-0.835, 3.2375]]
+      - [[0.435, 2.5225], [0.835, 2.5225], [0.835, 3.2375], [0.435, 3.2375]]
+      - [[-2.105, 2.5225], [-1.705, 2.5225], [-1.705, 3.2375], [-2.105, 3.2375]]
+      - [[1.705, 2.5225], [2.105, 2.5225], [2.105, 3.2375], [1.705, 3.2375]]
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

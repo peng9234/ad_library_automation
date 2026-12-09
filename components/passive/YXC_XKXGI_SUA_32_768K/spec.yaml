@@ -1,0 +1,72 @@
+schema_version: 1
+part_id: YXC_XKXGI_SUA_32_768K
+category: passive
+metadata:
+  designator_prefix: X
+  component_type: X:晶振
+  parameter_detail: 32.768kHz ±20ppm 12.5pF
+  comment: XKXGI-SUA-32.768K
+  description: 32.768kHz quartz crystal resonator, YST310S 3215-2P
+  manufacturer: YXC
+  mpn: XKXGI-SUA-32.768K
+  datasheet_file: Datasheet/Memory_Clock/XKXGI-SUA-32.768K_YXC.pdf
+  datasheet_revision: Unmarked (PDF dated 2026-09-07)
+  datasheet_text_mode: visual_cad
+  package_variant: YST310S 3215-2P
+  datasheet_url: https://xonstorage.blob.core.windows.net/pdf/yangxing_xkxgisua32768k_apr22_xonlink.pdf#page=3
+sources:
+- {item: Order-specific tolerance and load, page: 1, table_or_figure: YST310S Specifications, note: 'Visual CAD at 300 DPI. The local series sheet
+    lists alternatives. YXC exact-order B.0 specification page 3 confirms 32.768 kHz, ±20 ppm and 12.5 pF: https://xonstorage.blob.core.windows.net/pdf/yangxing_xkxgisua32768k_apr22_xonlink.pdf#page=3.'}
+- {item: Mechanical package dimensions and copper land pattern, page: 1, table_or_figure: 'Dimensions and Recommended Land Pattern, bottom views
+    (1) and (2)', note: Visual CAD at 300 DPI. Both bottom views have the same 1.70 mm terminal gap and share one recommended land pattern. They
+    show the same two unpolarized ends with alternate relief corners. The STEP depicts view (1) with the terminal clip and a left-end library
+    index. The end metallization reaches the edge castellations. The dimensioned side view sets the height at 0.70±0.10 mm.}
+- {item: CAD seating contact and enclosure representation, page: 1, table_or_figure: 'Dimensions and Recommended Land Pattern, bottom views (1)
+    and (2)', note: 'The STEP uses a ceramic substrate, gold end terminations at Z=0, a welded rim and a metal lid. The nominal plated outlines
+    follow the bottom view. The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height,
+    lid edge breaks and added library index geometry are visual details where the manufacturer does not dimension them.'}
+symbol:
+  name: YXC_XKXGI_SUA_32_768K
+  style: two_pin_passive
+  graphic_template: crystal_2p
+  pins:
+  - {designator: '1', name: X1, electrical_type: passive, side: left, group: crystal, source_page: 1}
+  - {designator: '2', name: X2, electrical_type: passive, side: right, group: crystal, source_page: 1}
+package:
+  footprint_name: XTAL_3215_2P_YXC_XKXGI
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference: {item: Pin 1 location, page: 1, table_or_figure: 'Dimensions and Recommended Land Pattern, bottom views (1) and (2)', note: Pin
+      1 is at the left end.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.1, nom: 3.2, max: 3.3}
+    body_width: {min: 1.4, nom: 1.5, max: 1.6}
+    body_height: {min: 0.6, nom: 0.7, max: 0.8}
+    standoff: {nom: 0.025}
+    lead_length: {nom: 0.75}
+    lead_width: {nom: 1.5}
+    lead_thickness: {nom: 0.025}
+    pitch: {nom: 2.5}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    pads:
+    - {designator: '1', x_mm: -1.25, y_mm: 0.0, width_mm: 1.0, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+    - {designator: '2', x_mm: 1.25, y_mm: 0.0, width_mm: 1.0, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.84
+    - 0.79
+    - 0.65
+    lead_color:
+    - 0.78
+    - 0.53
+    - 0.2

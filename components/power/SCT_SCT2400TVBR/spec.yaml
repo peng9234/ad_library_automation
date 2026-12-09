@@ -1,0 +1,66 @@
+schema_version: 1
+part_id: SCT_SCT2400TVBR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SCT2400TVBR
+  description: 4.5 to 40 V, 600 mA, 2 MHz synchronous buck converter
+  manufacturer: Silicon Content Technology
+  mpn: SCT2400TVBR
+  datasheet_file: components/power/SCT_SCT2400TVBR/SCT2400_Rev1.6_SCT.pdf
+  datasheet_revision: Rev 1.6
+  package_variant: TSOT23-6
+  datasheet_url: https://www.silicontent.com/uploads/20250115/6cac458fe2a4ff3b04d6d6cf85575955.pdf
+sources:
+- {item: order code and pin configuration, page: 2, table_or_figure: Device Order Information / Figure 1 / Pin Functions,
+  note: Reel order code SCT2400TVBR. Pins 5 and 6 are described on the next PDF page.}
+- {item: VIN and SW functions, page: 3, table_or_figure: Pin Functions (continued)}
+- {item: mechanical package and recommended lands, page: 18, table_or_figure: Package Information / MO-193 AB, note: 'Rev
+    1.6 replaces the package figure from the supplied Rev 1.2. The current outline and land figure show six gull-wing
+    contacts. Mold height 0.80 mm plus 0.05 mm standoff gives 0.85 mm nominal overall, with 0.95 mm overall maximum.
+    Rotate the package top view clockwise 90 degrees.'}
+symbol:
+  name: SCT_SCT2400TVBR
+  style: ic_box
+  pins:
+  - {designator: '1', name: BST, electrical_type: power, side: top, group: bootstrap, source_page: 2}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 2}
+  - {designator: '3', name: FB, electrical_type: input, side: right, group: feedback, source_page: 2}
+  - {designator: '4', name: EN, electrical_type: input, side: left, group: control, source_page: 2}
+  - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '6', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+package:
+  footprint_name: TSOT95P280X290X95_6_SCT2400TVBR
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 upper left, page: 2, table_or_figure: Figure 1. 6-Lead Plastic TSOT23-6}
+  dimensions:
+    body_length: {min: 1.5, nom: 1.6, max: 1.7}
+    body_width: {min: 2.7, nom: 2.9, max: 3.1}
+    body_height: {min: 0.75, nom: 0.85, max: 0.95}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {nom: 0.95}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_thickness: {min: 0.11, nom: 0.155, max: 0.2}
+    lead_span_x: {min: 2.6, nom: 2.8, max: 3.0}
+    pin_count: 6
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 18
+    pads:
+    - {designator: '1', x_mm: -1.3, y_mm: 0.95, width_mm: 1.2, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '2', x_mm: -1.3, y_mm: 0.0, width_mm: 1.2, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '3', x_mm: -1.3, y_mm: -0.95, width_mm: 1.2, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '4', x_mm: 1.3, y_mm: -0.95, width_mm: 1.2, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '5', x_mm: 1.3, y_mm: 0.0, width_mm: 1.2, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    - {designator: '6', x_mm: 1.3, y_mm: 0.95, width_mm: 1.2, height_mm: 0.6, shape: rect, solder_mask_enabled: true}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

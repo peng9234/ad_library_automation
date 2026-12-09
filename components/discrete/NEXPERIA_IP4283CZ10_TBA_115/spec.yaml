@@ -1,0 +1,103 @@
+schema_version: 1
+part_id: NEXPERIA_IP4283CZ10_TBA_115
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: IP4283CZ10-TBA,115
+  description: Four-line TMDS ESD protection array, SOT1165-1
+  manufacturer: Nexperia
+  mpn: IP4283CZ10-TBA,115
+  datasheet_file: Datasheet/Protection_ESD/IP4283CZ10-TBA-115_Nexperia.pdf
+  datasheet_revision: Rev. 4
+  datasheet_text_mode: text
+  package_variant: DFN2510-10
+  datasheet_mpn_match: IP4283CZ10-TBA
+  datasheet_url: https://www.nexperia.com/chemical-content/IP4283CZ10-TBA.html
+sources:
+- {item: pinout, page: 2, table_or_figure: 'Table 1, SOT1165-1 transparent top view', note: Pins 1–5 left to right on
+    the lower row. 3 and 8 are ground and 6/7/9/10 are n.c.; four signal pins retain their TMDS channel assignment.}
+- {item: order and package variant, page: 3, table_or_figure: Tables 2 and 3, note: 'IP4283CZ10-TBA uses SOT1165-1,
+    marking 83. Nexperia lists the orderable code IP4283CZ10-TBA,115 (12NC 934064664115).'}
+- {item: mechanical dimensions, page: 7, table_or_figure: 'Figure 3, SOT1165-1', note: Use the TBA leadframe with 0.40
+    mm middle contacts and 0.38 mm nominal length. Ranges use midpoints; body height uses the 0.50 mm catalog dimension.}
+- {item: recommended copper and mask, page: 8, table_or_figure: 'Figure 6, SOT1165-1', note: 'P=0.50, Ay=1.30, By=0.25,
+    C=0.525, D=0.20, D1=0.40 mm. Mask opens 0.05 mm per edge. Package contacts seat at y=+/-0.31; copper lands center
+    at y=+/-0.3875.'}
+symbol:
+  name: NEXPERIA_IP4283CZ10_TBA_115
+  style: ic_box
+  pins:
+  - {designator: '1', name: TMDS_CH1-, electrical_type: passive, side: left, group: TMDS channel 1, source_page: 2}
+  - {designator: '2', name: TMDS_CH1+, electrical_type: passive, side: left, group: TMDS channel 1, source_page: 2}
+  - {designator: '3', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 2}
+  - {designator: '4', name: TMDS_CH2-, electrical_type: passive, side: right, group: TMDS channel 2, source_page: 2}
+  - {designator: '5', name: TMDS_CH2+, electrical_type: passive, side: right, group: TMDS channel 2, source_page: 2}
+  - {designator: '6', name: n.c., electrical_type: no_connect, side: top, group: no connect, source_page: 2}
+  - {designator: '7', name: n.c., electrical_type: no_connect, side: top, group: no connect, source_page: 2}
+  - {designator: '8', name: GND, electrical_type: power, side: bottom, group: ground, source_page: 2}
+  - {designator: '9', name: n.c., electrical_type: no_connect, side: top, group: no connect, source_page: 2}
+  - {designator: '10', name: n.c., electrical_type: no_connect, side: top, group: no connect, source_page: 2}
+package:
+  footprint_name: DFN2510_10_NEXPERIA_IP4283CZ10_TBA_115
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: terminal 1 orientation, page: 2, table_or_figure: 'Table 1, SOT1165-1 transparent top view',
+    note: Figure 3 and Table 1 place Pin 1 at the lower-left in the PCB top view. A small top index distinguishes the
+      electrically assigned orientation.}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.4, nom: 2.5, max: 2.6}
+    body_width: {min: 0.9, nom: 1.0, max: 1.1}
+    body_height: {nom: 0.5}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.33, nom: 0.38, max: 0.43}
+    lead_width: {min: 0.15, nom: 0.2, max: 0.25}
+    lead_thickness: {nom: 0.127}
+    pin_count: 10
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -1.0, y_mm: -0.31, width_mm: 0.2, height_mm: 0.38}
+      '2': {x_mm: -0.5, y_mm: -0.31, width_mm: 0.2, height_mm: 0.38}
+      '3': {x_mm: 0.0, y_mm: -0.31, width_mm: 0.4, height_mm: 0.38}
+      '4': {x_mm: 0.5, y_mm: -0.31, width_mm: 0.2, height_mm: 0.38}
+      '5': {x_mm: 1.0, y_mm: -0.31, width_mm: 0.2, height_mm: 0.38}
+      '6': {x_mm: 1.0, y_mm: 0.31, width_mm: 0.2, height_mm: 0.38}
+      '7': {x_mm: 0.5, y_mm: 0.31, width_mm: 0.2, height_mm: 0.38}
+      '8': {x_mm: 0.0, y_mm: 0.31, width_mm: 0.4, height_mm: 0.38}
+      '9': {x_mm: -0.5, y_mm: 0.31, width_mm: 0.2, height_mm: 0.38}
+      '10': {x_mm: -1.0, y_mm: 0.31, width_mm: 0.2, height_mm: 0.38}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 8
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.0, y_mm: -0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect,
+      solder_mask_expansion_mm: 0.05, paste_mask_enabled: true}
+    - {designator: '2', x_mm: -0.5, y_mm: -0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '3', x_mm: 0.0, y_mm: -0.3875, width_mm: 0.4, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '4', x_mm: 0.5, y_mm: -0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '5', x_mm: 1.0, y_mm: -0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '6', x_mm: 1.0, y_mm: 0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '7', x_mm: 0.5, y_mm: 0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '8', x_mm: 0.0, y_mm: 0.3875, width_mm: 0.4, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '9', x_mm: -0.5, y_mm: 0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+    - {designator: '10', x_mm: -1.0, y_mm: 0.3875, width_mm: 0.2, height_mm: 0.525, shape: rect, solder_mask_expansion_mm: 0.05,
+      paste_mask_enabled: true}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

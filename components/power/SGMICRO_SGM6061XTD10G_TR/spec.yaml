@@ -1,0 +1,81 @@
+schema_version: 1
+part_id: SGMICRO_SGM6061XTD10G_TR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SGM6061XTD10G/TR
+  description: 55 V, 1.5 A adjustable-frequency buck converter
+  manufacturer: SG Micro Corp
+  mpn: SGM6061XTD10G/TR
+  datasheet_file: Datasheet/Power/SGM6061XTD10G-TR_SGMICRO.pdf
+  datasheet_revision: REV.A
+  package_variant: TDFN-3×3-10L
+sources:
+- {item: order code and package, page: 2, table_or_figure: Package/Ordering Information}
+- {item: pin assignment and functions, page: 3, table_or_figure: Pin Configuration / Pin Description, note: Both SW
+    pins are retained. Use EP designator for the unnumbered exposed ground land.}
+- {item: mechanical package and recommended lands, page: 16, table_or_figure: TX00060.000 / Recommended Land Pattern,
+  note: Rotate the vendor drawing to match page 3. The 0.60 × 0.24 mm lands sit on 2.80 mm row spacing; center land
+    is 1.70 × 2.40 mm. The STEP uses the nominal EP envelope and simplified terminal ends.}
+symbol:
+  name: SGMICRO_SGM6061XTD10G_TR
+  style: ic_box
+  pins:
+  - {designator: '1', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: '2', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 3}
+  - {designator: '4', name: COMP, electrical_type: output, side: right, group: feedback, source_page: 3}
+  - {designator: '5', name: FB, electrical_type: input, side: right, group: feedback, source_page: 3}
+  - {designator: '6', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+  - {designator: '7', name: FREQ, electrical_type: input, side: left, group: timing, source_page: 3}
+  - {designator: '8', name: SS, electrical_type: passive, side: left, group: timing, source_page: 3}
+  - {designator: '9', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}
+  - {designator: '10', name: BOOT, electrical_type: power, side: top, group: bootstrap, source_page: 3}
+  - {designator: EP, name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}
+package:
+  footprint_name: DFN50P300X300X80_10EP_SGM6061
+  family: dfn
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference: {item: Pin 1 upper left, page: 3, table_or_figure: Pin Configuration (Top View)}
+  dimensions:
+    body_length: {min: 2.9, nom: 3, max: 3.1}
+    body_width: {min: 2.9, nom: 3, max: 3.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_width: {min: 0.18, nom: 0.24, max: 0.3}
+    lead_thickness: {nom: 0.203}
+    pin_count: 10
+    thermal_pad:
+      designator: EP
+      length: {min: 1.5, nom: 1.65, max: 1.8}
+      width: {min: 2.3, nom: 2.45, max: 2.6}
+      paste_coverage: 60
+      paste_grid:
+      - 2
+      - 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 16
+    pads:
+    - {designator: '1', x_mm: -1.4, y_mm: 1.0, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '2', x_mm: -1.4, y_mm: 0.5, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '3', x_mm: -1.4, y_mm: 0.0, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '4', x_mm: -1.4, y_mm: -0.5, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '5', x_mm: -1.4, y_mm: -1.0, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '6', x_mm: 1.4, y_mm: -1.0, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '7', x_mm: 1.4, y_mm: -0.5, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '8', x_mm: 1.4, y_mm: 0.0, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '9', x_mm: 1.4, y_mm: 0.5, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: '10', x_mm: 1.4, y_mm: 1.0, width_mm: 0.6, height_mm: 0.24, shape: rect, solder_mask_enabled: true}
+    - {designator: EP, x_mm: 0, y_mm: 0, width_mm: 1.7, height_mm: 2.4, shape: rect, solder_mask_enabled: true}
+    include_reference_outline: false
+  model3d:
+    generator: freecad_parametric

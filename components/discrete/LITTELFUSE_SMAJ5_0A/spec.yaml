@@ -1,0 +1,87 @@
+schema_version: 1
+part_id: LITTELFUSE_SMAJ5_0A
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 5V 400W 9.2V unidirectional
+  do_not_populate: 否
+  comment: SMAJ5.0A
+  description: 5 V VRWM unidirectional TVS diode, 400 W at 10/1000 us, DO-214AC/SMA
+  manufacturer: Littelfuse
+  mpn: SMAJ5.0A
+  datasheet_file: Datasheet/Protection_ESD/SMAJ5.0A_Littelfuse.pdf
+  datasheet_revision: 11/20/15
+  datasheet_text_mode: text
+  package_variant: DO-214AC/SMA
+sources:
+- item: MPN and electrical ratings
+  page: 2
+  table_or_figure: Electrical Characteristics
+  note: SMAJ5.0A is unidirectional. VRWM 5 V, maximum VC 9.2 V at IPP 43.5 A.
+- item: pulse power
+  page: 1
+  table_or_figure: Maximum Ratings and series features
+  note: 400 W peak pulse power for a 10/1000 us waveform.
+- item: mechanical package and terminals
+  page: 5
+  table_or_figure: DO-214AC/SMA package outline
+  note: Use metric B/C/D/F for body and standoff, G/A/E/H for lead span, width, J-foot and thickness. Height is measured
+    from the seating plane. The 0.06 mm inside bend radius, mold draft where undimensioned, and underside lead relief
+    are CAD appearance details.
+- item: recommended copper limits
+  page: 5
+  table_or_figure: Package outline land dimensions J/L, I, K
+  note: Use minimum land X 2.1 and Y 1.8 mm. The published maximum inner gap is 2.3 mm. Chosen gap 1.5016 mm centers
+    the lands on the nominal flat contacts and retains copper beyond the maximum part span.
+symbol:
+  name: LITTELFUSE_SMAJ5_0A
+  style: two_pin_passive
+  graphic_template: tvs_uni
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 5}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 5}
+package:
+  footprint_name: DO214AC_SMA_LITTELFUSE_SMAJ5_0A
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.99, nom: 4.295, max: 4.6}
+    body_width: {min: 2.4, nom: 2.595, max: 2.79}
+    body_height: {min: 1.9, nom: 2.095, max: 2.29}
+    standoff: {min: 0, nom: 0.1015, max: 0.203}
+    lead_span_x: {min: 4.8, nom: 5.04, max: 5.28}
+    lead_width: {min: 1.25, nom: 1.45, max: 1.65}
+    lead_length: {min: 0.78, nom: 1.15, max: 1.52}
+    lead_thickness: {min: 0.152, nom: 0.2285, max: 0.305}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 5
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.8008, y_mm: 0, width_mm: 2.1, height_mm: 1.8, shape: rect}
+    - {designator: '2', x_mm: 1.8008, y_mm: 0, width_mm: 2.1, height_mm: 1.8, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -1.7875
+      - -1.0975
+      - 2.08
+      size_mm:
+      - 0.26
+      - 2.195
+      - 0.015
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 5
+    table_or_figure: Cathode band and package outline
+    note: The source marks the cathode on the left. Library pin 1 is K and pin 2 is A.

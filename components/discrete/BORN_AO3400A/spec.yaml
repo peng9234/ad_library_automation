@@ -1,0 +1,54 @@
+schema_version: 1
+part_id: "BORN_AO3400A"
+category: "discrete"
+metadata:
+  designator_prefix: "Q"
+  component_type: "Q:场效应管"
+  part_code: ""
+  parameter_detail: ""
+  do_not_populate: "否"
+  comment: "AO3400A"
+  description: "30 V N-channel MOSFET, SOT-23"
+  manufacturer: "BORN"
+  mpn: "AO3400A"
+  datasheet_file: "Datasheet/Discrete_Passive/AO3400A_BORN.pdf"
+  datasheet_revision: "Rev 8: Nov 2014"
+  datasheet_text_mode: "text"
+  package_variant: "SOT-23"
+sources:
+  - {item: "orderable part, pinout and revision", page: 1, table_or_figure: "AO3400A datasheet and package pinout", note: "Rev 8: Nov 2014. G=1, S=2, D=3."}
+  - {item: "mechanical package dimensions", page: 3, table_or_figure: "SOT-23 PACKAGE OUTLINE", note: "Library X is B, Y is A and Z is C. K is standoff, E is the X lead span, G is full pair pitch in Y, and D/J are lead width/thickness. M has only a 0.20 mm lower bound; 0.40 mm nominal and 0.60 mm design upper input are the planner's modeling assumptions."}
+  - {item: "IPC nominal calculation", page: 3, table_or_figure: "Mechanical inputs and IPC-7351B Table 3-2, Density B", note: "Use coarse gull-wing targets toe/heel/side = 0.35/0.35/0.03 mm, fabrication 0.10 mm, placement 0.05 mm and the listed E/M/D bounds. Footprint geometry is calculated by the library."}
+symbol:
+  name: "BORN_AO3400A"
+  style: "discrete"
+  graphic_template: mosfet_n
+  pins:
+    - {designator: "1", name: "G", electrical_type: "input", side: "left", group: "gate", source_page: 1}
+    - {designator: "2", name: "S", electrical_type: "passive", side: "bottom", group: "source", source_page: 1}
+    - {designator: "3", name: "D", electrical_type: "passive", side: "top", group: "drain", source_page: 1}
+package:
+  footprint_name: "SOT23_3_BORN_AO3400A"
+  family: "sot23"
+  mount_type: "smd"
+  origin_convention: "geometric_center"
+  pin1_quadrant: "top_left"
+  pin1_reference: {item: "Pin 1 and PCB top-view orientation", page: 1, table_or_figure: "SOT-23 pinout", note: "Rotate the drawing to match the library SOT-23 convention: gate upper left, source lower left, drain right. The STEP dot identifies gate 1."}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.2, nom: 1.3, max: 1.4}
+    body_width: {min: 2.8, nom: 2.9, max: 3.0}
+    body_height: {min: 0.9, nom: 1.0, max: 1.1}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {min: 1.8, nom: 1.9, max: 2.0}
+    lead_span_x: {min: 2.2, nom: 2.4, max: 2.6}
+    lead_width: {min: 0.3, nom: 0.4, max: 0.5}
+    lead_length: {min: 0.2, nom: 0.4, max: 0.6}
+    lead_thickness: {min: 0.08, nom: 0.13, max: 0.18}
+    pin_count: 3
+  land_pattern:
+    source: "ipc_nominal"
+    no_recommended_pattern_reason: "BORN AO3400A Rev 8 datasheet provides only the SOT-23 mechanical outline on p3 without a recommended land pattern; calculated per IPC-7351B Density B."
+    include_reference_outline: false
+  model3d:
+    generator: "freecad_parametric"

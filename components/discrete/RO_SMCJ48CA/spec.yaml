@@ -1,0 +1,81 @@
+schema_version: 1
+part_id: RO_SMCJ48CA
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 48V 1500W 77.4V bidirectional
+  do_not_populate: 否
+  comment: SMCJ48CA
+  description: 48 V VRWM bidirectional TVS diode, 1500 W at 10/1000 us, SMC/DO-214AB
+  manufacturer: R+O
+  mpn: SMCJ48CA
+  datasheet_file: Datasheet/Protection_ESD/SMCJ48CA_RO.pdf
+  datasheet_revision: Rev:2.2
+  datasheet_text_mode: text
+  package_variant: SMC/DO-214AB
+  datasheet_manufacturer_match: Zhuhai Hongjiacheng Technology co., Ltd
+sources:
+- item: MPN and electrical ratings
+  page: 3
+  table_or_figure: Electrical Characteristics
+  note: SMCJ48CA is bidirectional. VRWM 48 V, maximum VC 77.4 V at IPP 19.4 A.
+- item: pulse power
+  page: 1
+  table_or_figure: Maximum Ratings and series features
+  note: 1500 W peak pulse power for a 10/1000 us waveform.
+- item: mechanical package and terminals
+  page: 2
+  table_or_figure: SMC/DO-214AB package outline
+  note: Use metric B/C/D/F for body and standoff, G/A/E/H for lead span, width, J-foot and thickness. Height is measured
+    from the seating plane. The 0.06 mm inside bend radius, mold draft where undimensioned, and underside lead relief
+    are CAD appearance details.
+- item: IPC Nominal calculation
+  page: 2
+  table_or_figure: IPC-7351B Table 3-4 J leads, density B
+  note: F=0.10, P=0.05 mm. JH/JT/JS=0.35/0.00/0.03 mm. Z=Lmin+2JH+RSS(CL,F,P), G=Smax-2JT-RSS(CS,F,P), X=Wmin+2JS+RSS(CW,F,P).
+    From L=7.75..8.13, S=4.71..6.61, W=2.85..3.27, rounded Z/G/X are 8.85/4.7/3.35 mm, yielding 2.075 mm pads at ±3.3875
+    mm. CAD E=0.875 mm is in range and sets the flat contact center. Courtyard excess 0.25 mm.
+symbol:
+  name: RO_SMCJ48CA
+  style: two_pin_passive
+  graphic_template: tvs_bi
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 2}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 2}
+package:
+  footprint_name: DO214AB_SMC_RO_SMCJ48CA
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  polarity_mark_required: false
+  dimensions:
+    body_length: {min: 6.6, nom: 6.855, max: 7.11}
+    body_width: {min: 5.59, nom: 5.905, max: 6.22}
+    body_height: {min: 1.99, nom: 2.3, max: 2.61}
+    standoff: {min: 0, nom: 0.1, max: 0.2}
+    lead_span_x: {min: 7.75, nom: 7.94, max: 8.13}
+    lead_width: {min: 2.85, nom: 3.06, max: 3.27}
+    lead_length: {min: 0.76, nom: 0.875, max: 1.52}
+    lead_thickness: {min: 0.15, nom: 0.23, max: 0.31}
+    pin_count: 2
+  land_pattern:
+    source: ipc_nominal
+    source_page: 2
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -3.3875, y_mm: 0, width_mm: 2.075, height_mm: 3.35, shape: rect}
+    - {designator: '2', x_mm: 3.3875, y_mm: 0, width_mm: 2.075, height_mm: 3.35, shape: rect}
+    no_recommended_pattern_reason: The supplied SMCJ Rev:2.2 outline and remaining pages give no recommended PCB lands.
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  pin1_reference:
+    item: symmetric terminal numbering
+    page: 3
+    table_or_figure: Electrical Characteristics, Bi column
+    note: Both terminals are electrically interchangeable. Library numbering assigns left 1 and right 2.

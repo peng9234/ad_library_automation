@@ -1,0 +1,123 @@
+schema_version: 1
+part_id: HCTL_HC_FPC_05_09_24RLTAG
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: FPC 24P 0.50 mm
+  description: 24-position 0.50 mm pitch right-angle dual-contact back-flip ZIF FPC/FFC connector
+  manufacturer: HCTL
+  mpn: HC-FPC-05-09-24RLTAG
+  datasheet_file: Datasheet/Connector_Electromechanical/HC-FPC-05-09-24RLTAG_HCTL.pdf
+  datasheet_revision: A
+  datasheet_text_mode: hybrid_cad
+  package_variant: HC-FPC-05-09-NRLTAG
+  datasheet_mpn_match: HC-FPC-05-09-24RLTAG
+  datasheet_manufacturer_match: ShenzhenhuacantianluELECTRONICS CO.,LTD
+sources:
+  - item: Drawing identity and ordering evidence
+    page: 1
+    table_or_figure: HC-FPC-05-09-NRLTAG / recommended PCB mounting pattern
+    note: Visual review of the p1 title block verifies Rev A. The 24-position order code is listed explicitly on the same page.
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: HC-FPC-05-09-NRLTAG / recommended PCB mounting pattern
+    note: 24-position dimensions in mm, A=14.00, B=11.50, E=13.10, F=13.90. Closed housing depth 2.90 mm. Drawing shows 3.50 mm at the actuator.
+  - item: Recommended PCB land pattern and fitting nails
+    page: 1
+    table_or_figure: HC-FPC-05-09-NRLTAG / recommended PCB mounting pattern
+    note: PCB top view. Pad coordinates in mm relative to the centered land pattern. Signal pad sizes and mounting tabs are listed explicitly. Solder mask expansion 0.05 mm.
+  - item: Parametric STEP construction
+    page: 1
+    table_or_figure: HC-FPC-05-09-NRLTAG / recommended PCB mounting pattern
+    note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
+symbol:
+  name: HCTL_HC_FPC_05_09_24RLTAG
+  style: connector
+  pins:
+    - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: '2', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '3', name: '3', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: '4', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '5', name: '5', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: '6', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '7', name: '7', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '8', name: '8', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '9', name: '9', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '10', name: '10', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '11', name: '11', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '12', name: '12', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '13', name: '13', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '14', name: '14', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '15', name: '15', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '16', name: '16', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '17', name: '17', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '18', name: '18', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '19', name: '19', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '20', name: '20', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '21', name: '21', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '22', name: '22', electrical_type: passive, side: right, group: contacts, source_page: 1}
+    - {designator: '23', name: '23', electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '24', name: '24', electrical_type: passive, side: right, group: contacts, source_page: 1}
+package:
+  footprint_name: FPC_050_24P_HCTL_05_09
+  family: custom
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 in the PCB view
+    page: 1
+    table_or_figure: HC-FPC-05-09-NRLTAG / recommended PCB mounting pattern
+    note: Circuit 1 is the leftmost contact on the upper row.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 13.85, nom: 14.0, max: 14.15}
+    body_width: {nom: 2.9}
+    body_height: {min: 0.9, nom: 1.0, max: 1.1}
+    pitch: {nom: 0.5}
+    pin_count: 24
+    rows: 1
+    cols: 24
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Mechanical solder mounting tab (fitting nail) per datasheet}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Mechanical solder mounting tab (fitting nail) per datasheet}
+    pads:
+      - {designator: '1', x_mm: -5.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: -5.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: -4.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -4.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -3.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: -3.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '7', x_mm: -2.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '8', x_mm: -2.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '9', x_mm: -1.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '10', x_mm: -1.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '11', x_mm: -0.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '12', x_mm: -0.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '13', x_mm: 0.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '14', x_mm: 0.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '15', x_mm: 1.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '16', x_mm: 1.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '17', x_mm: 2.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '18', x_mm: 2.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '19', x_mm: 3.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '20', x_mm: 3.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '21', x_mm: 4.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '22', x_mm: 4.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '23', x_mm: 5.25, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '24', x_mm: 5.75, y_mm: 1.25, width_mm: 0.3, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -6.75, y_mm: -1.25, width_mm: 0.4, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 6.75, y_mm: -1.25, width_mm: 0.4, height_mm: 0.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py

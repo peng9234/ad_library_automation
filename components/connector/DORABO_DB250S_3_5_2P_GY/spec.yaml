@@ -1,0 +1,77 @@
+# Coordinates are PCB top view, in millimetres. The STEP uses the same origin.
+# The STEP represents the external envelope and solder contacts with simplified solids.
+schema_version: 1
+part_id: DORABO_DB250S_3_5_2P_GY
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 2P / 3.5 mm
+  description: 2-pole 3.50 mm spring terminal block, two solder pins per pole
+  manufacturer: DORABO
+  mpn: DB250S-3.5-2P-GY
+  datasheet_file: Datasheet/Connector_Electromechanical/DB250S-3.5-2P-GY_DORABO.pdf
+  datasheet_revision: M0
+  datasheet_text_mode: visual_cad
+  package_variant: DB250S-3.5-XXP-C, 2P, gray (GY)
+sources:
+  - item: Package outline and dimensions
+    page: 1
+    table_or_figure: DB250S-3.5-XXP-C outline drawing and order key
+    note: Body X=3.50×2+1.50=8.50, depth 11.00, height 10.00. The 0.60 × 0.50 tail section uses the drawing’s ±0.12 general dimensional tolerance.
+  - item: Visual CAD review of PCB land pattern and title block
+    page: 1
+    table_or_figure: DB250S-3.5-XXP-C PCB LAYOUT
+    note: Visual review confirms M0 and a two-row Ø1.20 drilling pattern. The body is centered between the pole axes and front/rear pin rows. 2.10 mm copper is a library selection.
+symbol:
+  name: DORABO_DB250S_3_5_2P_GY
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: TERM_350_2P_DORABO_DB250S
+  family: custom
+  mount_type: tht
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: bottom_left
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: DB250S-3.5-XXP-C PCB LAYOUT
+    note: Pole 1 is the left pole. Its lower solder pin 1A defines the exposed pin-1 marker location. The drawing does not assign pole numbers.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8.5}
+    body_width: {nom: 11}
+    body_height: {nom: 10}
+    pitch: {nom: 3.5}
+    pin_count: 2
+    rows: 1
+    cols: 2
+    tht_pin_tail_length: {min: 3.2, nom: 3.5, max: 3.8}
+    tht_lead_diameter: {min: 0.612209, nom: 0.781025, max: 0.950158}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: multiple_pads, designator: '1', pad_designators: [1A, 1B], reason: 'Two solder pins per pole in Rev M0, p1 PCB LAYOUT'}
+      - {kind: multiple_pads, designator: '2', pad_designators: [2A, 2B], reason: 'Two solder pins per pole in Rev M0, p1 PCB LAYOUT'}
+    pads:
+      - {designator: 1A, x_mm: -1.75, y_mm: -2.5, width_mm: 2.1, height_mm: 2.1, shape: rect, hole_mm: 1.2, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: 1B, x_mm: -1.75, y_mm: 2.5, width_mm: 2.1, height_mm: 2.1, shape: round, hole_mm: 1.2, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: 2A, x_mm: 1.75, y_mm: -2.5, width_mm: 2.1, height_mm: 2.1, shape: round, hole_mm: 1.2, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+      - {designator: 2B, x_mm: 1.75, y_mm: 2.5, width_mm: 2.1, height_mm: 2.1, shape: round, hole_mm: 1.2, paste_mask_enabled: false, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.49
+      - 0.5
+      - 0.52

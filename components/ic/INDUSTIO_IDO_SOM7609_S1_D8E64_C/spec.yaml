@@ -1,0 +1,1002 @@
+schema_version: 1
+part_id: INDUSTIO_IDO_SOM7609_S1_D8E64_C
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: "U:集成电路"
+  parameter_detail: "RK3576核心板 8GB LPDDR4x 64GB eMMC 0~70℃"
+  comment: IDO-SOM7609-S1
+  description: "Industio RK3576 solder-down SOM, 8 GB LPDDR4x, 64 GB eMMC, 300-pin LCC+LGA"
+  manufacturer: Industio
+  mpn: IDO-SOM7609-S1-D8E64-C
+  datasheet_file: Datasheet/Other/IDO-SOM7609/IDO-SOM7609-S1_Industio.pdf
+  datasheet_revision: V1.0
+  datasheet_manufacturer_match: "industio"
+  package_variant: "300Pin LCC"
+sources:
+  - item: Manufacturer and revision
+    page: 2
+    table_or_figure: Document revision history
+    note: "www.industio.cn, 深圳触觉智能科技有限公司. V1.0 applies to PCBA 1A."
+  - item: Package envelope and stack
+    page: 8
+    table_or_figure: "§2.1 hardware specification, mechanical and interface rows"
+    note: "40.50 × 40.50 × 3.00 mm PCBA, 1.50 mm HDI substrate, 152 castellations and 148 LGA pads."
+  - item: Order code and temperature grade
+    page: 13
+    table_or_figure: "§4 ordering table"
+    note: "IDO-SOM7609-S1-D8E64-C, 8 GB LPDDR4x, 64 GB eMMC, 0~70℃. Datasheet p.9 identifies commercial RK3576 and industrial RK3576J."
+  - item: LCC mechanical dimensions and top-side assembly
+    page: 10
+    table_or_figure: "§3.1 PCB top view"
+    note: "38 contacts per edge, 1.00 mm pitch over 37.00 mm, 0.55 mm tangential width and (40.50−38.00)/2 = 1.25 mm radial metal. Carrier pad center 19.80 mm from origin. Top-side package positions were scaled from this view and native vector drawing p.1, with package identities checked against the p.5 product photograph. Package detail, local heights, plated barrel and cylindrical orientation mark are modeled approximations."
+  - item: LGA and carrier land pattern
+    page: 11
+    table_or_figure: "§3.1 PCB back view"
+    note: "LGA 1.00 mm radial × 0.80 mm tangential, eight rows at 1.60 mm pitch. Use IDO-SOM7609-S1_Industio_2D-Drawing.pdf pp.2–3 for vector size and center checks, and convert the underside view to PCB top-view coordinates."
+  - item: LCC and LGA carrier pad and stencil source
+    page: 6
+    table_or_figure: "IDO-SOM7609-S1_Industio_SMT-Production-Guide.pdf, Fig. 2"
+    note: "LCC toe a=0.50 mm, heel b=0.15 mm and side c=0.05 mm. Rounded carrier pads use 50% corner setting and zero paste expansion per the requested process choice. The guide separately calls for 20–50% larger LCC stencil area; the zero expansion does not implement that recommendation. LGA inward paste offset 0.0228 mm yields 90.000% area. Solder-mask expansion is 0.05 mm except on corner pairs 1/152, 38/39, 76/77 and 114/115. At these pairs use 0.045 mm to meet the 0.075 mm web requirement."
+  - item: Numbering and orientation
+    page: 12
+    table_or_figure: "§3.1 PIN-OUT drawing (caption on p.11)"
+    note: "Top-view origin at the board center, +X right, +Y up. Pin 1 is on the left near the top. LCC 1–152 run counterclockwise. LGA starts A1 upper left and follows the same edge order through H18. Vector pinout on IDO-SOM7609-S1_Industio_2D-Drawing.pdf p.3."
+  - item: Pin names and functions
+    page: 14
+    table_or_figure: "§5.2 Num and Pin Name columns, pp.14–73"
+    note: "299 printed names use the full Pin Name column with layout line breaks removed. Multi-Part grouping favors primary interfaces, keeping SDMMC1 mux pins together and distributing ground contacts for readability. ERC types follow dedicated signals and conservatively use I/O where pin muxing changes direction."
+  - item: Pin 76 missing row
+    page: 40
+    table_or_figure: "§5.2, between numbered rows 75 and 77"
+    note: "IDO-SOM7609-S1_Industio_Carrierboard-Ref-SCH-V1A.pdf p.4, U7, explicitly assigns USB2_OTG1_DM to 75 and USB2_OTG1_DP to 76. The Spec uses USB2_HOST1_DP for 76 to match Table 5.2's USB2_HOST1_DM on 75."
+symbol:
+  name: INDUSTIO_IDO_SOM7609_S1_D8E64_C
+  style: ic_box
+  part_count: 6
+  part_names:
+    "1": POWER_GND
+    "2": DISPLAY_HDMI_MIPI_TX
+    "3": CAMERA_CSI_VI
+    "4": HSIO_USB_PCIE_GMAC_UFS
+    "5": PERIPH_SDMMC_UART_I2C_SPI
+    "6": AUDIO_ADC_PWM_GPIO
+  pins:
+    # Part 1, POWER_GND
+    - {designator: "149", name: "PWRON_L", electrical_type: "input", group: "Power control", source_page: 45, part_id: 1, side: "left"}
+    - {designator: "150", name: "PMIC_VDC", electrical_type: "input", group: "Power control", source_page: 45, part_id: 1, side: "left"}
+    - {designator: "B3", name: "RESET_L", electrical_type: "input", group: "Power control", source_page: 51, part_id: 1, side: "left"}
+    - {designator: "H11", name: "PWR_CTRL3/I2C6_SDA_M0/GPIO0_A5_d", electrical_type: "io", group: "Power control", source_page: 73, part_id: 1, side: "left"}
+    - {designator: "1", name: "VCC5V0_SYS_S5_IN1", electrical_type: "power_in", group: "Supply input", source_page: 14, part_id: 1, side: "left"}
+    - {designator: "2", name: "VCC5V0_SYS_S5_IN2", electrical_type: "power_in", group: "Supply input", source_page: 15, part_id: 1, side: "left"}
+    - {designator: "37", name: "VCCIO4", electrical_type: "power_in", group: "Supply input", source_page: 24, part_id: 1, side: "left"}
+    - {designator: "38", name: "VCCIO5", electrical_type: "power_in", group: "Supply input", source_page: 25, part_id: 1, side: "left"}
+    - {designator: "71", name: "VCCIO2", electrical_type: "power_in", group: "Supply input", source_page: 39, part_id: 1, side: "left"}
+    - {designator: "3", name: "GND0", electrical_type: "ground", group: "Ground", source_page: 15, part_id: 1, side: "left"}
+    - {designator: "4", name: "GND1", electrical_type: "ground", group: "Ground", source_page: 15, part_id: 1, side: "left"}
+    - {designator: "6", name: "GND2", electrical_type: "ground", group: "Ground", source_page: 15, part_id: 1, side: "left"}
+    - {designator: "27", name: "GND12", electrical_type: "ground", group: "Ground", source_page: 22, part_id: 1, side: "left"}
+    - {designator: "34", name: "GND13", electrical_type: "ground", group: "Ground", source_page: 24, part_id: 1, side: "left"}
+    - {designator: "45", name: "GND14", electrical_type: "ground", group: "Ground", source_page: 27, part_id: 1, side: "left"}
+    - {designator: "52", name: "GND15", electrical_type: "ground", group: "Ground", source_page: 30, part_id: 1, side: "left"}
+    - {designator: "74", name: "GND30", electrical_type: "ground", group: "Ground", source_page: 40, part_id: 1, side: "left"}
+    - {designator: "87", name: "GND31", electrical_type: "ground", group: "Ground", source_page: 40, part_id: 1, side: "left"}
+    - {designator: "98", name: "GND32", electrical_type: "ground", group: "Ground", source_page: 41, part_id: 1, side: "left"}
+    - {designator: "101", name: "GND33", electrical_type: "ground", group: "Ground", source_page: 41, part_id: 1, side: "left"}
+    - {designator: "108", name: "GND43", electrical_type: "ground", group: "Ground", source_page: 42, part_id: 1, side: "left"}
+    - {designator: "121", name: "GND44", electrical_type: "ground", group: "Ground", source_page: 43, part_id: 1, side: "left"}
+    - {designator: "128", name: "GND45", electrical_type: "ground", group: "Ground", source_page: 43, part_id: 1, side: "left"}
+    - {designator: "135", name: "GND46", electrical_type: "ground", group: "Ground", source_page: 44, part_id: 1, side: "left"}
+    - {designator: "B2", name: "PMIC_EXT_EN_OUT", electrical_type: "output", group: "Power control", source_page: 51, part_id: 1, side: "right"}
+    - {designator: "72", name: "VCC_1V8_S0", electrical_type: "power_out", group: "Supply output", source_page: 39, part_id: 1, side: "right"}
+    - {designator: "73", name: "VCC_3V3_S0", electrical_type: "power_out", group: "Supply output", source_page: 40, part_id: 1, side: "right"}
+    - {designator: "151", name: "VCC_1V8_S3", electrical_type: "power_out", group: "Supply output", source_page: 45, part_id: 1, side: "right"}
+    - {designator: "152", name: "VCC_3V3_S3", electrical_type: "power_out", group: "Supply output", source_page: 45, part_id: 1, side: "right"}
+    - {designator: "148", name: "GND47", electrical_type: "ground", group: "Ground", source_page: 45, part_id: 1, side: "right"}
+    - {designator: "A5", name: "GND4", electrical_type: "ground", group: "Ground", source_page: 46, part_id: 1, side: "right"}
+    - {designator: "A11", name: "GND5", electrical_type: "ground", group: "Ground", source_page: 48, part_id: 1, side: "right"}
+    - {designator: "A16", name: "GND6", electrical_type: "ground", group: "Ground", source_page: 49, part_id: 1, side: "right"}
+    - {designator: "B1", name: "GND7", electrical_type: "ground", group: "Ground", source_page: 51, part_id: 1, side: "right"}
+    - {designator: "B4", name: "GND8", electrical_type: "ground", group: "Ground", source_page: 51, part_id: 1, side: "right"}
+    - {designator: "B8", name: "GND9", electrical_type: "ground", group: "Ground", source_page: 52, part_id: 1, side: "right"}
+    - {designator: "C1", name: "GND16", electrical_type: "ground", group: "Ground", source_page: 56, part_id: 1, side: "right"}
+    - {designator: "C4", name: "GND17", electrical_type: "ground", group: "Ground", source_page: 57, part_id: 1, side: "right"}
+    - {designator: "C10", name: "GND18", electrical_type: "ground", group: "Ground", source_page: 59, part_id: 1, side: "right"}
+    - {designator: "D1", name: "GND19", electrical_type: "ground", group: "Ground", source_page: 60, part_id: 1, side: "right"}
+    - {designator: "E5", name: "GND34", electrical_type: "ground", group: "Ground", source_page: 64, part_id: 1, side: "right"}
+    - {designator: "E8", name: "GND35", electrical_type: "ground", group: "Ground", source_page: 64, part_id: 1, side: "right"}
+    - {designator: "E11", name: "GND36", electrical_type: "ground", group: "Ground", source_page: 64, part_id: 1, side: "right"}
+    - {designator: "E14", name: "GND37", electrical_type: "ground", group: "Ground", source_page: 64, part_id: 1, side: "right"}
+    - {designator: "E17", name: "GND38", electrical_type: "ground", group: "Ground", source_page: 65, part_id: 1, side: "right"}
+    - {designator: "F5", name: "GND39", electrical_type: "ground", group: "Ground", source_page: 67, part_id: 1, side: "right"}
+    - {designator: "F10", name: "GND40", electrical_type: "ground", group: "Ground", source_page: 67, part_id: 1, side: "right"}
+    - {designator: "F13", name: "GND41", electrical_type: "ground", group: "Ground", source_page: 67, part_id: 1, side: "right"}
+    - {designator: "F16", name: "GND42", electrical_type: "ground", group: "Ground", source_page: 68, part_id: 1, side: "right"}
+    # Part 2, DISPLAY_HDMI_MIPI_TX
+    - {designator: "E6", name: "DP_TX_AUXN", electrical_type: "io", group: "DisplayPort", source_page: 64, part_id: 2, side: "left"}
+    - {designator: "E7", name: "DP_TX_AUXP", electrical_type: "io", group: "DisplayPort", source_page: 64, part_id: 2, side: "left"}
+    - {designator: "F4", name: "ISP_PRELIGHT_TRIG_M1/SAI4_LRCK_M2/DP_HPDIN_M0/I2C3_SCL_M3/SPI4_CSN0_M0/UART6_TX_M3/PWM2_CH6_M1/GPIO4_C4_d", electrical_type: "io", group: "DisplayPort", source_page: 67, part_id: 2, side: "left"}
+    - {designator: "E9", name: "HDMI_TX_SBDN/EDP_TX_AUXN", electrical_type: "io", group: "HDMI and eDP", source_page: 64, part_id: 2, side: "left"}
+    - {designator: "E10", name: "HDMI_TX_SBDP/EDP_TX_AUXP", electrical_type: "io", group: "HDMI and eDP", source_page: 64, part_id: 2, side: "left"}
+    - {designator: "39", name: "VO_LCDC_D17/VO_EBC_SDCE1/ETH0_RXD0_M0/PDM1_SDI1_M2/DSMC_DATA11/FLEXBUS0_D3/UART9_RX_M1/I2C8_SDA_M3/GPIO3_B2_d", electrical_type: "io", group: "LCDC and EBC", source_page: 25, part_id: 2, side: "left"}
+    - {designator: "40", name: "VO_LCDC_D20/VO_EBC_VCOM/ETH0_RXCTL_M0/PDM1_CLK1_M2/DSMC_DATA13/FLEXBUS0_D5/UART1_TX_M2/UART10_RTSN_M0/GPIO3_A7_d", electrical_type: "io", group: "LCDC and EBC", source_page: 25, part_id: 2, side: "left"}
+    - {designator: "41", name: "VO_LCDC_D1/VO_EBC_SDDO1/ETH0_RXD3_M0/SAI2_SDI_M2/DSMC_CSN3/FLEXBUS0_D12/FLEXBUS1_D15_M0/FLEXBUS0_CSN_M3/UART2_RTSN_M2/SPI4_CSN1_M1/I3C1_SDA_M2/PWM2_CH4_M3/GPIO3_D2_d", electrical_type: "io", group: "LCDC and EBC", source_page: 26, part_id: 2, side: "left"}
+    - {designator: "42", name: "VO_LCDC_D0/VO_EBC_SDDO0/ETH0_RXD2_M0/SAI2_SDO_M2/DSMC_CSN0/FLEXBUS1_D2/UART2_CTSN_M2/I3C1_SCL_M2/PWM2_CH5_M3/GPIO3_D3_d", electrical_type: "io", group: "LCDC and EBC", source_page: 26, part_id: 2, side: "left"}
+    - {designator: "43", name: "VO_LCDC_D18/VO_EBC_SDCE2/ETH0_RXD1_M0/PDM1_CLK0_M2/DSMC_DATA12/FLEXBUS0_D4/UART10_TX_M0/SPI4_CSN0_M1/PWM1_CH3_M3/GPIO3_B1_d", electrical_type: "io", group: "LCDC and EBC", source_page: 27, part_id: 2, side: "left"}
+    - {designator: "44", name: "VO_LCDC_D2/VO_EBC_SDDO2/ETH0_RXCLK_M0/SAI2_MCLK_M2/DSMC_CSN2/FLEXBUS0_D11/FLEXBUS1_CSN_M2/SPI4_CLK_M1/I3C1_SDA_PU_M2/GPIO3_D1_d", electrical_type: "io", group: "LCDC and EBC", source_page: 27, part_id: 2, side: "left"}
+    - {designator: "46", name: "VO_LCDC_D16/VO_EBC_SDCE0/ETH0_TXCTL_M0/PDM1_SDI0_M2/DSMC_DATA10/FLEXBUS0_D2/UART9_TX_M1/I2C8_SCL_M3/GPIO3_B3_d", electrical_type: "io", group: "LCDC and EBC", source_page: 28, part_id: 2, side: "left"}
+    - {designator: "47", name: "VO_LCDC_D14/VO_EBC_SDDO14/ETH0_TXD0_M0/SPDIF_TX1_M0/DSMC_DATA8/FLEXBUS0_D0/UART9_CTSN_M1/PWM1_CH5_M3/GPIO3_B5_d", electrical_type: "io", group: "LCDC and EBC", source_page: 28, part_id: 2, side: "left"}
+    - {designator: "48", name: "VO_LCDC_D15/VO_EBC_SDDO15/ETH0_TXD1_M0/SPDIF_RX1_M0/DSMC_DATA9/FLEXBUS0_D1/UART9_RTSN_M1/PWM1_CH4_M3/GPIO3_B4_d", electrical_type: "io", group: "LCDC and EBC", source_page: 29, part_id: 2, side: "left"}
+    - {designator: "49", name: "VO_LCDC_D8/VO_EBC_SDDO8/ETH0_TXD2_M0/SAI2_LRCK_M2/DSMC_INT3/FLEXBUS0_D10/FLEXBUS0_CSN_M2/UART11_CTSN_M0/SPI4_MOSI_M1/I2C9_SDA_M3/PWM2_CH1_M3/GPIO3_C3_d", electrical_type: "io", group: "LCDC and EBC", source_page: 29, part_id: 2, side: "left"}
+    - {designator: "50", name: "VO_LCDC_D9/VO_EBC_SDDO9/ETH0_TXD3_M0/SAI2_SCLK_M2/DSMC_INT1/FLEXBUS0_D9/UART11_RTSN_M0/SPI4_MISO_M1/I2C9_SCL_M3/PWM2_CH0_M3/GPIO3_C2_d", electrical_type: "io", group: "LCDC and EBC", source_page: 30, part_id: 2, side: "left"}
+    - {designator: "51", name: "VO_LCDC_D13/VO_EBC_SDDO13/ETH0_TXCLK_M0/DSMC_DQS1/FLEXBUS0_CLK/SPI3_CSN0_M1/PWM0_CH1_M3/GPIO3_B6_d", electrical_type: "io", group: "LCDC and EBC", source_page: 30, part_id: 2, side: "left"}
+    - {designator: "53", name: "VO_LCDC_D22/VO_EBC_GDSP/ETH0_MDIO_M0/PDM1_SDI3_M2/DSMC_DATA15/FLEXBUS0_D7/UART1_RTSN_M2/SPI2_CSN1_M2/PWM1_CH1_M3/GPIO3_A5_d", electrical_type: "io", group: "LCDC and EBC", source_page: 31, part_id: 2, side: "left"}
+    - {designator: "54", name: "VO_LCDC_D21/VO_EBC_GDOE/ETH0_MDC_M0/PDM1_SDI2_M2/DSMC_DATA14/FLEXBUS0_D6/UART1_RX_M2/UART10_CTSN_M0/PWM1_CH2_M3/GPIO3_A6_d", electrical_type: "io", group: "LCDC and EBC", source_page: 31, part_id: 2, side: "left"}
+    - {designator: "55", name: "VO_LCDC_D23/VO_EBC_SDSHR/ETH_CLK0_25M_OUT_M0/SAI4_SDI_M1/DSMC_RDYN/FLEXBUS1_D11/FLEXBUS0_CSN_M0/UART1_CTSN_M2/SPI2_CLK_M2/PWM1_CH0_M3/GPIO3_A4_d", electrical_type: "io", group: "LCDC and EBC", source_page: 32, part_id: 2, side: "left"}
+    - {designator: "56", name: "VO_LCDC_D19/VO_EBC_SDCE3/ETH0_MCLK_M0/SAI4_MCLK_M1/DSMC_CSN1/FLEXBUS0_D8/UART10_RX_M0/SPI2_MOSI_M2/PWM0_CH0_M3/GPIO3_B0_d", electrical_type: "io", group: "LCDC and EBC", source_page: 32, part_id: 2, side: "left"}
+    - {designator: "57", name: "VO_LCDC_D12/VO_EBC_SDDO12/ETH0_PPSTRIG_M0/SAI1_SDI0_M1/DSMC_DQS0/FLEXBUS1_D10/FLEXBUS1_CSN_M0/UART2_RX_M2/UART3_CTSN_M1/I2C4_SDA_M3/GPIO3_B7_d", electrical_type: "io", group: "LCDC and EBC", source_page: 33, part_id: 2, side: "left"}
+    - {designator: "58", name: "VO_LCDC_D11/VO_EBC_SDDO11/ETH0_PPSCLK_M0/SAI1_SDO3_M1/DSMC_DATA7/FLEXBUS1_D9/UART2_TX_M2/UART3_RTSN_M1/I2C4_SCL_M3/GPIO3_C0_d", electrical_type: "io", group: "LCDC and EBC", source_page: 33, part_id: 2, side: "left"}
+    - {designator: "59", name: "VO_LCDC_D7/VO_EBC_SDDO7/SAI1_SDO1_M1/DSMC_DATA5/FLEXBUS1_D7/UART11_TX_M0/SPI2_CSN0_M2/I2C5_SCL_M3/CAN0_TX_M3/GPIO3_C4_d", electrical_type: "io", group: "LCDC and EBC", source_page: 34, part_id: 2, side: "left"}
+    - {designator: "60", name: "VO_LCDC_D10/VO_EBC_SDDO10/ETH0_PTP_REFCLK_M0/SAI1_SDO2_M1/DSMC_DATA6/FLEXBUS1_D8/UART11_RX_M0/SPI2_MISO_M2/I2C5_SDA_M3/CAN0_RX_M3/GPIO3_C1_d", electrical_type: "io", group: "LCDC and EBC", source_page: 34, part_id: 2, side: "left"}
+    - {designator: "61", name: "VO_LCDC_CLK/VO_EBC_SDOE/CAM_CLK0_OUT_M0/SAI4_SCLK_M1/DSMC_RESETN/FLEXBUS0_D15_M0/FLEXBUS1_D12_M0/FLEXBUS1_CSN_M1/UART5_RTSN_M0/SPI3_CSN1_M1/PWM2_CH7_M3/GPIO3_D7_d", electrical_type: "io", group: "LCDC and EBC", source_page: 35, part_id: 2, side: "left"}
+    - {designator: "99", name: "HDMI_TX_D3N/EDP_TX_D3N", electrical_type: "output", group: "HDMI and eDP", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "100", name: "HDMI_TX_D3P/EDP_TX_D3P", electrical_type: "output", group: "HDMI and eDP", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "102", name: "HDMI_TX_D0N/EDP_TX_D0N", electrical_type: "output", group: "HDMI and eDP", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "103", name: "HDMI_TX_D0P/EDP_TX_D0P", electrical_type: "output", group: "HDMI and eDP", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "104", name: "HDMI_TX_D1N/EDP_TX_D1N", electrical_type: "output", group: "HDMI and eDP", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "105", name: "HDMI_TX_D1P/EDP_TX_D1P", electrical_type: "output", group: "HDMI and eDP", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "106", name: "HDMI_TX_D2N/EDP_TX_D2N", electrical_type: "output", group: "HDMI and eDP", source_page: 42, part_id: 2, side: "right"}
+    - {designator: "107", name: "HDMI_TX_D2P/EDP_TX_D2P", electrical_type: "output", group: "HDMI and eDP", source_page: 42, part_id: 2, side: "right"}
+    - {designator: "63", name: "VO_POST_EMPTY/SPDIF_TX0_M1/CAM_CLK2_OUT_M0/SAI4_SDO_M1/DSMC_INT2/FLEXBUS0_D14_M0/FLEXBUS1_D13_M0/FLEXBUS0_CSN_M1/UART3_RX_M1/I2C7_SDA_M2/GPIO4_A1_d", electrical_type: "io", group: "LCDC and EBC", source_page: 37, part_id: 2, side: "right"}
+    - {designator: "C2", name: "VO_LCDC_D4/VO_EBC_SDDO4/SAI1_SCLK_M1/DSMC_DATA2/FLEXBUS1_D4/UART8_RTSN_M0/SPI1_CLK_M2/GPIO3_C7_d", electrical_type: "io", group: "LCDC and EBC", source_page: 56, part_id: 2, side: "right"}
+    - {designator: "C3", name: "VO_LCDC_VSYNC/VO_EBC_SDCLK/SAI1_SDI3_M1/DSMC_CLKN/FLEXBUS1_CLK/UART5_CTSN_M0/SPI3_MOSI_M1/PWM2_CH6_M3/GPIO3_D6_d", electrical_type: "io", group: "LCDC and EBC", source_page: 57, part_id: 2, side: "right"}
+    - {designator: "D2", name: "VO_LCDC_D3/VO_EBC_SDDO3/SAI1_MCLK_M1/DSMC_DATA1/FLEXBUS1_D3/UART8_CTSN_M0/SPI1_CSN0_M2/PWM2_CH3_M3/GPIO3_D0_d", electrical_type: "io", group: "LCDC and EBC", source_page: 60, part_id: 2, side: "right"}
+    - {designator: "D3", name: "VO_LCDC_DEN/VO_EBC_SDLE/SAI1_SDI1_M1/DSMC_DATA0/FLEXBUS1_D1/UART5_RX_M0/SPI3_CLK_M1/I2C3_SCL_M2/GPIO3_D4_d", electrical_type: "io", group: "LCDC and EBC", source_page: 60, part_id: 2, side: "right"}
+    - {designator: "D4", name: "VO_LCDC_HSYNC/VO_EBC_GDCLK/SAI1_SDI2_M1/DSMC_CLKP/FLEXBUS1_D0/UART5_TX_M0/SPI3_MISO_M1/I2C3_SDA_M2/GPIO3_D5_d", electrical_type: "io", group: "LCDC and EBC", source_page: 61, part_id: 2, side: "right"}
+    - {designator: "D5", name: "VO_LCDC_D6/VO_EBC_SDDO6/SAI1_SDO0_M1/DSMC_DATA4/FLEXBUS1_D6/UART8_RX_M0/SPI1_MISO_M2/PWM2_CH2_M3/GPIO3_C5_d", electrical_type: "io", group: "LCDC and EBC", source_page: 61, part_id: 2, side: "right"}
+    - {designator: "D6", name: "VO_LCDC_D5/VO_EBC_SDDO5/SAI1_LRCK_M1/DSMC_DATA3/FLEXBUS1_D5/UART8_TX_M0/SPI1_MOSI_M2/GPIO3_C6_d", electrical_type: "io", group: "LCDC and EBC", source_page: 62, part_id: 2, side: "right"}
+    - {designator: "88", name: "MIPI_DPHY_DSI_TX_D0P", electrical_type: "output", group: "MIPI DSI", source_page: 40, part_id: 2, side: "right"}
+    - {designator: "89", name: "MIPI_DPHY_DSI_TX_D0N", electrical_type: "output", group: "MIPI DSI", source_page: 40, part_id: 2, side: "right"}
+    - {designator: "90", name: "MIPI_DPHY_DSI_TX_D1P", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "91", name: "MIPI_DPHY_DSI_TX_D1N", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "92", name: "MIPI_DPHY_DSI_TX_CLKP", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "93", name: "MIPI_DPHY_DSI_TX_CLKN", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "94", name: "MIPI_DPHY_DSI_TX_D2P", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "95", name: "MIPI_DPHY_DSI_TX_D2N", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "96", name: "MIPI_DPHY_DSI_TX_D3P", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    - {designator: "97", name: "MIPI_DPHY_DSI_TX_D3N", electrical_type: "output", group: "MIPI DSI", source_page: 41, part_id: 2, side: "right"}
+    # Part 3, CAMERA_CSI_VI
+    - {designator: "109", name: "MIPI_DPHY_CSI1_RX_CLKP", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "110", name: "MIPI_DPHY_CSI1_RX_CLKN", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "111", name: "MIPI_DPHY_CSI1_RX_D3P/MIPI_DPHY_CSI2_RX_D1P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "112", name: "MIPI_DPHY_CSI1_RX_D3N/MIPI_DPHY_CSI2_RX_D1N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "113", name: "MIPI_DPHY_CSI1_RX_D2P/MIPI_DPHY_CSI2_RX_D0P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "114", name: "MIPI_DPHY_CSI1_RX_D2N/MIPI_DPHY_CSI2_RX_D0N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "115", name: "MIPI_DPHY_CSI1_RX_D1P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "116", name: "MIPI_DPHY_CSI1_RX_D1N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 42, part_id: 3, side: "left"}
+    - {designator: "117", name: "MIPI_DPHY_CSI1_RX_D0P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 43, part_id: 3, side: "left"}
+    - {designator: "118", name: "MIPI_DPHY_CSI1_RX_D0N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 43, part_id: 3, side: "left"}
+    - {designator: "136", name: "MIPI_DPHY_CSI4_RX_CLKP", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "137", name: "MIPI_DPHY_CSI4_RX_CLKN", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "138", name: "MIPI_DPHY_CSI3_RX_D3P/MIPI_DPHY_CSI4_RX_D1P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "139", name: "MIPI_DPHY_CSI3_RX_D3N/MIPI_DPHY_CSI4_RX_D1N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "140", name: "MIPI_DPHY_CSI3_RX_D2P/MIPI_DPHY_CSI4_RX_D0P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "141", name: "MIPI_DPHY_CSI3_RX_D2N/MIPI_DPHY_CSI4_RX_D0N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "142", name: "MIPI_DPHY_CSI3_RX_CLKP", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 44, part_id: 3, side: "left"}
+    - {designator: "143", name: "MIPI_DPHY_CSI3_RX_CLKN", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 45, part_id: 3, side: "left"}
+    - {designator: "144", name: "MIPI_DPHY_CSI3_RX_D1P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 45, part_id: 3, side: "left"}
+    - {designator: "145", name: "MIPI_DPHY_CSI3_RX_D1N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 45, part_id: 3, side: "left"}
+    - {designator: "146", name: "MIPI_DPHY_CSI3_RX_D0P", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 45, part_id: 3, side: "left"}
+    - {designator: "147", name: "MIPI_DPHY_CSI3_RX_D0N", electrical_type: "input", group: "MIPI CSI1, CSI3 and CSI4", source_page: 45, part_id: 3, side: "left"}
+    - {designator: "23", name: "VI_CIF_D2/ETH1_TXD2_M0/SAI2_LRCK_M1/PDM1_SDI3_M0/UART11_RTSN_M1/SPI1_MISO_M1/PWM0_CH0_M2/GPIO2_C3_d", electrical_type: "io", group: "Parallel video", source_page: 21, part_id: 3, side: "left"}
+    - {designator: "25", name: "VI_CIF_D1/ETH1_TXD3_M0/SAI2_SDO_M1/PDM1_SDI0_M0/UART11_TX_M1/SPI1_CSN0_M1/PWM1_CH3_M2/GPIO2_C4_d", electrical_type: "io", group: "Parallel video", source_page: 21, part_id: 3, side: "left"}
+    - {designator: "26", name: "VI_CIF_D0/ETH1_TXCLK_M0/SAI2_SDI_M1/PDM1_CLK0_M0/UART11_RX_M1/SPI1_CLK_M1/PWM1_CH4_M2/GPIO2_C5_d", electrical_type: "io", group: "Parallel video", source_page: 22, part_id: 3, side: "left"}
+    - {designator: "28", name: "VI_CIF_D4/ETH1_RXD3_M0/ETH0_PPSCLK_M1/SAI2_MCLK_M1/PDM1_CLK1_M0/UART9_TX_M0/SPI1_CSN1_M1/PWM1_CH1_M2/GPIO2_C1_d", electrical_type: "io", group: "Parallel video", source_page: 22, part_id: 3, side: "left"}
+    - {designator: "31", name: "VI_CIF_D5/ETH1_RXD2_M0/ETH0_PTP_REFCLK_M1/PDM1_SDI1_M0/UART9_RX_M0/PWM1_CH0_M2/GPIO2_C0_d", electrical_type: "io", group: "Parallel video", source_page: 23, part_id: 3, side: "left"}
+    - {designator: "E12", name: "MIPI_DPHY_CSI0_RX_D3P/NO_USE", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 64, part_id: 3, side: "right"}
+    - {designator: "E13", name: "MIPI_DPHY_CSI0_RX_D3N/MIPI_CPHY_CSI_RX_TRIO2_C", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 64, part_id: 3, side: "right"}
+    - {designator: "E15", name: "MIPI_DPHY_CSI0_RX_D2P/MIPI_CPHY_CSI_RX_TRIO2_B", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 65, part_id: 3, side: "right"}
+    - {designator: "E16", name: "MIPI_DPHY_CSI0_RX_D2N/MIPI_CPHY_CSI_RX_TRIO2_A", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 65, part_id: 3, side: "right"}
+    - {designator: "E18", name: "MIPI_DPHY_CSI2_RX_CLKP", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 65, part_id: 3, side: "right"}
+    - {designator: "E19", name: "MIPI_DPHY_CSI2_RX_CLKN", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 65, part_id: 3, side: "right"}
+    - {designator: "F11", name: "MIPI_DPHY_CSI0_RX_CLKP/MIPI_CPHY_CSI_RX_TRIO1_C", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 67, part_id: 3, side: "right"}
+    - {designator: "F12", name: "MIPI_DPHY_CSI0_RX_CLKN/MIPI_CPHY_CSI_RX_TRIO1_B", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 67, part_id: 3, side: "right"}
+    - {designator: "F14", name: "MIPI_DPHY_CSI0_RX_D1P/MIPI_CPHY_CSI_RX_TRIO1_A", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 68, part_id: 3, side: "right"}
+    - {designator: "F15", name: "MIPI_DPHY_CSI0_RX_D1N/MIPI_CPHY_CSI_RX_TRIO0_C", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 68, part_id: 3, side: "right"}
+    - {designator: "F17", name: "MIPI_DPHY_CSI0_RX_D0P/MIPI_CPHY_CSI_RX_TRIO0_B", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 68, part_id: 3, side: "right"}
+    - {designator: "F18", name: "MIPI_DPHY_CSI0_RX_D0N/MIPI_CPHY_CSI_RX_TRIO0_A", electrical_type: "input", group: "MIPI CSI0 and CSI2", source_page: 68, part_id: 3, side: "right"}
+    - {designator: "33", name: "VI_CIF_D3/ETH1_RXCLK_M0/ETH0_PPSTRIG_M1/SAI2_SCLK_M1/PDM1_SDI2_M0/UART11_CTSN_M1/SPI1_MOSI_M1/PWM1_CH2_M2/GPIO2_C2_d", electrical_type: "io", group: "Parallel video", source_page: 24, part_id: 3, side: "right"}
+    - {designator: "A12", name: "VI_CIF_D7/ETH1_PTP_REFCLK_M1/ETH0_RXD3_M1/SAI0_SCLK_M0/UART7_TX_M0/UART8_RTSN_M1/I2C8_SCL_M2/GPIO2_B6_d", electrical_type: "io", group: "Parallel video", source_page: 48, part_id: 3, side: "right"}
+    - {designator: "A13", name: "VI_CIF_D6/ETH0_RXD2_M1/SAI0_LRCK_M0/UART7_RX_M0/UART8_CTSN_M1/I2C8_SDA_M2/GPIO2_B7_d", electrical_type: "io", group: "Parallel video", source_page: 49, part_id: 3, side: "right"}
+    - {designator: "A14", name: "VI_CIF_HREF/ETH0_MDIO_M1/SAI3_SCLK_M2/UART3_TX_M0/SPI3_CLK_M0/I2C7_SCL_M1/GPIO3_A0_d", electrical_type: "io", group: "Parallel video", source_page: 49, part_id: 3, side: "right"}
+    - {designator: "A15", name: "VI_CIF_VSYNC/ETH1_PPSTRIG_M0/ETH0_MDC_M1/SAI3_LRCK_M2/UART3_RX_M0/SPI3_MOSI_M0/I2C7_SDA_M1/GPIO3_A1_d", electrical_type: "io", group: "Parallel video", source_page: 49, part_id: 3, side: "right"}
+    - {designator: "A17", name: "VI_CIF_CLKO/ETH1_PPSCLK_M0/ETH0_RXCTL_M1/SAI3_SDO_M2/SPDIF_RX1_M1/UART3_CTSN_M0/SPI3_MISO_M0/CAN1_TX_M3/MIPI_TE_M1/GPIO3_A2_d", electrical_type: "io", group: "Parallel video", source_page: 50, part_id: 3, side: "right"}
+    - {designator: "A18", name: "VI_CIF_D8/SDMMC1_DETN_M1/ETH0_RXCLK_M1/SAI0_MCLK_M0/PDM0_CLK0_M3/UART7_RTSN_M0/SPI4_MISO_M3/SATA1_ACTLED_M0/GPIO2_B5_d", electrical_type: "io", group: "Parallel video", source_page: 50, part_id: 3, side: "right"}
+    - {designator: "A19", name: "VI_CIF_CLKI/ETH1_PTP_REFCLK_M0/ETH0_RXD1_M1/SAI3_SDI_M2/SPDIF_TX1_M1/UART3_RTSN_M0/SPI3_CSN0_M0/CAN1_RX_M3/GPIO3_A3_d", electrical_type: "io", group: "Parallel video", source_page: 51, part_id: 3, side: "right"}
+    - {designator: "B9", name: "VI_CIF_D15/SDMMC1_D0_M1/ETH0_RXD0_M1/SAI0_SDO0_M0/UART8_TX_M1/SPI4_CSN1_M3/I2C4_SCL_M2/GPIO2_A6_d", electrical_type: "io", group: "Parallel video", source_page: 52, part_id: 3, side: "right"}
+    - {designator: "B10", name: "VI_CIF_D14/SDMMC1_D1_M1/ETH0_TXCTL_M1/SAI0_SDO1_M0/UART8_RX_M1/I2C4_SDA_M2/GPIO2_A7_d", electrical_type: "io", group: "Parallel video", source_page: 53, part_id: 3, side: "right"}
+    - {designator: "B11", name: "VI_CIF_D13/SDMMC1_D2_M1/ETH0_TXD1_M1/SAI0_SDI0_M0/PDM0_SDI3_M3/UART1_TX_M1/GPIO2_B0_d", electrical_type: "io", group: "Parallel video", source_page: 53, part_id: 3, side: "right"}
+    - {designator: "B12", name: "VI_CIF_D12/SDMMC1_D3_M1/ETH0_TXD0_M1/SAI0_SDI1_M0/PDM0_SDI2_M3/UART1_RX_M1/GPIO2_B1_d", electrical_type: "io", group: "Parallel video", source_page: 53, part_id: 3, side: "right"}
+    - {designator: "B14", name: "VI_CIF_D11/SDMMC1_CMD_M1/ETH0_TXD3_M1/SAI0_SDI2_M0/PDM0_SDI1_M3/UART1_CTSN_M1/SPI4_CSN0_M3/PCIE0_CLKREQN_M0/GPIO2_B2_d", electrical_type: "io", group: "Parallel video", source_page: 54, part_id: 3, side: "right"}
+    - {designator: "B15", name: "VI_CIF_D10/SDMMC1_CLK_M1/ETH0_TXCLK_M1/SAI0_SDO2_M0/PDM0_CLK1_M3/UART1_RTSN_M1/SPI4_CLK_M3/PCIE1_CLKREQN_M0/GPIO2_B3_d", electrical_type: "io", group: "Parallel video", source_page: 54, part_id: 3, side: "right"}
+    - {designator: "B16", name: "VI_CIF_D9/SDMMC1_PWREN_M1/ETH0_TXD2_M1/SAI0_SDI3_M0/PDM0_SDI0_M3/UART7_CTSN_M0/SPI4_MOSI_M3/SATA0_ACTLED_M0/GPIO2_B4_d", electrical_type: "io", group: "Parallel video", source_page: 55, part_id: 3, side: "right"}
+    # Part 4, HSIO_USB_PCIE_GMAC_UFS
+    - {designator: "21", name: "ETH1_TXCTL_M0/SAI4_SDI_M3/UART4_TX_M0/I2C6_SCL_M2/PWM2_CH0_M2/GPIO2_D0_d", electrical_type: "io", group: "Ethernet", source_page: 20, part_id: 4, side: "left"}
+    - {designator: "22", name: "ETH1_TXD0_M0/SAI4_SCLK_M3/UART4_CTSN_M0/I2C5_SCL_M2/PWM1_CH5_M2/GPIO2_C6_d", electrical_type: "io", group: "Ethernet", source_page: 20, part_id: 4, side: "left"}
+    - {designator: "24", name: "ETH1_TXD1_M0/SAI4_LRCK_M3/UART4_RTSN_M0/I2C5_SDA_M2/PWM0_CH1_M2/GPIO2_C7_d", electrical_type: "io", group: "Ethernet", source_page: 21, part_id: 4, side: "left"}
+    - {designator: "29", name: "ETH1_RXCTL_M0/UART6_RX_M1/I3C1_SDA_M0/PWM2_CH3_M2/GPIO2_D3_d", electrical_type: "io", group: "Ethernet", source_page: 22, part_id: 4, side: "left"}
+    - {designator: "30", name: "ETH1_RXD0_M0/SAI4_SDO_M3/UART4_RX_M0/I2C6_SDA_M2/PWM2_CH1_M2/GPIO2_D1_d", electrical_type: "io", group: "Ethernet", source_page: 23, part_id: 4, side: "left"}
+    - {designator: "A3", name: "ETH1_TXD0_M1/FSPI1_D0_M1/UART4_TX_M1/UART2_RTSN_M0/SPI2_MOSI_M1/PCIE0_BUTTONRSTN/GPIO1_C4_d", electrical_type: "io", group: "Ethernet", source_page: 46, part_id: 4, side: "left"}
+    - {designator: "A4", name: "ETH1_TXD1_M1/FSPI1_D1_M1/UART4_RX_M1/UART2_CTSN_M0/SPI2_MISO_M1/PCIE1_BUTTONRSTN/GPIO1_C5_d", electrical_type: "io", group: "Ethernet", source_page: 46, part_id: 4, side: "left"}
+    - {designator: "A6", name: "ETH1_RXD1_M1/SAI2_SDO_M0/UART10_TX_M1/GPIO1_D0_d", electrical_type: "io", group: "Ethernet", source_page: 47, part_id: 4, side: "left"}
+    - {designator: "A7", name: "ETH1_RXCTL_M1/SAI2_SCLK_M0/UART10_RX_M1/I3C0_SDA_PU_M1/GPIO1_D1_d", electrical_type: "io", group: "Ethernet", source_page: 47, part_id: 4, side: "left"}
+    - {designator: "A8", name: "ETH1_MDC_M1/SAI2_LRCK_M0/I3C0_SCL_M1/PWM1_CH3_M1/GPIO1_D2_d", electrical_type: "io", group: "Ethernet", source_page: 47, part_id: 4, side: "left"}
+    - {designator: "A9", name: "ETH1_MDIO_M1/SAI2_SDI_M0/I3C0_SDA_M1/PWM1_CH4_M1/GPIO1_D3_d", electrical_type: "io", group: "Ethernet", source_page: 47, part_id: 4, side: "left"}
+    - {designator: "A10", name: "ETH_CLK1_25M_OUT_M1/FSPI1_CLK_M1/PDM0_CLK1_M2/SPDIF_TX1_M2/UART10_CTSN_M1/I2C5_SDA_M1/SPI2_CLK_M1/SATA_MPSWIT/GPIO1_D5_d", electrical_type: "io", group: "Ethernet", source_page: 48, part_id: 4, side: "left"}
+    - {designator: "B5", name: "ETH1_TXCTL_M1/FSPI1_D2_M1/PDM0_SDI0_M2/UART2_TX_M0/I2C8_SCL_M1/SATA_CPPOD/GPIO1_C6_d", electrical_type: "io", group: "Ethernet", source_page: 51, part_id: 4, side: "left"}
+    - {designator: "B6", name: "ETH1_RXD0_M1/FSPI1_D3_M1/PDM0_SDI1_M2/UART2_RX_M0/I2C8_SDA_M1/SATA_CPDET/BT_REG_ON_H/GPIO1_C7_d", electrical_type: "io", group: "Ethernet", source_page: 52, part_id: 4, side: "left"}
+    - {designator: "B7", name: "ETH1_MCLK_M1/SAI2_MCLK_M0/PDM0_SDI3_M2/SPDIF_RX1_M2/UART10_RTSN_M1/I2C5_SCL_M1/GPIO1_D4_d", electrical_type: "io", group: "Ethernet", source_page: 52, part_id: 4, side: "left"}
+    - {designator: "124", name: "PCIE0_RXN/SATA0_RXN", electrical_type: "input", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "left"}
+    - {designator: "125", name: "PCIE0_RXP/SATA0_RXP", electrical_type: "input", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "left"}
+    - {designator: "C14", name: "UFS_RX_D0P", electrical_type: "input", group: "UFS", source_page: 59, part_id: 4, side: "left"}
+    - {designator: "C15", name: "UFS_RX_D0N", electrical_type: "input", group: "UFS", source_page: 59, part_id: 4, side: "left"}
+    - {designator: "C18", name: "UFS_RX_D1P", electrical_type: "input", group: "UFS", source_page: 60, part_id: 4, side: "left"}
+    - {designator: "C19", name: "UFS_RX_D1N", electrical_type: "input", group: "UFS", source_page: 60, part_id: 4, side: "left"}
+    - {designator: "F6", name: "USB2_OTG1_VBUSDET", electrical_type: "input", group: "USB 2.0", source_page: 67, part_id: 4, side: "left"}
+    - {designator: "F7", name: "USB2_OTG1_ID", electrical_type: "input", group: "USB 2.0", source_page: 67, part_id: 4, side: "left"}
+    - {designator: "F8", name: "USB2_OTG0_VBUSDET", electrical_type: "input", group: "USB 2.0", source_page: 67, part_id: 4, side: "left"}
+    - {designator: "F9", name: "USB2_OTG0_ID", electrical_type: "input", group: "USB 2.0", source_page: 67, part_id: 4, side: "left"}
+    - {designator: "133", name: "USB3_OTG1_SSRXN", electrical_type: "input", group: "USB 3.2 and PHY mux", source_page: 44, part_id: 4, side: "left"}
+    - {designator: "134", name: "USB3_OTG1_SSRXP", electrical_type: "input", group: "USB 3.2 and PHY mux", source_page: 44, part_id: 4, side: "left"}
+    - {designator: "122", name: "PCIE0_REFCLKN", electrical_type: "output", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "123", name: "PCIE0_REFCLKP", electrical_type: "output", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "126", name: "PCIE0_TXN/SATA0_TXN", electrical_type: "output", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "127", name: "PCIE0_TXP/SATA0_TXP", electrical_type: "output", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "129", name: "PCIE1_REFCLKN", electrical_type: "output", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "130", name: "PCIE1_REFCLKP", electrical_type: "output", group: "PCIe and SATA", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "C11", name: "UFS_REFCLK/GPIO4_D1_d", electrical_type: "io", group: "UFS", source_page: 59, part_id: 4, side: "right"}
+    - {designator: "C12", name: "UFS_TX_D0P", electrical_type: "output", group: "UFS", source_page: 59, part_id: 4, side: "right"}
+    - {designator: "C13", name: "UFS_TX_D0N", electrical_type: "output", group: "UFS", source_page: 59, part_id: 4, side: "right"}
+    - {designator: "C16", name: "UFS_TX_D1P", electrical_type: "output", group: "UFS", source_page: 59, part_id: 4, side: "right"}
+    - {designator: "C17", name: "UFS_TX_D1N", electrical_type: "output", group: "UFS", source_page: 60, part_id: 4, side: "right"}
+    - {designator: "D8", name: "UFS_1V8_EN", electrical_type: "output", group: "UFS", source_page: 62, part_id: 4, side: "right"}
+    - {designator: "D9", name: "UFS_RSTn", electrical_type: "output", group: "UFS", source_page: 62, part_id: 4, side: "right"}
+    - {designator: "75", name: "USB2_HOST1_DM", electrical_type: "io", group: "USB 2.0", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "76", name: "USB2_HOST1_DP", electrical_type: "io", group: "USB 2.0", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "77", name: "USB2_OTG0_DM", electrical_type: "io", group: "USB 2.0", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "78", name: "USB2_OTG0_DP", electrical_type: "io", group: "USB 2.0", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "79", name: "USB3_OTG0_SSTX1N/DP_TX_D1N", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "80", name: "USB3_OTG0_SSTX1P/DP_TX_D1P", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "81", name: "USB3_OTG0_SSRX1N/DP_TX_D0N", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "82", name: "USB3_OTG0_SSRX1P/DP_TX_D0P", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "83", name: "USB3_OTG0_SSRX2N/DP_TX_D2N", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "84", name: "USB3_OTG0_SSRX2P/DP_TX_D2P", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "85", name: "USB3_OTG0_SSTX2P/DP_TX_D3P", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "86", name: "USB3_OTG0_SSTX2N/DP_TX_D3N", electrical_type: "io", group: "USB 3.2 and PHY mux", source_page: 40, part_id: 4, side: "right"}
+    - {designator: "131", name: "USB3_OTG1_SSTXN", electrical_type: "output", group: "USB 3.2 and PHY mux", source_page: 43, part_id: 4, side: "right"}
+    - {designator: "132", name: "USB3_OTG1_SSTXP", electrical_type: "output", group: "USB 3.2 and PHY mux", source_page: 44, part_id: 4, side: "right"}
+    # Part 5, PERIPH_SDMMC_UART_I2C_SPI
+    - {designator: "32", name: "CAM_CLK0_OUT_M1/ETH1_RXD1_M0/SAI4_MCLK_M3/UART6_TX_M1/I3C1_SCL_M0/PWM2_CH2_M2/GPIO2_D2_d", electrical_type: "io", group: "Camera control and serial mux", source_page: 23, part_id: 5, side: "left"}
+    - {designator: "35", name: "ISP_PRELIGHT_TRIG_M0/ETH1_MDC_M0/UART6_RTSN_M1/I2C9_SDA_M2/PWM2_CH4_M2/GPIO2_D4_d", electrical_type: "io", group: "Camera control and serial mux", source_page: 24, part_id: 5, side: "left"}
+    - {designator: "36", name: "ISP_FLASH_TRIGOUT_M0/ETH1_MDIO_M0/UART6_CTSN_M1/I2C9_SCL_M2/PWM2_CH5_M2/GPIO2_D5_d", electrical_type: "io", group: "Camera control and serial mux", source_page: 24, part_id: 5, side: "left"}
+    - {designator: "B17", name: "CAM_CLK1_OUT_M1/ETH_CLK1_25M_OUT_M0/ETH0_MCLK_M1/SAI3_MCLK_M2/SPDIF_RX0_M2/UART9_RTSN_M0/I3C1_SDA_PU_M0/PWM2_CH6_M2/GPIO2_D6_d", electrical_type: "io", group: "Camera control and serial mux", source_page: 55, part_id: 5, side: "left"}
+    - {designator: "B18", name: "CAM_CLK2_OUT_M1/ETH1_MCLK_M0/ETH_CLK0_25M_OUT_M1/SAI0_SDO3_M0/SPDIF_TX0_M2/UART9_CTSN_M0/SPI3_CSN1_M0/PWM2_CH7_M2/GPIO2_D7_d", electrical_type: "io", group: "Camera control and serial mux", source_page: 56, part_id: 5, side: "left"}
+    - {designator: "F3", name: "ISP_FLASH_TRIGOUT_M1/SAI4_SDO_M2/VP0_SYNC_OUT/SATA1_ACTLED_M1/I2C3_SDA_M3/SPI4_MOSI_M0/UART6_RX_M3/PWM2_CH5_M1/GPIO4_C5_d", electrical_type: "io", group: "Camera control and serial mux", source_page: 66, part_id: 5, side: "left"}
+    - {designator: "G11", name: "SPI2_MISO_M0/I2C0_SDA_M0/GPIO0_B1_z", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 70, part_id: 5, side: "left"}
+    - {designator: "G12", name: "AUPLL_CLK_IN_M1/SPI2_CSN0_M0/I2C0_SCL_M0/GPIO0_B0_z", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 70, part_id: 5, side: "left"}
+    - {designator: "H3", name: "I2C0_SDA_M1/UART8_RX_M2/I3C0_SDA_M0/GPIO0_C2_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 71, part_id: 5, side: "left"}
+    - {designator: "H4", name: "I2C0_SCL_M1/UART8_TX_M2/I3C0_SCL_M0/GPIO0_C1_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 71, part_id: 5, side: "left"}
+    - {designator: "H5", name: "I2C2_SDA_M0/UART1_RX_M0/CPULIT_AVS/PWM1_CH3_M0/GPIO0_C0_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 71, part_id: 5, side: "left"}
+    - {designator: "H6", name: "I2C2_SCL_M0/UART1_TX_M0/NPU_AVS/PWM1_CH4_M0/GPIO0_B7_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 72, part_id: 5, side: "left"}
+    - {designator: "H8", name: "REF_CLK2_OUT/I2C1_SDA_M1/UART4_RX_M2/PWM1_CH1_M0/GPIO0_B5_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 72, part_id: 5, side: "left"}
+    - {designator: "H9", name: "REF_CLK1_OUT/I2C1_SCL_M1/UART4_TX_M2/PWM1_CH0_M0/GPIO0_B4_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 72, part_id: 5, side: "left"}
+    - {designator: "H12", name: "CLK_32K_IN/CLK0_32K_OUT/I2C6_SCL_M0/GPIO0_A2_d", electrical_type: "io", group: "I2C, I3C and SPI", source_page: 73, part_id: 5, side: "left"}
+    - {designator: "14", name: "SDMMC0_D0/FSPI1_D0_M0/DSM_AUD_LP_M0/UART0_RX_M1/UART7_RX_M2/I2C8_SCL_M0/SPI0_MOSI_M1/CAN0_RX_M0/PWM2_CH2_M0/GPIO2_A0_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 17, part_id: 5, side: "left"}
+    - {designator: "15", name: "SDMMC0_D1/FSPI1_D1_M0/DSM_AUD_LN_M0/SAI3_MCLK_M3/UART0_TX_M1/UART7_TX_M2/I2C8_SDA_M0/SPI0_MISO_M1/CAN0_TX_M0/PWM2_CH3_M0/GPIO2_A1_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 18, part_id: 5, side: "left"}
+    - {designator: "16", name: "SDMMC0_D2/FSPI1_D2_M0/DSM_AUD_RP_M0/SAI3_LRCK_M3/JTAG_TCK_M0/UART5_RTSN_M2/SPI0_CSN1_M1/CAN1_RX_M0/I3C1_SCL_M1/GPIO2_A2_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 18, part_id: 5, side: "left"}
+    - {designator: "17", name: "SDMMC0_D3/FSPI1_D3_M0/DSM_AUD_RN_M0/SAI3_SDI_M3/JTAG_TMS_M0/UART5_CTSN_M2/CAN1_TX_M0/I3C1_SDA_M1/GPIO2_A3_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 19, part_id: 5, side: "left"}
+    - {designator: "18", name: "SDMMC0_CMD/FSPI1_CSN0_M0/SAI3_SDO_M3/UART5_RX_M2/I2C5_SDA_M0/SPI0_CSN0_M1/PWM2_CH4_M0/GPIO2_A4_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 19, part_id: 5, side: "left"}
+    - {designator: "19", name: "SDMMC0_CLK/FSPI1_CLK_M0/SAI3_SCLK_M3/TEST_CLK_OUT/UART5_TX_M2/I2C5_SCL_M0/SPI0_CLK_M1/I3C1_SDA_PU_M1/GPIO2_A5_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 20, part_id: 5, side: "left"}
+    - {designator: "G13", name: "SDMMC0_DETN/SPI2_CSN1_M0/GPIO0_A7_u", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 70, part_id: 5, side: "left"}
+    - {designator: "H7", name: "SDMMC0_PWREN/SDMMC1_DETN_M2/HDMI_TX_HPDIN_M1/EDP_TX_HPDIN_M1/PWM1_CH2_M0/GPIO0_B6_d", electrical_type: "io", group: "SDMMC0 and FSPI", source_page: 72, part_id: 5, side: "left"}
+    - {designator: "7", name: "ETH1_RXD2_M1/SDMMC1_D0_M0/SAI3_SCLK_M1/I2C9_SDA_M1/SPI1_CLK_M0/PCIE1_CLKREQN_M1/PWM1_CH0_M1/GPIO1_B4_d", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 15, part_id: 5, side: "right"}
+    - {designator: "8", name: "ETH1_RXD3_M1/SDMMC1_D1_M0/SAI3_LRCK_M1/I2C9_SCL_M1/SPI1_MOSI_M0/PWM1_CH1_M1/GPIO1_B5_d", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 15, part_id: 5, side: "right"}
+    - {designator: "9", name: "ETH1_TXD2_M1/SDMMC1_D3_M0/SAI3_SDI_M1/UART3_RTSN_M2/SPI1_CSN0_M0/GPIO1_B7_d", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 16, part_id: 5, side: "right"}
+    - {designator: "10", name: "ETH1_RXCLK_M1/SDMMC1_D2_M0/SAI3_SDO_M1/UART3_CTSN_M2/SPI1_MISO_M0/PCIE0_CLKREQN_M1/GPIO1_B6_d", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 16, part_id: 5, side: "right"}
+    - {designator: "11", name: "ETH1_TXD3_M1/SDMMC1_CMD_M0/PDM0_SDI2_M2/UART3_TX_M2/SPI1_CSN1_M0/PWM0_CH0_M1/GPIO1_C0_d", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 16, part_id: 5, side: "right"}
+    - {designator: "12", name: "ETH1_TXCLK_M1/SDMMC1_CLK_M0/SAI3_MCLK_M1/PDM0_CLK0_M2/UART3_RX_M2/GPIO1_C1_d", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 17, part_id: 5, side: "right"}
+    - {designator: "A1", name: "ETH1_PPSCLK_M1/SDMMC1_PWREN_M0/FSPI1_RTSN_M1/FSPI1_CSN1_M1/UART4_RTSN_M1/I2C6_SCL_M1/SPI2_CSN1_M1/PWM1_CH2_M1/GPIO1_C2_u", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 45, part_id: 5, side: "right"}
+    - {designator: "A2", name: "ETH1_PPSTRIG_M1/SDMMC1_DETN_M0/FSPI1_CSN0_M1/UART4_CTSN_M1/I2C6_SDA_M1/SPI2_CSN0_M1/GPIO1_C3_u", electrical_type: "io", group: "SDMMC1 and ETH1 mux", source_page: 46, part_id: 5, side: "right"}
+    - {designator: "119", name: "UART0_RX_M0/JTAG_TMS_M1/GPIO0_D5_u", electrical_type: "io", group: "UART and JTAG", source_page: 43, part_id: 5, side: "right"}
+    - {designator: "120", name: "UART0_TX_M0/JTAG_TCK_M1/GPIO0_D4_u", electrical_type: "io", group: "UART and JTAG", source_page: 43, part_id: 5, side: "right"}
+    - {designator: "13", name: "GND3", electrical_type: "ground", group: "Ground", source_page: 17, part_id: 5, side: "right"}
+    - {designator: "20", name: "GND11", electrical_type: "ground", group: "Ground", source_page: 20, part_id: 5, side: "right"}
+    - {designator: "B13", name: "GND10", electrical_type: "ground", group: "Ground", source_page: 53, part_id: 5, side: "right"}
+    - {designator: "D7", name: "GND20", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D10", name: "GND21", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D11", name: "GND22", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D12", name: "GND23", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D13", name: "GND24", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D14", name: "GND25", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D15", name: "GND26", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D16", name: "GND27", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D17", name: "GND28", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    - {designator: "D18", name: "GND29", electrical_type: "ground", group: "Ground", source_page: 62, part_id: 5, side: "right"}
+    # Part 6, AUDIO_ADC_PWM_GPIO
+    - {designator: "62", name: "SPDIF_RX0_M1/CAM_CLK1_OUT_M0/SAI4_LRCK_M1/DSMC_INT0/FLEXBUS0_D13_M0/FLEXBUS1_D14_M0/FLEXBUS1_CSN_M3/UART3_TX_M1/SPI1_CSN1_M2/I2C7_SCL_M2/MIPI_TE_M2/GPIO4_A0_d", electrical_type: "io", group: "Audio", source_page: 36, part_id: 6, side: "left"}
+    - {designator: "64", name: "SPDIF_TX0_M0/FLEXBUS0_D15_M1/UART2_TX_M1/I2C3_SCL_M0/PCIE0_CLKREQN_M2/CAN1_TX_M2/GPIO4_B5_d", electrical_type: "io", group: "Audio", source_page: 37, part_id: 6, side: "left"}
+    - {designator: "65", name: "SPDIF_RX0_M0/FLEXBUS0_CSN_M4/UART2_RX_M1/I2C3_SDA_M0/CAN1_RX_M2/GPIO4_B4_d", electrical_type: "io", group: "Audio", source_page: 38, part_id: 6, side: "left"}
+    - {designator: "66", name: "SAI1_LRCK_M0/FLEXBUS1_D12_M1/SPI4_CSN1_M2/UART5_CTSN_M1/I2C2_SDA_M2/PCIE1_CLKREQN_M2/GPIO4_A5_d", electrical_type: "io", group: "Audio", source_page: 38, part_id: 6, side: "left"}
+    - {designator: "67", name: "SAI1_SDO0_M0/SAI4_SDI_M0/SPI3_CLK_M2/PWM2_CH6_M0/GPIO4_A7_d", electrical_type: "io", group: "Audio", source_page: 38, part_id: 6, side: "left"}
+    - {designator: "68", name: "SAI1_SDI0_M0/SAI4_SDO_M0/PDM1_SDI0_M1/SPI4_CSN0_M2/SPI3_CSN1_M2/PWM2_CH7_M0/GPIO4_B3_d", electrical_type: "io", group: "Audio", source_page: 39, part_id: 6, side: "left"}
+    - {designator: "69", name: "SAI1_MCLK_M0/SAI4_MCLK_M0/AUPLL_CLK_IN_M2/PWM2_CH5_M0/GPIO4_A2_d", electrical_type: "io", group: "Audio", source_page: 39, part_id: 6, side: "left"}
+    - {designator: "70", name: "SAI1_SCLK_M0/FLEXBUS1_CSN_M4/SPI3_CSN0_M2/UART5_RTSN_M1/I2C2_SCL_M2/PWM2_CH4_M1/GPIO4_A3_d", electrical_type: "io", group: "Audio", source_page: 39, part_id: 6, side: "left"}
+    - {designator: "C5", name: "SAI1_SDO1_M0/SAI1_SDI3_M0/PDM1_CLK1_M1/FLEXBUS1_D13_M1/SPI4_CLK_M2/UART5_TX_M1/UART6_RTSN_M0/UART2_RTSN_M1/GPIO4_B0_d", electrical_type: "io", group: "Audio", source_page: 57, part_id: 6, side: "left"}
+    - {designator: "C6", name: "SAI1_SDO2_M0/SAI1_SDI2_M0/PDM1_SDI2_M1/FLEXBUS1_D14_M1/SPI4_MOSI_M2/UART5_RX_M1/UART6_CTSN_M0/UART2_CTSN_M1/GPIO4_B1_d", electrical_type: "io", group: "Audio", source_page: 58, part_id: 6, side: "left"}
+    - {designator: "C7", name: "SAI1_SDO3_M0/SAI1_SDI1_M0/PDM1_SDI1_M1/FLEXBUS1_D15_M1/SPI4_MISO_M2/MIPI_TE_M0/GPIO4_B2_d", electrical_type: "io", group: "Audio", source_page: 58, part_id: 6, side: "left"}
+    - {designator: "C8", name: "SAI4_SCLK_M0/PDM1_SDI3_M1/FLEXBUS0_D13_M1/SPI3_MOSI_M2/UART6_TX_M0/I2C4_SCL_M1/CAN0_TX_M2/GPIO4_A4_d", electrical_type: "io", group: "Audio", source_page: 59, part_id: 6, side: "left"}
+    - {designator: "C9", name: "SAI4_LRCK_M0/PDM1_CLK0_M1/FLEXBUS0_D14_M1/SPI3_MISO_M2/UART6_RX_M0/I2C4_SDA_M1/CAN0_RX_M2/GPIO4_A6_d", electrical_type: "io", group: "Audio", source_page: 59, part_id: 6, side: "left"}
+    - {designator: "F1", name: "SAI4_SCLK_M2/VP2_SYNC_OUT/I2C6_SDA_M3/SPI4_CLK_M0/CAN1_RX_M1/PWM2_CH3_M1/GPIO4_C7_d", electrical_type: "io", group: "Audio", source_page: 65, part_id: 6, side: "left"}
+    - {designator: "5", name: "SARADC_VIN1_KEY/RECOVERY", electrical_type: "input", group: "SARADC", source_page: 15, part_id: 6, side: "left"}
+    - {designator: "G15", name: "SARADC_VIN4", electrical_type: "input", group: "SARADC", source_page: 70, part_id: 6, side: "left"}
+    - {designator: "G16", name: "SARADC_VIN3_HP_HOOK", electrical_type: "input", group: "SARADC", source_page: 70, part_id: 6, side: "left"}
+    - {designator: "G17", name: "SARADC_VIN2_HW_ID", electrical_type: "input", group: "SARADC", source_page: 71, part_id: 6, side: "left"}
+    - {designator: "G18", name: "SARADC_VIN0_BOOT", electrical_type: "input", group: "SARADC", source_page: 71, part_id: 6, side: "left"}
+    - {designator: "H15", name: "SARADC_VIN7_LCD_ID", electrical_type: "input", group: "SARADC", source_page: 73, part_id: 6, side: "left"}
+    - {designator: "H16", name: "SARADC_VIN6", electrical_type: "input", group: "SARADC", source_page: 73, part_id: 6, side: "left"}
+    - {designator: "H17", name: "SARADC_VIN5", electrical_type: "input", group: "SARADC", source_page: 73, part_id: 6, side: "left"}
+    - {designator: "F2", name: "SAI4_SDI_M2/VP1_SYNC_OUT/PCIE0_CLKREQN_M3/SATA0_ACTLED_M1/I2C6_SCL_M3/SPI4_MISO_M0/CAN1_TX_M1/PWM2_CH2_M1/GPIO4_C6_d", electrical_type: "io", group: "Audio", source_page: 66, part_id: 6, side: "right"}
+    - {designator: "G2", name: "SAI0_SDI3_M1/SAI0_SDO1_M1/PDM0_SDI3_M0/I2C4_SDA_M0/GPU_AVS/PWM2_CH0_M0/UART1_RTSN_M0/GPIO0_D3_d", electrical_type: "io", group: "Audio", source_page: 68, part_id: 6, side: "right"}
+    - {designator: "G3", name: "SAI0_SDI2_M1/SAI0_SDO2_M1/PDM0_SDI2_M0/I2C4_SCL_M0/CPUBIG_AVS/PWM1_CH5_M0/UART1_CTSN_M0/GPIO0_D2_d", electrical_type: "io", group: "Audio", source_page: 69, part_id: 6, side: "right"}
+    - {designator: "G4", name: "SAI0_SDI1_M1/SAI0_SDO3_M1/PDM0_SDI1_M0/SPI0_MISO_M0/GPIO0_D1_d", electrical_type: "io", group: "Audio", source_page: 69, part_id: 6, side: "right"}
+    - {designator: "G5", name: "SAI0_SDI0_M1/PDM0_SDI0_M0/SPI0_MOSI_M0/GPIO0_D0_d", electrical_type: "io", group: "Audio", source_page: 69, part_id: 6, side: "right"}
+    - {designator: "G6", name: "SAI0_LRCK_M1/I2C3_SDA_M1/SPI0_CLK_M0/GPIO0_C7_d", electrical_type: "io", group: "Audio", source_page: 69, part_id: 6, side: "right"}
+    - {designator: "G7", name: "SAI0_SCLK_M1/I2C3_SCL_M1/SPI0_CSN0_M0/GPIO0_C6_d", electrical_type: "io", group: "Audio", source_page: 69, part_id: 6, side: "right"}
+    - {designator: "G9", name: "SAI0_MCLK_M1/PDM0_CLK0_M0/UART10_TX_M2/PWM0_CH0_M0/GPIO0_C4_d", electrical_type: "io", group: "Audio", source_page: 70, part_id: 6, side: "right"}
+    - {designator: "E1", name: "DSM_AUD_RN_M1/HDMI_TX_SDA/I2C2_SDA_M3/CAN0_RX_M1/UART9_RX_M2/PWM2_CH1_M1/GPIO4_C3_d", electrical_type: "io", group: "Audio and display mux", source_page: 63, part_id: 6, side: "right"}
+    - {designator: "E2", name: "DSM_AUD_RP_M1/HDMI_TX_SCL/I2C2_SCL_M3/CAN0_TX_M1/UART9_TX_M2/PWM2_CH0_M1/GPIO4_C2_d", electrical_type: "io", group: "Audio and display mux", source_page: 63, part_id: 6, side: "right"}
+    - {designator: "E3", name: "DSM_AUD_LN_M1/HDMI_TX_HPDIN_M0/PCIE1_CLKREQN_M3/I2C7_SDA_M3/EDP_TX_HPDIN_M0/UART11_RX_M2/PWM0_CH1_M1/GPIO4_C1_d", electrical_type: "io", group: "Audio and display mux", source_page: 63, part_id: 6, side: "right"}
+    - {designator: "E4", name: "DSM_AUD_LP_M1/SAI4_MCLK_M2/HDMI_TX_CEC_M0/I2C7_SCL_M3/SPI4_CSN1_M0/UART11_TX_M2/PWM1_CH5_M1/GPIO4_C0_d", electrical_type: "io", group: "Audio and display mux", source_page: 64, part_id: 6, side: "right"}
+    - {designator: "G8", name: "SAI0_SDO0_M1/DP_HPDIN_M1/UART10_RX_M2/I3C0_SDA_PU_M0/GPIO0_C5_d", electrical_type: "io", group: "Audio and display mux", source_page: 70, part_id: 6, side: "right"}
+    - {designator: "H2", name: "PDM0_CLK1_M0/HDMI_TX_CEC_M1/SPI0_CSN1_M0/PWM0_CH1_M0/GPIO0_C3_d", electrical_type: "io", group: "Audio and display mux", source_page: 71, part_id: 6, side: "right"}
+    - {designator: "H13", name: "REF_CLK0_OUT/AUPLL_CLK_IN_M0/GPIO0_A0_d", electrical_type: "io", group: "Clock, PWM and GPIO", source_page: 73, part_id: 6, side: "right"}
+    - {designator: "G1", name: "GND48", electrical_type: "ground", group: "Ground", source_page: 68, part_id: 6, side: "right"}
+    - {designator: "G10", name: "GND49", electrical_type: "ground", group: "Ground", source_page: 70, part_id: 6, side: "right"}
+    - {designator: "G14", name: "GND50", electrical_type: "ground", group: "Ground", source_page: 70, part_id: 6, side: "right"}
+    - {designator: "G19", name: "GND51", electrical_type: "ground", group: "Ground", source_page: 71, part_id: 6, side: "right"}
+    - {designator: "H1", name: "GND52", electrical_type: "ground", group: "Ground", source_page: 71, part_id: 6, side: "right"}
+    - {designator: "H10", name: "GND53", electrical_type: "ground", group: "Ground", source_page: 72, part_id: 6, side: "right"}
+    - {designator: "H14", name: "GND54", electrical_type: "ground", group: "Ground", source_page: 73, part_id: 6, side: "right"}
+    - {designator: "H18", name: "GND55", electrical_type: "ground", group: "Ground", source_page: 73, part_id: 6, side: "right"}
+package:
+  footprint_name: SOM_300P_4050X4050_INDUSTIO_D8E64C
+  family: custom
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: PCB top-view orientation
+    page: 10
+    table_or_figure: "§3.1 PCB top view"
+    note: Pin 1 triangle at the upper end of the left edge.
+  polarity_mark_required: true
+  mounting_plane_z_mm: 0.0
+  dimensions:
+    body_length: {nom: 40.50}
+    body_width: {nom: 40.50}
+    body_height: {nom: 3.00}
+    standoff: {nom: 0.0}
+    pin_count: 300
+    physical_terminals:
+      # Module metallization, in PCB top-view coordinates.
+      "1": {x_mm: -19.625, y_mm: 18.5, width_mm: 1.25, height_mm: 0.55}
+      "2": {x_mm: -19.625, y_mm: 17.5, width_mm: 1.25, height_mm: 0.55}
+      "3": {x_mm: -19.625, y_mm: 16.5, width_mm: 1.25, height_mm: 0.55}
+      "4": {x_mm: -19.625, y_mm: 15.5, width_mm: 1.25, height_mm: 0.55}
+      "5": {x_mm: -19.625, y_mm: 14.5, width_mm: 1.25, height_mm: 0.55}
+      "6": {x_mm: -19.625, y_mm: 13.5, width_mm: 1.25, height_mm: 0.55}
+      "7": {x_mm: -19.625, y_mm: 12.5, width_mm: 1.25, height_mm: 0.55}
+      "8": {x_mm: -19.625, y_mm: 11.5, width_mm: 1.25, height_mm: 0.55}
+      "9": {x_mm: -19.625, y_mm: 10.5, width_mm: 1.25, height_mm: 0.55}
+      "10": {x_mm: -19.625, y_mm: 9.5, width_mm: 1.25, height_mm: 0.55}
+      "11": {x_mm: -19.625, y_mm: 8.5, width_mm: 1.25, height_mm: 0.55}
+      "12": {x_mm: -19.625, y_mm: 7.5, width_mm: 1.25, height_mm: 0.55}
+      "13": {x_mm: -19.625, y_mm: 6.5, width_mm: 1.25, height_mm: 0.55}
+      "14": {x_mm: -19.625, y_mm: 5.5, width_mm: 1.25, height_mm: 0.55}
+      "15": {x_mm: -19.625, y_mm: 4.5, width_mm: 1.25, height_mm: 0.55}
+      "16": {x_mm: -19.625, y_mm: 3.5, width_mm: 1.25, height_mm: 0.55}
+      "17": {x_mm: -19.625, y_mm: 2.5, width_mm: 1.25, height_mm: 0.55}
+      "18": {x_mm: -19.625, y_mm: 1.5, width_mm: 1.25, height_mm: 0.55}
+      "19": {x_mm: -19.625, y_mm: 0.5, width_mm: 1.25, height_mm: 0.55}
+      "20": {x_mm: -19.625, y_mm: -0.5, width_mm: 1.25, height_mm: 0.55}
+      "21": {x_mm: -19.625, y_mm: -1.5, width_mm: 1.25, height_mm: 0.55}
+      "22": {x_mm: -19.625, y_mm: -2.5, width_mm: 1.25, height_mm: 0.55}
+      "23": {x_mm: -19.625, y_mm: -3.5, width_mm: 1.25, height_mm: 0.55}
+      "24": {x_mm: -19.625, y_mm: -4.5, width_mm: 1.25, height_mm: 0.55}
+      "25": {x_mm: -19.625, y_mm: -5.5, width_mm: 1.25, height_mm: 0.55}
+      "26": {x_mm: -19.625, y_mm: -6.5, width_mm: 1.25, height_mm: 0.55}
+      "27": {x_mm: -19.625, y_mm: -7.5, width_mm: 1.25, height_mm: 0.55}
+      "28": {x_mm: -19.625, y_mm: -8.5, width_mm: 1.25, height_mm: 0.55}
+      "29": {x_mm: -19.625, y_mm: -9.5, width_mm: 1.25, height_mm: 0.55}
+      "30": {x_mm: -19.625, y_mm: -10.5, width_mm: 1.25, height_mm: 0.55}
+      "31": {x_mm: -19.625, y_mm: -11.5, width_mm: 1.25, height_mm: 0.55}
+      "32": {x_mm: -19.625, y_mm: -12.5, width_mm: 1.25, height_mm: 0.55}
+      "33": {x_mm: -19.625, y_mm: -13.5, width_mm: 1.25, height_mm: 0.55}
+      "34": {x_mm: -19.625, y_mm: -14.5, width_mm: 1.25, height_mm: 0.55}
+      "35": {x_mm: -19.625, y_mm: -15.5, width_mm: 1.25, height_mm: 0.55}
+      "36": {x_mm: -19.625, y_mm: -16.5, width_mm: 1.25, height_mm: 0.55}
+      "37": {x_mm: -19.625, y_mm: -17.5, width_mm: 1.25, height_mm: 0.55}
+      "38": {x_mm: -19.625, y_mm: -18.5, width_mm: 1.25, height_mm: 0.55}
+      "39": {x_mm: -18.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "40": {x_mm: -17.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "41": {x_mm: -16.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "42": {x_mm: -15.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "43": {x_mm: -14.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "44": {x_mm: -13.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "45": {x_mm: -12.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "46": {x_mm: -11.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "47": {x_mm: -10.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "48": {x_mm: -9.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "49": {x_mm: -8.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "50": {x_mm: -7.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "51": {x_mm: -6.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "52": {x_mm: -5.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "53": {x_mm: -4.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "54": {x_mm: -3.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "55": {x_mm: -2.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "56": {x_mm: -1.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "57": {x_mm: -0.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "58": {x_mm: 0.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "59": {x_mm: 1.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "60": {x_mm: 2.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "61": {x_mm: 3.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "62": {x_mm: 4.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "63": {x_mm: 5.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "64": {x_mm: 6.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "65": {x_mm: 7.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "66": {x_mm: 8.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "67": {x_mm: 9.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "68": {x_mm: 10.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "69": {x_mm: 11.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "70": {x_mm: 12.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "71": {x_mm: 13.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "72": {x_mm: 14.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "73": {x_mm: 15.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "74": {x_mm: 16.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "75": {x_mm: 17.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "76": {x_mm: 18.5, y_mm: -19.625, width_mm: 0.55, height_mm: 1.25}
+      "77": {x_mm: 19.625, y_mm: -18.5, width_mm: 1.25, height_mm: 0.55}
+      "78": {x_mm: 19.625, y_mm: -17.5, width_mm: 1.25, height_mm: 0.55}
+      "79": {x_mm: 19.625, y_mm: -16.5, width_mm: 1.25, height_mm: 0.55}
+      "80": {x_mm: 19.625, y_mm: -15.5, width_mm: 1.25, height_mm: 0.55}
+      "81": {x_mm: 19.625, y_mm: -14.5, width_mm: 1.25, height_mm: 0.55}
+      "82": {x_mm: 19.625, y_mm: -13.5, width_mm: 1.25, height_mm: 0.55}
+      "83": {x_mm: 19.625, y_mm: -12.5, width_mm: 1.25, height_mm: 0.55}
+      "84": {x_mm: 19.625, y_mm: -11.5, width_mm: 1.25, height_mm: 0.55}
+      "85": {x_mm: 19.625, y_mm: -10.5, width_mm: 1.25, height_mm: 0.55}
+      "86": {x_mm: 19.625, y_mm: -9.5, width_mm: 1.25, height_mm: 0.55}
+      "87": {x_mm: 19.625, y_mm: -8.5, width_mm: 1.25, height_mm: 0.55}
+      "88": {x_mm: 19.625, y_mm: -7.5, width_mm: 1.25, height_mm: 0.55}
+      "89": {x_mm: 19.625, y_mm: -6.5, width_mm: 1.25, height_mm: 0.55}
+      "90": {x_mm: 19.625, y_mm: -5.5, width_mm: 1.25, height_mm: 0.55}
+      "91": {x_mm: 19.625, y_mm: -4.5, width_mm: 1.25, height_mm: 0.55}
+      "92": {x_mm: 19.625, y_mm: -3.5, width_mm: 1.25, height_mm: 0.55}
+      "93": {x_mm: 19.625, y_mm: -2.5, width_mm: 1.25, height_mm: 0.55}
+      "94": {x_mm: 19.625, y_mm: -1.5, width_mm: 1.25, height_mm: 0.55}
+      "95": {x_mm: 19.625, y_mm: -0.5, width_mm: 1.25, height_mm: 0.55}
+      "96": {x_mm: 19.625, y_mm: 0.5, width_mm: 1.25, height_mm: 0.55}
+      "97": {x_mm: 19.625, y_mm: 1.5, width_mm: 1.25, height_mm: 0.55}
+      "98": {x_mm: 19.625, y_mm: 2.5, width_mm: 1.25, height_mm: 0.55}
+      "99": {x_mm: 19.625, y_mm: 3.5, width_mm: 1.25, height_mm: 0.55}
+      "100": {x_mm: 19.625, y_mm: 4.5, width_mm: 1.25, height_mm: 0.55}
+      "101": {x_mm: 19.625, y_mm: 5.5, width_mm: 1.25, height_mm: 0.55}
+      "102": {x_mm: 19.625, y_mm: 6.5, width_mm: 1.25, height_mm: 0.55}
+      "103": {x_mm: 19.625, y_mm: 7.5, width_mm: 1.25, height_mm: 0.55}
+      "104": {x_mm: 19.625, y_mm: 8.5, width_mm: 1.25, height_mm: 0.55}
+      "105": {x_mm: 19.625, y_mm: 9.5, width_mm: 1.25, height_mm: 0.55}
+      "106": {x_mm: 19.625, y_mm: 10.5, width_mm: 1.25, height_mm: 0.55}
+      "107": {x_mm: 19.625, y_mm: 11.5, width_mm: 1.25, height_mm: 0.55}
+      "108": {x_mm: 19.625, y_mm: 12.5, width_mm: 1.25, height_mm: 0.55}
+      "109": {x_mm: 19.625, y_mm: 13.5, width_mm: 1.25, height_mm: 0.55}
+      "110": {x_mm: 19.625, y_mm: 14.5, width_mm: 1.25, height_mm: 0.55}
+      "111": {x_mm: 19.625, y_mm: 15.5, width_mm: 1.25, height_mm: 0.55}
+      "112": {x_mm: 19.625, y_mm: 16.5, width_mm: 1.25, height_mm: 0.55}
+      "113": {x_mm: 19.625, y_mm: 17.5, width_mm: 1.25, height_mm: 0.55}
+      "114": {x_mm: 19.625, y_mm: 18.5, width_mm: 1.25, height_mm: 0.55}
+      "115": {x_mm: 18.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "116": {x_mm: 17.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "117": {x_mm: 16.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "118": {x_mm: 15.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "119": {x_mm: 14.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "120": {x_mm: 13.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "121": {x_mm: 12.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "122": {x_mm: 11.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "123": {x_mm: 10.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "124": {x_mm: 9.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "125": {x_mm: 8.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "126": {x_mm: 7.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "127": {x_mm: 6.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "128": {x_mm: 5.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "129": {x_mm: 4.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "130": {x_mm: 3.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "131": {x_mm: 2.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "132": {x_mm: 1.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "133": {x_mm: 0.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "134": {x_mm: -0.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "135": {x_mm: -1.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "136": {x_mm: -2.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "137": {x_mm: -3.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "138": {x_mm: -4.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "139": {x_mm: -5.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "140": {x_mm: -6.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "141": {x_mm: -7.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "142": {x_mm: -8.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "143": {x_mm: -9.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "144": {x_mm: -10.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "145": {x_mm: -11.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "146": {x_mm: -12.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "147": {x_mm: -13.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "148": {x_mm: -14.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "149": {x_mm: -15.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "150": {x_mm: -16.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "151": {x_mm: -17.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "152": {x_mm: -18.5, y_mm: 19.625, width_mm: 0.55, height_mm: 1.25}
+      "A1": {x_mm: -17.7, y_mm: 14.4, width_mm: 1.0, height_mm: 0.8}
+      "A2": {x_mm: -17.7, y_mm: 12.8, width_mm: 1.0, height_mm: 0.8}
+      "A3": {x_mm: -17.7, y_mm: 11.2, width_mm: 1.0, height_mm: 0.8}
+      "A4": {x_mm: -17.7, y_mm: 9.6, width_mm: 1.0, height_mm: 0.8}
+      "A5": {x_mm: -17.7, y_mm: 8.0, width_mm: 1.0, height_mm: 0.8}
+      "A6": {x_mm: -17.7, y_mm: 6.4, width_mm: 1.0, height_mm: 0.8}
+      "A7": {x_mm: -17.7, y_mm: 4.8, width_mm: 1.0, height_mm: 0.8}
+      "A8": {x_mm: -17.7, y_mm: 3.2, width_mm: 1.0, height_mm: 0.8}
+      "A9": {x_mm: -17.7, y_mm: 1.6, width_mm: 1.0, height_mm: 0.8}
+      "A10": {x_mm: -17.7, y_mm: 0.0, width_mm: 1.0, height_mm: 0.8}
+      "A11": {x_mm: -17.7, y_mm: -1.6, width_mm: 1.0, height_mm: 0.8}
+      "A12": {x_mm: -17.7, y_mm: -3.2, width_mm: 1.0, height_mm: 0.8}
+      "A13": {x_mm: -17.7, y_mm: -4.8, width_mm: 1.0, height_mm: 0.8}
+      "A14": {x_mm: -17.7, y_mm: -6.4, width_mm: 1.0, height_mm: 0.8}
+      "A15": {x_mm: -17.7, y_mm: -8.0, width_mm: 1.0, height_mm: 0.8}
+      "A16": {x_mm: -17.7, y_mm: -9.6, width_mm: 1.0, height_mm: 0.8}
+      "A17": {x_mm: -17.7, y_mm: -11.2, width_mm: 1.0, height_mm: 0.8}
+      "A18": {x_mm: -17.7, y_mm: -12.8, width_mm: 1.0, height_mm: 0.8}
+      "A19": {x_mm: -17.7, y_mm: -14.4, width_mm: 1.0, height_mm: 0.8}
+      "B1": {x_mm: -15.7, y_mm: 13.6, width_mm: 1.0, height_mm: 0.8}
+      "B2": {x_mm: -15.7, y_mm: 12.0, width_mm: 1.0, height_mm: 0.8}
+      "B3": {x_mm: -15.7, y_mm: 10.4, width_mm: 1.0, height_mm: 0.8}
+      "B4": {x_mm: -15.7, y_mm: 8.8, width_mm: 1.0, height_mm: 0.8}
+      "B5": {x_mm: -15.7, y_mm: 7.2, width_mm: 1.0, height_mm: 0.8}
+      "B6": {x_mm: -15.7, y_mm: 5.6, width_mm: 1.0, height_mm: 0.8}
+      "B7": {x_mm: -15.7, y_mm: 4.0, width_mm: 1.0, height_mm: 0.8}
+      "B8": {x_mm: -15.7, y_mm: 2.4, width_mm: 1.0, height_mm: 0.8}
+      "B9": {x_mm: -15.7, y_mm: 0.8, width_mm: 1.0, height_mm: 0.8}
+      "B10": {x_mm: -15.7, y_mm: -0.8, width_mm: 1.0, height_mm: 0.8}
+      "B11": {x_mm: -15.7, y_mm: -2.4, width_mm: 1.0, height_mm: 0.8}
+      "B12": {x_mm: -15.7, y_mm: -4.0, width_mm: 1.0, height_mm: 0.8}
+      "B13": {x_mm: -15.7, y_mm: -5.6, width_mm: 1.0, height_mm: 0.8}
+      "B14": {x_mm: -15.7, y_mm: -7.2, width_mm: 1.0, height_mm: 0.8}
+      "B15": {x_mm: -15.7, y_mm: -8.8, width_mm: 1.0, height_mm: 0.8}
+      "B16": {x_mm: -15.7, y_mm: -10.4, width_mm: 1.0, height_mm: 0.8}
+      "B17": {x_mm: -15.7, y_mm: -12.0, width_mm: 1.0, height_mm: 0.8}
+      "B18": {x_mm: -15.7, y_mm: -13.6, width_mm: 1.0, height_mm: 0.8}
+      "C1": {x_mm: -14.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C2": {x_mm: -12.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C3": {x_mm: -11.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C4": {x_mm: -9.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C5": {x_mm: -8.0, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C6": {x_mm: -6.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C7": {x_mm: -4.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C8": {x_mm: -3.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C9": {x_mm: -1.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C10": {x_mm: -0.0, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C11": {x_mm: 1.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C12": {x_mm: 3.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C13": {x_mm: 4.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C14": {x_mm: 6.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C15": {x_mm: 8.0, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C16": {x_mm: 9.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C17": {x_mm: 11.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C18": {x_mm: 12.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "C19": {x_mm: 14.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0}
+      "D1": {x_mm: -13.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D2": {x_mm: -12.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D3": {x_mm: -10.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D4": {x_mm: -8.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D5": {x_mm: -7.2, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D6": {x_mm: -5.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D7": {x_mm: -4.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D8": {x_mm: -2.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D9": {x_mm: -0.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D10": {x_mm: 0.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D11": {x_mm: 2.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D12": {x_mm: 4.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D13": {x_mm: 5.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D14": {x_mm: 7.2, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D15": {x_mm: 8.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D16": {x_mm: 10.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D17": {x_mm: 12.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "D18": {x_mm: 13.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0}
+      "E1": {x_mm: 17.7, y_mm: -14.4, width_mm: 1.0, height_mm: 0.8}
+      "E2": {x_mm: 17.7, y_mm: -12.8, width_mm: 1.0, height_mm: 0.8}
+      "E3": {x_mm: 17.7, y_mm: -11.2, width_mm: 1.0, height_mm: 0.8}
+      "E4": {x_mm: 17.7, y_mm: -9.6, width_mm: 1.0, height_mm: 0.8}
+      "E5": {x_mm: 17.7, y_mm: -8.0, width_mm: 1.0, height_mm: 0.8}
+      "E6": {x_mm: 17.7, y_mm: -6.4, width_mm: 1.0, height_mm: 0.8}
+      "E7": {x_mm: 17.7, y_mm: -4.8, width_mm: 1.0, height_mm: 0.8}
+      "E8": {x_mm: 17.7, y_mm: -3.2, width_mm: 1.0, height_mm: 0.8}
+      "E9": {x_mm: 17.7, y_mm: -1.6, width_mm: 1.0, height_mm: 0.8}
+      "E10": {x_mm: 17.7, y_mm: -0.0, width_mm: 1.0, height_mm: 0.8}
+      "E11": {x_mm: 17.7, y_mm: 1.6, width_mm: 1.0, height_mm: 0.8}
+      "E12": {x_mm: 17.7, y_mm: 3.2, width_mm: 1.0, height_mm: 0.8}
+      "E13": {x_mm: 17.7, y_mm: 4.8, width_mm: 1.0, height_mm: 0.8}
+      "E14": {x_mm: 17.7, y_mm: 6.4, width_mm: 1.0, height_mm: 0.8}
+      "E15": {x_mm: 17.7, y_mm: 8.0, width_mm: 1.0, height_mm: 0.8}
+      "E16": {x_mm: 17.7, y_mm: 9.6, width_mm: 1.0, height_mm: 0.8}
+      "E17": {x_mm: 17.7, y_mm: 11.2, width_mm: 1.0, height_mm: 0.8}
+      "E18": {x_mm: 17.7, y_mm: 12.8, width_mm: 1.0, height_mm: 0.8}
+      "E19": {x_mm: 17.7, y_mm: 14.4, width_mm: 1.0, height_mm: 0.8}
+      "F1": {x_mm: 15.7, y_mm: -13.6, width_mm: 1.0, height_mm: 0.8}
+      "F2": {x_mm: 15.7, y_mm: -12.0, width_mm: 1.0, height_mm: 0.8}
+      "F3": {x_mm: 15.7, y_mm: -10.4, width_mm: 1.0, height_mm: 0.8}
+      "F4": {x_mm: 15.7, y_mm: -8.8, width_mm: 1.0, height_mm: 0.8}
+      "F5": {x_mm: 15.7, y_mm: -7.2, width_mm: 1.0, height_mm: 0.8}
+      "F6": {x_mm: 15.7, y_mm: -5.6, width_mm: 1.0, height_mm: 0.8}
+      "F7": {x_mm: 15.7, y_mm: -4.0, width_mm: 1.0, height_mm: 0.8}
+      "F8": {x_mm: 15.7, y_mm: -2.4, width_mm: 1.0, height_mm: 0.8}
+      "F9": {x_mm: 15.7, y_mm: -0.8, width_mm: 1.0, height_mm: 0.8}
+      "F10": {x_mm: 15.7, y_mm: 0.8, width_mm: 1.0, height_mm: 0.8}
+      "F11": {x_mm: 15.7, y_mm: 2.4, width_mm: 1.0, height_mm: 0.8}
+      "F12": {x_mm: 15.7, y_mm: 4.0, width_mm: 1.0, height_mm: 0.8}
+      "F13": {x_mm: 15.7, y_mm: 5.6, width_mm: 1.0, height_mm: 0.8}
+      "F14": {x_mm: 15.7, y_mm: 7.2, width_mm: 1.0, height_mm: 0.8}
+      "F15": {x_mm: 15.7, y_mm: 8.8, width_mm: 1.0, height_mm: 0.8}
+      "F16": {x_mm: 15.7, y_mm: 10.4, width_mm: 1.0, height_mm: 0.8}
+      "F17": {x_mm: 15.7, y_mm: 12.0, width_mm: 1.0, height_mm: 0.8}
+      "F18": {x_mm: 15.7, y_mm: 13.6, width_mm: 1.0, height_mm: 0.8}
+      "G1": {x_mm: 14.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G2": {x_mm: 12.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G3": {x_mm: 11.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G4": {x_mm: 9.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G5": {x_mm: 8.0, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G6": {x_mm: 6.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G7": {x_mm: 4.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G8": {x_mm: 3.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G9": {x_mm: 1.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G10": {x_mm: 0.0, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G11": {x_mm: -1.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G12": {x_mm: -3.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G13": {x_mm: -4.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G14": {x_mm: -6.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G15": {x_mm: -8.0, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G16": {x_mm: -9.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G17": {x_mm: -11.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G18": {x_mm: -12.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "G19": {x_mm: -14.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0}
+      "H1": {x_mm: 13.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H2": {x_mm: 12.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H3": {x_mm: 10.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H4": {x_mm: 8.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H5": {x_mm: 7.2, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H6": {x_mm: 5.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H7": {x_mm: 4.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H8": {x_mm: 2.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H9": {x_mm: 0.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H10": {x_mm: -0.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H11": {x_mm: -2.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H12": {x_mm: -4.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H13": {x_mm: -5.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H14": {x_mm: -7.2, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H15": {x_mm: -8.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H16": {x_mm: -10.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H17": {x_mm: -12.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+      "H18": {x_mm: -13.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 11
+    pads:
+      # Carrier-board copper, in PCB top-view coordinates.
+      - {designator: "1", x_mm: -19.8, y_mm: 18.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "2", x_mm: -19.8, y_mm: 17.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "3", x_mm: -19.8, y_mm: 16.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "4", x_mm: -19.8, y_mm: 15.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "5", x_mm: -19.8, y_mm: 14.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "6", x_mm: -19.8, y_mm: 13.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "7", x_mm: -19.8, y_mm: 12.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "8", x_mm: -19.8, y_mm: 11.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "9", x_mm: -19.8, y_mm: 10.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "10", x_mm: -19.8, y_mm: 9.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "11", x_mm: -19.8, y_mm: 8.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "12", x_mm: -19.8, y_mm: 7.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "13", x_mm: -19.8, y_mm: 6.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "14", x_mm: -19.8, y_mm: 5.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "15", x_mm: -19.8, y_mm: 4.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "16", x_mm: -19.8, y_mm: 3.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "17", x_mm: -19.8, y_mm: 2.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "18", x_mm: -19.8, y_mm: 1.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "19", x_mm: -19.8, y_mm: 0.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "20", x_mm: -19.8, y_mm: -0.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "21", x_mm: -19.8, y_mm: -1.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "22", x_mm: -19.8, y_mm: -2.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "23", x_mm: -19.8, y_mm: -3.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "24", x_mm: -19.8, y_mm: -4.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "25", x_mm: -19.8, y_mm: -5.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "26", x_mm: -19.8, y_mm: -6.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "27", x_mm: -19.8, y_mm: -7.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "28", x_mm: -19.8, y_mm: -8.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "29", x_mm: -19.8, y_mm: -9.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "30", x_mm: -19.8, y_mm: -10.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "31", x_mm: -19.8, y_mm: -11.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "32", x_mm: -19.8, y_mm: -12.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "33", x_mm: -19.8, y_mm: -13.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "34", x_mm: -19.8, y_mm: -14.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "35", x_mm: -19.8, y_mm: -15.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "36", x_mm: -19.8, y_mm: -16.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "37", x_mm: -19.8, y_mm: -17.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "38", x_mm: -19.8, y_mm: -18.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "39", x_mm: -18.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "40", x_mm: -17.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "41", x_mm: -16.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "42", x_mm: -15.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "43", x_mm: -14.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "44", x_mm: -13.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "45", x_mm: -12.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "46", x_mm: -11.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "47", x_mm: -10.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "48", x_mm: -9.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "49", x_mm: -8.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "50", x_mm: -7.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "51", x_mm: -6.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "52", x_mm: -5.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "53", x_mm: -4.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "54", x_mm: -3.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "55", x_mm: -2.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "56", x_mm: -1.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "57", x_mm: -0.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "58", x_mm: 0.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "59", x_mm: 1.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "60", x_mm: 2.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "61", x_mm: 3.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "62", x_mm: 4.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "63", x_mm: 5.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "64", x_mm: 6.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "65", x_mm: 7.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "66", x_mm: 8.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "67", x_mm: 9.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "68", x_mm: 10.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "69", x_mm: 11.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "70", x_mm: 12.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "71", x_mm: 13.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "72", x_mm: 14.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "73", x_mm: 15.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "74", x_mm: 16.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "75", x_mm: 17.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "76", x_mm: 18.5, y_mm: -19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "77", x_mm: 19.8, y_mm: -18.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "78", x_mm: 19.8, y_mm: -17.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "79", x_mm: 19.8, y_mm: -16.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "80", x_mm: 19.8, y_mm: -15.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "81", x_mm: 19.8, y_mm: -14.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "82", x_mm: 19.8, y_mm: -13.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "83", x_mm: 19.8, y_mm: -12.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "84", x_mm: 19.8, y_mm: -11.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "85", x_mm: 19.8, y_mm: -10.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "86", x_mm: 19.8, y_mm: -9.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "87", x_mm: 19.8, y_mm: -8.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "88", x_mm: 19.8, y_mm: -7.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "89", x_mm: 19.8, y_mm: -6.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "90", x_mm: 19.8, y_mm: -5.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "91", x_mm: 19.8, y_mm: -4.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "92", x_mm: 19.8, y_mm: -3.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "93", x_mm: 19.8, y_mm: -2.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "94", x_mm: 19.8, y_mm: -1.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "95", x_mm: 19.8, y_mm: -0.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "96", x_mm: 19.8, y_mm: 0.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "97", x_mm: 19.8, y_mm: 1.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "98", x_mm: 19.8, y_mm: 2.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "99", x_mm: 19.8, y_mm: 3.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "100", x_mm: 19.8, y_mm: 4.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "101", x_mm: 19.8, y_mm: 5.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "102", x_mm: 19.8, y_mm: 6.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "103", x_mm: 19.8, y_mm: 7.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "104", x_mm: 19.8, y_mm: 8.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "105", x_mm: 19.8, y_mm: 9.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "106", x_mm: 19.8, y_mm: 10.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "107", x_mm: 19.8, y_mm: 11.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "108", x_mm: 19.8, y_mm: 12.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "109", x_mm: 19.8, y_mm: 13.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "110", x_mm: 19.8, y_mm: 14.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "111", x_mm: 19.8, y_mm: 15.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "112", x_mm: 19.8, y_mm: 16.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "113", x_mm: 19.8, y_mm: 17.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "114", x_mm: 19.8, y_mm: 18.5, width_mm: 1.9, height_mm: 0.65, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "115", x_mm: 18.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "116", x_mm: 17.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "117", x_mm: 16.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "118", x_mm: 15.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "119", x_mm: 14.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "120", x_mm: 13.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "121", x_mm: 12.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "122", x_mm: 11.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "123", x_mm: 10.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "124", x_mm: 9.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "125", x_mm: 8.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "126", x_mm: 7.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "127", x_mm: 6.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "128", x_mm: 5.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "129", x_mm: 4.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "130", x_mm: 3.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "131", x_mm: 2.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "132", x_mm: 1.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "133", x_mm: 0.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "134", x_mm: -0.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "135", x_mm: -1.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "136", x_mm: -2.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "137", x_mm: -3.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "138", x_mm: -4.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "139", x_mm: -5.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "140", x_mm: -6.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "141", x_mm: -7.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "142", x_mm: -8.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "143", x_mm: -9.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "144", x_mm: -10.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "145", x_mm: -11.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "146", x_mm: -12.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "147", x_mm: -13.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "148", x_mm: -14.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "149", x_mm: -15.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "150", x_mm: -16.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "151", x_mm: -17.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "152", x_mm: -18.5, y_mm: 19.8, width_mm: 0.65, height_mm: 1.9, shape: "rounded_rect", solder_mask_expansion_mm: 0.045, paste_mask_expansion_mm: 0.0, corner_radius_pct: 50}
+      - {designator: "A1", x_mm: -17.7, y_mm: 14.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A2", x_mm: -17.7, y_mm: 12.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A3", x_mm: -17.7, y_mm: 11.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A4", x_mm: -17.7, y_mm: 9.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A5", x_mm: -17.7, y_mm: 8.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A6", x_mm: -17.7, y_mm: 6.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A7", x_mm: -17.7, y_mm: 4.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A8", x_mm: -17.7, y_mm: 3.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A9", x_mm: -17.7, y_mm: 1.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A10", x_mm: -17.7, y_mm: 0.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A11", x_mm: -17.7, y_mm: -1.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A12", x_mm: -17.7, y_mm: -3.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A13", x_mm: -17.7, y_mm: -4.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A14", x_mm: -17.7, y_mm: -6.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A15", x_mm: -17.7, y_mm: -8.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A16", x_mm: -17.7, y_mm: -9.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A17", x_mm: -17.7, y_mm: -11.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A18", x_mm: -17.7, y_mm: -12.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "A19", x_mm: -17.7, y_mm: -14.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B1", x_mm: -15.7, y_mm: 13.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B2", x_mm: -15.7, y_mm: 12.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B3", x_mm: -15.7, y_mm: 10.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B4", x_mm: -15.7, y_mm: 8.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B5", x_mm: -15.7, y_mm: 7.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B6", x_mm: -15.7, y_mm: 5.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B7", x_mm: -15.7, y_mm: 4.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B8", x_mm: -15.7, y_mm: 2.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B9", x_mm: -15.7, y_mm: 0.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B10", x_mm: -15.7, y_mm: -0.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B11", x_mm: -15.7, y_mm: -2.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B12", x_mm: -15.7, y_mm: -4.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B13", x_mm: -15.7, y_mm: -5.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B14", x_mm: -15.7, y_mm: -7.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B15", x_mm: -15.7, y_mm: -8.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B16", x_mm: -15.7, y_mm: -10.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B17", x_mm: -15.7, y_mm: -12.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "B18", x_mm: -15.7, y_mm: -13.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C1", x_mm: -14.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C2", x_mm: -12.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C3", x_mm: -11.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C4", x_mm: -9.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C5", x_mm: -8.0, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C6", x_mm: -6.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C7", x_mm: -4.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C8", x_mm: -3.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C9", x_mm: -1.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C10", x_mm: -0.0, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C11", x_mm: 1.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C12", x_mm: 3.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C13", x_mm: 4.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C14", x_mm: 6.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C15", x_mm: 8.0, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C16", x_mm: 9.6, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C17", x_mm: 11.2, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C18", x_mm: 12.8, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "C19", x_mm: 14.4, y_mm: -17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D1", x_mm: -13.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D2", x_mm: -12.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D3", x_mm: -10.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D4", x_mm: -8.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D5", x_mm: -7.2, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D6", x_mm: -5.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D7", x_mm: -4.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D8", x_mm: -2.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D9", x_mm: -0.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D10", x_mm: 0.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D11", x_mm: 2.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D12", x_mm: 4.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D13", x_mm: 5.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D14", x_mm: 7.2, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D15", x_mm: 8.8, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D16", x_mm: 10.4, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D17", x_mm: 12.0, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "D18", x_mm: 13.6, y_mm: -15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E1", x_mm: 17.7, y_mm: -14.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E2", x_mm: 17.7, y_mm: -12.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E3", x_mm: 17.7, y_mm: -11.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E4", x_mm: 17.7, y_mm: -9.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E5", x_mm: 17.7, y_mm: -8.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E6", x_mm: 17.7, y_mm: -6.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E7", x_mm: 17.7, y_mm: -4.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E8", x_mm: 17.7, y_mm: -3.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E9", x_mm: 17.7, y_mm: -1.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E10", x_mm: 17.7, y_mm: -0.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E11", x_mm: 17.7, y_mm: 1.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E12", x_mm: 17.7, y_mm: 3.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E13", x_mm: 17.7, y_mm: 4.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E14", x_mm: 17.7, y_mm: 6.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E15", x_mm: 17.7, y_mm: 8.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E16", x_mm: 17.7, y_mm: 9.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E17", x_mm: 17.7, y_mm: 11.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E18", x_mm: 17.7, y_mm: 12.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "E19", x_mm: 17.7, y_mm: 14.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F1", x_mm: 15.7, y_mm: -13.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F2", x_mm: 15.7, y_mm: -12.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F3", x_mm: 15.7, y_mm: -10.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F4", x_mm: 15.7, y_mm: -8.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F5", x_mm: 15.7, y_mm: -7.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F6", x_mm: 15.7, y_mm: -5.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F7", x_mm: 15.7, y_mm: -4.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F8", x_mm: 15.7, y_mm: -2.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F9", x_mm: 15.7, y_mm: -0.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F10", x_mm: 15.7, y_mm: 0.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F11", x_mm: 15.7, y_mm: 2.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F12", x_mm: 15.7, y_mm: 4.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F13", x_mm: 15.7, y_mm: 5.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F14", x_mm: 15.7, y_mm: 7.2, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F15", x_mm: 15.7, y_mm: 8.8, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F16", x_mm: 15.7, y_mm: 10.4, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F17", x_mm: 15.7, y_mm: 12.0, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "F18", x_mm: 15.7, y_mm: 13.6, width_mm: 1.0, height_mm: 0.8, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G1", x_mm: 14.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G2", x_mm: 12.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G3", x_mm: 11.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G4", x_mm: 9.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G5", x_mm: 8.0, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G6", x_mm: 6.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G7", x_mm: 4.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G8", x_mm: 3.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G9", x_mm: 1.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G10", x_mm: 0.0, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G11", x_mm: -1.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G12", x_mm: -3.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G13", x_mm: -4.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G14", x_mm: -6.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G15", x_mm: -8.0, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G16", x_mm: -9.6, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G17", x_mm: -11.2, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G18", x_mm: -12.8, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "G19", x_mm: -14.4, y_mm: 17.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H1", x_mm: 13.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H2", x_mm: 12.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H3", x_mm: 10.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H4", x_mm: 8.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H5", x_mm: 7.2, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H6", x_mm: 5.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H7", x_mm: 4.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H8", x_mm: 2.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H9", x_mm: 0.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H10", x_mm: -0.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H11", x_mm: -2.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H12", x_mm: -4.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H13", x_mm: -5.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H14", x_mm: -7.2, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H15", x_mm: -8.8, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H16", x_mm: -10.4, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H17", x_mm: -12.0, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+      - {designator: "H18", x_mm: -13.6, y_mm: 15.7, width_mm: 0.8, height_mm: 1.0, shape: "rect", solder_mask_expansion_mm: 0.05, paste_mask_expansion_mm: -0.0228}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color: [0.075, 0.135, 0.115]
+    lead_color: [0.82, 0.64, 0.27]

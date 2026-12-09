@@ -1,0 +1,93 @@
+schema_version: 1
+part_id: TI_TPS7A2033PDQNR
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TPS7A2033PDQNR
+  description: 3.3 V, 300 mA low-noise LDO regulator with active discharge
+  manufacturer: Texas Instruments
+  mpn: TPS7A2033PDQNR
+  datasheet_file: Datasheet/Power/TPS7A2033PDQNR_TI.pdf
+  datasheet_revision: SBVS338H
+  package_variant: DQN0004A
+sources:
+- item: Exact orderable code (P, DQN, R)
+  page: 45
+  table_or_figure: Package Option Addendum
+- item: Pin functions and exposed ground pad
+  page: 4
+  table_or_figure: Figure 4-3 and X2SON Pin Functions
+  note: Ground exposed pad 5.
+- item: Mechanical outline
+  page: 60
+  table_or_figure: DQN0004A Package Outline, 4215302/E
+  note: Use the 0.40 mm maximum height. The mechanical exposed pad is a rotated 0.48 mm square, and its Spec dimensions
+    are the XY projections.
+- item: Board land pattern basis
+  page: 61
+  table_or_figure: DQN0004A Example Board Layout, 4215302/E
+  note: The recommended polygons are adapted to primitives supported by the AD23 job. Use a round ground land and
+    rounded perimeter lands at X = ±0.418, Y = ±0.338 mm, with solder mask openings enabled.
+- item: Stencil design basis
+  page: 62
+  table_or_figure: DQN0004A Solder Paste Example, 4215302/E
+  note: Two explicit paste openings replace the single 88% example to meet the 50–70% project rule.
+symbol:
+  name: TI_TPS7A2033PDQNR
+  style: ic_box
+  pins:
+  - {designator: '1', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 4}
+  - {designator: '2', name: GND, electrical_type: power, side: bottom, group: return, source_page: 4}
+  - {designator: '3', name: EN, electrical_type: input, side: left, group: control, source_page: 4}
+  - {designator: '4', name: IN, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '5', name: EP, electrical_type: power, side: bottom, group: return, source_page: 4}
+package:
+  footprint_name: X2SON65P100X100X40_5_TPS7A2033PDQNR
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 top-left index
+    page: 60
+    table_or_figure: DQN0004A Package Outline (top view)
+  dimensions:
+    body_length: {min: 0.95, nom: 1.0, max: 1.05}
+    body_width: {min: 0.95, nom: 1.0, max: 1.05}
+    body_height: {nom: 0.4}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    lead_length: {min: 0.15, nom: 0.225, max: 0.3}
+    lead_width: {min: 0.15, nom: 0.215, max: 0.28}
+    lead_thickness: {nom: 0.11}
+    pitch: {nom: 0.65}
+    pin_count: 4
+    thermal_pad:
+      designator: '5'
+      length: &id001 {min: 0.537401, nom: 0.678823, max: 0.848528}
+      width: *id001
+      paste_coverage: 51.5
+      paste_grid:
+      - 2
+      - 1
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 61
+    pads:
+    - {designator: '1', x_mm: -0.418, y_mm: 0.338, width_mm: 0.24, height_mm: 0.18, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '2', x_mm: -0.418, y_mm: -0.338, width_mm: 0.24, height_mm: 0.18, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '3', x_mm: 0.418, y_mm: -0.338, width_mm: 0.24, height_mm: 0.18, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '4', x_mm: 0.418, y_mm: 0.338, width_mm: 0.24, height_mm: 0.18, shape: rounded_rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, corner_radius_pct: 100.0}
+    - {designator: '5', x_mm: 0, y_mm: 0, width_mm: 0.5, height_mm: 0.5, shape: round, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.0, paste_mask_enabled: false, paste_windows: [{x_mm: 0, y_mm: -0.105, width_mm: 0.325,
+          height_mm: 0.155}, {x_mm: 0, y_mm: 0.105, width_mm: 0.325, height_mm: 0.155}]}
+  model3d:
+    generator: cadquery_script

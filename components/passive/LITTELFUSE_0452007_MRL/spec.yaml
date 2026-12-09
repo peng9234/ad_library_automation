@@ -1,0 +1,78 @@
+schema_version: 1
+part_id: LITTELFUSE_0452007_MRL
+category: passive
+metadata:
+  designator_prefix: F
+  component_type: F:保险丝
+  parameter_detail: 7A 75V 慢断
+  comment: 0452007.MRL
+  description: NANO2 Slo-Blo 452 fuse, 7A, 75 V, gold-plated caps
+  manufacturer: Littelfuse
+  mpn: 0452007.MRL
+  datasheet_mpn_tokens: ['0452', '007.', 'M', 'R', 'L']
+  datasheet_file: Datasheet/Protection_ESD/0452-Series_Littelfuse.pdf
+  datasheet_revision: 11/23/16
+  datasheet_url: https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/452
+  package_variant: 452 Series
+sources:
+- item: Current and maximum voltage
+  page: 1
+  table_or_figure: Electrical Specifications by Item
+  note: Amp Code 007. gives 7A and 75 V maximum. The series is Slo-Blo.
+- item: Ordering and materials
+  page: 3
+  table_or_figure: Part Numbering System; Product Characteristics
+  note: Concatenate series 0452, Amp Code 007. from page 1, M (1000), R (tape and reel), and L (RoHS/HF, gold-plated
+    caps) to obtain 0452007.MRL. Body material is ceramic.
+- item: Mechanical package and recommended land pattern
+  page: 3
+  table_or_figure: Dimensions; Recommended pad layout
+  note: Overall package 6.10 ±0.20 mm in X and 2.69 ±0.25 mm in Y and Z. Nominal cap length is 1.45 mm. Use the
+    fully dimensioned 6.86 mm span and 2.95 mm inner gap, giving 1.955 mm length (printed as 1.96 mm) and 3.15 mm
+    Y. Land centers are ±2.4525 mm and physical cap contact centers are ±2.325 mm.
+- item: Lead designation and STEP construction
+  page: 3
+  table_or_figure: Dimensions; Product Marking
+  note: Nonpolar. Library pins 1 and 2 label the left and right ends. Cup wall, corner radii and printing depth
+    are engineering approximations.
+symbol:
+  name: LITTELFUSE_0452007_MRL
+  style: two_pin_passive
+  graphic_template: fuse
+  pins:
+  - {designator: '1', name: '1', electrical_type: passive, side: left, group: terminals, source_page: 3}
+  - {designator: '2', name: '2', electrical_type: passive, side: right, group: terminals, source_page: 3}
+package:
+  footprint_name: FUSE_2410_0452007_MRL
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  polarity_mark_required: false
+  family: custom
+  dimensions:
+    body_length: {min: 5.9, nom: 6.1, max: 6.3}
+    body_width: {min: 2.44, nom: 2.69, max: 2.94}
+    body_height: {min: 2.44, nom: 2.69, max: 2.94}
+    lead_length: {nom: 1.45}
+    pin_count: 2
+    # Contact envelopes from FreeCAD seating slices of the pre-migration CadQuery model.
+    physical_terminals:
+      '1': {x_mm: -2.325, y_mm: 0.0, width_mm: 1.3321908, height_mm: 2.5721908}
+      '2': {x_mm: 2.325, y_mm: 0.0, width_mm: 1.3321908, height_mm: 2.5721908}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    pads:
+    - {designator: '1', x_mm: -2.4525, y_mm: 0.0, width_mm: 1.955, height_mm: 3.15, shape: rect}
+    - {designator: '2', x_mm: 2.4525, y_mm: 0.0, width_mm: 1.955, height_mm: 3.15, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+    - 0.93
+    - 0.89
+    - 0.79
+    lead_color:
+    - 0.82
+    - 0.58
+    - 0.21

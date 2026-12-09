@@ -1,0 +1,79 @@
+schema_version: 1
+part_id: TOREX_XC6503D331MR_G
+category: power
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: XC6503D331MR-G
+  description: 3.3 V, 500 mA capacitor-less LDO with CE pull-down and output discharge
+  manufacturer: Torex Semiconductor Ltd.
+  mpn: XC6503D331MR-G
+  datasheet_file: Datasheet/Power/XC6503D331MR-G_Torex.pdf
+  datasheet_revision: ETR0346-009
+  package_variant: SOT-25
+  datasheet_mpn_match: XC6503D*****-G
+sources:
+- item: Exact order code decoded from ordering fields
+  page: 3
+  table_or_figure: Product Classification / Ordering Information
+  note: D selects CE pull-down and CL discharge, 33 = 3.3 V, 1 = 0.1 V stepping and ±1% at 3.3 V, MR-G = lead-free
+    SOT-25 tape and reel. The family mask is also printed on PDF page 21.
+- item: Pin functions
+  page: 4
+  table_or_figure: SOT-25 Pin Configuration and Pin Assignment
+- item: Package outline and recommended lands
+  page: 20
+  table_or_figure: Packaging Information / SOT-25 PKG
+  note: Use the Torex SOT-25 PKG supplemental drawing, https://product.torexsemi.com/files/packages/sot-25-pkg.pdf,
+    PDF page 1. Rotate the drawing to put pin 1 upper left. The 0.40 mm nominal contact foot is a model value consistent
+    with the 0.20 mm minimum and the 2.80 mm nominal span.
+symbol:
+  name: TOREX_XC6503D331MR_G
+  style: ic_box
+  pins:
+  - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 4}
+  - {designator: '2', name: VSS, electrical_type: power, side: bottom, group: return, source_page: 4}
+  - {designator: '3', name: CE, electrical_type: input, side: left, group: control, source_page: 4}
+  - {designator: '4', name: NC, electrical_type: nc, side: bottom, group: unused, source_page: 4}
+  - {designator: '5', name: VOUT, electrical_type: output, side: right, group: outputs, source_page: 4}
+package:
+  footprint_name: SOT95P280X290X115_5_XC6503D331
+  family: sot23
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at upper left
+    page: 4
+    table_or_figure: SOT-25 Top View (90 degree rotation)
+  dimensions:
+    body_length: {min: 1.5, nom: 1.6, max: 1.8}
+    body_width: {min: 2.7, nom: 2.9, max: 3.1}
+    body_height: {min: 1, nom: 1.15, max: 1.3}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    pitch: {nom: 0.95}
+    lead_length: {nom: 0.4}
+    lead_width: {min: 0.35, nom: 0.4, max: 0.5}
+    lead_span_x: {min: 2.6, nom: 2.8, max: 3}
+    lead_thickness: {min: 0.1, nom: 0.15, max: 0.25}
+    pin_count: 5
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 20
+    pads:
+    - {designator: '1', x_mm: -1.2, y_mm: 0.95, width_mm: 1, height_mm: 0.7, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '2', x_mm: -1.2, y_mm: 0, width_mm: 1, height_mm: 0.7, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '3', x_mm: -1.2, y_mm: -0.95, width_mm: 1, height_mm: 0.7, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '4', x_mm: 1.2, y_mm: -0.95, width_mm: 1, height_mm: 0.7, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+    - {designator: '5', x_mm: 1.2, y_mm: 0.95, width_mm: 1, height_mm: 0.7, shape: rect, solder_mask_enabled: true,
+      solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: freecad_parametric

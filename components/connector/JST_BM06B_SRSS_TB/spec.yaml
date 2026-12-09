@@ -1,0 +1,89 @@
+# PCB top view, millimetres. STEP uses the same origin.
+# STEP solids simplify the mechanical envelope and solder contacts.
+schema_version: 1
+part_id: JST_BM06B_SRSS_TB
+category: connector
+metadata:
+  designator_prefix: P
+  component_type: P:连接器
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: 6P / 1.00 mm
+  description: SR/SZ 6-circuit 1.00 mm top-entry SMT header
+  manufacturer: JST
+  mpn: BM06B-SRSS-TB(LF)(SN)
+  datasheet_file: Datasheet/Connector_Electromechanical/SH-Series_JST.pdf
+  datasheet_revision: '2010-11-30'
+  datasheet_text_mode: text
+  package_variant: BM06B-SRSS-TB
+  datasheet_mpn_match: BM06B-SRSS-TB
+sources:
+  - item: Package dimensions and ordering
+    page: 3
+    table_or_figure: SR/SZ Shrouded header (SMT type), model table and side view
+    note: The file cover reads SR/SZ. PDF creation/modification date is 2010-11-30. B=8.00, body depth=2.90, terminal
+      extension 0.70, standalone height=4.25. The (LF)(SN) suffix is listed separately in the label note.
+  - item: Recommended PCB land pattern
+    page: 1
+    table_or_figure: SR/SZ PC board layout (component side), SMT top/side entry
+    note: Signal lands 0.60 × 1.55, derived as 4.20−2.65. Tabs 1.20 × 1.80; tab inner edge is 0.70 outboard of the outer
+      signal center. Dashed housing edge is 0.20 above the tab lower edge. This sets signal and tab Y to 1.425 and -1.100
+      with the origin centered on the complete depth envelope.
+symbol:
+  name: JST_BM06B_SRSS_TB
+  style: connector
+  pins:
+    - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '2', name: P2, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '3', name: P3, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '4', name: P4, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '5', name: P5, electrical_type: passive, side: left, group: contacts, source_page: 1}
+    - {designator: '6', name: P6, electrical_type: passive, side: left, group: contacts, source_page: 1}
+package:
+  footprint_name: SR_100_6P_V_JST
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_right
+  pin1_reference:
+    item: Circuit 1 and PCB top-view datum
+    page: 1
+    table_or_figure: SR/SZ PC board layout (component side), SMT top/side entry
+    note: SMT layout has no circuit numbers. The library follows the top-entry right / side-entry left JST orientation
+      used by the adjacent family views.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {nom: 8}
+    body_width: {nom: 2.9}
+    body_height: {nom: 4.25}
+    pin_count: 6
+    rows: 1
+    cols: 6
+    pitch: {nom: 1}
+    lead_span_y: {nom: 3.5999999999999996}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 1
+    include_reference_outline: false
+    pin_mapping_exceptions:
+      - {kind: mechanical, designator: MP1, pad_designators: [MP1], reason: Solder fitting in the mechanical drawing}
+      - {kind: mechanical, designator: MP2, pad_designators: [MP2], reason: Solder fitting in the mechanical drawing}
+    pads:
+      - {designator: '1', x_mm: 2.5, y_mm: 1.425, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '2', x_mm: 1.5, y_mm: 1.425, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '3', x_mm: 0.5, y_mm: 1.425, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '4', x_mm: -0.5, y_mm: 1.425, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '5', x_mm: -1.5, y_mm: 1.425, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: '6', x_mm: -2.5, y_mm: 1.425, width_mm: 0.6, height_mm: 1.55, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP1, x_mm: -3.8, y_mm: -1.1, width_mm: 1.2, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+      - {designator: MP2, x_mm: 3.8, y_mm: -1.1, width_mm: 1.2, height_mm: 1.8, shape: rect, solder_mask_expansion_mm: 0.05}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    body_color:
+      - 0.84
+      - 0.8
+      - 0.68

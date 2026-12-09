@@ -1,0 +1,93 @@
+schema_version: 1
+part_id: 3PEAK_TPT75176HL1_DF6R
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: TPT75176HL1-DF6R
+  description: 10 Mbps fail-safe RS-485 transceiver, 3 to 5.5 V, DFN3X3-8 with EP
+  manufacturer: 3PEAK
+  mpn: TPT75176HL1-DF6R
+  datasheet_file: Datasheet/Interface_Comm/TPT75176H_3PEAK.pdf
+  datasheet_revision: Rev.C.1
+  datasheet_text_mode: text
+  package_variant: DFN3X3-8
+sources:
+  - item: Datasheet revision
+    page: 3
+    table_or_figure: Revision History
+    note: Rev.C.1 dated 2024-12-24, document code CA20241223C1
+  - item: Pin names, numbers and functions
+    page: 4
+    table_or_figure: Top View and Tables 1–2
+    note: R is the high-impedance-capable receiver output, D is driver data input, and RE is active low.
+  - item: Exact order number and package variant
+    page: 18
+    table_or_figure: Order Information
+  - item: Package outline and nominal terminal dimensions
+    page: 17
+    table_or_figure: DF6 (DFN3X3-8-A)
+    note: D and D1 are X, E and E1 are Y. A is height, A1 is standoff, and A3 is leadframe thickness. The rectangular
+      nominal STEP retains the dimensioned terminal and EP envelopes. The drawing permits several undimensioned
+      EP keys.
+  - item: Unnumbered exposed die attach pad
+    page: 17
+    table_or_figure: DF6 (DFN3X3-8-A) bottom view
+    note: Assign matching symbol pin and footprint pad 9 to EP. The manual gives no electrical tie.
+symbol:
+  name: 3PEAK_TPT75176HL1_DF6R
+  style: ic_box
+  pins:
+    - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}
+    - {designator: '5', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 4}
+    - {designator: '4', name: D, electrical_type: input, side: left, group: driver, source_page: 4}
+    - {designator: '3', name: DE, electrical_type: input, side: left, group: enables, source_page: 4}
+    - {designator: '2', name: R\E\, electrical_type: input, side: left, group: enables, source_page: 4}
+    - {designator: '1', name: R, electrical_type: hi_z, side: right, group: receiver, source_page: 4}
+    - {designator: '6', name: A, electrical_type: io, side: right, group: bus, source_page: 4}
+    - {designator: '7', name: B, electrical_type: io, side: right, group: bus, source_page: 4}
+    - {designator: '9', name: EP, electrical_type: passive, side: bottom, group: thermal, source_page: 17}
+package:
+  footprint_name: DFN8_3X3_EP_TPT75176HL1_DF6R
+  family: dfn
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Upper-left Pin 1
+    page: 4
+    table_or_figure: DFN3X3-8 Top View
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.9, nom: 3, max: 3.1}
+    body_width: {min: 2.9, nom: 3, max: 3.1}
+    body_height: {min: 0.7, nom: 0.75, max: 0.8}
+    standoff: {min: 0, nom: 0.025, max: 0.05}
+    pitch: {nom: 0.65}
+    lead_length: {min: 0.224, nom: 0.3995, max: 0.575}
+    lead_width: {min: 0.2, nom: 0.275, max: 0.35}
+    lead_thickness: {min: 0.15, nom: 0.2, max: 0.25}
+    thermal_pad:
+      designator: '9'
+      length: {min: 1.4, nom: 1.5, max: 1.6}
+      width: {min: 2.2, nom: 2.3, max: 2.4}
+      paste_coverage: 60
+      paste_grid:
+        - 2
+        - 2
+    pin_count: 8
+  land_pattern:
+    include_reference_outline: false
+    source: ipc_nominal
+    ipc_density: B
+    courtyard_excess_mm: 0.2501
+    no_recommended_pattern_reason: The manufacturer package drawing has no PCB land pattern. Apply IPC-7351B
+      Table 3-16 Density B with 0.10 mm fabrication and 0.05 mm placement allowances. Keep the EP land at its
+      nominal size, 0.20 mm from signal lands, with four paste apertures at 60% coverage.
+  model3d:
+    generator: freecad_parametric

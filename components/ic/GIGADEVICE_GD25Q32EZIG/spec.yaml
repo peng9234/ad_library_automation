@@ -1,0 +1,124 @@
+schema_version: 1
+part_id: GIGADEVICE_GD25Q32EZIG
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 32Mbit 2.7–3.6V SPI NOR
+  comment: GD25Q32EZIG
+  description: 32-Mbit Quad SPI NOR flash, TFBGA-24ball (4x6 Ball Array), Industrial Green
+  manufacturer: GigaDevice
+  mpn: GD25Q32EZIG
+  datasheet_file: Datasheet/Memory_Clock/GD25Q32E_GigaDevice.pdf
+  datasheet_revision: Rev 1.3
+  datasheet_url: https://www.gigadevice.com/product/flash/spi-nor-flash/gd25q32e
+  package_variant: TFBGA-24ball (4x6 Ball Array)
+sources:
+- item: Industrial Green order code
+  page: 50
+  table_or_figure: 9.1 Valid Part Numbers, Industrial (I)
+  note: GD25Q32EZIG is listed verbatim. Package code Z, temperature grade I and green code G are defined on
+    page 49.
+- item: Pin assignment
+  page: 6
+  table_or_figure: Figure 3 and Table 3
+  note: Use the package-outline marking-side view for PCB axes. Figure 3 is rotated 90 degrees relative to
+    that view.
+- item: Mechanical package
+  page: 57
+  table_or_figure: 10.6 TFBGA-24ball (4x6 Ball Array)
+  note: Marking-side view has A across the upper row, numbers increasing to the right and letters increasing
+    down. X=E=6.00 mm, Y=D=8.00 mm, E1=3.00 mm, D1=5.00 mm. All positions are populated.
+- item: IPC Nominal calculation
+  page: 57
+  table_or_figure: IPC-7351B Table 3-17, collapsible BGA, density B
+  note: Nominal ball Ø0.40 mm at 1.00 mm pitch. A 20% land reduction gives 0.32 mm before rounding to the nominal
+    Ø0.30 mm land. Use Ø0.35 mm NSMD opening and Ø0.30 mm stencil. See TI SPRACA4 Table 1 (https://www.ti.com/lit/an/spraca4/spraca4.pdf)
+    for this nominal conversion.
+- item: STEP construction
+  page: 57
+  table_or_figure: 10.6 side and marking-side views
+  note: A1=0.30 mm seating clearance, A2=0.80 mm package thickness. Substrate thickness, corner chamfer and
+    marking recess are engineering approximations.
+symbol:
+  name: GIGADEVICE_GD25Q32EZIG
+  style: ic_box
+  pins:
+  - {designator: A1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: A2, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: A3, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: A4, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: B1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: B2, name: SCLK, electrical_type: input, side: left, group: control, source_page: 6}
+  - {designator: B3, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 6}
+  - {designator: B4, name: VCC, electrical_type: power, side: top, group: supply, source_page: 6}
+  - {designator: C1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: C2, name: C\S\, electrical_type: input, side: left, group: control, source_page: 6}
+  - {designator: C3, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: C4, name: W\P\ (IO2), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: D1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: D2, name: SO (IO1), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: D3, name: SI (IO0), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: D4, name: H\O\L\D\ (IO3), electrical_type: io, side: right, group: data, source_page: 6}
+  - {designator: E1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: E2, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: E3, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: E4, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: F1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: F2, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: F3, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+  - {designator: F4, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}
+package:
+  footprint_name: TFBGA24_4X6_GD25Q32EZIG
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: top_left
+  polarity_mark_required: true
+  family: custom
+  dimensions:
+    body_length: {min: 5.9, nom: 6, max: 6.1}
+    body_width: {min: 7.9, nom: 8, max: 8.1}
+    body_height: {min: 1.0, nom: 1.1, max: 1.2}
+    standoff: {min: 0.25, nom: 0.3, max: 0.35}
+    lead_width: {min: 0.35, nom: 0.4, max: 0.45}
+    pitch: {nom: 1}
+    pin_count: 24
+  pin1_reference:
+    item: Package index
+    page: 57
+    table_or_figure: 10.6 marking-side drawing
+    note: Pin 1 or ball A1 is at the upper-left orientation corner.
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+  land_pattern:
+    source: ipc_nominal
+    source_page: 57
+    ipc_density: B
+    pads:
+    - {designator: A1, x_mm: -1.5, y_mm: 2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A2, x_mm: -0.5, y_mm: 2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A3, x_mm: 0.5, y_mm: 2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: A4, x_mm: 1.5, y_mm: 2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B1, x_mm: -1.5, y_mm: 1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B2, x_mm: -0.5, y_mm: 1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B3, x_mm: 0.5, y_mm: 1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: B4, x_mm: 1.5, y_mm: 1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C1, x_mm: -1.5, y_mm: 0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C2, x_mm: -0.5, y_mm: 0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C3, x_mm: 0.5, y_mm: 0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: C4, x_mm: 1.5, y_mm: 0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: D1, x_mm: -1.5, y_mm: -0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: D2, x_mm: -0.5, y_mm: -0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: D3, x_mm: 0.5, y_mm: -0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: D4, x_mm: 1.5, y_mm: -0.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: E1, x_mm: -1.5, y_mm: -1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: E2, x_mm: -0.5, y_mm: -1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: E3, x_mm: 0.5, y_mm: -1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: E4, x_mm: 1.5, y_mm: -1.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: F1, x_mm: -1.5, y_mm: -2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: F2, x_mm: -0.5, y_mm: -2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: F3, x_mm: 0.5, y_mm: -2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    - {designator: F4, x_mm: 1.5, y_mm: -2.5, width_mm: 0.3, height_mm: 0.3, shape: round, solder_mask_expansion_mm: 0.025}
+    no_recommended_pattern_reason: The Rev 1.3 package drawing gives terminal geometry only. No GigaDevice
+      PCB land pattern is supplied.

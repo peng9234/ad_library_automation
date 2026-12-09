@@ -1,0 +1,177 @@
+schema_version: 1
+part_id: ST_STM32G473CET6
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: STM32G473CET6
+  description: Arm Cortex-M4 MCU, 512 KB Flash, LQFP48
+  manufacturer: STMicroelectronics
+  mpn: STM32G473CET6
+  datasheet_file: components/ic/ST_STM32G473CET6/STM32G473CET6_ST_source.pdf
+  datasheet_revision: DS12712 Rev 5
+  package_variant: LQFP48
+  datasheet_url: https://www.st.com/en/microcontrollers-microprocessors/stm32g473ce.html
+sources:
+  - item: Ordering code
+    page: 225
+    table_or_figure: Table 119
+    note: C selects the pin count, E selects 512 KB Flash, T selects the package and 6 selects -40 to +85 C. The specified
+      MPN has no TR suffix.
+  - item: Exact orderable identity
+    page: 230
+    table_or_figure: STMicroelectronics IPC-1752 material declaration, Product ID
+    note: Unaltered manufacturer page 2 appended after the 229 original datasheet pages. Original primary PDF Datasheet/MCU_SoC/STM32G473_ST.pdf,
+      SHA-256 fb9ce38d2876704d1c75b535da2bfde7daedda3be3f734487e8f430a06c8d901. Identity source https://www.st.com/resource/en/material_declaration/615b_469xxxx.pdf,
+      SHA-256 08f7a791bb07d8e78720435aef0056ccbde215963b709dc7c8507dfa755761a0.
+  - item: Package-specific top-view pinout
+    page: 49
+    table_or_figure: Figure 7
+    note: 'Pin names and package-specific numbers are from Table 12, pp56-70. '
+  - item: Package mechanical outline
+    page: 200
+    table_or_figure: Figure 59
+  - item: Package mechanical dimensions
+    page: 201
+    table_or_figure: Table 109
+    note: Use nominal dimensions and midpoint of undimensioned typical A1 and c values where only limits are given.
+  - item: Recommended PCB copper lands
+    page: 202
+    table_or_figure: Figure 60
+    note: 9.70 mm outer span, 7.30 mm inner gap, 0.50 mm pitch, 1.20 x 0.30 mm per perimeter land. Use 0.025 mm mask
+      expansion per edge. Rotate the footprint drawing clockwise to match the upper-left pin-one orientation of the pinout.
+symbol:
+  name: ST_STM32G473CET6
+  style: ic_box
+  pins:
+    - {designator: '1', name: VBAT, electrical_type: power, side: top, group: power, source_page: 56}
+    - {designator: '20', name: VREF+, electrical_type: power, side: top, group: power, source_page: 60}
+    - {designator: '21', name: VDDA, electrical_type: power, side: top, group: power, source_page: 60}
+    - {designator: '24', name: VDD, electrical_type: power, side: top, group: power, source_page: 62}
+    - {designator: '36', name: VDD, electrical_type: power, side: top, group: power, source_page: 65}
+    - {designator: '48', name: VDD, electrical_type: power, side: top, group: power, source_page: 70}
+    - {designator: '19', name: VSSA, electrical_type: ground, side: bottom, group: ground, source_page: 60}
+    - {designator: '23', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 62}
+    - {designator: '35', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 65}
+    - {designator: '47', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 70}
+    - {designator: '8', name: PA0, electrical_type: io, side: left, group: port_a, source_page: 58}
+    - {designator: '9', name: PA1, electrical_type: io, side: left, group: port_a, source_page: 58}
+    - {designator: '10', name: PA2, electrical_type: io, side: left, group: port_a, source_page: 58}
+    - {designator: '11', name: PA3, electrical_type: io, side: left, group: port_a, source_page: 59}
+    - {designator: '12', name: PA4, electrical_type: io, side: left, group: port_a, source_page: 59}
+    - {designator: '13', name: PA5, electrical_type: io, side: left, group: port_a, source_page: 59}
+    - {designator: '14', name: PA6, electrical_type: io, side: left, group: port_a, source_page: 59}
+    - {designator: '15', name: PA7, electrical_type: io, side: left, group: port_a, source_page: 59}
+    - {designator: '30', name: PA8, electrical_type: io, side: left, group: port_a, source_page: 64}
+    - {designator: '31', name: PA9, electrical_type: io, side: left, group: port_a, source_page: 64}
+    - {designator: '32', name: PA10, electrical_type: io, side: left, group: port_a, source_page: 65}
+    - {designator: '33', name: PA11, electrical_type: io, side: left, group: port_a, source_page: 65}
+    - {designator: '34', name: PA12, electrical_type: io, side: left, group: port_a, source_page: 65}
+    - {designator: '37', name: PA13, electrical_type: io, side: left, group: port_a, source_page: 65}
+    - {designator: '38', name: PA14, electrical_type: io, side: left, group: port_a, source_page: 66}
+    - {designator: '39', name: PA15, electrical_type: io, side: left, group: port_a, source_page: 66}
+    - {designator: '16', name: PB0, electrical_type: io, side: left, group: port_b, source_page: 60}
+    - {designator: '17', name: PB1, electrical_type: io, side: left, group: port_b, source_page: 60}
+    - {designator: '18', name: PB2, electrical_type: io, side: left, group: port_b, source_page: 60}
+    - {designator: '22', name: PB10, electrical_type: io, side: left, group: port_b, source_page: 62}
+    - {designator: '25', name: PB11, electrical_type: io, side: left, group: port_b, source_page: 62}
+    - {designator: '26', name: PB12, electrical_type: io, side: left, group: port_b, source_page: 62}
+    - {designator: '27', name: PB13, electrical_type: io, side: left, group: port_b, source_page: 62}
+    - {designator: '28', name: PB14, electrical_type: io, side: left, group: port_b, source_page: 62}
+    - {designator: '29', name: PB15, electrical_type: io, side: left, group: port_b, source_page: 62}
+    - {designator: '40', name: PB3, electrical_type: io, side: left, group: port_b, source_page: 68}
+    - {designator: '41', name: PB4, electrical_type: io, side: left, group: port_b, source_page: 68}
+    - {designator: '42', name: PB5, electrical_type: io, side: left, group: port_b, source_page: 68}
+    - {designator: '43', name: PB6, electrical_type: io, side: left, group: port_b, source_page: 69}
+    - {designator: '44', name: PB7, electrical_type: io, side: left, group: port_b, source_page: 69}
+    - {designator: '46', name: PB9, electrical_type: io, side: left, group: port_b, source_page: 69}
+    - {designator: '3', name: PC14-OSC32_IN, electrical_type: io, side: left, group: system, source_page: 56}
+    - {designator: '4', name: PC15-OSC32_OUT, electrical_type: io, side: left, group: system, source_page: 56}
+    - {designator: '5', name: PF0-OSC_IN, electrical_type: io, side: left, group: system, source_page: 57}
+    - {designator: '6', name: PF1-OSC_OUT, electrical_type: io, side: left, group: system, source_page: 57}
+    - {designator: '7', name: PG10-NRST, electrical_type: io, side: left, group: system, source_page: 57}
+    - {designator: '45', name: PB8-BOOT0, electrical_type: io, side: left, group: system, source_page: 69}
+    - {designator: '2', name: PC13, electrical_type: io, side: right, group: port_c, source_page: 56}
+package:
+  footprint_name: LQFP50P900X900X160-48N_STM32G473CET6
+  family: qfp
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: Pin 1 at the top of the left row in PCB top view
+    page: 49
+    table_or_figure: Figure 7
+  dimensions:
+    body_length: {min: 6.8, nom: 7, max: 7.2}
+    body_width: {min: 6.8, nom: 7, max: 7.2}
+    body_height: {min: 1.4, nom: 1.5, max: 1.6}
+    standoff: {min: 0.05, nom: 0.1, max: 0.15}
+    pitch: {nom: 0.5}
+    lead_length: {min: 0.45, nom: 0.6, max: 0.75}
+    lead_width: {min: 0.17, nom: 0.22, max: 0.27}
+    lead_thickness: {min: 0.09, nom: 0.145, max: 0.2}
+    pin_count: 48
+    rows: 12
+    cols: 12
+    lead_span_x: &id001 {min: 8.8, nom: 9, max: 9.2}
+    lead_span_y: *id001
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 202
+    pads:
+      - {designator: '1', x_mm: -4.25, y_mm: 2.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '2', x_mm: -4.25, y_mm: 2.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '3', x_mm: -4.25, y_mm: 1.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '4', x_mm: -4.25, y_mm: 1.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '5', x_mm: -4.25, y_mm: 0.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '6', x_mm: -4.25, y_mm: 0.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '7', x_mm: -4.25, y_mm: -0.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '8', x_mm: -4.25, y_mm: -0.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '9', x_mm: -4.25, y_mm: -1.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '10', x_mm: -4.25, y_mm: -1.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '11', x_mm: -4.25, y_mm: -2.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '12', x_mm: -4.25, y_mm: -2.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '13', x_mm: -2.75, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '14', x_mm: -2.25, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '15', x_mm: -1.75, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '16', x_mm: -1.25, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '17', x_mm: -0.75, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '18', x_mm: -0.25, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '19', x_mm: 0.25, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '20', x_mm: 0.75, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '21', x_mm: 1.25, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '22', x_mm: 1.75, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '23', x_mm: 2.25, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '24', x_mm: 2.75, y_mm: -4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '25', x_mm: 4.25, y_mm: -2.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '26', x_mm: 4.25, y_mm: -2.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '27', x_mm: 4.25, y_mm: -1.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '28', x_mm: 4.25, y_mm: -1.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '29', x_mm: 4.25, y_mm: -0.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '30', x_mm: 4.25, y_mm: -0.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '31', x_mm: 4.25, y_mm: 0.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '32', x_mm: 4.25, y_mm: 0.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '33', x_mm: 4.25, y_mm: 1.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '34', x_mm: 4.25, y_mm: 1.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '35', x_mm: 4.25, y_mm: 2.25, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '36', x_mm: 4.25, y_mm: 2.75, width_mm: 1.2, height_mm: 0.3, solder_mask_expansion_mm: 0.025}
+      - {designator: '37', x_mm: 2.75, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '38', x_mm: 2.25, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '39', x_mm: 1.75, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '40', x_mm: 1.25, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '41', x_mm: 0.75, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '42', x_mm: 0.25, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '43', x_mm: -0.25, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '44', x_mm: -0.75, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '45', x_mm: -1.25, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '46', x_mm: -1.75, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '47', x_mm: -2.25, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+      - {designator: '48', x_mm: -2.75, y_mm: 4.25, width_mm: 0.3, height_mm: 1.2, solder_mask_expansion_mm: 0.025}
+  model3d:
+    generator: freecad_parametric

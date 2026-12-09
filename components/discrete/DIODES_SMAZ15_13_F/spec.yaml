@@ -1,0 +1,88 @@
+schema_version: 1
+part_id: DIODES_SMAZ15_13_F
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: SMAZ15-13-F
+  description: 15 V 1 W commercial Zener diode, SMA
+  manufacturer: Diodes Incorporated
+  mpn: SMAZ15-13-F
+  datasheet_file: Datasheet/Discrete_Passive/SMAZ15-13-F_Diodes.pdf
+  datasheet_revision: DS18015 Rev. 19 - 2
+  datasheet_text_mode: text
+  package_variant: SMA
+  datasheet_mpn_match: SMAZx-13-F
+sources:
+- item: orderable grade and revision
+  page: 1
+  table_or_figure: Ordering Information and footer
+  note: SMAZx-13-F is the literal series order code. Device voltage x is 15 for SMAZ15 on page 2. DS18015 Rev. 19
+    - 2, November 2016.
+- item: base device electrical identity
+  page: 2
+  table_or_figure: Electrical Characteristics
+  note: SMAZ15 is the 15 V device marked ZHZ.
+- item: mechanical package
+  page: 4
+  table_or_figure: SMA Package Outline Dimensions
+  note: B/A/J/G denote body X/Y, seated Z and standoff. E/C/H/D denote total span, terminal width, J-foot length and
+    gauge. CAD uses E=5.20 and H=0.91 with a 0.06 mm inner bend radius.
+- item: recommended copper
+  page: 4
+  table_or_figure: SMA Suggested Pad Layout
+  note: C=4.00 mm pitch, X=2.50 and Y=1.70. G=1.50 and X1=6.50 mm agree with these values.
+symbol:
+  name: DIODES_SMAZ15_13_F
+  style: two_pin_passive
+  graphic_template: diode_zener
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: DO214AC_SMA_DIODES_SMAZ15_13_F
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  units: mm
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 1
+    table_or_figure: Mechanical Data and Marking Information
+    note: Vendor permits a cathode notch or band. The STEP implements the illustrated band at left. Library numbering
+      assigns 1=K, 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 4, nom: 4.3, max: 4.6}
+    body_width: {min: 2.29, nom: 2.605, max: 2.92}
+    body_height: {min: 1.96, nom: 2.18, max: 2.4}
+    standoff: {min: 0.05, nom: 0.125, max: 0.2}
+    lead_span_x: {min: 4.8, nom: 5.2, max: 5.59}
+    lead_width: {min: 1.27, nom: 1.45, max: 1.63}
+    lead_length: {min: 0.76, nom: 0.91, max: 1.52}
+    lead_thickness: {min: 0.15, nom: 0.23, max: 0.31}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -2, y_mm: 0, width_mm: 2.5, height_mm: 1.7, shape: rect}
+    - {designator: '2', x_mm: 2, y_mm: 0, width_mm: 2.5, height_mm: 1.7, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -1.74
+      - -1.08
+      - 2.165
+      size_mm:
+      - 0.26
+      - 2.16
+      - 0.015

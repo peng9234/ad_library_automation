@@ -1,0 +1,93 @@
+schema_version: 1
+part_id: BELLING_BL8072CLTR33
+category: ic
+metadata:
+  designator_prefix: U
+  component_type: U:集成电路
+  parameter_detail: 3.3V 2A LDO SOT-223
+  comment: BL8072CLTR33
+  description: Fixed 3.3 V, 2 A low-dropout regulator with VOUT heat tab
+  manufacturer: Belling
+  mpn: BL8072CLTR33
+  datasheet_file: Datasheet/Power/BL8072CLTR33_Belling.pdf
+  datasheet_revision: '2015-08-19'
+  datasheet_manufacturer_match: belling
+  datasheet_mpn_tokens: [BL8072, C, L, TR, '33']
+  package_variant: SOT-223
+sources:
+- item: Electrical variant and document date
+  page: 1
+  table_or_figure: Features and Fig. 1
+  note: Fixed positive output, up to 2 A under the specified electrical conditions. No printed revision. The date 2015-08-19 is from the PDF creation and modification metadata.
+- item: Ordering fields
+  page: 2
+  table_or_figure: Ordering Information
+  note: C is the RoHS -40 to +85 °C grade, L is SOT-223, TR is tape and reel, and 33 is 3.3 V. The blank fifth field selects ±2% accuracy.
+- item: Pin and tab assignment
+  page: 2
+  table_or_figure: Pin Configuration, SOT-223
+  note: PCB top view has 1 VSS/ADJ (GND for fixed voltage), 2 VOUT and 3 VDD across the lower row. The unnumbered opposite leadframe tab is assigned library pad 4 on VOUT, consistent with the SOT-223 tab-to-pin-2 convention. Connect the separate tab symbol pin to VOUT on the schematic.
+- item: Package dimensions
+  page: 7
+  table_or_figure: SOT-223 Package Specification
+  note: Body 6.50 ±0.20 mm X by 3.50 ±0.20 mm Y, 1.60 ±0.10 mm seated height, 0.05 ±0.04 mm standoff and 7.00 ±0.30 mm lead span. Pitch 2.30 ±0.10 mm, lead width 0.71 ±0.10 mm, tab width 3.00 ±0.15 mm, seating length 0.90 ±0.15 mm, lead thickness 0.30 ±0.05 mm and bend radius 0.15 ±0.05 mm. The dimple is a model orientation aid.
+- item: IPC nominal calculation
+  page: 7
+  table_or_figure: IPC-7351B Table 3-2, Density B
+  note: Use the coarse-pitch gull-wing profile, F=0.100, P=0.050, JT=JH=0.350 and JS=0.030 mm. Span 6.70–7.30 mm and foot length 0.75–1.05 mm give inner span 4.60–5.80 mm. RSS yields Z=8.010328, G=3.894803, radial land length 2.057762 and center offset 2.976283 mm. Lateral land widths are 0.899129 mm for the leads and 3.230156 mm for the tab. The model uses a 1.047434 mm seating length within the drawing tolerance to center the feet on the lands. Four tab stencil windows target 60% coverage.
+symbol:
+  name: BELLING_BL8072CLTR33
+  style: ic_box
+  pins:
+  - {designator: '1', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 2}
+  - {designator: '2', name: VOUT, electrical_type: output, side: right, group: output, source_page: 2}
+  - {designator: '3', name: VDD, electrical_type: power, side: left, group: supply, source_page: 2}
+  - {designator: '4', name: VOUT_TAB, electrical_type: passive, side: right, group: output, source_page: 2}
+package:
+  footprint_name: SOT223_650X350X180_BL8072CLTR33
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: bottom_left
+  pin1_reference: {item: Pin 1 at lower left in the SOT-223 top view, page: 2, table_or_figure: Pin Configuration}
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 6.30, nom: 6.50, max: 6.70}
+    body_width: {min: 3.30, nom: 3.50, max: 3.70}
+    body_height: {min: 1.50, nom: 1.60, max: 1.70}
+    standoff: {min: 0.01, nom: 0.05, max: 0.09}
+    pitch: {min: 2.20, nom: 2.30, max: 2.40}
+    lead_length: {min: 0.75, nom: 0.90, max: 1.05}
+    lead_width: {min: 0.61, nom: 0.71, max: 0.81}
+    lead_thickness: {min: 0.25, nom: 0.30, max: 0.35}
+    lead_span_y: {min: 6.70, nom: 7.00, max: 7.30}
+    pin_count: 4
+    physical_terminals:
+      '1': {x_mm: -2.30, y_mm: -2.976283, width_mm: 0.71, height_mm: 1.047434}
+      '2': {x_mm: 0.00, y_mm: -2.976283, width_mm: 0.71, height_mm: 1.047434}
+      '3': {x_mm: 2.30, y_mm: -2.976283, width_mm: 0.71, height_mm: 1.047434}
+      '4': {x_mm: 0.00, y_mm: 2.976283, width_mm: 3.00, height_mm: 1.047434}
+  land_pattern:
+    source: ipc_nominal
+    source_page: 7
+    ipc_density: B
+    no_recommended_pattern_reason: The SOT-223 drawing gives the package outline and no recommended PCB lands.
+    pads:
+    - {designator: '1', x_mm: -2.30, y_mm: -2.976283, width_mm: 0.899129, height_mm: 2.057762}
+    - {designator: '2', x_mm: 0.00, y_mm: -2.976283, width_mm: 0.899129, height_mm: 2.057762}
+    - {designator: '3', x_mm: 2.30, y_mm: -2.976283, width_mm: 0.899129, height_mm: 2.057762}
+    - designator: '4'
+      x_mm: 0.00
+      y_mm: 2.976283
+      width_mm: 3.230156
+      height_mm: 2.057762
+      paste_mask_enabled: false
+      paste_windows:
+      - {x_mm: -0.807539, y_mm: 2.461842, width_mm: 1.251034, height_mm: 0.796987}
+      - {x_mm: 0.807539, y_mm: 2.461842, width_mm: 1.251034, height_mm: 0.796987}
+      - {x_mm: -0.807539, y_mm: 3.490724, width_mm: 1.251034, height_mm: 0.796987}
+      - {x_mm: 0.807539, y_mm: 3.490724, width_mm: 1.251034, height_mm: 0.796987}
+  model3d:
+    generator: cadquery_script
+    body_color: [0.12, 0.12, 0.13]
+    lead_color: [0.76, 0.77, 0.79]

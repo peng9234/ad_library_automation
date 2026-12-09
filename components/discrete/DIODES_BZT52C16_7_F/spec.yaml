@@ -1,0 +1,85 @@
+schema_version: 1
+part_id: DIODES_BZT52C16_7_F
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: ''
+  do_not_populate: 否
+  comment: BZT52C16-7-F
+  description: 16 V commercial Zener diode, SOD123
+  manufacturer: Diodes Incorporated
+  mpn: BZT52C16-7-F
+  datasheet_file: Datasheet/Discrete_Passive/BZT52C16-7-F_Diodes.pdf
+  datasheet_revision: DS18004 Rev. 38 - 2
+  datasheet_text_mode: text
+  package_variant: SOD123
+  datasheet_mpn_match: BZT52C16
+  datasheet_order_code_template: (Type Number)-7-F
+sources:
+- item: manufacturer, grade and revision
+  page: 1
+  table_or_figure: Ordering Information and document footer
+  note: The commercial suffix -7-F applies to the type number. Document dated October 2017.
+- item: base type
+  page: 2
+  table_or_figure: Electrical Characteristics
+  note: BZT52C16 is the 16 V member marked WK.
+- item: package dimensions
+  page: 4
+  table_or_figure: Package Outline Dimensions
+  note: E/D/A/A1 are molded X/Y, seated height and standoff. CAD selects He=3.55 and L=0.40 within the specified
+    limits to center the seating flats at +/-1.575 mm. Published typical He=3.65 and L=0.30.
+- item: recommended copper
+  page: 4
+  table_or_figure: Suggested Pad Layout
+  note: X=0.900, Y=0.950 and X1=4.050 mm across the outside edges, giving (X1-X)/2=1.575 mm center offsets.
+symbol:
+  name: DIODES_BZT52C16_7_F
+  style: two_pin_passive
+  graphic_template: diode_zener
+  pins:
+  - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+  - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SOD123_DIODES_BZT52C16_7_F
+  family: custom
+  mount_type: smd
+  origin_convention: geometric_center
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and Pin 1
+    page: 1
+    table_or_figure: Mechanical Data and Marking Information
+    note: The cathode band marks the left terminal. Library numbering assigns 1=K and 2=A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 2.55, nom: 2.65, max: 2.85}
+    body_width: {min: 1.4, nom: 1.55, max: 1.7}
+    body_height: {min: 1.0, nom: 1.05, max: 1.35}
+    standoff: {min: 0, nom: 0.05, max: 0.1}
+    lead_span_x: {min: 3.55, nom: 3.55, max: 3.85}
+    lead_width: {min: 0.52, nom: 0.57, max: 0.62}
+    lead_length: {min: 0.25, nom: 0.4, max: 0.4}
+    lead_thickness: {min: 0.1, nom: 0.11, max: 0.15}
+    pin_count: 2
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 4
+    include_reference_outline: false
+    pads:
+    - {designator: '1', x_mm: -1.575, y_mm: 0, width_mm: 0.9, height_mm: 0.95, shape: rect}
+    - {designator: '2', x_mm: 1.575, y_mm: 0, width_mm: 0.9, height_mm: 0.95, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm:
+      - -1.11
+      - -0.6
+      - 1.035
+      size_mm:
+      - 0.16
+      - 1.2
+      - 0.015
