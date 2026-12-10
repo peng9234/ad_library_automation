@@ -384,9 +384,10 @@ def _footprint_records(
         records.append(JobRecord("PCB_TRACK", (line.layer.replace(" ", ""), *line.start_mm,
                                                *line.end_mm, line.width_mm)))
     dot = footprint.pin1_marker
-    # An annulus with zero inner radius preserves the circular pin-one marker.
-    records.append(JobRecord("PCB_ARC", (dot.layer, *dot.center_mm, dot.diameter_mm / 4, 0, 360,
-                                         dot.diameter_mm / 2)))
+    if dot is not None:
+        # An annulus with zero inner radius preserves the circular pin-one marker.
+        records.append(JobRecord("PCB_ARC", (dot.layer, *dot.center_mm, dot.diameter_mm / 4, 0, 360,
+                                             dot.diameter_mm / 2)))
     for arc in footprint.pad_arcs:
         end = arc.end_deg % 360 if arc.end_deg > 360 else arc.end_deg
         records.append(JobRecord("PCB_ARC", (arc.layer, *arc.center_mm, arc.radius_mm,

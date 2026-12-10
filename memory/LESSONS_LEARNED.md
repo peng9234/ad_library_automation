@@ -39,6 +39,7 @@
 | LL-0030 | 2026-12-09 | Wave 4 BTB 与开关 | STEP 着座切片中心、双脚连体固定件及侧拨 DIP 外形 | R4-3D-002/003/004/005 | [16 件离线预检](../components/connector/HRS_DF12NB_20DS_0_5V_51/audit/wave4_adr014_preflight.json) |
 | LL-0031 | 2026-12-09 | ADR-018 五件原生图形试发布 | DelphiScript 图元接口、线宽枚举及 Windows 原子替换重试 | R2-SCH-007、R6-REG-003–006 | [图形作业回归](../tests/test_adr018_symbol_graphics.py) · [发布与回滚回归](../tests/test_batch_sch_publish.py) |
 | LL-0033 | 2026-12-09 | BAT54S、BZT52C5V6-7-F、ES2DF | 系列表头与变体列、串联中点、机械接触与推荐焊盘中心 | R1-SPEC-002、R2-SCH-007、R4-3D-004 | [ADR-021](DECISIONS.md#adr-021-分组料号表头与串联肖特基符号) |
+| LL-0034 | 2026-12-10 | 54 个无极性双脚 SMD 与 RC0603_10K | 小尺寸丝印裁切与误导性 Pin 1 圆点 | R3-PCB-013 | [回归测试](../tests/test_adr022_nonpolarized_silkscreen.py) |
 
 ### LL-0001 Windows FreeCAD 无头导入
 
@@ -300,3 +301,9 @@
 - Diodes SOD123 的原厂典型几何把金属接触中心放在 X=±1.675 mm，推荐铜中心是 X=±1.575 mm。JSCJ SMAF 对应 X=±1.800 mm 与 X=±1.825 mm。分别声明物理端子和推荐焊盘，使独立回读以接触中心对位并核验其所在铜区。现有 R4-3D-004 和铜图规则已覆盖，几何阈值沿用现行值。三件 STEP 预检均通过。[SOD123 Spec](../components/discrete/DIODES_BZT52C5V6_7_F/spec.yaml) · [SMAF Spec](../components/discrete/JSCJ_ES2DF/spec.yaml)
 - Windows 上候选库全量门禁通过后，正式 `Common.PcbLib` 的 `ReadOnly` 属性仍会使原子替换报 `WinError 5`。检查了该属性及 Git LFS 的 `lockable` 状态，并通过写前备份的 SHA-256 核对双库回滚。针对本次获授权的本机写库，在重试期间临时赋予该文件写属性，结束时恢复原属性。R6 仍核对候选库结构与双库基线，发布后校验实际写入字节。重试无需放宽门禁或延长瞬时占用重试时间。[BAT54S 首次事务结果](../components/discrete/JSCJ_BAT54S/audit/publish-20261209-204044-w15yg8mj/publish_failure.json)
 - 三件最终发布均通过 44 条 R1–R6 门禁，结果均为 0 BLOCKER、0 WARNING，且正式库内嵌 STEP 与各自归档 STEP 一致。全量 pytest 通过 696 项。[BAT54S](../components/discrete/JSCJ_BAT54S/audit/publish-20261209-204450-te4s4snc/audit_report.md) · [BZT52C5V6-7-F](../components/discrete/DIODES_BZT52C5V6_7_F/audit/publish-20261209-204548-891hf5o5/audit_report.md) · [ES2DF](../components/discrete/JSCJ_ES2DF/audit/publish-20261209-204651-s7x0dmu0/audit_report.md)
+
+### LL-0034 小尺寸双脚器件丝印裁切与误标
+
+- 2026-12-10。旧算法沿陶瓷本体边缘绘制丝印，以焊盘及阻焊开窗扩展后的避让框裁切，短于一线宽的余段也被丢弃。0201、0402、0603 和 C_0805 的丝印线段被裁至零，独立放置的 Pin 1 圆点却保留下来，`Mechanical 13` 也带有方向斜线。旧 `R3-PCB-013` 验证圆点存在、位置及避让，`R3-PCB-006/007` 仅检查现有图元的工艺尺寸，因而未拦截这种缺线。
+- 按 ADR-022 从本体、铜和阻焊开窗的总包络外移生成丝印。贴片电容采用六线括号，其余无极性双脚 SMD 采用四线矩形。省去方向圆点和装配斜线。强化既有 `R3-PCB-013`，使误留圆点、缺线、裁短、错样式或阻焊开窗相交均触发 BLOCKER。[ADR-022](DECISIONS.md#adr-022-无极性双脚-smd-丝印外框)
+- 从 345 份 Spec 复算旧版和修订版作业，290 个非目标封装的 PCB 记录一致。54 个生产封装的五项 R3 离线审查共 270 PASS，3 件与 51 件批量作业均可回读且无圆弧记录，作业回读的最小净距为 0.200000 mm。回归另覆盖 RC0603_10K、仍需方向标记的器件及故障注入。主机发布时按实际保存的候选库执行全量 R1–R6。[回归测试](../tests/test_adr022_nonpolarized_silkscreen.py)

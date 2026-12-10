@@ -189,10 +189,10 @@ rules:
   - id: R3-PCB-013
     category: pcb
     severity: BLOCKER
-    title: "Pin 1 与极性标识"
-    description: "有方向或极性的器件须提供与手册一致的可识别标记，采用不会被开窗裁掉的位置。Spec 显式声明 pin1_designator 时，依据该焊盘定位标记，并独立核对标记所在象限或侧边。"
+    title: "Pin 1、极性标识与无极性双脚丝印"
+    description: "有方向或极性的器件须提供与手册一致的可识别标记，采用不会被开窗裁掉的位置。Spec 显式声明 pin1_designator 时，依据该焊盘定位标记，并独立核对标记所在象限或侧边。无极性双脚 SMD（polarity_mark_required 显式为 false）禁止 TopOverlay Pin 1 圆点，须核对外框线段数量、中心线、线宽及与阻焊开窗不相交。C:贴片电容采用左右括号 [  ]，电阻、NTC、保险丝、双向 TVS 等采用闭合矩形。"
     threshold_ref: pcb.coordinates.pin_1_orientation
-    remediation: "校正 Pin 1 或极性标记及方向。"
+    remediation: "校正 Pin 1 或极性标记及方向；无极性双脚 SMD 按 ADR-022 移除 Pin 1 圆点，生成电容六线左右括号或其他器件四线闭合外框，并避开阻焊开窗。"
   - id: R3-PCB-014
     category: pcb
     severity: BLOCKER

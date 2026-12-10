@@ -127,6 +127,14 @@ def test_phase4_sample(sample, footprint, page_count, contacts, bbox, tmp_path, 
     assert job.fields_for("SCH_COMP")[0][-3:] == (True, 11599871, 128)
     assert job.fields_for("PCB_COMP")[0][0] == footprint
     assert len(job.fields_for("SCH_PIN")) == len(job.fields_for("PCB_PAD")) == contacts
+    top_silk = [track for track in job.fields_for("PCB_TRACK") if track[0] == "TopOverlay"]
+    if sample == "passive/RC0603_10K":
+        assert not job.fields_for("PCB_ARC")
+        assert len(top_silk) == 4
+        assert sum(track[0] == "Mechanical13" for track in job.fields_for("PCB_TRACK")) == 4
+    else:
+        mark, = job.fields_for("PCB_ARC")
+        assert mark[0] == "TopOverlay" and mark[5] - mark[4] == 360
     assert job.fields_for("PCB_3D_STEP")[0][0] == str(archive)
     script = job_path.with_name("ad23_builder.pas").read_text(encoding="ascii")
     assert "Frame.IsSolid := Fields[10] = '1'" in script

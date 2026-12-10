@@ -22,6 +22,8 @@ Antigravity 和 Codex 均以本文件作为仓库级操作指南。
 
 7. 原理图符号名 `symbol.name` / `LibReference` 必须采用 `<型号>_<厂家简称>`（通用片式阻容豁免，`ADR-020`）。保留型号中的 `-` 和 `.`，其他非字母数字字符按规范用 `_` 归一化。Spec 校验和 `R2-SCH-001` 均强制执行。
 
+8. **无极性双脚 SMD 丝印（`ADR-022`）**。仅在 `mount_type: smd`、`dimensions.pin_count: 2` 且 `polarity_mark_required: false` 时，`C:贴片电容` 用六线左右括号 `[  ]`，其余器件用四线闭合外框。丝印与铜及阻焊开窗的名义净距至少为 0.20 mm，省去 `TopOverlay` Pin 1 圆点和 `Mechanical 13` 装配斜线。`R3-PCB-013` 核对无圆点、轮廓和阻焊避让。
+
 ## 目录地图
 
 | 路径 | 用途 |

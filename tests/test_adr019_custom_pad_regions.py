@@ -89,9 +89,12 @@ def _saved_layout(fp):
     tracks = [dict(layer=line.layer.replace(" ", ""), width_mm=line.width_mm,
                    x1_mm=line.start_mm[0], y1_mm=line.start_mm[1], x2_mm=line.end_mm[0], y2_mm=line.end_mm[1])
               for line in fp.silkscreen + fp.assembly + fp.courtyard]
-    r = fp.pin1_marker.diameter_mm / 4
-    x, y = fp.pin1_marker.center_mm
-    arcs = [dict(layer="TopOverlay", cx_mm=x, cy_mm=y, radius_mm=r, width_mm=r * 2, start_deg=0, end_deg=360)]
+    arcs = []
+    if (marker := fp.pin1_marker) is not None:
+        r = marker.diameter_mm / 4
+        x, y = marker.center_mm
+        arcs.append(dict(layer=marker.layer, cx_mm=x, cy_mm=y, radius_mm=r, width_mm=r * 2,
+                         start_deg=0, end_deg=360))
     region_layers = {"TopLayer": "TOP", "TopSolder": "TOPSOLDER", "TopPaste": "TOPPASTE"}
     regions = [_region(_region_bytes(region.points_mm, region_layers[region.layer])) for region in fp.regions]
     return dict(name=fp.name, pads=pads, tracks=tracks, arcs=arcs, fills=[], other=[], regions=regions,

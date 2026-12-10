@@ -1152,9 +1152,9 @@ components:
   symbol: PESD36VL1BA-ES_ELECSUPER
   footprint: SOD323_ELECSUPER_PESD36VL1BA_ES
   step: library/3d_models/SOD323_ELECSUPER_PESD36VL1BA_ES.step
-  audit_report: components/discrete/ELECSUPER_PESD36VL1BA_ES/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/ELECSUPER_PESD36VL1BA_ES/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: FUXINSEMI_PESD36VL1BA
@@ -1164,9 +1164,9 @@ components:
   symbol: PESD36VL1BA_FUXINSEMI
   footprint: SOD323_FUXINSEMI_PESD36VL1BA
   step: library/3d_models/SOD323_FUXINSEMI_PESD36VL1BA.step
-  audit_report: components/discrete/FUXINSEMI_PESD36VL1BA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/FUXINSEMI_PESD36VL1BA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: HL_S25V06D
@@ -1224,9 +1224,9 @@ components:
   symbol: SMCJ54CA_JINGDAO
   footprint: DO214AB_SMC_JINGDAO_SMCJ54CA
   step: library/3d_models/DO214AB_SMC_JINGDAO_SMCJ54CA.step
-  audit_report: components/discrete/JINGDAO_SMCJ54CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/JINGDAO_SMCJ54CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: JINGDAO_SMF200CA
@@ -1236,9 +1236,9 @@ components:
   symbol: SMF200CA_JINGDAO
   footprint: SOD123FL_JINGDAO_SMF200CA
   step: library/3d_models/SOD123FL_JINGDAO_SMF200CA.step
-  audit_report: components/discrete/JINGDAO_SMF200CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/JINGDAO_SMF200CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: JINGDAO_SMF40CA
@@ -1248,9 +1248,9 @@ components:
   symbol: SMF40CA_JINGDAO
   footprint: SOD123FL_JINGDAO_SMF40CA
   step: library/3d_models/SOD123FL_JINGDAO_SMF40CA.step
-  audit_report: components/discrete/JINGDAO_SMF40CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/JINGDAO_SMF40CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: JSCJ_BAT54S
@@ -1320,9 +1320,9 @@ components:
   symbol: PESD5V0S1BB_KUU
   footprint: SOD523_KUU_PESD5V0S1BB
   step: library/3d_models/SOD523_KUU_PESD5V0S1BB.step
-  audit_report: components/discrete/KUU_PESD5V0S1BB/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/KUU_PESD5V0S1BB/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: LITTELFUSE_SMAJ5_0A
@@ -1344,9 +1344,9 @@ components:
   symbol: SMBJ48CA_LITTELFUSE
   footprint: DO214AA_SMB_LITTELFUSE_SMBJ48CA
   step: library/3d_models/DO214AA_SMB_LITTELFUSE_SMBJ48CA.step
-  audit_report: components/discrete/LITTELFUSE_SMBJ48CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/LITTELFUSE_SMBJ48CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: LRC_LRB520S_30T1G
@@ -1416,9 +1416,9 @@ components:
   symbol: PESD0402MS05-MS_MSKSEMI
   footprint: DFN0402_MSKSEMI_PESD0402MS05_MS
   step: library/3d_models/DFN0402_MSKSEMI_PESD0402MS05_MS.step
-  audit_report: components/discrete/MSKSEMI_PESD0402MS05_MS/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/MSKSEMI_PESD0402MS05_MS/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: NATIONSTAR_NCD0603B1
@@ -1500,9 +1500,9 @@ components:
   symbol: ESDM3551N2T5G_ONSEMI
   footprint: X2DFN2_714AB_ONSEMI_ESDM3551N2T5G
   step: library/3d_models/X2DFN2_714AB_ONSEMI_ESDM3551N2T5G.step
-  audit_report: components/discrete/ONSEMI_ESDM3551N2T5G/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/ONSEMI_ESDM3551N2T5G/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: ONSEMI_MMBT5551LT1G
@@ -1644,9 +1644,9 @@ components:
   symbol: SMAJ33CA_RO
   footprint: DO214AC_SMA_RO_SMAJ33CA
   step: library/3d_models/DO214AC_SMA_RO_SMAJ33CA.step
-  audit_report: components/discrete/RO_SMAJ33CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/RO_SMAJ33CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: RO_SMBJ54A
@@ -1668,9 +1668,9 @@ components:
   symbol: SMCJ48CA_RO
   footprint: DO214AB_SMC_RO_SMCJ48CA
   step: library/3d_models/DO214AB_SMC_RO_SMCJ48CA.step
-  audit_report: components/discrete/RO_SMCJ48CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/RO_SMCJ48CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: RO_SS210
@@ -1716,9 +1716,9 @@ components:
   symbol: SMAJ30CA_RUILON
   footprint: DO214AC_SMA_RUILON_SMAJ30CA
   step: library/3d_models/DO214AC_SMA_RUILON_SMAJ30CA.step
-  audit_report: components/discrete/RUILON_SMAJ30CA/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/discrete/RUILON_SMAJ30CA/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: discrete
   part_id: SHIKUES_MSK4005
@@ -2760,9 +2760,9 @@ components:
   symbol: C_0201
   footprint: C0201
   step: library/3d_models/C0201.step
-  audit_report: components/passive/C_0201/audit/publish-20261209-180225-vt7rrdz9/audit_report.json
+  audit_report: components/passive/C_0201/audit/batch_pcb_update_20261210_144730_e276ndtz/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_0402
@@ -2772,9 +2772,9 @@ components:
   symbol: C_0402
   footprint: C0402
   step: library/3d_models/C0402.step
-  audit_report: components/passive/C_0402/audit/publish-20261209-180333-8emyjnkh/audit_report.json
+  audit_report: components/passive/C_0402/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_0603
@@ -2784,9 +2784,9 @@ components:
   symbol: C_0603
   footprint: C0603
   step: library/3d_models/C0603.step
-  audit_report: components/passive/C_0603/audit/publish-20261209-180433-vmoiiw42/audit_report.json
+  audit_report: components/passive/C_0603/audit/batch_pcb_update_20261210_144730_e276ndtz/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_0805
@@ -2796,9 +2796,9 @@ components:
   symbol: C_0805
   footprint: C0805
   step: library/3d_models/C0805.step
-  audit_report: components/passive/C_0805/audit/publish-20261209-180531-ww5wnf5d/audit_report.json
+  audit_report: components/passive/C_0805/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_1206
@@ -2808,9 +2808,9 @@ components:
   symbol: C_1206
   footprint: C1206
   step: library/3d_models/C1206.step
-  audit_report: components/passive/C_1206/audit/publish-20261209-180628-r3v9g5xj/audit_report.json
+  audit_report: components/passive/C_1206/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_1210
@@ -2820,9 +2820,9 @@ components:
   symbol: C_1210
   footprint: C1210
   step: library/3d_models/C1210.step
-  audit_report: components/passive/C_1210/audit/publish-20261209-180725-jfitochf/audit_report.json
+  audit_report: components/passive/C_1210/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_1812
@@ -2832,9 +2832,9 @@ components:
   symbol: C_1812
   footprint: C1812
   step: library/3d_models/C1812.step
-  audit_report: components/passive/C_1812/audit/publish-20261209-180824-m72a0875/audit_report.json
+  audit_report: components/passive/C_1812/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_2010
@@ -2844,9 +2844,9 @@ components:
   symbol: C_2010
   footprint: C2010
   step: library/3d_models/C2010.step
-  audit_report: components/passive/C_2010/audit/publish-20261209-180922-ucvyxyc4/audit_report.json
+  audit_report: components/passive/C_2010/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_2220
@@ -2856,9 +2856,9 @@ components:
   symbol: C_2220
   footprint: C2220
   step: library/3d_models/C2220.step
-  audit_report: components/passive/C_2220/audit/publish-20261209-181019-j_iosjnm/audit_report.json
+  audit_report: components/passive/C_2220/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: C_2512
@@ -2868,9 +2868,9 @@ components:
   symbol: C_2512
   footprint: C2512
   step: library/3d_models/C2512.step
-  audit_report: components/passive/C_2512/audit/publish-20261209-181119-123kgfj1/audit_report.json
+  audit_report: components/passive/C_2512/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: FTR_FTR0603_004
@@ -2880,9 +2880,9 @@ components:
   symbol: FTR0603-004_FTR
   footprint: FUSE0603_FTR_FTR0603_004
   step: library/3d_models/FUSE0603_FTR_FTR0603_004.step
-  audit_report: components/passive/FTR_FTR0603_004/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/FTR_FTR0603_004/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: JKSEMI_1032_F30A_250V
@@ -2892,9 +2892,9 @@ components:
   symbol: 1032-F30A-250V_JKSEMI
   footprint: FUSE_1032_JKSEMI_1032_F30A_250V
   step: library/3d_models/FUSE_1032_JKSEMI_1032_F30A_250V.step
-  audit_report: components/passive/JKSEMI_1032_F30A_250V/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/JKSEMI_1032_F30A_250V/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452001_MRL
@@ -2904,9 +2904,9 @@ components:
   symbol: 0452001.MRL_LITTELFUSE
   footprint: FUSE_2410_0452001_MRL
   step: library/3d_models/FUSE_2410_0452001_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452001_MRL/audit/batch_sch_update_20261209_194856_fkvqdee6/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452001_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452002_MRL
@@ -2916,9 +2916,9 @@ components:
   symbol: 0452002.MRL_LITTELFUSE
   footprint: FUSE_2410_0452002_MRL
   step: library/3d_models/FUSE_2410_0452002_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452002_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452002_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452003_MRL
@@ -2928,9 +2928,9 @@ components:
   symbol: 0452003.MRL_LITTELFUSE
   footprint: FUSE_2410_0452003_MRL
   step: library/3d_models/FUSE_2410_0452003_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452003_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452003_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452004_MRL
@@ -2940,9 +2940,9 @@ components:
   symbol: 0452004.MRL_LITTELFUSE
   footprint: FUSE_2410_0452004_MRL
   step: library/3d_models/FUSE_2410_0452004_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452004_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452004_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452005_MRL
@@ -2952,9 +2952,9 @@ components:
   symbol: 0452005.MRL_LITTELFUSE
   footprint: FUSE_2410_0452005_MRL
   step: library/3d_models/FUSE_2410_0452005_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452005_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452005_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452007_MRL
@@ -2964,9 +2964,9 @@ components:
   symbol: 0452007.MRL_LITTELFUSE
   footprint: FUSE_2410_0452007_MRL
   step: library/3d_models/FUSE_2410_0452007_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452007_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452007_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452008_MRL
@@ -2976,9 +2976,9 @@ components:
   symbol: 0452008.MRL_LITTELFUSE
   footprint: FUSE_2410_0452008_MRL
   step: library/3d_models/FUSE_2410_0452008_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452008_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452008_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452012_MRL
@@ -2988,9 +2988,9 @@ components:
   symbol: 0452012.MRL_LITTELFUSE
   footprint: FUSE_2410_0452012_MRL
   step: library/3d_models/FUSE_2410_0452012_MRL.step
-  audit_report: components/passive/LITTELFUSE_0452012_MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452012_MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_045201_5MRL
@@ -3000,9 +3000,9 @@ components:
   symbol: 045201.5MRL_LITTELFUSE
   footprint: FUSE_2410_045201_5MRL
   step: library/3d_models/FUSE_2410_045201_5MRL.step
-  audit_report: components/passive/LITTELFUSE_045201_5MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_045201_5MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_045202_5MRL
@@ -3012,9 +3012,9 @@ components:
   symbol: 045202.5MRL_LITTELFUSE
   footprint: FUSE_2410_045202_5MRL
   step: library/3d_models/FUSE_2410_045202_5MRL.step
-  audit_report: components/passive/LITTELFUSE_045202_5MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_045202_5MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_045203_5MRL
@@ -3024,9 +3024,9 @@ components:
   symbol: 045203.5MRL_LITTELFUSE
   footprint: FUSE_2410_045203_5MRL
   step: library/3d_models/FUSE_2410_045203_5MRL.step
-  audit_report: components/passive/LITTELFUSE_045203_5MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_045203_5MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452_375MRL
@@ -3036,9 +3036,9 @@ components:
   symbol: 0452.375MRL_LITTELFUSE
   footprint: FUSE_2410_0452_375MRL
   step: library/3d_models/FUSE_2410_0452_375MRL.step
-  audit_report: components/passive/LITTELFUSE_0452_375MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452_375MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452_500MRL
@@ -3048,9 +3048,9 @@ components:
   symbol: 0452.500MRL_LITTELFUSE
   footprint: FUSE_2410_0452_500MRL
   step: library/3d_models/FUSE_2410_0452_500MRL.step
-  audit_report: components/passive/LITTELFUSE_0452_500MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452_500MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LITTELFUSE_0452_750MRL
@@ -3060,9 +3060,9 @@ components:
   symbol: 0452.750MRL_LITTELFUSE
   footprint: FUSE_2410_0452_750MRL
   step: library/3d_models/FUSE_2410_0452_750MRL.step
-  audit_report: components/passive/LITTELFUSE_0452_750MRL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LITTELFUSE_0452_750MRL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LUTE_0603L005_60AR
@@ -3072,9 +3072,9 @@ components:
   symbol: 0603L005_60AR_LUTE
   footprint: FUSE0603_LUTE_0603L005_60AR
   step: library/3d_models/FUSE0603_LUTE_0603L005_60AR.step
-  audit_report: components/passive/LUTE_0603L005_60AR/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LUTE_0603L005_60AR/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LUTE_0603L010_40XR
@@ -3084,9 +3084,9 @@ components:
   symbol: 0603L010_40XR_LUTE
   footprint: FUSE0603_LUTE_0603L010_40XR
   step: library/3d_models/FUSE0603_LUTE_0603L010_40XR.step
-  audit_report: components/passive/LUTE_0603L010_40XR/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LUTE_0603L010_40XR/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LUTE_1206L016_60NR
@@ -3096,9 +3096,9 @@ components:
   symbol: 1206L016_60NR_LUTE
   footprint: FUSE1206_LUTE_1206L016_60NR
   step: library/3d_models/FUSE1206_LUTE_1206L016_60NR.step
-  audit_report: components/passive/LUTE_1206L016_60NR/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LUTE_1206L016_60NR/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: LUTE_LTC2410_2150TSK
@@ -3108,9 +3108,9 @@ components:
   symbol: LTC2410-2150TSK_LUTE
   footprint: FUSE2410_LUTE_LTC2410_2150TSK
   step: library/3d_models/FUSE2410_LUTE_LTC2410_2150TSK.step
-  audit_report: components/passive/LUTE_LTC2410_2150TSK/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/LUTE_LTC2410_2150TSK/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: MURATA_NCP03XH103F05RL
@@ -3120,9 +3120,9 @@ components:
   symbol: NCP03XH103F05RL_MURATA
   footprint: NTC0201_060X030_MURATA_NCP03XH103F05RL
   step: library/3d_models/NTC0201_060X030_MURATA_NCP03XH103F05RL.step
-  audit_report: components/passive/MURATA_NCP03XH103F05RL/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/MURATA_NCP03XH103F05RL/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: RO_SMD1206_150_16
@@ -3132,9 +3132,9 @@ components:
   symbol: SMD1206-150-16_RO
   footprint: FUSE1206_RO_SMD1206_150_16
   step: library/3d_models/FUSE1206_RO_SMD1206_150_16.step
-  audit_report: components/passive/RO_SMD1206_150_16/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/RO_SMD1206_150_16/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_0201
@@ -3144,9 +3144,9 @@ components:
   symbol: R_0201
   footprint: R0201
   step: library/3d_models/R0201.step
-  audit_report: components/passive/R_0201/audit/publish-20261209-175310-xkwu8a1w/audit_report.json
+  audit_report: components/passive/R_0201/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_0402
@@ -3156,9 +3156,9 @@ components:
   symbol: R_0402
   footprint: R0402
   step: library/3d_models/R0402.step
-  audit_report: components/passive/R_0402/audit/publish-20261209-175431-8dkia1rv/audit_report.json
+  audit_report: components/passive/R_0402/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_0603
@@ -3168,9 +3168,9 @@ components:
   symbol: R_0603
   footprint: R0603
   step: library/3d_models/R0603.step
-  audit_report: components/passive/R_0603/audit/publish-20261209-175525-6q7ha2nv/audit_report.json
+  audit_report: components/passive/R_0603/audit/batch_pcb_update_20261210_144730_e276ndtz/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_0805
@@ -3180,9 +3180,9 @@ components:
   symbol: R_0805
   footprint: R0805
   step: library/3d_models/R0805.step
-  audit_report: components/passive/R_0805/audit/publish-20261209-175622-tfyuo5vo/audit_report.json
+  audit_report: components/passive/R_0805/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_1206
@@ -3192,9 +3192,9 @@ components:
   symbol: R_1206
   footprint: R1206
   step: library/3d_models/R1206.step
-  audit_report: components/passive/R_1206/audit/publish-20261209-175719-p0k4ndah/audit_report.json
+  audit_report: components/passive/R_1206/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_1210
@@ -3204,9 +3204,9 @@ components:
   symbol: R_1210
   footprint: R1210
   step: library/3d_models/R1210.step
-  audit_report: components/passive/R_1210/audit/publish-20261209-175821-ijsakxo3/audit_report.json
+  audit_report: components/passive/R_1210/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_1812
@@ -3216,9 +3216,9 @@ components:
   symbol: R_1812
   footprint: R1812
   step: library/3d_models/R1812.step
-  audit_report: components/passive/R_1812/audit/publish-20261209-175920-41frelsm/audit_report.json
+  audit_report: components/passive/R_1812/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_2010
@@ -3228,9 +3228,9 @@ components:
   symbol: R_2010
   footprint: R2010
   step: library/3d_models/R2010.step
-  audit_report: components/passive/R_2010/audit/publish-20261209-180019-u1gstevi/audit_report.json
+  audit_report: components/passive/R_2010/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: R_2512
@@ -3240,9 +3240,9 @@ components:
   symbol: R_2512
   footprint: R2512
   step: library/3d_models/R2512.step
-  audit_report: components/passive/R_2512/audit/publish-20261209-180120-6_ielar5/audit_report.json
+  audit_report: components/passive/R_2512/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: SCTF_SX1M32_768KM10F30TNN
@@ -3276,9 +3276,9 @@ components:
   symbol: 0805L001_60V_YTL
   footprint: FUSE0805_YTL_0805L001_60V
   step: library/3d_models/FUSE0805_YTL_0805L001_60V.step
-  audit_report: components/passive/YTL_0805L001_60V/audit/batch_sch_update_20261209_194953_x23gl_aa/audit_report.json
+  audit_report: components/passive/YTL_0805L001_60V/audit/batch_pcb_update_20261210_144948_4dk4sogc/audit_report.json
   ruleset_version: 1
-  audited_on: '2026-12-09'
+  audited_on: '2026-12-10'
   blocker_count: 0
 - category: passive
   part_id: YXC_OT2EL4C4JI_111OLP_16M

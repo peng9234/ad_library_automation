@@ -151,7 +151,7 @@ class ResolvedFootprint:
     courtyard_bounds: Bounds
     courtyard_excess_mm: float
     silkscreen: list[Line]
-    pin1_marker: Dot
+    pin1_marker: Dot | None
     assembly: list[Line]
     courtyard: list[Line]
     reference_outline: list[Line]
@@ -520,6 +520,28 @@ def _outline(bounds: Bounds, layer: str, width: float) -> list[Line]:
     return [Line(layer, start, end, width) for start, end in zip(corners, corners[1:] + corners[:1])]
 
 
+def _non_polarized_2pin_smd_silkscreen_style(
+    spec: ComponentSpec,
+) -> Literal["capacitor_brackets", "closed_box"] | None:
+    package = spec.package
+    if (package.mount_type == "smd" and package.dimensions.pin_count == 2
+            and package.polarity_mark_required is False):
+        return "capacitor_brackets" if spec.metadata.component_type == "C:贴片电容" else "closed_box"
+    return None
+
+
+def _capacitor_brackets(outer: Bounds, width: float) -> list[Line]:
+    outer_len = outer.xmax - outer.xmin
+    leg = round(min(0.28 * outer_len, max(width, (outer_len - 3 * width) / 2)), 4)
+    tracks = []
+    for edge, inner in ((outer.xmin, outer.xmin + leg), (outer.xmax, outer.xmax - leg)):
+        bottom, top = (edge, outer.ymin), (edge, outer.ymax)
+        tracks.extend((Line("TopOverlay", bottom, top, width),
+                       Line("TopOverlay", top, (inner, outer.ymax), width),
+                       Line("TopOverlay", bottom, (inner, outer.ymin), width)))
+    return tracks
+
+
 def _silk_segments(outline: list[Line], obstacles: list[Bounds]) -> list[Line]:
     segments = []
     for line in outline:
@@ -648,36 +670,45 @@ def resolve_footprint(spec: ComponentSpec, standards: DesignStandards) -> Resolv
     keepouts.extend(ring.bounds.expand(max(0.0, ring.solder_mask_expansion_mm) if ring.solder_mask_enabled else 0.0)
                     for ring in annular_rings)
     keepouts.extend(region.bounds for region in regions if region.layer in {"TopLayer", "TopSolder"})
-    silk_bounds = body.expand(line_width / 2)
-    silk = _silk_segments(_outline(silk_bounds, "TopOverlay", line_width),
-                          [box.expand(clearance + line_width / 2) for box in keepouts])
-    quadrant = package.pin1_quadrant
-    right = quadrant.endswith("right")
-    bottom = quadrant.startswith("bottom")
-    edge_x = body.xmax if right else body.xmin
-    corner_y = body.ymin if bottom else body.ymax
-    radius = 0.15
-    if right:
-        marker_y = (body.ymin + body.ymax) / 2 if quadrant == "right" else corner_y
-    else:
-        marker_y = min(body.ymax, max(body.ymin, pin1.y_mm))
-    outward = 1 if right else -1
-    nearby_edges = [box.xmax if right else box.xmin for box in keepouts
-                    if box.ymin - clearance - radius <= marker_y <= box.ymax + clearance + radius]
-    marker_x = (max if right else min)([edge_x + outward * line_width * 1.5, *nearby_edges])
-    marker_x += outward * (clearance + radius)
-    marker = Dot("TopOverlay", (marker_x, marker_y), radius * 2)
     layers = pcb.mechanical_layers
     assembly_layer = f"Mechanical {layers.mechanical_assembly_3d}"
     assembly = _outline(body, assembly_layer, line_width)
-    corner_size = min(dims.body_length.nom, dims.body_width.nom) / 4
-    inner_x = edge_x - outward * corner_size
-    if quadrant == "right":
-        assembly.extend(Line(assembly_layer, (edge_x, marker_y + dy), (inner_x, marker_y), line_width)
-                        for dy in (-corner_size / 2, corner_size / 2))
+    if (silk_style := _non_polarized_2pin_smd_silkscreen_style(spec)) is not None:
+        protected = body
+        for box in keepouts:
+            protected = protected.union(box)
+        outer = protected.expand(clearance + line_width / 2)
+        silk = (_capacitor_brackets(outer, line_width) if silk_style == "capacitor_brackets"
+                else _outline(outer, "TopOverlay", line_width))
+        marker = None
     else:
-        inward_y = corner_size if bottom else -corner_size
-        assembly.append(Line(assembly_layer, (edge_x, corner_y + inward_y), (inner_x, corner_y), line_width))
+        silk_bounds = body.expand(line_width / 2)
+        silk = _silk_segments(_outline(silk_bounds, "TopOverlay", line_width),
+                              [box.expand(clearance + line_width / 2) for box in keepouts])
+        quadrant = package.pin1_quadrant
+        right = quadrant.endswith("right")
+        bottom = quadrant.startswith("bottom")
+        edge_x = body.xmax if right else body.xmin
+        corner_y = body.ymin if bottom else body.ymax
+        radius = 0.15
+        if right:
+            marker_y = (body.ymin + body.ymax) / 2 if quadrant == "right" else corner_y
+        else:
+            marker_y = min(body.ymax, max(body.ymin, pin1.y_mm))
+        outward = 1 if right else -1
+        nearby_edges = [box.xmax if right else box.xmin for box in keepouts
+                        if box.ymin - clearance - radius <= marker_y <= box.ymax + clearance + radius]
+        marker_x = (max if right else min)([edge_x + outward * line_width * 1.5, *nearby_edges])
+        marker_x += outward * (clearance + radius)
+        marker = Dot("TopOverlay", (marker_x, marker_y), radius * 2)
+        corner_size = min(dims.body_length.nom, dims.body_width.nom) / 4
+        inner_x = edge_x - outward * corner_size
+        if quadrant == "right":
+            assembly.extend(Line(assembly_layer, (edge_x, marker_y + dy), (inner_x, marker_y), line_width)
+                            for dy in (-corner_size / 2, corner_size / 2))
+        else:
+            inward_y = corner_size if bottom else -corner_size
+            assembly.append(Line(assembly_layer, (edge_x, corner_y + inward_y), (inner_x, corner_y), line_width))
     reference_outline = []
     if land.include_reference_outline:
         reference_layer = f"Mechanical {layers.mechanical_outline}"

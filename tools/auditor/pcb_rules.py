@@ -389,6 +389,24 @@ def courtyard_bounds(ctx):
 def pin_one_mark(ctx):
     fp = ctx.footprint
     expected = ctx.expected_fp.pin1_marker
+    if expected is None:
+        if any(a["layer"] == "TopOverlay" and abs(a["end_deg"] - a["start_deg"]) >= 359.5
+               for a in fp["arcs"]):
+            return check(False, "unexpected Pin 1 marker on non-polarized footprint")
+        expected_silk = ctx.expected_fp.silkscreen
+        tracks = [track for track in fp["tracks"] if track["layer"] == "TopOverlay"]
+        if not expected_silk or len(tracks) != len(expected_silk):
+            return check(False, f"non-polarized 2-pin SMD: {len(tracks)} TopOverlay outline tracks; "
+                         f"expected {len(expected_silk)} with a non-empty outline")
+        delta = _reference_outline_delta(tracks, expected_silk)
+        if delta > PAD_TOLERANCE_MM:
+            return check(False, f"non-polarized 2-pin SMD: TopOverlay outline delta {delta:.6g} mm; "
+                         f"limit {PAD_TOLERANCE_MM:g} mm (centerlines and widths)")
+        openings = mask_windows(fp)
+        if any(shape.intersects(window) for _, shape in artwork(fp, "TopOverlay") for _, window in openings):
+            return check(False, "non-polarized 2-pin SMD: TopOverlay artwork intersects a solder mask opening")
+        return check(True, "non-polarized 2-pin SMD: no Pin 1 marker; "
+                     f"verified {len(tracks)} TopOverlay outline tracks (delta {delta:.6g} mm)")
     x, y = expected.center_mm
     arcs = [a for a in fp["arcs"] if a["layer"] == "TopOverlay" and abs(a["end_deg"]-a["start_deg"]) >= 360
             and hypot(a["cx_mm"]-x, a["cy_mm"]-y) <= PAD_TOLERANCE_MM

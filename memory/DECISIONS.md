@@ -202,3 +202,11 @@ R3-PCB-001 按层和保存轮廓核对原生区域。R3-PCB-003–005 通过完�
 2026-12-09。手册把系列前缀放在合并表头、把变体后缀放在下一行时，Spec 可用 `metadata.datasheet_series_table` 声明 PDF 物理页、前缀、后缀。R1-SPEC-002 从该页提取实际表格，核对后缀列属于指定表头，并校验拼接结果等于 MPN。版次、厂家及封装核验沿用正文模式。ES2DF 对应 JSCJ Rev. 1.1 第 1 页的 ES2 表头及 DF 列。[审查规则](../rules/audit_rules.yaml) · [原厂手册](../Datasheet/Discrete_Passive/ES2DF_JSCJ.pdf#page=1) · [审查回归](../tests/test_phase3_auditor.py)
 
 `symbol.graphic_template: diode_schottky_series` 表达两颗同向串联肖特基，阳极在左、阴极在右，中点 MID 从下方引出并以实心节点标识。BAT54S 的物理脚号由 Spec 指定为 1、2、3，串联中点是 K1/A2。原生图元沿用 ADR-018 样式及 R2-SCH-007 回读校验。[符号回归](../tests/test_adr018_symbol_graphics.py) · [LL-0033](LESSONS_LEARNED.md#ll-0033-二极管系列表头串联中点与端子定位)
+
+## ADR-022 无极性双脚 SMD 丝印外框
+
+2026-12-10。仅当 Spec 声明 `mount_type: smd`、`dimensions.pin_count: 2` 且 `polarity_mark_required: false` 时采用此规范。`C:贴片电容` 在 `TopOverlay` 使用六条线绘制左右括号 `[  ]`，中央两处净空均至少为 0.30 mm。普通电阻、NTC、保险丝、双向 TVS 等使用四条线绘制闭合矩形。`TopOverlay` 省去 Pin 1 圆点，`Mechanical 13` 装配外框为四条本体边线。
+
+以本体、焊盘铜和阻焊开窗的合并包络为基准。丝印中心线向外偏移 `max(0.20 mm, 工艺最小丝印间距) + 半线宽`，保证名义墨迹与焊盘及阻焊开窗净距至少 0.20 mm。线宽取工艺最小丝印线宽，当前为 0.15 mm。
+
+`R3-PCB-013` 禁止全圆 Pin 1 图元并核对外框线段的数量、中心线、线宽及阻焊开窗避让。`R3-PCB-011` 核对装配层轮廓，`R3-PCB-006/007` 继续核对工艺线宽和丝印净距。门禁共 44 条。[审查规则](../rules/audit_rules.yaml) · [LL-0034](LESSONS_LEARNED.md#ll-0034-小尺寸双脚器件丝印裁切与误标) · [回归测试](../tests/test_adr022_nonpolarized_silkscreen.py)

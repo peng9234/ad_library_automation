@@ -161,7 +161,8 @@ def render_footprint(footprint: ResolvedFootprint, metrics: dict, output: str | 
                 ax.plot(*zip(line.start_mm, line.end_mm), color=palette[key],
                         linestyle=linestyle, solid_capstyle="round", linewidth=1.25, zorder=zorder)
         marker = footprint.pin1_marker
-        ax.add_patch(Circle(marker.center_mm, marker.diameter_mm / 2, color=palette["silk"], zorder=8))
+        if marker is not None:
+            ax.add_patch(Circle(marker.center_mm, marker.diameter_mm / 2, color=palette["silk"], zorder=8))
         for piece in metrics["bottom_slice"]["pieces"]:
             polygon = _triangles(piece)[:, :, :2]
             ax.add_collection(PolyCollection(polygon, facecolors=palette["projection"],
@@ -183,7 +184,8 @@ def render_footprint(footprint: ResolvedFootprint, metrics: dict, output: str | 
         handles = [Patch(facecolor="#f5d7a3", edgecolor=palette["copper"], label="Copper"),
                    Line2D([], [], color=palette["mask"], ls="--", label="Solder mask opening"),
                    Patch(facecolor=palette["paste"], alpha=0.5, label="Paste"),
-                   Line2D([], [], color=palette["silk"], label="Silkscreen / pin 1"),
+                   Line2D([], [], color=palette["silk"],
+                          label="Silkscreen / pin 1" if marker is not None else "Silkscreen"),
                    Line2D([], [], color=palette["assembly"], ls="-.", label="Assembly"),
                    Line2D([], [], color=palette["courtyard"], ls="--", label="Courtyard"),
                    Patch(facecolor=palette["projection"], alpha=0.3, label="STEP −0.05 to +0.15 mm"),
