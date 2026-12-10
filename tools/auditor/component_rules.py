@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from dataclasses import asdict
 from datetime import date
 from hashlib import sha256
+from itertools import takewhile
 from os.path import commonprefix
 from pathlib import Path
 import re
@@ -12,6 +13,7 @@ import pymupdf
 
 from tools.ad_builder.job import _ELECTRICAL, _ORIENTATION
 from tools.config import WORKSPACE_ROOT
+from tools.spec.naming import symbol_name_errors
 from tools.spec.symbol_graphics import (
     SymbolArc, SymbolEllipse, SymbolLine, SymbolPolygon, arc_bounds, point_bounds, union_bounds,
 )
@@ -113,6 +115,22 @@ def _has_order_code_token(pages, token):
         after = r"(?![A-Za-z0-9.])"
     pattern = re.compile(before + re.escape(token) + after, re.IGNORECASE | re.ASCII)
     return any(pattern.search(page) for page in pages)
+
+
+def _has_series_table_member(document_path, evidence):
+    """Match a suffix column under the declared family header on the cited page."""
+    with pymupdf.open(document_path) as document:
+        if evidence.page > len(document):
+            return False
+        for table in document[evidence.page - 1].find_tables().tables:
+            rows = [[(cell or "").strip().casefold() for cell in row] for row in table.extract()]
+            for header, members in zip(rows, rows[1:]):
+                for start, cell in enumerate(header):
+                    if cell == evidence.prefix.casefold():
+                        span = 1 + sum(1 for _ in takewhile(lambda value: not value, header[start + 1:]))
+                        if evidence.suffix.casefold() in members[start:start + span]:
+                            return True
+    return False
 
 
 def _matches_revision(pages, declared):
@@ -265,7 +283,12 @@ def source_identity(ctx):
             detail += f"; visually identified manufacturer image SHA-256 verified on PDF page {logo.page}"
         else:
             missing.append(f"{manufacturer} logo image SHA-256 on PDF page {logo.page}")
-    if tokens is None:
+    if series := m.datasheet_series_table:
+        if (series.prefix + series.suffix).casefold() == m.mpn.casefold() and _has_series_table_member(path, series):
+            detail += f"; series table on PDF page {series.page}: {series.prefix} + {series.suffix}"
+        else:
+            missing.append(f"series table on PDF page {series.page}: {series.prefix} + {series.suffix}")
+    elif tokens is None:
         if m.datasheet_mpn_match is None and not hybrid:
             matched_mpn = bool(_identity(m.mpn) and _identity(m.mpn) in text)
         else:
@@ -498,7 +521,7 @@ def parameters(ctx):
                    if key not in rules.allow_empty_parameters and not actual[key].strip())
     mismatch = [(key, expected[key], actual[key]) for key in sorted(required & actual.keys())
                 if expected[key] != actual[key]]
-    errors = []
+    errors = symbol_name_errors(ctx.spec, ctx.standards)
     for label, values in (("missing", missing), ("unexpected", unexpected), ("empty", empty),
                           ("differences from Spec", mismatch), ("duplicates", symbol["duplicate_parameters"])):
         if values:

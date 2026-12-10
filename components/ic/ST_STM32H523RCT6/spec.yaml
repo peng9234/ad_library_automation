@@ -47,7 +47,7 @@ sources:
   note: Rotate the illustrated lands clockwise to the upper-left pin-1 orientation. Copper span 12.70 mm, opposing inner gap
     10.30 mm, pitch 0.50 mm, pads 1.20 × 0.30 mm.
 symbol:
-  name: ST_STM32H523RCT6
+  name: STM32H523RCT6_ST
   style: ic_box
   pins:
   - {designator: '1', name: VBAT, electrical_type: power, side: top, group: power, source_page: 60}

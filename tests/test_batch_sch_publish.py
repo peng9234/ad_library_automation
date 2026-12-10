@@ -150,10 +150,14 @@ def test_publish_sch_cli_combines_specs_and_list(tmp_path, monkeypatch):
     spec_list.write_text("# ADR-018\n\nfolder with spaces/spec.yaml\n", encoding="utf-8-sig")
     called = []
 
-    def publish_batch(paths, *, timeout_sec):
-        called.append((paths, timeout_sec))
+    deletion_list = tmp_path / "deletions.txt"
+    deletion_list.write_text("  # ADR-020\n\n Old1 \nOld2\n", encoding="utf-8-sig")
+
+    def publish_batch(paths, *, timeout_sec, delete_symbols):
+        called.append((paths, timeout_sec, delete_symbols))
         return SimpleNamespace(batch_dir=tmp_path / "backup"), [tmp_path / "audit_report.json"]
 
     monkeypatch.setattr(publish, "publish_sch_batch", publish_batch)
-    assert main(["publish-sch", "direct/spec.yaml", "--spec-list", str(spec_list), "--timeout", "45"]) == 0
-    assert called == [([Path("direct/spec.yaml"), tmp_path / "folder with spaces/spec.yaml"], 45)]
+    assert main(["publish-sch", "direct/spec.yaml", "--spec-list", str(spec_list), "--timeout", "45",
+                 "--delete-symbols-file", str(deletion_list)]) == 0
+    assert called == [([Path("direct/spec.yaml"), tmp_path / "folder with spaces/spec.yaml"], 45, ["Old1", "Old2"])]

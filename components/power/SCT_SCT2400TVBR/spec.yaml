@@ -24,7 +24,7 @@ sources:
     contacts. Mold height 0.80 mm plus 0.05 mm standoff gives 0.85 mm nominal overall, with 0.95 mm overall maximum.
     Rotate the package top view clockwise 90 degrees.'}
 symbol:
-  name: SCT_SCT2400TVBR
+  name: SCT2400TVBR_SCT
   style: ic_box
   pins:
   - {designator: '1', name: BST, electrical_type: power, side: top, group: bootstrap, source_page: 2}

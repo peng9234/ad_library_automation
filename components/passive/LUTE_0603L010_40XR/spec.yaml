@@ -30,7 +30,7 @@ sources:
   table_or_figure: Recommended Pad Layout (mm)
   note: Use nominal drawing values. Two 1.00 by 1.00 mm lands with 0.80 mm inner gap give 1.80 mm center spacing.
 symbol:
-  name: LUTE_0603L010_40XR
+  name: 0603L010_40XR_LUTE
   style: two_pin_passive
   graphic_template: fuse_ptc
   pins:

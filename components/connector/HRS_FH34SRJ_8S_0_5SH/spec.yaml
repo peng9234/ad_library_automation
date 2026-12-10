@@ -34,7 +34,7 @@ sources:
     table_or_figure: FH34SRJ (50) / Recommended PCB Mounting Pattern
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: HRS_FH34SRJ_8S_0_5SH
+  name: FH34SRJ-8S-0.5SH_50_HRS
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 4}

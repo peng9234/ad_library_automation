@@ -33,7 +33,7 @@ sources:
     fingers. Signal toes at Y=-2.925. Preserve the larger pin 4 copper outline while using a 0.41 × 0.465 aperture.
     Drain stencil uses four 1.30 × 1.30 windows, wing and finger apertures, for about 54.1% of the drain copper.
 symbol:
-  name: INNOSCIENCE_INN100EBD035DAD
+  name: INN100EBD035DAD_INNOSCIENCE
   style: discrete
   graphic_template: mosfet_n
   pins:

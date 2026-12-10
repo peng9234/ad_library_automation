@@ -35,7 +35,7 @@ sources:
     table_or_figure: CSH20 dimension table, section A-A and PCB LAYOUT
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: HONGCHENG_HC_FPC_0_5_40P_CSH20
+  name: HC-FPC-0.5-40P-CSH20_HONGCHENG
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

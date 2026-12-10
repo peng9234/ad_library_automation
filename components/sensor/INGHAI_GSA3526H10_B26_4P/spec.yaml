@@ -34,7 +34,7 @@ sources:
     table_or_figure: 8. Example Land Pattern and 9. Example Solder Stencil Pattern
     note: Four rectangular lands and GROUND ring are dimensioned. The 0.60 mm PCB acoustic drill is the project selection for the 0.325 +/- 0.05 mm device port and placement allowance. Radial copper clearance is 0.2125 mm and nominal mask web is 0.1625 mm. The stencil keeps four 0.20 mm bridges between round arc caps.
 symbol:
-  name: INGHAI_GSA3526H10_B26_4P
+  name: GSA3526H10-B26-4P_INGHAI
   style: ic_box
   pins:
     - {designator: '1', name: DATA, electrical_type: output, side: right, group: signals, source_page: 8}

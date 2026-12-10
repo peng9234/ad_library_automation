@@ -36,7 +36,7 @@ sources:
   table_or_figure: IPC-7351B Table 3-2, Density B
   note: Use the coarse-pitch gull-wing profile, F=0.100, P=0.050, JT=JH=0.350 and JS=0.030 mm. Span 6.70–7.30 mm and foot length 0.75–1.05 mm give inner span 4.60–5.80 mm. RSS yields Z=8.010328, G=3.894803, radial land length 2.057762 and center offset 2.976283 mm. Lateral land widths are 0.899129 mm for the leads and 3.230156 mm for the tab. The model uses a 1.047434 mm seating length within the drawing tolerance to center the feet on the lands. Four tab stencil windows target 60% coverage.
 symbol:
-  name: BELLING_BL8072CLTR33
+  name: BL8072CLTR33_BELLING
   style: ic_box
   pins:
   - {designator: '1', name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 2}

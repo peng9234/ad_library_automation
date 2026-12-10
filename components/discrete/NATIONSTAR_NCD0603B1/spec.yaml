@@ -20,7 +20,7 @@ sources:
   - {item: "mechanical outline and terminals", page: 2, table_or_figure: "Outline Dimension", note: "Printed 1/7. Substrate stack is 0.28 mm, epoxy lens 1.00 x 0.80 x 0.32 mm. The 0.43 x 0.70 mm terminal is modeled with a 0.14 mm outboard seating strip and raised inboard metal. This CAD simplification preserves the body envelope and places the seating centroid 0.045 mm inboard of the recommended land."}
   - {item: "recommended copper", page: 2, table_or_figure: "Recommended Soldering Pad", note: "2.30 mm overall X and 0.80 mm gap give (2.30 - 0.80)/2 = 0.75 mm pad X, with 0.80 mm pad Y and center X = +/-0.775 mm."}
 symbol:
-  name: "NATIONSTAR_NCD0603B1"
+  name: "NCD0603B1_NATIONSTAR"
   style: "two_pin_passive"
   graphic_template: diode_led
   pins:

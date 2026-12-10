@@ -30,7 +30,7 @@ sources:
       −Y, so pin rows are shifted +0.74 relative to the complete 11.38 envelope. The indicated 1.5 projection is rounded.
       Ø1.00 finished on a 2.54 × 7.62 grid, with library 1.65 OD. The four switch pairs use same-column terminals.
 symbol:
-  name: SMSWITCH_SMQP_04B_TP
+  name: SMQP-04B-TP_SMSWITCH
   style: ic_box
   graphic_template: switch_dip_4p
   pins:

@@ -36,7 +36,7 @@ sources:
   table_or_figure: Package Information - SOD-323, pad drawing
   note: 0.80 mm along X and 0.60 mm along Y, 2.20 mm center-to-center.
 symbol:
-  name: BORN_BZT52C3V3S
+  name: BZT52C3V3S_BORN
   style: two_pin_passive
   graphic_template: diode_zener
   pins:

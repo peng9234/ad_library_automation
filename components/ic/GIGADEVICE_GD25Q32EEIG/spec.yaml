@@ -36,7 +36,7 @@ sources:
     mm and RSS fabrication/placement 0.10/0.05 mm give Z=2.9291, G=1.8847, X=0.3500 mm. The underside lands
     use the nominal exposed-metal extents with 60% split stencil coverage.
 symbol:
-  name: GIGADEVICE_GD25Q32EEIG
+  name: GD25Q32EEIG_GIGADEVICE
   style: ic_box
   pins:
   - {designator: '1', name: C\S\, electrical_type: input, side: left, group: control, source_page: 6}

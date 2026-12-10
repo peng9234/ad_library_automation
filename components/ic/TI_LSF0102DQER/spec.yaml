@@ -28,7 +28,7 @@ sources:
     mask web.}
 - {item: manufacturer stencil, page: 34, table_or_figure: 'DQE0008A Example Stencil Design, 4225204/A'}
 symbol:
-  name: TI_LSF0102DQER
+  name: LSF0102DQER_TI
   style: ic_box
   pins:
   - {designator: '2', name: Vref_A, electrical_type: power, side: top, group: supply, source_page: 4}

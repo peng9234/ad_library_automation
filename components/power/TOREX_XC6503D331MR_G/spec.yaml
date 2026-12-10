@@ -31,7 +31,7 @@ sources:
     PDF page 1. Rotate the drawing to put pin 1 upper left. The 0.40 mm nominal contact foot is a model value consistent
     with the 0.20 mm minimum and the 2.80 mm nominal span.
 symbol:
-  name: TOREX_XC6503D331MR_G
+  name: XC6503D331MR-G_TOREX
   style: ic_box
   pins:
   - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 4}

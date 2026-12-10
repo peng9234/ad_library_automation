@@ -31,7 +31,7 @@ sources:
   table_or_figure: Physical Dimensions and Recommended Pad Layout
   note: Use drawing nominal values. Each land is 1.20 by 1.90 mm, inner gap 1.90 mm, centers ±1.55 mm.
 symbol:
-  name: RO_SMD1206_150_16
+  name: SMD1206-150-16_RO
   style: two_pin_passive
   graphic_template: fuse_ptc
   pins:

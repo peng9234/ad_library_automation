@@ -31,7 +31,7 @@ sources:
   table_or_figure: QFN-19 package drawing, JEDEC MO-220, section A-A
   note: Reflect bottom view in X. Preserve the shared conductor outlines 7/8 and 10/11 and implement custom L/U/chamfered lands (1, 6, 7, 9, 10, 15) as native AD23 polygon copper/mask/paste regions with one clean anchor pad per pin (including exact 0.15 x 45 deg chamfer on Pin 1). Physical underside contact envelopes are declared in dimensions.physical_terminals.
 symbol:
-  name: MPS_MP4582GQVE_Z
+  name: MP4582GQVE-Z_MPS
   style: ic_box
   pins:
   - {designator: '3', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}

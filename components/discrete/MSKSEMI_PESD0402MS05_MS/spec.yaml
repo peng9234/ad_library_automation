@@ -25,7 +25,7 @@ sources:
 - {item: revision traceability, page: 1, table_or_figure: Product specification cover, note: No printed revision. Date
     is verified from PDF metadata.}
 symbol:
-  name: MSKSEMI_PESD0402MS05_MS
+  name: PESD0402MS05-MS_MSKSEMI
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

@@ -24,7 +24,7 @@ sources:
     nominal height and A2 minimum plus A1 minimum for minimum. Use the midpoint for b and c1 nominal plus 0.01 mm for the
     modeled lead thickness. The finished c has a 0.20 mm maximum.'}
 symbol:
-  name: BELLING_BL8079AGCB5TR
+  name: BL8079AGCB5TR_BELLING
   style: ic_box
   pins:
   - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}

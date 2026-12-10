@@ -25,7 +25,7 @@ sources:
     The drawing specifies a 0.25 mm keyed corner on the exposed metal.}
 - {item: manufacturer order code, page: 18, table_or_figure: 订购信息, note: The order code uses a slash. The PDF filename uses a dash.}
 symbol:
-  name: SIT_SIT1044TK_3
+  name: SIT1044TK_3_SIT
   style: ic_box
   pins:
   - {designator: '3', name: VCC, electrical_type: power, side: top, group: supply, source_page: 2}

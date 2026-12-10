@@ -178,7 +178,7 @@ def _spec_data(family):
         "metadata": {"designator_prefix": kind[0], "component_type": kind,
                      "parameter_detail": "10kΩ ±1% 1/10W" if family == "chip" else "",
                      "comment": case["name"], "description": "Geometry test fixture",
-                     "manufacturer": "Fixture", "mpn": case["name"], "datasheet_file": "fixture.pdf",
+                     "manufacturer": "Common Library Reference", "mpn": case["name"], "datasheet_file": "fixture.pdf",
                      "datasheet_revision": "1"},
         "sources": [{"item": "package outline", "page": 1, "table_or_figure": "Figure 1"}],
         "symbol": {"name": case["name"], "style": "two_pin_passive" if family == "chip" else "ic_box",

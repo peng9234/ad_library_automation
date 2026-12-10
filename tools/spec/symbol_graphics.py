@@ -195,6 +195,21 @@ class _GraphicPart:
                 self.line((offset, 56), (offset + 26, 82))
                 self.polygon((offset + 38, 95), (offset + 30, 74), (offset + 17, 87), dark=True)
 
+    def schottky_series(self) -> None:
+        self.require_sides({"left": 1, "right": 1, "bottom": 1})
+        roles = {side: _role_name(pins[0]) for side, pins in self.by_side.items()}
+        if roles["left"] not in _ANODE or roles["right"] not in _CATHODE or roles["bottom"] != "MID":
+            raise self.invalid("expected anode on the left, cathode on the right and MID at the bottom")
+        self.anchors.update(left=((-200, 0),), right=((200, 0),), bottom=((0, -100),))
+        for center in (-100, 100):
+            anode_x, cathode_x = center - 55, center + 55
+            self.line((center - 100, 0), (anode_x, 0))
+            self.polygon((anode_x, -55), (anode_x, 55), (cathode_x, 0))
+            self.cathode_bar(cathode_x, 1, "diode_schottky")
+            self.line((cathode_x, 0), (center + 100, 0))
+        self.line((0, 0), (0, -100))
+        self.circle((0, 0), 8, dark=True)
+
     def passive(self) -> None:
         kind = self.template
         if kind == "inductor":
@@ -411,6 +426,8 @@ def resolve_graphic_part(
         part.crystal()
     elif template in {"tvs_bi", "tvs_uni_3p", "tvs_dual_ca"}:
         part.tvs()
+    elif template == "diode_schottky_series":
+        part.schottky_series()
     elif template in {"bjt_npn", "bjt_pnp"}:
         part.bjt()
     elif template in {"mosfet_n", "mosfet_p"}:

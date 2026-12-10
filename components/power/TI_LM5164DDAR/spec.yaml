@@ -35,7 +35,7 @@ sources:
   note: Use the dimensioned 2.40 x 3.10 mm solderable PowerPAD rectangle. The example shows a larger mask-covered heat spreader and vias that
     are PCB-layout-dependent (notes C and D). Signal lands retain 0.07 mm NSMD expansion.
 symbol:
-  name: TI_LM5164DDAR
+  name: LM5164DDAR_TI
   style: ic_box
   pins:
   - {designator: '2', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}

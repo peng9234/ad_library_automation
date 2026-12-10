@@ -38,7 +38,7 @@ sources:
   note: Printed p210. Rotate the illustrated lands clockwise to place pin 1 in the left row at upper left, consistent with
     the mechanical top view. Copper span 16.70 mm, opposing inner gap 14.30 mm, pitch 0.50 mm, pads 1.20 × 0.30 mm.
 symbol:
-  name: ST_STM32H723VGT6
+  name: STM32H723VGT6_ST
   style: ic_box
   pins:
   - {designator: '6', name: VBAT, electrical_type: power, side: top, group: power, source_page: 54}

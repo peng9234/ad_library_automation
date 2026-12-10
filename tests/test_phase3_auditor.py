@@ -33,6 +33,7 @@ from tools.cli import main
 from tools.config import load_audit_rules, load_design_standards
 from tools.model3d.builder import build_3d
 from tools.spec import ComponentSpec, load_spec
+from tools.spec.naming import manufacturer_slug, sanitize_symbol_model
 from tools.spec.geometry import ResolvedPad, resolve_footprint, resolve_symbol
 
 FIXTURE = Path(__file__).parent / "fixtures" / "ad23_sot23_6"
@@ -172,7 +173,7 @@ def workspace(tmp_path):
     shutil.copyfile(FIXTURE / "spec.yaml", spec_path)
     with pymupdf.open() as document:
         page = document.new_page()
-        page.insert_text((60, 60), "Fixture SOT23_6 Revision 1\nFigure 1. Package outline and pin numbering")
+        page.insert_text((60, 60), "Common Library Reference SOT23_6 Revision 1\nFigure 1. Package outline and pin numbering")
         document.save(spec_path.with_name("fixture.pdf"))
     archive = Path(standards.library_files.models_3d) / (TARGET + ".step")
     archive.parent.mkdir(parents=True)
@@ -211,7 +212,9 @@ def datasheet_audit(tmp_path):
 
     def audit(pages, *, filename="fixture.pdf", metadata=None, source=None, graphic=None, pdf_metadata=None):
         data = yaml.safe_load((FIXTURE / "spec.yaml").read_text(encoding="utf-8"))
-        data["metadata"].update({"datasheet_file": filename, **(metadata or {})})
+        data["metadata"].update({"manufacturer": "Fixture", "datasheet_file": filename, **(metadata or {})})
+        model = sanitize_symbol_model(data["metadata"]["mpn"])
+        data["symbol"]["name"] = f"{model}_{manufacturer_slug(data['part_id'])}"
         if source is not None:
             data["sources"] = [source] if isinstance(source, dict) else source
         spec_path.write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
@@ -393,6 +396,26 @@ def test_datasheet_mpn_tokens_require_literal_standalone_codes(datasheet_audit, 
         assert result.status == "FAIL" and f"ordering tokens absent: {[absent]}" in result.detail, result
 
 
+@pytest.mark.parametrize(("prefix", "suffix", "page", "status"), [
+    ("ES2", "DF", 1, "PASS"),
+    ("ES2", "BF", 1, "PASS"),
+    ("ES2", "X", 1, "FAIL"),
+    ("ES2", "200", 1, "FAIL"),
+    ("ES2", "DF", 3, "FAIL"),
+    ("ES2", "DF", 5, "FAIL"),
+    ("ITEM", "DF", 1, "FAIL"),
+])
+def test_datasheet_series_table_checks_the_cited_family_columns(prefix, suffix, page, status):
+    path = Path(__file__).resolve().parents[1] / "components/discrete/JSCJ_ES2DF/spec.yaml"
+    ctx = engine.AuditInputs(path, load_design_standards(), None, None, None, None, None)
+    ctx.spec.metadata.mpn = prefix + suffix
+    ctx.spec.metadata.datasheet_series_table.prefix = prefix
+    ctx.spec.metadata.datasheet_series_table.suffix = suffix
+    ctx.spec.metadata.datasheet_series_table.page = page
+    result = source_identity(ctx)
+    assert result.status == status and f"{prefix} + {suffix}" in result.detail, result
+
+
 @pytest.mark.parametrize(("match", "status"), [(None, "FAIL"), ("Texas Instruments", "PASS")])
 def test_datasheet_manufacturer_match(datasheet_audit, match, status):
     result = datasheet_audit(["Texas Instruments SOT23_6 Rev. 1"],
@@ -567,7 +590,7 @@ def _upgrade_schematic_fixture(path, *, kind="U:集成电路", detail="", symbol
         # Use the AD23 UTF-8/GBK dual fields and omit Text for empty parameters.
         params = {
             "类型": kind, "物料编码": "", "参数": detail,
-            "规格型号": TARGET, "封装": TARGET, "厂家": "Fixture", "是否空贴": "否",
+            "规格型号": TARGET, "封装": TARGET, "厂家": "Common Library Reference", "是否空贴": "否",
             "Datasheet": "fixture.pdf",
         }
         new_records = []

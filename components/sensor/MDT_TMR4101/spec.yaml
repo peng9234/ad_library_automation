@@ -29,7 +29,7 @@ sources:
   note: Four rectangular 0.25 x 0.35 mm copper lands on 0.82 mm X and 0.49 mm Y centers, with 0.14 mm Y gap. The outline within Pad 1 depicts
     the physical contact chamfer. Center pad 0.24 x 0.33 mm. Positive 0.025 mm mask expansion and two paste windows at 60% on the EP.
 symbol:
-  name: MDT_TMR4101
+  name: TMR4101_MDT
   style: ic_box
   pins:
   - {designator: '4', name: VCC, electrical_type: power, side: top, group: power, source_page: 4}

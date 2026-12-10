@@ -29,7 +29,7 @@ sources:
     note: A1 is on the upper left. Four round plated holes are specified. The two locating pegs use a round left NPTH and a horizontal right
       NPTH slot.
 symbol:
-  name: XUNPU_TYPEC_501S_ACP24H92
+  name: TYPEC-501S-ACP24H92_XUNPU
   style: connector
   pins:
     - {designator: A1, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}

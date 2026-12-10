@@ -36,7 +36,7 @@ sources:
   note: A = 0.910 mm nominal; A1 = 0.105 mm REF. Model the section stack from seating Z=0 with the specified REF substrate
     and total A.
 symbol:
-  name: TDK_ICM_42688_P
+  name: ICM-42688-P_TDK
   style: ic_box
   pins:
   - {designator: '1', name: AP_SDO / AP_AD0, electrical_type: io, side: left, group: host, source_page: 19}

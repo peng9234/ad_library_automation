@@ -34,7 +34,7 @@ sources:
     note: The 1.68 dimension starts at the outer edge of the 0.60 signal land. The tab inner edge is at |X|=7.23. The tab-to-signal copper gap along Y is 3.79. The 0.51 dimension is from the signal land
       inner edge to the rear housing edge.
 symbol:
-  name: MOLEX_504050_0891
+  name: 504050-0891_MOLEX
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 2}

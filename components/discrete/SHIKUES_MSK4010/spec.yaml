@@ -33,7 +33,7 @@ sources:
   note: Use 0.60 mm along X, 0.70 mm along Y and 1.42 mm center-to-center. Both copper lands share the dimensioned
     nominal envelope.
 symbol:
-  name: SHIKUES_MSK4010
+  name: MSK4010_SHIKUES
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

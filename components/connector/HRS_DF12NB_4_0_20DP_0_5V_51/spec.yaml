@@ -31,7 +31,7 @@ sources:
     table_or_figure: DF12N with Solder Tab, Recommended PCB mounting pattern
     note: Two 0.30 × 1.60 signal rows on 0.50 pitch. Inner span 2.00. Tab inside edges are separated by the ordering-table dimension A, and tab copper is 0.80 × 1.80.
 symbol:
-  name: HRS_DF12NB_4_0_20DP_0_5V_51
+  name: DF12NB_4.0-20DP-0.5V_51_HRS
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 10}

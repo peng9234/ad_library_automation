@@ -184,7 +184,7 @@
         "磁珠",
         "电阻"
       ],
-      "count": 44
+      "count": 47
     },
     {
       "id": "Connector_Electromechanical",
@@ -2890,6 +2890,17 @@
       ]
     },
     {
+      "part_number": "BAT54S",
+      "manufacturer": "JSCJ",
+      "category": "Discrete_Passive",
+      "filename": "BAT54S_JSCJ.pdf",
+      "path": "Datasheet/Discrete_Passive/BAT54S_JSCJ.pdf",
+      "format": "pdf",
+      "size_bytes": 884833,
+      "description": "",
+      "tags": []
+    },
+    {
       "part_number": "BSC030N08NS5",
       "manufacturer": "Infineon",
       "category": "Discrete_Passive",
@@ -2980,6 +2991,17 @@
       ]
     },
     {
+      "part_number": "BZT52C5V6-7-F",
+      "manufacturer": "Diodes",
+      "category": "Discrete_Passive",
+      "filename": "BZT52C5V6-7-F_Diodes.pdf",
+      "path": "Datasheet/Discrete_Passive/BZT52C5V6-7-F_Diodes.pdf",
+      "format": "pdf",
+      "size_bytes": 395331,
+      "description": "",
+      "tags": []
+    },
+    {
       "part_number": "CJAC70P06",
       "manufacturer": "JSCJ",
       "category": "Discrete_Passive",
@@ -3008,6 +3030,17 @@
         "SOD-123FL",
         "LCSC:C22466354"
       ]
+    },
+    {
+      "part_number": "ES2DF",
+      "manufacturer": "JSCJ",
+      "category": "Discrete_Passive",
+      "filename": "ES2DF_JSCJ.pdf",
+      "path": "Datasheet/Discrete_Passive/ES2DF_JSCJ.pdf",
+      "format": "pdf",
+      "size_bytes": 1459309,
+      "description": "",
+      "tags": []
     },
     {
       "part_number": "INN100EBD035DAD",

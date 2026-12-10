@@ -23,7 +23,7 @@ sources:
     mm, CAD model at half the allowance. Copper pads 0.625 x 1.00 mm, gap 0.60 mm; metal centers at +/-0.55. The two
     drawings rotate the bottom view; the clipped outer cathode corner is on the same end as the top band.'}
 symbol:
-  name: PRISEMI_PTVSHC2EN7VU
+  name: PTVSHC2EN7VU_PRISEMI
   style: two_pin_passive
   graphic_template: tvs_uni
   pins:

@@ -36,7 +36,7 @@ sources:
   note: Identical 1.20 by 1.20 mm copper extents at 2.00 mm inner gap, centers ±1.60 mm. The series drawing has undimensioned
     corner cuts on the left. Both CA pads use the same rectangular extent.
 symbol:
-  name: JINGDAO_SMF40CA
+  name: SMF40CA_JINGDAO
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

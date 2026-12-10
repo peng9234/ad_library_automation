@@ -21,7 +21,7 @@ sources:
   - {item: "mechanical dimensions and pinout", page: 11, table_or_figure: "Outline Dimension and pin function table", note: "Body 5.00 x 5.00 x 1.60 mm, tolerance +/-0.25 mm. Back view indicates 3.4 mm between 1.0 mm metal terminals along X (nominal extent 5.40 mm). STEP uses the recommended lands' 3.10 mm Y center pitch (0.05 mm inboard of each drawing's nominal contact center)."}
   - {item: "recommended copper", page: 11, table_or_figure: "Recommended Soldering Pattern", note: "1.30 mm square pads with 3.10 mm X and 1.80 mm Y gaps give center offsets of 2.20 mm X and 1.55 mm Y."}
 symbol:
-  name: "XINGLIGHT_XL_5050RGBC_WS2812B"
+  name: "XL-5050RGBC-WS2812B_XINGLIGHT"
   style: "discrete"
   pins:
     - {designator: "1", name: "VDD", electrical_type: "power", side: "top", group: "supply", source_page: 11}

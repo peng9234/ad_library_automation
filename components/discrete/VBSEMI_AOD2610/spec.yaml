@@ -21,7 +21,7 @@ sources:
   - {item: "mechanical package and drawing revision", page: 6, table_or_figure: "JEDEC TO-252AA case outline, DWG 5347", note: "ECN X12-0247, Rev. M, 24-Dec-12. E/D/A are body X/Y/Z, A1 is standoff, H is overall Y, b/C are foot width and thickness, e1 is gate-to-source pitch, b3=4.95/5.21/5.46 mm and L3=0.89/1.08/1.27 mm. D1>=5.21 mm, E1>=4.32 mm. Device tip datum is +/-4.95 mm Y. Nominal 1.08 mm tab protrusion gives the molded top Y=3.87 and center Y=0.82. The drain seating rectangle uses E1 and spans Y=-1.05 to +4.95. G/S flat contact centers are at Y=-3.99, with the outermost toe starting above the seating plane; nominal 1.59 mm flats and box-profile bends are CAD simplifications."}
   - {item: "IPC nominal calculation", page: 6, table_or_figure: "TO-252AA outline; IPC-7351B Density B custom fillet and clearance calculation", note: "Planner-specified asymmetric targets. Drain X=5.46+2*0.47=6.40 mm; Y edges +4.95+0.10=+5.05 and -1.05-0.10=-1.15, so Y=6.20 mm and center Y=+1.95. Gate/source X=0.88+2*0.31=1.50 mm; toe Y=-4.95-0.40=-5.35, heel Y=-2.55, so Y=2.80 mm and center Y=-3.95. X centers are +/-4.56/2. Drain to G/S clearance is 1.40 mm and G-to-S copper clearance is 3.06 mm. These asymmetric targets use engineering fillets informed by IPC-7351B; the stock symmetric gull-wing calculator does not yield them. The 2 by 2 paste grid covers 60 percent of drain copper."}
 symbol:
-  name: "VBSEMI_AOD2610"
+  name: "AOD2610_VBSEMI"
   style: "discrete"
   graphic_template: mosfet_n
   pins:

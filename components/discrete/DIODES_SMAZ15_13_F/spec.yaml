@@ -36,7 +36,7 @@ sources:
   table_or_figure: SMA Suggested Pad Layout
   note: C=4.00 mm pitch, X=2.50 and Y=1.70. G=1.50 and X1=6.50 mm agree with these values.
 symbol:
-  name: DIODES_SMAZ15_13_F
+  name: SMAZ15-13-F_DIODES
   style: two_pin_passive
   graphic_template: diode_zener
   pins:

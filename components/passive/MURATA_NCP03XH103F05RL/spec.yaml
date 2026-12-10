@@ -28,7 +28,7 @@ sources:
   table_or_figure: Notice 6(2), Recommended Land Pattern
   note: a = b = c = 0.30 mm (pad-to-pad gap, pad length and pad width). The design uses 0.025 mm mask expansion per edge.
 symbol:
-  name: MURATA_NCP03XH103F05RL
+  name: NCP03XH103F05RL_MURATA
   style: two_pin_passive
   graphic_template: resistor_ntc
   pins:

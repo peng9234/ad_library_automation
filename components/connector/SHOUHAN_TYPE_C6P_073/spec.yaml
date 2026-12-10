@@ -28,7 +28,7 @@ sources:
     table_or_figure: Recommended PCB layout (top view) and pin assignments
     note: Connector edge Y=-3.40 mm. The two slot rows lie 2.60 and 6.40 mm inward and the signal row is centered at Y=+3.48 mm.
 symbol:
-  name: SHOUHAN_TYPE_C6P_073
+  name: TYPE-C6P_073_SHOUHAN
   style: connector
   pins:
     - {designator: B12, name: GND, electrical_type: passive, side: right, group: ground, source_page: 1}

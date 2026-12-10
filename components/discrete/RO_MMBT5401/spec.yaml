@@ -31,7 +31,7 @@ sources:
   table_or_figure: Suggested Pad Layout
   note: Nominal J/K=0.80/0.90, M=2.00 row center spacing, N=1.90 pair center spacing.
 symbol:
-  name: RO_MMBT5401
+  name: MMBT5401_RO
   style: discrete
   graphic_template: bjt_pnp
   pins:

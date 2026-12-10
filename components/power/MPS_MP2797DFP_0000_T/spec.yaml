@@ -37,7 +37,7 @@ sources:
   page: 123
   table_or_figure: Carrier Information
 symbol:
-  name: MPS_MP2797DFP_0000_T
+  name: MP2797DFP-0000-T_MPS
   style: ic_box
   pins:
   - {designator: '45', name: VTOP, electrical_type: power, side: top, group: supply, source_page: 6}

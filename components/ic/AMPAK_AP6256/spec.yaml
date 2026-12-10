@@ -44,7 +44,7 @@ sources:
   note: Printed page 16. Perimeter land size 1.125 x 0.50 mm, spacing 0.90 mm, outer row center spacing 11.375 mm. Interior
     land diameter 0.60 mm. Default paste uses the recommended land size.
 symbol:
-  name: AMPAK_AP6256
+  name: AP6256_AMPAK
   style: ic_box
   pins:
   - {designator: '9', name: VBAT, electrical_type: power, side: top, group: supply, source_page: 16}

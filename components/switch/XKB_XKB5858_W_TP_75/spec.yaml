@@ -30,7 +30,7 @@ sources:
     note: Outer/inner 10.00/4.00 gives 3.00 × 1.00 rectangular lands on 2.00 pitch. The default circuit closes 1–2 and
       4–5. Pushing closes 2–3 and 5–6.
 symbol:
-  name: XKB_XKB5858_W_TP_75
+  name: XKB5858-W-TP-75_XKB
   style: ic_box
   graphic_template: switch_dpdt_6p
   pins:

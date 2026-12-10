@@ -29,7 +29,7 @@ sources:
     table_or_figure: PCB LAYOUT
     note: Page 1 PCB LAYOUT specifies overall Y span 4.20 mm, signal pad width 0.50 mm at 1.00 mm pitch, and mechanical solder fittings 0.80 by 1.80 mm offset 0.80 mm from the outer signal centerlines (centered at X=+/-3.20, Y=-1.20 mm). Because signal pad length was omitted on page 1, the user confirmed standard SH1.0 vertical signal pad dimensions 0.50 by 1.40 mm within the 4.20 mm span (centered at Y=+1.40 mm).
 symbol:
-  name: HANXIA_HX_SH_1_0_5PLT
+  name: HX-SH-1.0-5PLT_HANXIA
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

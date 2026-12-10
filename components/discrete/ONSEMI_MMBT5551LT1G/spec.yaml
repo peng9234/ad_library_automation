@@ -31,7 +31,7 @@ sources:
   table_or_figure: Recommended Soldering Footprint
   note: 0.90 × 0.80 in the rotated view, outside X span 2.90, centers ±1.00 mm and pair pitch 0.95 mm.
 symbol:
-  name: ONSEMI_MMBT5551LT1G
+  name: MMBT5551LT1G_ONSEMI
   style: discrete
   graphic_template: bjt_npn
   pins:

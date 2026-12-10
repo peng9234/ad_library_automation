@@ -30,7 +30,7 @@ sources:
     to the long row axis (PCB Y), E, E1 to the axis across rows (PCB X). Exposed pad is shown on the outline without a number
     or circuit tie. It is exposed as a separate passive EP terminal with its own PCB land.
 symbol:
-  name: CHIPANALOG_CA_IF4820HD
+  name: CA-IF4820HD_CHIPANALOG
   style: ic_box
   pins:
   - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

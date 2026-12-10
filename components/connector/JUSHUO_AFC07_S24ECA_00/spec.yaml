@@ -39,7 +39,7 @@ sources:
     table_or_figure: Customer Drawing AFC07-S**ECA-00
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: JUSHUO_AFC07_S24ECA_00
+  name: AFC07-S24ECA-00_JUSHUO
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 2}

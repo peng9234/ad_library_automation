@@ -70,7 +70,7 @@ sources:
     table_or_figure: "Tables 3-1 and 3-2, pp. 39-41"
     note: "Power classifications include analog, core, DDR and I/O supply groups."
 symbol:
-  name: ROCKCHIP_RK3576
+  name: RK3576_ROCKCHIP
   style: ic_box
   part_count: 12
   part_names:

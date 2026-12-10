@@ -34,7 +34,7 @@ sources:
   table_or_figure: Version update record
   note: V10 preliminary. Printed pagination uses /16; citations use physical PDF pages.
 symbol:
-  name: MAXINMICRO_MX74700T
+  name: MX74700T_MAXINMICRO
   style: ic_box
   pins:
   - {designator: '6', name: ANODE, electrical_type: power, side: top, group: supply, source_page: 2}

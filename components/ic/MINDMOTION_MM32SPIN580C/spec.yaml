@@ -56,7 +56,7 @@ sources:
     mm placement tolerance. EP land 4.40 mm square, heel gap constrained by 0.20 mm EP clearance. Z=6.729129, G=4.800000,
     X=0.220000 mm on both axes. Nine equal TopPaste windows target 60% of copper.
 symbol:
-  name: MINDMOTION_MM32SPIN580C
+  name: MM32SPIN580C_MINDMOTION
   style: ic_box
   pins:
   - {designator: '2', name: VCC, electrical_type: power, side: top, group: power, source_page: 24}

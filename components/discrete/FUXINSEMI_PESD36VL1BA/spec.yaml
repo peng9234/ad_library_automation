@@ -24,7 +24,7 @@ sources:
     mm; use 1.00 mm published maximum as the 3D clearance envelope because the lower endpoint is nonphysical and no
     nominal is printed. P is outer span 3.00 mm, P1 is 0.80 mm square, centers +/-1.10 mm.'}
 symbol:
-  name: FUXINSEMI_PESD36VL1BA
+  name: PESD36VL1BA_FUXINSEMI
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

@@ -51,7 +51,7 @@ sources:
     table_or_figure: Section 20 and footer
     note: Rev1.5 dated December 15, 2025. This is the CTTR order code with 3000 parts per reel.
 symbol:
-  name: GIGADEVICE_GD30BM2016CTTR_I02
+  name: GD30BM2016CTTR-I02_GIGADEVICE
   style: ic_box
   pins:
     - {designator: '26', name: SCL, electrical_type: io, side: right, group: serial_port, source_page: 6}

@@ -30,7 +30,7 @@ sources:
     note: Outer/inner spans 9.00 and 4.30 give 2.35 × 1.00 lands. Along-column pitch 2.00. Terminal section is 0.60 ×
       0.30. Row/column numbering follows the requested PCB orientation.
 symbol:
-  name: YIYUAN_YTS58L250DWS
+  name: YTS58L250DWS_YIYUAN
   style: ic_box
   graphic_template: switch_dpdt_6p
   pins:

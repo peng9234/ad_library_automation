@@ -28,7 +28,7 @@ sources:
   note: Use the PCB top view and center the 1.98 × 3.00 mm exposed land. 4.70 mm outside span with 0.80 mm pad length
     gives 3.90 mm row centers. Terminal thickness uses 0.203 mm REF. Use a 2 × 2 stencil at 60% coverage.
 symbol:
-  name: SILERGY_SQ27000SXC
+  name: SQ27000SXC_SILERGY
   style: ic_box
   pins:
   - {designator: '1', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}

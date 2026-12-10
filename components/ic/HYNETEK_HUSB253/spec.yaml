@@ -27,7 +27,7 @@ sources:
 - {item: visual review of package dimensions, page: 8, table_or_figure: Figure 5. QFN4x4-24, note: D/E are basic; A2 is the reference
     leadframe thickness. Land calculations use the nominal central exposed pad and a segmented 60% stencil.}
 symbol:
-  name: HYNETEK_HUSB253
+  name: HUSB253_HYNETEK
   style: ic_box
   pins:
   - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}

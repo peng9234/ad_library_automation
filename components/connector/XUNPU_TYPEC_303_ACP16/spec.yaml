@@ -28,7 +28,7 @@ sources:
     note: A1 to A12 runs left to right on the upper row. The mounting tabs use horizontal plated slots. The left peg has a round NPTH and
       the right peg has a horizontal NPTH slot with R0.26 ends.
 symbol:
-  name: XUNPU_TYPEC_303_ACP16
+  name: TYPEC-303-ACP16_XUNPU
   style: connector
   pins:
     - {designator: A1, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}

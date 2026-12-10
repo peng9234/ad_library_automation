@@ -25,7 +25,7 @@ sources:
     follow the bottom view. The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height,
     lid edge breaks and added library index geometry are visual details where the manufacturer does not dimension them.'}
 symbol:
-  name: YXC_XL2SI_111_20M
+  name: XL2SI-111-20M_YXC
   style: ic_box
   graphic_template: crystal_4p
   pins:

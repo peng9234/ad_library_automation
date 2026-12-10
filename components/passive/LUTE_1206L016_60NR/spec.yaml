@@ -31,7 +31,7 @@ sources:
   note: Use nominal drawing values. Two lands measure 1.00 mm along X and 1.80 mm along Y, with 1.80 mm inner gap
     and 2.80 mm center spacing.
 symbol:
-  name: LUTE_1206L016_60NR
+  name: 1206L016_60NR_LUTE
   style: two_pin_passive
   graphic_template: fuse_ptc
   pins:

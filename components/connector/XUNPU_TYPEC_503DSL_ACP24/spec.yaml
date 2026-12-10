@@ -29,7 +29,7 @@ sources:
       to right on the upper row and A12 to A1 on the lower row. The signal centers are at Y=+/-1.65 mm. The upper slot row is 0.17 mm above
       the locating-hole centerline at Y=+1.30 mm. The lower row is 2.94 mm below it.
 symbol:
-  name: XUNPU_TYPEC_503DSL_ACP24
+  name: TYPEC-503DSL-ACP24_XUNPU
   style: connector
   pins:
     - {designator: A1, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}

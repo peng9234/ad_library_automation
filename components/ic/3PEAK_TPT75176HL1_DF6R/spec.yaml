@@ -38,7 +38,7 @@ sources:
     table_or_figure: DF6 (DFN3X3-8-A) bottom view
     note: Assign matching symbol pin and footprint pad 9 to EP. The manual gives no electrical tie.
 symbol:
-  name: 3PEAK_TPT75176HL1_DF6R
+  name: TPT75176HL1-DF6R_3PEAK
   style: ic_box
   pins:
     - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

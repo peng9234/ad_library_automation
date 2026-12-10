@@ -34,7 +34,7 @@ sources:
     bottom Y=-1.215, internal shoulders Y=+2.595 and outer shoulders Y=+2.285. No stencil is dimensioned; 2×2 slug
     windows and four finger apertures cover about 60% of drain copper.
 symbol:
-  name: NCEPOWER_NCEP6090AGU
+  name: NCEP6090AGU_NCEPOWER
   style: discrete
   graphic_template: mosfet_n
   pins:

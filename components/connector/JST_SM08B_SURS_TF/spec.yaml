@@ -30,7 +30,7 @@ sources:
       signal center. Rear signal inner edge is 2.30 above the tab outer edge, which is 0.35 beyond the dashed 2.70 housing
       outline. Centered body datum gives signal Y=+1.10 and tab Y=−0.85.
 symbol:
-  name: JST_SM08B_SURS_TF
+  name: SM08B-SURS-TF_JST
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 3}

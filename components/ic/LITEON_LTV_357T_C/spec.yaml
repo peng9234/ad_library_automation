@@ -29,7 +29,7 @@ sources:
 - {item: visual review of manufacturer copper, page: 11, table_or_figure: Recommended Foot Print Patterns (Mount Pad), note: 'Rotate
     with the package. Lands are 1.00 mm along the lead span by 0.80 mm, on ±3.25 mm X centers and ±1.27 mm Y centers.'}
 symbol:
-  name: LITEON_LTV_357T_C
+  name: LTV-357T-C_LITEON
   style: ic_box
   pins:
   - {designator: '1', name: Anode, electrical_type: passive, side: left, group: led, source_page: 2}

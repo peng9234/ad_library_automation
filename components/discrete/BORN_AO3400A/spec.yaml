@@ -20,7 +20,7 @@ sources:
   - {item: "mechanical package dimensions", page: 3, table_or_figure: "SOT-23 PACKAGE OUTLINE", note: "Library X is B, Y is A and Z is C. K is standoff, E is the X lead span, G is full pair pitch in Y, and D/J are lead width/thickness. M has only a 0.20 mm lower bound; 0.40 mm nominal and 0.60 mm design upper input are the planner's modeling assumptions."}
   - {item: "IPC nominal calculation", page: 3, table_or_figure: "Mechanical inputs and IPC-7351B Table 3-2, Density B", note: "Use coarse gull-wing targets toe/heel/side = 0.35/0.35/0.03 mm, fabrication 0.10 mm, placement 0.05 mm and the listed E/M/D bounds. Footprint geometry is calculated by the library."}
 symbol:
-  name: "BORN_AO3400A"
+  name: "AO3400A_BORN"
   style: "discrete"
   graphic_template: mosfet_n
   pins:

@@ -29,7 +29,7 @@ sources:
     note: Visual CAD review verified revision A. Signal outer/inner spans are 2.80/2.00 mm. Fitting outer/inner spans are 2.90/1.06 mm. The fitting lands preserve the rectangular extent of the bevelled
       drawing.
 symbol:
-  name: XUNPU_BTB0_408_10PLBDR_M41
+  name: BTB0.408-10PLBDR-M41_XUNPU
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

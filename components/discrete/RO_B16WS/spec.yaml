@@ -32,7 +32,7 @@ sources:
   table_or_figure: Suggested Pad Layout
   note: Z is center-to-center, as shown by the crossed center references. Select midpoints Z=2.15, X=Y=0.70 mm.
 symbol:
-  name: RO_B16WS
+  name: B16WS_RO
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

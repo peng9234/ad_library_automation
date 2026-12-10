@@ -36,6 +36,7 @@ def _value(value):
 class AuditInputs:
     def __init__(self, spec_path, standards, schematic, pcb, backup_dir, archive, report, *,
                  allowed_changed_symbols: set[str] | None = None, allowed_changed_footprints: set[str] | None = None,
+                 allowed_removed_symbols: set[str] | None = None,
                  parsed_schlib=None, parsed_pcblib=None, parsed_baseline_pair=None):
         self.spec_path, self.standards, self.report = spec_path, standards, report
         self.schematic_path, self.pcb_path, self.backup_dir = schematic, pcb, backup_dir
@@ -43,6 +44,7 @@ class AuditInputs:
         self._memo = {}
         self.allowed_changed_symbols = allowed_changed_symbols
         self.allowed_changed_footprints = allowed_changed_footprints
+        self.allowed_removed_symbols = allowed_removed_symbols
         self.parsed_baseline_pair = parsed_baseline_pair
         if parsed_schlib is not None:
             self._memo["schlib"] = parsed_schlib
@@ -60,6 +62,10 @@ class AuditInputs:
         if self.allowed_changed_footprints is None:
             return {self.spec.package.footprint_name}
         return self.allowed_changed_footprints
+
+    @property
+    def removed_symbols(self):
+        return set(self.allowed_removed_symbols or ())
 
     def _load(self, name, action):
         if name not in self._memo:
@@ -189,6 +195,7 @@ def _waivers(ctx, definitions):
 def audit_component(spec_path, *, schlib=None, pcblib=None, backup_dir=None, output_dir=None,
                     standards=None, archive_step=None,
                     allowed_changed_symbols: set[str] | None = None, allowed_changed_footprints: set[str] | None = None,
+                    allowed_removed_symbols: set[str] | None = None,
                     parsed_schlib=None, parsed_pcblib=None, parsed_baseline_pair=None):
     """Run every audit rule. Supplied parses must represent the exact files being audited."""
     spec_path = Path(spec_path).resolve()
@@ -216,6 +223,7 @@ def audit_component(spec_path, *, schlib=None, pcblib=None, backup_dir=None, out
             Path(backup_dir).resolve() if backup_dir else None,
             Path(archive_step).resolve() if archive_step else None, report,
             allowed_changed_symbols=allowed_changed_symbols, allowed_changed_footprints=allowed_changed_footprints,
+            allowed_removed_symbols=allowed_removed_symbols,
             parsed_schlib=parsed_schlib, parsed_pcblib=parsed_pcblib, parsed_baseline_pair=parsed_baseline_pair,
         )
         waivers = _waivers(ctx, definitions)

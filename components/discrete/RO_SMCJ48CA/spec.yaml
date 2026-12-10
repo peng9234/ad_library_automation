@@ -38,7 +38,7 @@ sources:
     From L=7.75..8.13, S=4.71..6.61, W=2.85..3.27, rounded Z/G/X are 8.85/4.7/3.35 mm, yielding 2.075 mm pads at ±3.3875
     mm. CAD E=0.875 mm is in range and sets the flat contact center. Courtyard excess 0.25 mm.
 symbol:
-  name: RO_SMCJ48CA
+  name: SMCJ48CA_RO
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

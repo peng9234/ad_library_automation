@@ -31,7 +31,7 @@ sources:
     Radial inner/outer limits are 0.05/0.93 mm for terminal 1, 0.13/0.95 mm for the other X-row lands and 0.48/1.00 mm for the Y
     rows. The nominal toe extensions are 0.23, 0.25 and 0.10 mm, respectively. Use 0.04 mm NSMD expansion and 1:1 paste.'}
 symbol:
-  name: TECHPUBLIC_TPI3USB4000AZMEX
+  name: TPI3USB4000AZMEX_TECHPUBLIC
   style: ic_box
   pins:
   - {designator: '9', name: VDD, electrical_type: power, side: top, group: supply, source_page: 1}

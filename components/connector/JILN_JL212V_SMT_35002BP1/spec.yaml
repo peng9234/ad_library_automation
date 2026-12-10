@@ -27,7 +27,7 @@ sources:
     table_or_figure: PCB LAYOUT
     note: PCB LAYOUT specifies 3.50 mm pitch (2.10 mm from body ends), 11.90 mm outer pad-to-pad Y span, and two rectangular pads per pole. Vector measurement of the 1:1 CAD PCB LAYOUT (scale 6.8914 pt/mm from 3.50 mm pitch = 24.12 pt and 0.80 mm lead = 5.52 pt) gives pad size 1.60 by 4.00 mm with 3.90 mm inner gap, centered at Y=+4.05 and Y=-3.85 mm relative to the 8.50 mm housing center (matching the 10.50 mm lead span center Y=+0.10 mm with 0.0375 mm contact-to-pad alignment).
 symbol:
-  name: JILN_JL212V_SMT_35002BP1
+  name: JL212V-SMT-35002BP1_JILN
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

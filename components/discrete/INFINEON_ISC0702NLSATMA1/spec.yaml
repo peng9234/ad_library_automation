@@ -38,7 +38,7 @@ sources:
     four 1.70 × 1.50 drain windows, 65.64% of the composite drain copper. The drawing calls for solder-mask-defined
     pads and gives no overlap tolerance. Use a 0.025 mm mask inset per side on the complete drain outline. https://assets.infineon.com/is/image/infineon/infineon-pg-tdson-8-46-fpd-png-footprint-en.png
 symbol:
-  name: INFINEON_ISC0702NLSATMA1
+  name: ISC0702NLSATMA1_INFINEON
   style: discrete
   graphic_template: mosfet_n
   pins:

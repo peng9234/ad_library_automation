@@ -33,7 +33,7 @@ sources:
   table_or_figure: Suggested Pad Layout
   note: Use minimum J=1.00 and M=1.50 and maximum inner gap K=1.90. Centers at ±1.45.
 symbol:
-  name: RO_DSK110
+  name: DSK110_RO
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

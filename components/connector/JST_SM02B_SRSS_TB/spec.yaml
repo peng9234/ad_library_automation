@@ -31,7 +31,7 @@ sources:
       signal center. Dashed housing edge is 0.20 above the tab lower edge. This sets signal and tab Y to 2.100 and -1.775
       with the origin centered on the complete depth envelope.
 symbol:
-  name: JST_SM02B_SRSS_TB
+  name: SM02B-SRSS-TB_LF_SN_JST
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

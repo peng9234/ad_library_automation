@@ -38,7 +38,7 @@ sources:
     eight corner lands are 0.50 mm radially. The single-corner chamfers are represented by native end-rounded pads with the printed centers
     and envelopes. Mask expansion 0.02 mm maintains the 0.075 mm required web.
 symbol:
-  name: ST_STM32G031G8U6
+  name: STM32G031G8U6_ST
   style: ic_box
   pins:
   - {designator: '4', name: VSS/VSSA, electrical_type: ground, side: bottom, group: ground, source_page: 33}

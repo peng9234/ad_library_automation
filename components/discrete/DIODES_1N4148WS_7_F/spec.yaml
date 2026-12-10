@@ -23,7 +23,7 @@ sources:
   - {item: "mechanical package and lead dimensions", page: 4, table_or_figure: "SOD323 Package Outline Dimensions", note: "E is body X and D is body Y. A2 is molded height (1.00/1.05/1.10). Adding A1 gives total height; A1 is 0.05 typical and 0.10 maximum. The lower bound uses the seating datum of zero because no A1 minimum is specified. He is the outside lead span, L is the flat foot, and b and c are lead width and thickness."}
   - {item: "recommended copper", page: 4, table_or_figure: "SOD323 Suggested Pad Layout", note: "X=0.590, Y=0.450 and X1=2.700 overall. Pad centers are +/- (X1-X)/2 = +/-1.055 mm from the body center."}
 symbol:
-  name: "DIODES_1N4148WS_7_F"
+  name: "1N4148WS-7-F_DIODES"
   style: "two_pin_passive"
   graphic_template: diode
   pins:

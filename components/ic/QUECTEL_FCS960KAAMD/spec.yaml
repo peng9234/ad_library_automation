@@ -64,7 +64,7 @@ sources:
   note: 'Bundle pages 50-52 are the released three-page product specification, unedited. Source PDF SHA-256: 118cd3c4c9b8bd3aa435525f7e3cbc90e4cbb5a9e5b59e0728d6af6758e81a37.
     The FCS960KAAMD row specifies a shared Wi-Fi/Bluetooth antenna.'
 symbol:
-  name: QUECTEL_FCS960KAAMD
+  name: FCS960KAAMD_QUECTEL
   style: ic_box
   pins:
   - {designator: '9', name: VBAT, electrical_type: power, side: top, group: supply, source_page: 16}

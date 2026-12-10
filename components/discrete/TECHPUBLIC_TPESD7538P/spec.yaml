@@ -41,7 +41,7 @@ sources:
     P/P1=0.80/0.90 mm in X. The lead and land centers differ by 0.125 mm in Y. The FreeCAD seating contacts center
     at Y ±0.350 mm.
 symbol:
-  name: TECHPUBLIC_TPESD7538P
+  name: TPESD7538P_TECHPUBLIC
   style: ic_box
   pins:
   - {designator: '1', name: I/O, electrical_type: passive, side: left, group: data lines, source_page: 1}

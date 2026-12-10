@@ -51,7 +51,7 @@ sources:
     table_or_figure: "§5.2, between numbered rows 75 and 77"
     note: "IDO-SOM7609-S1_Industio_Carrierboard-Ref-SCH-V1A.pdf p.4, U7, explicitly assigns USB2_OTG1_DM to 75 and USB2_OTG1_DP to 76. The Spec uses USB2_HOST1_DP for 76 to match Table 5.2's USB2_HOST1_DM on 75."
 symbol:
-  name: INDUSTIO_IDO_SOM7609_S1_D4E32_I
+  name: IDO-SOM7609-S1-D4E32-I_INDUSTIO
   style: ic_box
   part_count: 6
   part_names:

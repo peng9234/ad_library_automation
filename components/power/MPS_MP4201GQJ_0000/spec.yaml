@@ -34,7 +34,7 @@ sources:
     uses the recommended full rectangular land outlines. The physical exposed paddle has a 0.30 mm Pin 1 bevel.
     The stencil uses nine apertures at 60% coverage.
 symbol:
-  name: MPS_MP4201GQJ_0000
+  name: MP4201GQJ-0000_MPS
   style: ic_box
   pins:
   - {designator: '31', name: VIN, electrical_type: power, side: top, group: supply, source_page: 5}

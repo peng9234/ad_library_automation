@@ -22,7 +22,7 @@ sources:
   - {item: 'user-confirmed package height and dimensions', page: 17, table_or_figure: 'DFN-8 outline and dimension table', note: 'Use the taller A band 0.80–0.90 mm with nominal 0.85 mm. A1 is standoff, A3 is leadframe thickness, E and D are X and Y, and E1 and D1 are the exposed metal X and Y dimensions. The parametric STEP uses nominal rectangular contacts and EP, approximating the undimensioned rounded tips and EP key.'}
   - {item: 'IPC land and EP stencil basis', page: 17, table_or_figure: 'DFN-8 outline, IPC-7351B Table 3-16', note: 'Use body spans, L and b with the workspace density B and fabrication/placement tolerances. Maintain 0.20 mm minimum nominal EP copper setback and use a segmented stencil targeting 60% coverage.'}
 symbol:
-  name: 3PEAK_TP75176E_FR
+  name: TP75176E-FR_3PEAK
   style: ic_box
   pins:
     - {designator: '8', name: 'VCC', electrical_type: power, side: top, group: supply, source_page: 1}

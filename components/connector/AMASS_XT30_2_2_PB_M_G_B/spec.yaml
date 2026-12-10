@@ -32,7 +32,7 @@ sources:
     table_or_figure: "Model Description of Amass Products"
     note: "PB names the insulator specification, (2+2) the contact arrangement, M male, G gold plating and B black."
 symbol:
-  name: AMASS_XT30_2_2_PB_M_G_B
+  name: XT30_2_2_PB-M.G.B_AMASS
   style: connector
   pins:
     - {designator: "1", name: "PWR+", electrical_type: "passive", side: "left", group: "power", source_page: 3}

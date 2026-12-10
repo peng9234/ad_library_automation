@@ -28,7 +28,7 @@ sources:
     mm. PCB lands use the 4.600 mm outline from the recommended layout. Pin 2 uses one T-shaped outline with a 1.733
     mm head and 0.901 mm stem.
 symbol:
-  name: DIODES_ZXTN10150DZTA
+  name: ZXTN10150DZTA_DIODES
   style: discrete
   graphic_template: bjt_npn
   pins:

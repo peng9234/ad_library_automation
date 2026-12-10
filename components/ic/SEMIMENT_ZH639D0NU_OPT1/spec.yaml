@@ -42,7 +42,7 @@ sources:
     table_or_figure: 修改历史
     note: V1.5 dated 2024-04-12.
 symbol:
-  name: SEMIMENT_ZH639D0NU_OPT1
+  name: ZH639D0NU-OPT1_SEMIMENT
   style: ic_box
   pins:
     - {designator: '4', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

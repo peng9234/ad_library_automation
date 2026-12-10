@@ -36,7 +36,7 @@ sources:
   table_or_figure: Suggested Pad Layout
   note: X=0.900, Y=0.950 and X1=4.050 mm across the outside edges, giving (X1-X)/2=1.575 mm center offsets.
 symbol:
-  name: DIODES_BZT52C16_7_F
+  name: BZT52C16-7-F_DIODES
   style: two_pin_passive
   graphic_template: diode_zener
   pins:

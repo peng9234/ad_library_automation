@@ -21,7 +21,7 @@ sources:
   - {item: "copper land pattern and 0.05 mm NSMD expansion", page: 90, table_or_figure: "PW0014A LAND PATTERN EXAMPLE, 4220202/B"}
   - {item: "peripheral pad paste apertures", page: 91, table_or_figure: "PW0014A SOLDER PASTE EXAMPLE, 4220202/B"}
 symbol:
-  name: "TI_TLV9064IPWR"
+  name: "TLV9064IPWR_TI"
   style: "ic_box"
   pins:
     - {designator: "1", name: "OUT1", electrical_type: "output", side: "right", group: "outputs", source_page: 8}

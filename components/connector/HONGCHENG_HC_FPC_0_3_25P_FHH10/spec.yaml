@@ -35,7 +35,7 @@ sources:
     table_or_figure: FHH10 dimension table, section A-A and PCB layout
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: HONGCHENG_HC_FPC_0_3_25P_FHH10
+  name: HC-FPC-0.3-25P-FHH10_HONGCHENG
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

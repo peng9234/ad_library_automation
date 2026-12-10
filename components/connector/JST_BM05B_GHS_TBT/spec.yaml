@@ -37,7 +37,7 @@ sources:
     table_or_figure: GH Header, Top entry type
     note: The order-code (N) suffix is supplied by the repository datasheet index and is not explained in this series PDF.
 symbol:
-  name: JST_BM05B_GHS_TBT
+  name: BM05B-GHS-TBT_LF_SN_N_JST
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 2}

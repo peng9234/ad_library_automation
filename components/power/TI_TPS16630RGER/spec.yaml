@@ -37,7 +37,7 @@ sources:
   table_or_figure: RGE0024H Solder Paste Example, 4219016/A
   note: Use 2 × 2 stencil windows at 60% coverage under the project 50–70% limit.
 symbol:
-  name: TI_TPS16630RGER
+  name: TPS16630RGER_TI
   style: ic_box
   pins:
   - {designator: '1', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}

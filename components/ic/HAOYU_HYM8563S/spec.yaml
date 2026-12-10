@@ -27,7 +27,7 @@ sources:
     0.05 mm, respectively. Resolved Z/G/X are 5.8153 / 2.5938 / 0.4935 mm, giving 1.6108 × 0.4935 mm lands
     at X = ±2.1023 mm and 0.65 mm pitch in Y.'}
 symbol:
-  name: HAOYU_HYM8563S
+  name: HYM8563S_HAOYU
   style: ic_box
   pins:
   - {designator: '1', name: OSCI, electrical_type: input, side: left, group: oscillator, source_page: 2}

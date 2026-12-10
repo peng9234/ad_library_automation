@@ -45,7 +45,7 @@ sources:
   note: Round NSMD copper Ø0.400 mm and mask Ø0.470 mm. The footprint uses copper-sized paste openings because Table 113 omits stencil aperture. Pitch
     0.8 mm gives 0.400 mm copper clearance and 0.330 mm nominal mask web.
 symbol:
-  name: ST_STM32G473VEH6
+  name: STM32G473VEH6_ST
   style: ic_box
   pins:
   - {designator: A1, name: PE4, electrical_type: io, side: right, group: port_e, source_page: 53}

@@ -34,7 +34,7 @@ sources:
     pitch. Row gap 0.90. Signal lands 0.80 × 1.00. The outer drain fingers align to the dimensioned 4.60 mm width.
     No stencil is given. Eight retained apertures give about 60% coverage.
 symbol:
-  name: JSCJ_CJAC70P06
+  name: CJAC70P06_JSCJ
   style: discrete
   graphic_template: mosfet_p
   pins:

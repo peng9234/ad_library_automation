@@ -36,7 +36,7 @@ sources:
   note: In top view, X=3.000 mm and Y=2.500 mm with H max 0.860. Package contacts 0.475 × 0.250 mm. The 0.100 mm edge
     setbacks give x=±1.1625 mm and y=±0.9125 mm contact row centers. Local laminate and finish thicknesses are illustrative.
 symbol:
-  name: ST_LSM6DSV16X
+  name: LSM6DSV16X_ST
   style: ic_box
   pins:
   - {designator: '1', name: SDO/SA0, electrical_type: io, side: left, group: host, source_page: 11}

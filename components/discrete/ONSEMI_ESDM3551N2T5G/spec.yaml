@@ -23,7 +23,7 @@ sources:
     1.20 minus width 0.47 gives center pitch 0.73. Bottom Pin 1 shaped corner, side-exposed metal and top Pin 1 dot
     per the Case 714AB drawing.'}
 symbol:
-  name: ONSEMI_ESDM3551N2T5G
+  name: ESDM3551N2T5G_ONSEMI
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

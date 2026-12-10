@@ -29,7 +29,7 @@ sources:
     note: Visual review verified Rev 01, Ø1.00 signal and locating drills, and 1.98 row separation. The signal row is 1.20 from the nearest overall edge. The housing center sets Y=0. Signal copper is a
       library 1.70 mm selection. The tail width is 0.80. The 0.20 thickness is estimated from the side view. The 1.00 drilled hole has less than the project allowance even against the nominal width alone.
 symbol:
-  name: AUGO_B01F_X_10P
+  name: AUGO-B01F-X-10P_AUGO
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

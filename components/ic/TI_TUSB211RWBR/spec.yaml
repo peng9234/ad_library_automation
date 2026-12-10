@@ -39,7 +39,7 @@ sources:
   table_or_figure: Example Stencil Design
   note: Use peripheral copper-size apertures. The package has no exposed center pad.
 symbol:
-  name: TI_TUSB211RWBR
+  name: TUSB211RWBR_TI
   style: ic_box
   pins:
   - {designator: '12', name: VCC, electrical_type: power, side: top, group: supply, source_page: 3}

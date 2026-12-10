@@ -30,7 +30,7 @@ sources:
     Y. Nominal A = A1 + A2 and nominal L is the midpoint of the printed range. PCB lands use IPC-7351B Table
     3-2 density B with repository fabrication/placement tolerances of 0.10/0.05 mm.
 symbol:
-  name: GIGADEVICE_GD25Q32ESIG
+  name: GD25Q32ESIG_GIGADEVICE
   style: ic_box
   pins:
   - {designator: '1', name: C\S\, electrical_type: input, side: left, group: control, source_page: 5}

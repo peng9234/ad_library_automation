@@ -32,7 +32,7 @@ sources:
 - {item: revision traceability, page: 8, table_or_figure: 'Table 7, Revision history', note: PTVS30VZ1UPA v.2 issued
     2024-12-30.}
 symbol:
-  name: NEXPERIA_PTVS30VZ1UPAZ
+  name: PTVS30VZ1UPAZ_NEXPERIA
   style: ic_box
   graphic_template: tvs_uni_3p
   pins:

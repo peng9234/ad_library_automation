@@ -39,7 +39,7 @@ sources:
     half-width. Central copper gap is 0.23 mm at the fingers and 0.26 mm at the slugs. Four windows per drain give
     1.7736 mm² paste over 2.946825 mm² copper, about 60.2%. Courtyard 0.25 mm.
 symbol:
-  name: BRUCKEWELL_MSHM60N29D
+  name: MSHM60N29D_BRUCKEWELL
   style: discrete
   graphic_template: mosfet_n
   part_count: 2

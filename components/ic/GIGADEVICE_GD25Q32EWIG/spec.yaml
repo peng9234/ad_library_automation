@@ -31,7 +31,7 @@ sources:
     and four stencil windows at 60% cover the nominal EP rectangle. The standard DFN model uses rectangular
     contact envelopes for the rounded lead tips and chamfered EP.
 symbol:
-  name: GIGADEVICE_GD25Q32EWIG
+  name: GD25Q32EWIG_GIGADEVICE
   style: ic_box
   pins:
   - {designator: '1', name: C\S\, electrical_type: input, side: left, group: control, source_page: 6}

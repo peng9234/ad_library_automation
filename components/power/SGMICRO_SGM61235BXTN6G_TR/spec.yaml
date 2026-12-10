@@ -23,7 +23,7 @@ sources:
   note: '0.99 × 0.69 mm lands, 2.59 mm row spacing and 0.95 mm pitch. Rotated to match page 3. Midpoint mold thickness
     and standoff give 0.90 mm overall nominal.'}
 symbol:
-  name: SGMICRO_SGM61235BXTN6G_TR
+  name: SGM61235BXTN6G_TR_SGMICRO
   style: ic_box
   pins:
   - {designator: '1', name: GND, electrical_type: power, side: bottom, group: return, source_page: 3}

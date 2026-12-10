@@ -31,7 +31,7 @@ sources:
   note: One native EP copper polygon combines the central square and forked tabs. Four non-overlapping 0.90 mm square
     paste regions give 61.10% coverage on the EP.
 symbol:
-  name: SGMICRO_SGM61163XTRI14G_TR
+  name: SGM61163XTRI14G_TR_SGMICRO
   style: ic_box
   pins:
   - {designator: '1', name: RT/CLK, electrical_type: input, side: left, group: timing, source_page: 3}

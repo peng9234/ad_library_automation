@@ -13,7 +13,7 @@ rules:
     category: spec
     severity: BLOCKER
     title: "手册身份与版本"
-    description: "正文模式核对厂家、订货号、封装变体和版次。结构化订货表可声明 datasheet_mpn_tokens，逐段核对 PDF 原文中的独立代码，并验证拼接后的完整订货号。仅以图片印出的厂牌可由指定 PDF 页内图像的 SHA-256 和视觉核对来源证明。ISO 日期可由 PDF 的创建或修改日期精确证实。料号别名支持已验证的 -VB 和 -WS2812B 手册写法、单个连字符或逗号后缀、一组或多组括号订货后缀，以及系列占位。visual_cad 要求文件名匹配，且每个视觉核对页含矢量路径或图像、文本字符数低于阈值。hybrid_cad 采用正文身份和有效图页证据，或在文件名匹配且标题栏视觉核对页至少有 200 条矢量路径时采用标题栏证据。"
+    description: "正文模式核对厂家、订货号、封装变体和版次。结构化订货表可声明 datasheet_mpn_tokens，逐段核对 PDF 原文中的独立代码，并验证拼接后的完整订货号。分组列标题可声明 datasheet_series_table，核对指定页的系列表头、其下一行所属列的后缀及拼接料号。仅以图片印出的厂牌可由指定 PDF 页内图像的 SHA-256 和视觉核对来源证明。ISO 日期可由 PDF 的创建或修改日期精确证实。料号别名支持已验证的 -VB 和 -WS2812B 手册写法、单个连字符或逗号后缀、一组或多组括号订货后缀，以及系列占位。visual_cad 要求文件名匹配，且每个视觉核对页含矢量路径或图像、文本字符数低于阈值。hybrid_cad 采用正文身份和有效图页证据，或在文件名匹配且标题栏视觉核对页至少有 200 条矢量路径时采用标题栏证据。"
     threshold_ref: datasheet.visual_cad_text_limit
     remediation: "引用正式手册与适用封装图，核对原厂名、订货号和版次。可用原文基础型号与 (Type Number) 订货模板拼接完整订货号。手册以范围列示时，核对独立印出的基础型号、两端的相同订货后缀、至少四个字母或数字构成的共同系列前缀及不同的数字开头成员。CAD 路径须在 sources 中记录物理页码、具体图号和视觉核对说明。"
   - id: R1-SPEC-003
@@ -56,9 +56,9 @@ rules:
     category: schematic
     severity: BLOCKER
     title: "原理图参数齐全且符合 BOM 规范"
-    description: "回读 11 项原理图参数并与 Spec 比对。Designator、Comment、规格型号须可见，规格型号须在本体左下且避开引脚和顶部标签。其余自定义参数须隐藏。拒绝物料名称及其他多余条目。物料编码和参数均须有记录，物料编码允许空值，参数按类型强制匹配规定格式或允许空值。类型须属于 16 项枚举，Designator 由对应的大写前缀和问号组成。是否空贴仅允许否或是，封装须等于目标 PCB footprint_name。"
+    description: "符号名须符合 <型号>_<厂家简称>（通用片式阻容豁免）。回读 11 项原理图参数并与 Spec 比对。Designator、Comment、规格型号须可见，规格型号须在本体左下且避开引脚和顶部标签。其余自定义参数须隐藏。拒绝物料名称及其他多余条目。物料编码和参数均须有记录，物料编码允许空值，参数按类型强制匹配规定格式或允许空值。类型须属于 16 项枚举，Designator 由对应的大写前缀和问号组成。是否空贴仅允许否或是，封装须等于目标 PCB footprint_name。"
     threshold_ref: schematic.required_parameters
-    remediation: "按设计规范填好参数明细，用 Spec 重新生成符号，核对保存的参数记录、可见性及规格型号位置。"
+    remediation: "按 <型号>_<厂家简称> 修正 symbol.name（通用片式阻容豁免），并按设计规范填写参数明细。用 Spec 重新生成符号，核对保存的参数记录、可见性及规格型号位置。"
   - id: R2-SCH-002
     category: schematic
     severity: BLOCKER

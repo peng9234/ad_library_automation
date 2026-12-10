@@ -21,7 +21,7 @@ sources:
   - {item: "mechanical package and lead dimensions", page: 4, table_or_figure: "Package Outline Dimensions", note: "E/D are molded X/Y, A is total seated height, A1 is standoff, He is span, and b/L/c are lead width/flat length/thickness. The STEP uses He=3.65 mm and maximum permitted L=0.40 mm, giving foot centers at +/-1.625 mm, 0.050 mm from the lands."}
   - {item: "recommended copper", page: 4, table_or_figure: "Suggested Pad Layout", note: "X=0.900 mm, Y=0.950 mm and X1=4.050 mm overall give center offsets (4.050 - 0.900)/2 = 1.575 mm."}
 symbol:
-  name: "DIODES_1N4148W_7_F"
+  name: "1N4148W-7-F_DIODES"
   style: "two_pin_passive"
   graphic_template: diode
   pins:

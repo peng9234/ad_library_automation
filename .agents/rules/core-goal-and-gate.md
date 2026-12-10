@@ -15,3 +15,4 @@ trigger: always_on
    - `chip`、`sot23`、`soic`、`qfp`、`qfn`、`dfn`、`pin_header` 等标准封装族沿用 `freecad_parametric` 或使用对齐后的官方 STEP。
    - 无官方 STEP 时，连接器、开关、继电器、屏蔽壳及沉板、卧贴、带插口腔体、倒角防呆、加强筋、弯折焊脚或卡扣定位柱等复杂 `family: custom` 器件必须用器件目录的 `model3d.py` 和 `model3d.generator: cadquery_script`，输出按材质分色的全特征 STEP AP214。禁止用单方块外包络或 `custom_primitives` 简化堆叠方块代替。
    - CadQuery 和配准后的外部 STEP 都须经独立 FreeCAD 1.0 进程量测并复核 R4-3D-001–005。CadQuery 2.8.0 使用 `E:\` 盘项目 `.venv`，禁止向 `C:\` 安装依赖或写入大型缓存。
+6. 原理图符号名 `symbol.name` / `LibReference` 必须采用 `<型号>_<厂家简称>`（通用片式阻容豁免，`ADR-020`）。保留型号中的 `-` 和 `.`，其他非字母数字字符按规范用 `_` 归一化。Spec 校验和 `R2-SCH-001` 均强制执行。

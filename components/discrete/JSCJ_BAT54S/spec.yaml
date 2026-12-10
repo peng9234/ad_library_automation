@@ -1,0 +1,76 @@
+schema_version: 1
+part_id: JSCJ_BAT54S
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 30 V, 200 mA continuous, 5 ns max
+  do_not_populate: 否
+  comment: BAT54S
+  description: Series-connected dual Schottky barrier diode with accessible midpoint, SOT-23
+  manufacturer: Jiangsu Changjing Electronics Technology Co., Ltd.
+  mpn: BAT54S
+  datasheet_file: Datasheet/Discrete_Passive/BAT54S_JSCJ.pdf
+  datasheet_revision: Rev. - 2.2
+  package_variant: SOT-23
+sources:
+  - item: ordering identity and internal connection
+    page: 1
+    table_or_figure: BAT54S internal schematic, numbered package illustration and Marking
+    note: "KL4 identifies BAT54S (LCSC C8592). The left diode conducts from pin 1 to pin 3 and the right diode from pin 3 to pin 2. Symbol pins 1=A1, 2=K2 and 3=K1/A2 connect one-to-one to the same numbered pads."
+  - item: electrical ratings
+    page: 1
+    table_or_figure: Maximum Ratings and Electrical Characteristics
+    note: 30 V reverse, 200 mA continuous, 200 mW and 5 ns maximum reverse recovery with IF=IR=10 mA.
+  - item: package dimensions
+    page: 3
+    table_or_figure: SOT-23 Package Outline Dimensions
+    note: "Mm. E along PCB X and D along Y after rotating the source top view clockwise 90 degrees. A is seated height, A1 is standoff, E1 is lead span, L1 is lead length, b/c are lead width/gauge. For three pins, CAD pitch is the same-row end-to-end e1=1.90 mm; drawings show e=0.95 mm from either end to the opposite pin centerline. L=0.550 mm is reference only."
+  - item: recommended copper
+    page: 3
+    table_or_figure: SOT-23 Suggested Pad Layout
+    note: "Visual review of the figure gives 0.60 mm along the pin row, 0.80 mm across the rows, 1.90 mm between pins 1 and 2 and 2.02 mm between rows. General tolerance ±0.05 mm. Rotate clockwise 90 degrees and center on the package axes."
+symbol:
+  name: BAT54S_JSCJ
+  style: ic_box
+  graphic_template: diode_schottky_series
+  pins:
+    - {designator: '1', name: A1, electrical_type: passive, side: left, group: series terminals, source_page: 1}
+    - {designator: '2', name: K2, electrical_type: passive, side: right, group: series terminals, source_page: 1}
+    - {designator: '3', name: MID, electrical_type: passive, side: bottom, group: midpoint, source_page: 1}
+package:
+  footprint_name: SOT23_3_JSCJ_BAT54S
+  family: sot23
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: top_left
+  pin1_reference:
+    item: pin 1
+    page: 1
+    table_or_figure: Numbered SOT-23 illustration and BAT54S internal schematic
+    note: Pin 1 is the anode end at the left of the two-pin row in the source view and at upper left after the clockwise PCB rotation. The parametric STEP uses a library orientation dimple.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 1.20, nom: 1.30, max: 1.40}
+    body_width: {min: 2.80, nom: 2.90, max: 3.00}
+    body_height: {min: 0.90, nom: 1.025, max: 1.15}
+    standoff: {min: 0.00, nom: 0.05, max: 0.10}
+    pitch: {min: 1.80, nom: 1.90, max: 2.00}
+    lead_span_x: {min: 2.25, nom: 2.40, max: 2.55}
+    lead_width: {min: 0.30, nom: 0.40, max: 0.50}
+    lead_length: {min: 0.30, nom: 0.40, max: 0.50}
+    lead_thickness: {min: 0.08, nom: 0.115, max: 0.15}
+    pin_count: 3
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -1.01, y_mm: 0.95, width_mm: 0.80, height_mm: 0.60, shape: rect}
+      - {designator: '2', x_mm: -1.01, y_mm: -0.95, width_mm: 0.80, height_mm: 0.60, shape: rect}
+      - {designator: '3', x_mm: 1.01, y_mm: 0.0, width_mm: 0.80, height_mm: 0.60, shape: rect}
+  model3d:
+    generator: freecad_parametric

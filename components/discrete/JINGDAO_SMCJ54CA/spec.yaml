@@ -36,7 +36,7 @@ sources:
     are undimensioned in the series sketch. Both CA lands use the same rectangular extents. The FreeCAD seating-contact
     centers are at X approximately ±3.131 mm.
 symbol:
-  name: JINGDAO_SMCJ54CA
+  name: SMCJ54CA_JINGDAO
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

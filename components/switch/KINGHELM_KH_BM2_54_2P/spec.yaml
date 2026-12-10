@@ -30,7 +30,7 @@ sources:
     note: Rows 7.62 apart, 2.54 pitch, finished Ø0.97 and library 1.65 OD. The top drawing establishes position 1 at
       the left, and each column is one switch.
 symbol:
-  name: KINGHELM_KH_BM2_54_2P
+  name: KH-BM2.54-2P_KINGHELM
   style: ic_box
   graphic_template: switch_dip_2p
   pins:

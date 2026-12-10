@@ -33,7 +33,7 @@ sources:
     note: Signal lands 0.60 × 1.70 and fitting lands 1.00 wide. The PCB drawing’s dashed outline and 0.30 or 0.25 lower offset locate the physical envelope center, which shifts all tab and signal centers
       +0.025 from the copper bounding-box datum.
 symbol:
-  name: JST_SM04B_GHS_TB
+  name: SM04B-GHS-TB_LF_SN_JST
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 2}

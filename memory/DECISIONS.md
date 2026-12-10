@@ -188,3 +188,17 @@ R2-SCH-002 核对单元数和引脚归属，R2-SCH-005 在单元内检查重叠�
 R3-PCB-001 按层和保存轮廓核对原生区域。R3-PCB-003–005 通过完整覆盖定位焊盘的铜区域确定编号，独立比较不同编号的铜和阻焊间距。R3-PCB-007、010、012 读取实际区域核对丝印、钢网覆盖率和庭院。R4-3D-004 按物理端子坐标核对 STEP 接触区和该引脚的全部铜。R3-PCB-014 将同层同名焊盘间距 ≤ 0.0001 mm 和定位焊盘开窗或覆盖不合格判为 BLOCKER。原厂明确分离的同编号端子继续允许使用多个焊盘。全量门禁增至 44 条。R6 比较未声明封装的区域轮廓及其他图元，轮廓起点和遍历方向等价。[审查规则](../rules/audit_rules.yaml) · [LL-0032](LESSONS_LEARNED.md#ll-0032-旧版封装同名焊盘拼接)
 
 `publish-pcb <spec>... [--spec-list <file>] [--timeout 300]` 使用已有归档 STEP 和一次双库备份。AD23 对候选 PcbLib 执行一次批量构建、保存和重开，验证逐件图元计数及内嵌 STEP。每件通过全量审查、R6 和警告处置后，原子替换 PcbLib，核对 SchLib 的 SHA-256，并提交报告和台账。写入失败则回滚批次替换。Phase 1 交付工具和门禁，器件 Spec 迁移与实库批量发布分别在后续阶段实施。[批量发布](../tools/auditor/publish.py) · [回归](../tests/test_adr019_custom_pad_regions.py)
+
+## ADR-020 原理图符号 `<型号>_<厂家简称>` 命名规范与原位原子更名门禁
+
+2026-12-09。原理图 `symbol.name` / `LibReference` 采用 `<型号>_<厂家简称>`。厂家简称取 `part_id` 第一个下划线前的部分并大写，只允许 ASCII 字母和数字。型号通常取 MPN。若 Comment 的字母数字标识匹配 `part_id` 中厂家简称之后的部分，也可用 Comment 表达完整订货号或额定值。保留型号内的连字符 `-` 和小数点 `.`，将其他非 ASCII 字母数字字符归一化为 `_`，并去掉首尾及与连字符相邻的下划线。多封装变体可在厂家简称前加 `-<Variant>`，变体用大写字母、数字及分隔连字符，其字母数字标识须匹配 `part_id` 的末尾。
+
+`R:普通电阻` 与 `C:贴片电容` 沿用通用符号命名，`Common Library Reference` 离线夹具豁免。NTC 仍执行命名规范。Spec 校验和 `R2-SCH-001`（BLOCKER）执行同一门禁，规则共 44 条。[设计规范](../rules/design_standards.yaml) · [审查规则](../rules/audit_rules.yaml)
+
+更名时，`publish-sch --delete-symbols-file <file>` 与新名 Spec 一同提交。文件用 UTF-8，可带 BOM，每行一个旧名，跳过空行及以 `#` 开头的注释行。作业以 `SCH_DELETE` 声明旧名，并按不区分大小写的方式拒绝重复旧名或与写入符号重名。AD23 在同一份候选库先写入新名，再删除旧名，完成一次保存并重开核对。R6 验证声明删除的旧名存在于备份且已从候选库移除，未声明变更的条目保持完整，保留及新建符号的封装链接有效。独立审查通过后，按既有事务发布 SchLib、报告和台账。Phase 2 执行 320 个符号的 Spec 和总库迁移。[回归用例](../tests/test_adr020_symbol_naming.py)
+
+## ADR-021 分组料号表头与串联肖特基符号
+
+2026-12-09。手册把系列前缀放在合并表头、把变体后缀放在下一行时，Spec 可用 `metadata.datasheet_series_table` 声明 PDF 物理页、前缀、后缀。R1-SPEC-002 从该页提取实际表格，核对后缀列属于指定表头，并校验拼接结果等于 MPN。版次、厂家及封装核验沿用正文模式。ES2DF 对应 JSCJ Rev. 1.1 第 1 页的 ES2 表头及 DF 列。[审查规则](../rules/audit_rules.yaml) · [原厂手册](../Datasheet/Discrete_Passive/ES2DF_JSCJ.pdf#page=1) · [审查回归](../tests/test_phase3_auditor.py)
+
+`symbol.graphic_template: diode_schottky_series` 表达两颗同向串联肖特基，阳极在左、阴极在右，中点 MID 从下方引出并以实心节点标识。BAT54S 的物理脚号由 Spec 指定为 1、2、3，串联中点是 K1/A2。原生图元沿用 ADR-018 样式及 R2-SCH-007 回读校验。[符号回归](../tests/test_adr018_symbol_graphics.py) · [LL-0033](LESSONS_LEARNED.md#ll-0033-二极管系列表头串联中点与端子定位)

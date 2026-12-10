@@ -20,7 +20,7 @@ sources:
   - {item: "mechanical dimensions and pinout", page: 2, table_or_figure: "Mechanical Dimensions and PIN Configuration", note: "Back view gives 2.20 mm X and 2.00 mm Y. Side view gives 0.28 mm substrate plus 0.56 mm optical body. Page 3 PIN Function confirms the four numbered signals."}
   - {item: "recommended copper", page: 2, table_or_figure: "PCB Solder Pad", note: "Four 0.70 mm square pads; X gap 1.13 mm and Y gap 0.40 mm give +/-0.915 mm X and +/-0.55 mm Y."}
 symbol:
-  name: "WORLDSEMI_WS2812B_2020"
+  name: "WS2812B-2020_WORLDSEMI"
   style: "discrete"
   pins:
     - {designator: "1", name: "DO", electrical_type: "output", side: "right", group: "data", source_page: 3}

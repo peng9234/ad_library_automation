@@ -26,7 +26,7 @@ sources:
 - {item: CT ordering option, page: 47, table_or_figure: 'Table 29, ordering information', note: 'CT is the thin 8-bump WLCSP. /K is the manufacturing
     technology code. Exact order listing: https://www.st.com/en/memories/m24c64-df.html.'}
 symbol:
-  name: ST_M24C64_DFCT6TP_K
+  name: M24C64-DFCT6TP_K_ST
   style: ic_box
   pins:
   - {designator: A1, name: W\C\, electrical_type: input, side: left, group: control, source_page: 8}

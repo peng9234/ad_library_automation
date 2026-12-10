@@ -24,7 +24,7 @@ sources:
 - {item: revision traceability, page: 1, table_or_figure: Datasheet title, note: No printed revision. Date is the PDF
     creation date.}
 symbol:
-  name: TECHPUBLIC_PESD36VS1UL
+  name: PESD36VS1UL_TECHPUBLIC
   style: two_pin_passive
   graphic_template: tvs_uni
   pins:

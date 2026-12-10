@@ -28,7 +28,7 @@ sources:
   note: Rotate the horizontal drawing to put pin 1 upper left. Use 0.80 × 0.55 mm PCB lands on 2.40 mm row centers
     and 0.95 mm pitch.
 symbol:
-  name: SILERGY_SY6280AAC
+  name: SY6280AAC_SILERGY
   style: ic_box
   pins:
   - {designator: '1', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 2}

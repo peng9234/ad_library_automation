@@ -47,7 +47,7 @@ sources:
   note: Retain the four window centers at ±0.47 mm and use 0.735 mm square apertures to reach approximately 60%, within
     the workspace 50–70% range.
 symbol:
-  name: TI_DRV8311PQRRWRQ1
+  name: DRV8311PQRRWRQ1_TI
   style: ic_box
   pins:
   - {designator: '8', name: VM, electrical_type: power, side: top, group: motor_supply, source_page: 6}

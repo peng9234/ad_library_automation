@@ -28,7 +28,7 @@ sources:
     note: Visual CAD review confirms Rev A, 2.54 row spacing, 8.89 from the odd row to post center, and 6.25 from post center to the mating face. The resulting odd-row setback from the rear is 0.96. The
       recommended Ø0.89 finished hole is retained.
 symbol:
-  name: HCTL_HC_RJ45_5224_1_6
+  name: HC-RJ45-5224-1-6_HCTL
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

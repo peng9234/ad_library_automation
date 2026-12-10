@@ -28,7 +28,7 @@ sources:
     table_or_figure: GH1.25-NPWB PCB LAYOUT
     note: Visual CAD review confirmed the first-page pin-count table and title-block revision A. Copper outer span Y=5.40. Mounting lands use 1.35 inner-to-outer-pin-center spacing.
 symbol:
-  name: BOOMELE_GH1_25_4PWB
+  name: GH1.25-4PWB_BOOMELE
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

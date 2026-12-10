@@ -38,7 +38,7 @@ sources:
     with X = ±0.405 mm (pin 1 at -0.380 mm) and a 0.480 mm round ground land. Land spacing is governed by the diagonal EP and
     checked against the project process margin. Use two 0.312 × 0.150 mm apertures at Y = ±0.102 mm.
 symbol:
-  name: 3PEAK_TPL903233_DF1R
+  name: TPL903233-DF1R_3PEAK
   style: ic_box
   pins:
   - {designator: '1', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 5}

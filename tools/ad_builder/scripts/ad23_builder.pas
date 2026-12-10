@@ -706,9 +706,10 @@ end;
 procedure ExecuteSchBatchJob(Job, Fields, Report : TStringList);
 var
     Lib : ISch_Lib;
+    Old : ISch_Component;
     SymbolJob : TStringList;
-    SchPath, PcbName : String;
-    Count, Index, FontID : Integer;
+    SchPath, PcbName, DelName : String;
+    Count, Index, FontID, FirstCompIndex, DelCount, I : Integer;
     IsNew, CloseAfter : Boolean;
 begin
     BuildStep := 'SCH batch metadata';
@@ -716,11 +717,28 @@ begin
     Count := StrToInt(Fields[1]);
     if not RequireBuild((Count > 0) and (CountJobRecords(Job, 'SCH_COMP') = Count),
                         'Schematic batch count differs from SCH_COMP records') then Exit;
-    if not RequireBuild(Pos('SCH_COMP|', Job[1]) = 1, 'Expected SCH_COMP after batch header') then Exit;
     SchPath := Fields[2];
     PcbName := Fields[3];
     if not RequireBuild(SameText(Fields[4], WireDecode(RESULT_FILE_PATH)), 'Job and config result paths differ') then Exit;
     CloseAfter := Fields[5] = '1';
+
+    Index := 1;
+    DelCount := 0;
+    while Index < Job.Count do
+    begin
+        if Pos('SCH_DELETE|', Job[Index]) <> 1 then Break;
+        SplitRecord(Job[Index], Fields);
+        if not RequireFields(Fields, 2) then Exit;
+        if not RequireBuild(Trim(Fields[1]) <> '', 'Empty SCH_DELETE symbol name') then Exit;
+        DelCount := DelCount + 1;
+        Index := Index + 1;
+    end;
+    FirstCompIndex := Index;
+    if not RequireBuild(FirstCompIndex < Job.Count, 'Missing SCH_COMP after batch header') then Exit;
+    if not RequireBuild(Pos('SCH_COMP|', Job[FirstCompIndex]) = 1,
+                        'Expected SCH_COMP after batch header or deletions') then Exit;
+    if not RequireBuild(CountJobRecords(Job, 'SCH_DELETE') = DelCount,
+                        'SCH_DELETE records must precede the first SCH_COMP') then Exit;
 
     BuildStep := 'SCH batch open';
     if not RequireBuild(FileExists(SchPath), 'Schematic batch requires an existing SchLib') then Exit;
@@ -734,7 +752,7 @@ begin
     SymbolJob := TStringList.Create;
     try
         BuildStep := 'SCH batch upsert';
-        Index := 1;
+        Index := FirstCompIndex;
         SchServer.ProcessControl.PreProcess(Lib, '');
         try
             while Index < Job.Count do
@@ -742,6 +760,16 @@ begin
                 ReadBatchSymbol(Job, SymbolJob, Index);
                 UpsertSymbol(Lib, SymbolJob, Fields, PcbName, False, FontID);
                 if BuildFailed then Exit;
+            end;
+            BuildStep := 'SCH batch delete';
+            for I := 1 to FirstCompIndex - 1 do
+            begin
+                SplitRecord(Job[I], Fields);
+                if BuildFailed then Exit;
+                DelName := Fields[1];
+                Old := FindSymbol(Lib, DelName, False);
+                if not RequireBuild(Old <> nil, 'Symbol to delete not found: ' + DelName) then Exit;
+                Lib.RemoveSchComponent(Old);
             end;
         finally
             SchServer.ProcessControl.PostProcess(Lib, '');
@@ -758,15 +786,24 @@ begin
         Client.ShowDocument(SchDoc);
         Lib := SchServer.GetCurrentSchDocument;
         if not RequireBuild(Lib <> nil, 'Could not get the reopened schematic library interface') then Exit;
-        Index := 1;
+        Index := FirstCompIndex;
         while Index < Job.Count do
         begin
             ReadBatchSymbol(Job, SymbolJob, Index);
             VerifySavedSymbol(Lib, SymbolJob, Fields, nil, False);
             if BuildFailed then Exit;
         end;
+        for I := 1 to FirstCompIndex - 1 do
+        begin
+            SplitRecord(Job[I], Fields);
+            if BuildFailed then Exit;
+            DelName := Fields[1];
+            if not RequireBuild(FindSymbol(Lib, DelName, False) = nil,
+                                'Deleted symbol still present after save: ' + DelName) then Exit;
+        end;
         if CloseAfter then CloseBuildLibrary(SchDoc);
         Report.Add('SCH_BATCH_COUNT=' + IntToStr(Count));
+        if DelCount > 0 then Report.Add('SCH_DELETE_COUNT=' + IntToStr(DelCount));
     finally
         SymbolJob.Free;
     end;

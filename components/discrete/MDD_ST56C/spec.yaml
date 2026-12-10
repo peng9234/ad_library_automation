@@ -29,7 +29,7 @@ sources:
   note: A=4.3 mm (Y), B=4.1 mm (X), C=7.9 mm center-to-center, D=3.8 mm inner gap, E=12 mm across. The independent
     physical terminal locations follow the J-foot seating contacts.
 symbol:
-  name: MDD_ST56C
+  name: ST56C_MDD
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

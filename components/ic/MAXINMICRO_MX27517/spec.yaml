@@ -37,7 +37,7 @@ sources:
   table_or_figure: Version update record
   note: V11 is the latest revision shown.
 symbol:
-  name: MAXINMICRO_MX27517
+  name: MX27517_MAXINMICRO
   style: ic_box
   pins:
   - {designator: '1', name: VDD, electrical_type: power, side: top, group: supply, source_page: 2}

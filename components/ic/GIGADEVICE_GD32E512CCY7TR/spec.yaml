@@ -36,7 +36,7 @@ sources:
     note: Printed p132. Use the specified 0.400 mm pitch and 0.220 mm copper diameter. The vendor 0.330 mm mask opening
       leaves a 0.070 mm web. A 0.320 mm opening leaves 0.080 mm and remains NSMD. Nominal copper gap is 0.180 mm.
 symbol:
-  name: GIGADEVICE_GD32E512CCY7TR
+  name: GD32E512CCY7TR_GIGADEVICE
   style: ic_box
   pins:
     - {designator: A1, name: VDD, electrical_type: power, side: top, group: power, source_page: 15}

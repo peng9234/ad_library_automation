@@ -46,7 +46,7 @@ sources:
   note: Round NSMD copper Ø0.225 mm and mask Ø0.290 mm. Stencil opening 0.250 mm and stencil thickness 0.100 mm. Pitch 0.4 mm gives 0.175 mm copper
     clearance and 0.110 mm nominal mask web.
 symbol:
-  name: ST_STM32G473MEY6TR
+  name: STM32G473MEY6TR_ST
   style: ic_box
   pins:
   - {designator: A1, name: VDD, electrical_type: power, side: top, group: power, source_page: 53}

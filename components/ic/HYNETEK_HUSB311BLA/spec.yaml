@@ -27,7 +27,7 @@ sources:
 - {item: full order code and BLA configuration, page: 26, table_or_figure: Ordering Guide, note: Manufacturer spelling HUSB311_BLA;
     the archive filename omits the underscore.}
 symbol:
-  name: HYNETEK_HUSB311BLA
+  name: HUSB311_BLA_HYNETEK
   style: ic_box
   pins:
   - {designator: '3', name: VDD, electrical_type: power, side: top, group: supply, source_page: 4}

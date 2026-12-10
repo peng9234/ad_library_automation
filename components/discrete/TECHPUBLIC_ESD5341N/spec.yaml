@@ -26,7 +26,7 @@ sources:
 - {item: revision traceability, page: 1, table_or_figure: Document identification, note: No printed revision. Date is
     the PDF creation date.}
 symbol:
-  name: TECHPUBLIC_ESD5341N
+  name: ESD5341N_TECHPUBLIC
   style: two_pin_passive
   graphic_template: tvs_uni
   pins:

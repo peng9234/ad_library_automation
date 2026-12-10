@@ -43,7 +43,7 @@ sources:
   note: Twelve 1.05 × 1.15 mm windows use the printed centers. Rectangular apertures give 68.71% area before stencil
     corner rounding.
 symbol:
-  name: TI_DRV8316RRGFR
+  name: DRV8316RRGFR_TI
   style: ic_box
   pins:
   - {designator: '9', name: VM, electrical_type: power, side: top, group: motor_supply, source_page: 5}

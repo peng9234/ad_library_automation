@@ -45,7 +45,7 @@ sources:
     note: 7.30 mm outer span, 6.20 mm inner gap, 0.50 mm pitch, 0.55 x 0.30 mm per perimeter land. Use 0.025 mm mask
       expansion per edge. EP copper 5.60 x 5.60 mm, with a 3 x 3 stencil at 60% nominal coverage.
 symbol:
-  name: ST_STM32G473CEU6
+  name: STM32G473CEU6_ST
   style: ic_box
   pins:
     - {designator: '1', name: VBAT, electrical_type: power, side: top, group: power, source_page: 56}

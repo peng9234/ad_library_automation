@@ -28,7 +28,7 @@ sources:
     note: From the connector edge Y=-3.40 mm, the front slot centers are 2.60 mm away and the rear centers a further 3.80 mm. The 6.68 mm
       extension line terminates on the signal pad centerline, giving Y=+3.28 mm.
 symbol:
-  name: HANBO_MC_403L68_Z10
+  name: MC-403L68-Z10_HANBO
   style: connector
   pins:
     - {designator: B12, name: GND, electrical_type: passive, side: right, group: ground, source_page: 2}

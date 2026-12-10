@@ -29,7 +29,7 @@ sources:
     note: Two holes per pole, Ø1.10 finished and 1.85 copper (library). Datasheet rows are 1.70 and 8.70 from the end
       opposite the pusher; recentering on the complete 13.80 envelope gives Y=−5.20 and +1.80.
 symbol:
-  name: JILN_JL212R_35002B01
+  name: JL212R-35002B01_JILN
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

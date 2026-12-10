@@ -21,7 +21,7 @@ sources:
   - {item: "mechanical package outline and IPC input dimensions", page: 25, table_or_figure: "DFG (DFN2X2-8) Package Outline Dimensions", note: "D1 is the exposed-pad X dimension and E1 is Y. The drawing shows alternative exposed-pad Pin 1 signs."}
   - {item: "orderable part and DFN2x2-8 package", page: 34, table_or_figure: "Order Information"}
 symbol:
-  name: "3PEAK_TPA6582_DF4R"
+  name: "TPA6582-DF4R_3PEAK"
   style: "ic_box"
   pins:
     - {designator: "1", name: "OUTA", electrical_type: "output", side: "right", group: "outputs", source_page: 5}

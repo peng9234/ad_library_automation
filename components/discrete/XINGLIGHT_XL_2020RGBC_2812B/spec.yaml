@@ -22,7 +22,7 @@ sources:
   - {item: "mechanical dimensions and pinout", page: 11, table_or_figure: "Outline Dimension and pin function table", note: "Outline 2.00 x 2.00 x 0.65 mm. Optical stack subdivision is an undimensioned CAD choice. The PDF designates this part XL-2020RGBC-WS2812B."}
   - {item: "recommended copper", page: 11, table_or_figure: "Recommended Soldering Pattern", note: "0.85 x 0.75 mm pads with 0.50 mm X and Y gaps give center offsets of 0.675 mm X and 0.625 mm Y."}
 symbol:
-  name: "XINGLIGHT_XL_2020RGBC_2812B"
+  name: "XL-2020RGBC-2812B_XINGLIGHT"
   style: "discrete"
   pins:
     - {designator: "1", name: "DO", electrical_type: "output", side: "right", group: "data", source_page: 11}

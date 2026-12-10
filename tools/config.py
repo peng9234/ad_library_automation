@@ -105,7 +105,14 @@ class ParameterDetailRule(_ConfigModel):
         return self
 
 
+class SymbolNamingStandards(_ConfigModel):
+    pattern: NonEmptyText
+    exempt_component_types: list[NonEmptyText]
+    description: NonEmptyText
+
+
 class SchematicStandards(_ConfigModel):
+    symbol_naming: SymbolNamingStandards
     grid_mil: PositiveNumber
     default_pin_length_mil: PositiveNumber
     default_font: Font
@@ -135,6 +142,9 @@ class SchematicStandards(_ConfigModel):
             raise ValueError("allow_empty_parameters must only list required parameters")
         if any(kind.partition(":")[0] != prefix for kind, prefix in self.component_types.items()):
             raise ValueError("component_types keys must begin with their designator prefix")
+        unknown_exemptions = set(self.symbol_naming.exempt_component_types) - self.component_types.keys()
+        if unknown_exemptions:
+            raise ValueError(f"symbol_naming.exempt_component_types must be in component_types: {sorted(unknown_exemptions)}")
         detail_types = {kind for kind, prefix in self.component_types.items() if prefix in "RCLFX"}
         if self.parameter_detail_rules.keys() != detail_types:
             raise ValueError("parameter_detail_rules must cover every R, C, L, F and X component type")

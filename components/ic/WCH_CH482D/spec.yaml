@@ -36,7 +36,7 @@ sources:
     side, 0.50 mm pitch. Center exposed pad is nominal 1.10 mm X by 3.10 mm Y, keyed toward Pin 1. The package-wide +/-0.2
     mm drawing note is not a pin-width-specific tolerance; IPC layout uses the plotted nominal b, L and body values.
 symbol:
-  name: WCH_CH482D
+  name: CH482D_WCH
   style: ic_box
   pins:
   - {designator: '5', name: VDD, electrical_type: power, side: top, group: supply, source_page: 3}

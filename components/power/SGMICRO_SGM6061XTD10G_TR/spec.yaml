@@ -22,7 +22,7 @@ sources:
   note: Rotate the vendor drawing to match page 3. The 0.60 × 0.24 mm lands sit on 2.80 mm row spacing; center land
     is 1.70 × 2.40 mm. The STEP uses the nominal EP envelope and simplified terminal ends.}
 symbol:
-  name: SGMICRO_SGM6061XTD10G_TR
+  name: SGM6061XTD10G_TR_SGMICRO
   style: ic_box
   pins:
   - {designator: '1', name: SW, electrical_type: output, side: right, group: switch, source_page: 3}

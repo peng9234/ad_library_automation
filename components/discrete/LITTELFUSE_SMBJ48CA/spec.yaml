@@ -36,7 +36,7 @@ sources:
   note: Use minimum land X 2.16 and Y 2.26 mm. The published maximum inner gap is 2.74 mm. Chosen gap 1.8116 mm centers
     the lands on the nominal flat contacts and retains copper beyond the maximum part span.
 symbol:
-  name: LITTELFUSE_SMBJ48CA
+  name: SMBJ48CA_LITTELFUSE
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

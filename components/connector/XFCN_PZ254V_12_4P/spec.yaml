@@ -29,7 +29,7 @@ sources:
       mm pin stock assumption, giving maximum diagonal 0.93338 mm. The drawing prints 0.64 square and lists a general .XX tolerance; the
       pin-stock tolerance needs supplier confirmation.
 symbol:
-  name: XFCN_PZ254V_12_4P
+  name: PZ254V-12-4P_XFCN
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

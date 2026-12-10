@@ -32,7 +32,7 @@ sources:
   note: Rotate the drawing clockwise 90 degrees. Mold thickness 0.90 mm plus 0.10 mm nominal standoff gives 1.00 mm modeled height. PowerPAD lands
     use the 3.00 x 4.20 mm outline and 60% stencil coverage.
 symbol:
-  name: TI_LM5122MHX_NOPB
+  name: LM5122MHX_NOPB_TI
   style: ic_box
   pins:
   - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 6}

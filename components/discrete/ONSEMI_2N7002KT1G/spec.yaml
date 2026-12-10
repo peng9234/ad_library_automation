@@ -23,7 +23,7 @@ sources:
   - {item: "mechanical package dimensions", page: 6, table_or_figure: "SOT-23 (TO-236) Case 318-08, Issue AR, millimeter table and View C", note: "Package axes are E in X and D in Y. A is total height from seating, A1 is standoff, HE is the across-leads span, b and c are lead width and thickness, and L is the seating foot from View C. Pitch e is the full spacing between the paired leads."}
   - {item: "recommended copper", page: 6, table_or_figure: "Recommended Soldering Footprint", note: "Drawing rotated 90 degrees clockwise from the printed top view. The 2.90 mm outside span minus 0.90 mm pad length gives 2.00 mm row-center separation. The three pads are 0.90 mm in X by 0.80 mm in Y with 0.95 mm half-pitch along Y."}
 symbol:
-  name: "ONSEMI_2N7002KT1G"
+  name: "2N7002KT1G_ONSEMI"
   style: "discrete"
   graphic_template: mosfet_n
   pins:

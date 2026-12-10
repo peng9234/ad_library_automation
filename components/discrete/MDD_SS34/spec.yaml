@@ -31,7 +31,7 @@ sources:
   table_or_figure: Suggested Pad Layout
   note: B=1.52 mm along X, A=1.68 along Y and C=3.93 pitch. D=2.41 inner gap and E=5.45 overall agree with these values.
 symbol:
-  name: MDD_SS34
+  name: SS34_MDD
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

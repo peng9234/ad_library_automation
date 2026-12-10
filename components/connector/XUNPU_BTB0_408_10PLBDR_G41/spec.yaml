@@ -28,7 +28,7 @@ sources:
     table_or_figure: Recommended PCB Layout (Connector Side)
     note: Visual CAD review verified revision A. The 0.80 callout runs between the outer signal center and the fitting center. Fitting rows are set by 1.66 outer and 0.60 inner spans.
 symbol:
-  name: XUNPU_BTB0_408_10PLBDR_G41
+  name: BTB0.408-10PLBDR-G41_XUNPU
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

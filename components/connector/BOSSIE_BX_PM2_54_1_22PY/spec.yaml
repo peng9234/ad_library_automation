@@ -29,7 +29,7 @@ sources:
     note: Visual CAD review confirmed Rev A and Ø1.02 recommended finished holes. Copper is selected as 1.75 mm, with a square pin-1 land. The recommended drill is retained and checked against the process
       allowance.
 symbol:
-  name: BOSSIE_BX_PM2_54_1_22PY
+  name: BX-PM2.54-1-22PY_BOSSIE
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

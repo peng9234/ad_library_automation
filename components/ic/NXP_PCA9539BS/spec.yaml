@@ -23,7 +23,7 @@ sources:
   - {item: 'package and terminal dimensions', page: 28, table_or_figure: 'Fig. 32 SOT616-1 package outline', note: 'D and E are 4.0 mm nominal; the package designation gives 0.85 mm nominal height and the table gives 1.0 mm maximum. Parametric STEP models the terminal and EP nominal dimensions.'}
   - {item: 'recommended copper and stencil basis', page: 34, table_or_figure: 'Fig. 36 SOT616-1 reflow footprint', note: 'Use six pads per side at P=0.50 mm per Fig. 32. The generic reflow drawing gives C=0.90, D=0.24, row centers at 2.05 mm from Ax/Bx, and SLx=SLy=2.10. Use a project 3 by 3 stencil at 60% EP coverage. Thermal vias are board-level.'}
 symbol:
-  name: NXP_PCA9539BS
+  name: PCA9539BS_NXP
   style: ic_box
   pins:
     - {designator: '21', name: 'VDD', electrical_type: power, side: top, group: supply, source_page: 6}

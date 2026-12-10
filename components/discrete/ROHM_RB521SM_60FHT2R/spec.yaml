@@ -37,7 +37,7 @@ sources:
   note: The recommended union per pin is 0.60 mm along X and 0.80 mm along Y, with centers at X ±0.85 mm. The metal
     contact centers are at X ±0.70 mm.
 symbol:
-  name: ROHM_RB521SM_60FHT2R
+  name: RB521SM-60FHT2R_ROHM
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

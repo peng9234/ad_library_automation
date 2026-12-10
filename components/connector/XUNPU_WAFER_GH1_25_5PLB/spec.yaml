@@ -41,7 +41,7 @@ sources:
       dimensioned envelope edge. The fitting solids use land-centered projections with half the fitting land depth.
       The GH box uses the nominal main-wall height and the overall height difference to place the simplified contact solids. The flush colored dot is a library Pin 1 indicator.
 symbol:
-  name: XUNPU_WAFER_GH1_25_5PLB
+  name: WAFER-GH1.25-5PLB_XUNPU
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

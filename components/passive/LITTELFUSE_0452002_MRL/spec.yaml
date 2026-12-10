@@ -36,7 +36,7 @@ sources:
   note: Nonpolar. Library pins 1 and 2 label the left and right ends. Cup wall, corner radii and printing depth
     are engineering approximations.
 symbol:
-  name: LITTELFUSE_0452002_MRL
+  name: 0452002.MRL_LITTELFUSE
   style: two_pin_passive
   graphic_template: fuse
   pins:

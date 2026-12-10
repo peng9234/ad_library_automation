@@ -32,7 +32,7 @@ sources:
   note: Reflect the bottom view in X. The 0.70 mm Pin 1 terminal is longer than the other 0.60 mm leads. The native
     copper keeps the drawn land envelopes with a rectangular Pin 1 corner; its 0.15 mm bevel is modeled in STEP.
 symbol:
-  name: MPS_MP2665AGQB_0000
+  name: MP2665AGQB-0000_MPS
   style: ic_box
   pins:
   - {designator: '1', name: IN, electrical_type: power, side: top, group: supply, source_page: 5}

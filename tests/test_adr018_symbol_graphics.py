@@ -41,6 +41,7 @@ TEMPLATES = {
     "crystal_4p": ((7, 0, 0, 1), (-100, -100, 100, 50)),
     "diode": ((3, 0, 0, 1), (-100, -55, 100, 55)),
     "diode_schottky": ((7, 0, 0, 1), (-100, -55, 100, 55)),
+    "diode_schottky_series": ((15, 0, 1, 2), (-200, -100, 200, 55)),
     "diode_zener": ((5, 0, 0, 1), (-100, -72, 100, 72)),
     "tvs_uni": ((5, 0, 0, 1), (-100, -75, 100, 75)),
     "tvs_bi": ((5, 0, 0, 2), (-100, -70, 100, 70)),
@@ -62,6 +63,8 @@ TEMPLATES = {
 ANCHORS = {
     "crystal_4p": [("X1", "left", -100, 0), ("GND", "bottom", -100, -100),
                    ("X2", "right", 100, 0), ("GND", "bottom", 100, -100)],
+    "diode_schottky_series": [("A1", "left", -200, 0), ("K2", "right", 200, 0),
+                             ("MID", "bottom", 0, -100)],
     "tvs_uni_3p": [("K1", "left", -100, 100), ("A", "right", 100, 0), ("K2", "left", -100, -100)],
     "tvs_dual_ca": [("K1", "left", -100, 0), ("A", "bottom", 0, -100), ("K2", "right", 100, 0)],
     "bjt_npn": [("B", "left", -100, 0), ("C", "top", 0, 100), ("E", "bottom", 0, -100)],
@@ -184,6 +187,19 @@ def test_schema_template_enum_defaults_and_invalid_name(standards):
         Symbol.model_validate(data | {"show_pin_names": "maybe"})
     assert _sample("resistor", standards, show_pin_names=True)[1].show_pin_names is True
     assert _sample(None, standards, show_pin_names=False)[1].show_pin_names is False
+
+
+def test_series_schottky_topology_and_polarity(standards):
+    _, symbol = _sample("diode_schottky_series", standards)
+    triangles = [g.points_mil for g in symbol.graphics if isinstance(g, SymbolPolygon)]
+    assert triangles == [((-155, -55), (-155, 55), (-45, 0)), ((45, -55), (45, 55), (155, 0))]
+    connections = {(g.x1_mil, g.y1_mil, g.x2_mil, g.y2_mil)
+                   for g in symbol.graphics if isinstance(g, SymbolLine)}
+    assert {(-45, 0, 0, 0), (0, 0, 45, 0), (0, 0, 0, -100)} <= connections
+    pins = _pins(ANCHORS["diode_schottky_series"])
+    pins[0]["name"], pins[1]["name"] = pins[1]["name"], pins[0]["name"]
+    with pytest.raises(ValueError, match="expected anode on the left"):
+        _sample("diode_schottky_series", standards, pins=pins)
 
 
 @pytest.mark.parametrize("template", TEMPLATES)

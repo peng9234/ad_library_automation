@@ -29,7 +29,7 @@ sources:
     note: Visual review confirms Rev A and the manufacturer’s Ø0.97 ±0.05 drill, with 2.54 pitch in X and 7.62 between rows. The rows retain symmetry about the molded housing center at Y=+1.25. The 1.75
       mm copper is a library selection.
 symbol:
-  name: HROPARTS_DP_02RP
+  name: DP-02RP_HROPARTS
   style: ic_box
   graphic_template: switch_dip_2p
   pins:

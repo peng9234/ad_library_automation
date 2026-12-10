@@ -27,7 +27,7 @@ sources:
     table_or_figure: DB250S-3.5-XXP-C PCB LAYOUT
     note: Visual review confirms M0 and a two-row Ø1.20 drilling pattern. The body is centered between the pole axes and front/rear pin rows. 2.10 mm copper is a library selection.
 symbol:
-  name: DORABO_DB250S_3_5_2P_GY
+  name: DB250S-3.5-2P-GY_DORABO
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

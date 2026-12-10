@@ -50,7 +50,7 @@ sources:
       for 0.68 mm radial lands with nominal 0.18 mm toe extension and 0.20 mm heel extension.
       Use 0.025 mm positive mask expansion on signal and exposed lands.
 symbol:
-  name: SEMIMENT_ZH639D0NU_OPT2
+  name: ZH639D0NU-OPT2_SEMIMENT
   style: ic_box
   pins:
     - {designator: '4', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

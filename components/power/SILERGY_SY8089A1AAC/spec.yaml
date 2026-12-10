@@ -28,7 +28,7 @@ sources:
   note: Rotate the horizontal drawing to put pin 1 upper left. Use 1.00 × 0.60 mm PCB lands on 2.40 mm row centers
     and 0.95 mm pitch.
 symbol:
-  name: SILERGY_SY8089A1AAC
+  name: SY8089A1AAC_SILERGY
   style: ic_box
   pins:
   - {designator: '1', name: EN, electrical_type: input, side: left, group: control, source_page: 2}

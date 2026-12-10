@@ -41,7 +41,7 @@ sources:
       dimensioned envelope edge. The fitting solids use land-centered projections with half the fitting land depth.
       The SH contact-solid thickness is a 0.15 mm modeling allowance carried over from the GH vertical envelope. The flush colored dot is a library Pin 1 indicator.
 symbol:
-  name: XUNPU_WAFER_SH1_0_3PLB
+  name: WAFER-SH1.0-3PLB_XUNPU
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

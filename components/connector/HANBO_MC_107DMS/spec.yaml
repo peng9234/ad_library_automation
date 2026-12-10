@@ -30,7 +30,7 @@ sources:
     note: Product edge Y=-3.675 mm. Front and rear slot centers are 2.60 and 6.78 mm from that edge. Signal outer edge is 5.32 mm from the
       front slots. Four wide lands each combine the two pin designations printed on the drawing.
 symbol:
-  name: HANBO_MC_107DMS
+  name: MC-107DMS_HANBO
   style: connector
   pins:
     - {designator: A1B12, name: GND, electrical_type: passive, side: right, group: ground, source_page: 1}

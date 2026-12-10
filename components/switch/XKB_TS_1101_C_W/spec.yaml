@@ -28,7 +28,7 @@ sources:
     table_or_figure: P.C.B MOUNTING PATTERN DIMENSION
     note: Outer and inner spans 8.60 and 6.40 give two 1.10 × 1.00 lands at X=±3.75.
 symbol:
-  name: XKB_TS_1101_C_W
+  name: TS-1101-C-W_XKB
   style: ic_box
   graphic_template: switch_spst_2p
   pins:

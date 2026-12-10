@@ -31,7 +31,7 @@ sources:
   table_or_figure: Recommended Footprint, Drawing 6.550-5348.01-4
   note: Six rectangular lands 0.55 × 0.30 mm. The 2.30 mm outer span puts columns at X=±0.875 mm. The 1.60 mm outer span and 0.35 mm row gap put rows at Y=-0.65, 0 and +0.65 mm.
 symbol:
-  name: VISHAY_VEML6030
+  name: VEML6030_VISHAY
   style: ic_box
   pins:
   - {designator: '1', name: GND, electrical_type: ground, side: bottom, group: ground, source_page: 2}

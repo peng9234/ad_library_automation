@@ -29,7 +29,7 @@ sources:
       square pin stock as requested, and 2.25 mm copper gives 0.40 mm ring. The drawing prints 0.8 mm with general .x tolerance +/-0.10 mm.
       Supplier confirmation of the assumed stock tolerance is pending.
 symbol:
-  name: XINLAIYA_XY2500R_G_3_5_3P
+  name: XY2500R-G-3.5-3P_XINLAIYA
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

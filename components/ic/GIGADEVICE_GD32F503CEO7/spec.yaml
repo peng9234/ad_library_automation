@@ -33,7 +33,7 @@ sources:
     4.55 mm terminal-center span on top/bottom (14 lands), 3.65 mm square EP. Mask expansion 0.02 mm gives 0.080 mm nominal same-side web.
     Four EP paste windows at 60%.
 symbol:
-  name: GIGADEVICE_GD32F503CEO7
+  name: GD32F503CEO7_GIGADEVICE
   style: ic_box
   pins:
   - {designator: EP, name: EP (VSS), electrical_type: ground, side: bottom, group: ground, source_page: 20}

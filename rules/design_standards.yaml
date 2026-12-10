@@ -17,6 +17,12 @@ datasheet:
   visual_cad_text_limit: 200  # visual_cad 核对引用的每个图页，非空白文本字符数须低于此值
 
 schematic:
+  symbol_naming:
+    pattern: "<Model>_<Manufacturer>"
+    exempt_component_types:
+      - "R:普通电阻"
+      - "C:贴片电容"
+    description: "除通用片式电阻(R:普通电阻)和贴片电容(C:贴片电容)外，原理图符号名(symbol.name / LibReference)统一采用 <型号>_<厂家简称>（保留型号中的连字符 - 和小数点 .，其余非字母数字字符替换为下划线 _，多封装变体可在型号与厂家间附加 -<变体>）。"
   grid_mil: 100
   default_pin_length_mil: 200
   default_font:

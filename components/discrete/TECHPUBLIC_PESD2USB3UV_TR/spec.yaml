@@ -25,7 +25,7 @@ sources:
 - {item: revision traceability, page: 1, table_or_figure: Datasheet title, note: No printed revision. Date is the PDF
     creation date.}
 symbol:
-  name: TECHPUBLIC_PESD2USB3UV_TR
+  name: PESD2USB3UV-TR_TECHPUBLIC
   style: ic_box
   graphic_template: tvs_dual_ca
   pins:

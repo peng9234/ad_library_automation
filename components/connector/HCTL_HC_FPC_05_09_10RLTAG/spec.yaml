@@ -35,7 +35,7 @@ sources:
     table_or_figure: HC-FPC-05-09-NRLTAG / recommended PCB mounting pattern
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: HCTL_HC_FPC_05_09_10RLTAG
+  name: HC-FPC-05-09-10RLTAG_HCTL
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

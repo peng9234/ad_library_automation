@@ -23,7 +23,7 @@ sources:
   - {item: 'package and terminal dimensions', page: 27, table_or_figure: 'Fig. 31 SOT355-1 package outline', note: 'Rotate the top view to put lead rows along Y and pin 1 at top left. E and D map to X and Y, HE is the X lead span, Lp is seating foot length, and A nominal uses midpoints of A1 and A2. A minimum uses their minima, A maximum is the compound limit in the drawing.'}
   - {item: 'recommended copper and stencil basis', page: 33, table_or_figure: 'Fig. 35 SOT355-1 reflow footprint', note: 'Rotate the footprint to put rows along Y. Ay/By set centers at 2.925 mm, C sets land length, P1/D1 set interior pitch and width, and P2/D2 set the widened four end lands.'}
 symbol:
-  name: NXP_PCA9539PW
+  name: PCA9539PW_NXP
   style: ic_box
   pins:
     - {designator: '24', name: 'VDD', electrical_type: power, side: top, group: supply, source_page: 6}

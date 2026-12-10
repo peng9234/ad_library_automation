@@ -21,7 +21,7 @@ sources:
   - {item: "mechanical package and lead dimensions", page: 3, table_or_figure: "Package Outline Dimensions", note: "A/E/D are molded X/Y/total height; C/B/F are lead span/width/thickness. The modeled 0.20 mm exposed flat extends from the body edge at +/-0.60 mm to the end at +/-0.80 mm. The shaded cathode feature is visible on the outline."}
   - {item: "recommended copper", page: 3, table_or_figure: "Suggested Pad Layout", note: "X=0.60 mm (0.55 to 0.65), Y=0.70 mm (0.65 to 0.75), and Z=1.42 mm center distance (1.37 to 1.47) give center offsets of 0.71 mm."}
 symbol:
-  name: "RO_1N4148WT"
+  name: "1N4148WT_RO"
   style: "two_pin_passive"
   graphic_template: diode
   pins:

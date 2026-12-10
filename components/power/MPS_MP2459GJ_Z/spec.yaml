@@ -31,7 +31,7 @@ sources:
   note: Rotate clockwise 90 degrees. Model height 0.85 mm uses midpoint mold thickness 0.80 mm plus 0.05 mm nominal standoff; 1.00 mm is the overall
     maximum.
 symbol:
-  name: MPS_MP2459GJ_Z
+  name: MP2459GJ-Z_MPS
   style: ic_box
   pins:
   - {designator: '5', name: IN, electrical_type: power, side: top, group: supply, source_page: 8}

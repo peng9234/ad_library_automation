@@ -38,7 +38,7 @@ sources:
       mm (regular) or −0.575 mm (Pin 1) to preserve terminal overlap and 0.17 mm opposing copper clearance.
       Round calculated transverse X = 0.22 mm. Use 0.035 mm mask expansion and keep all six apertures enabled.
 symbol:
-  name: DIOO_DIO5010QH6
+  name: DIO5010QH6_DIOO
   style: ic_box
   pins:
     - {designator: '1', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

@@ -21,7 +21,7 @@ sources:
   - {item: "pin definitions", page: 3, table_or_figure: "Table 2. Pin description"}
   - {item: "package outline and IPC input dimensions", page: 11, table_or_figure: "Fig. 14. Package outline SOT108-1 (SO14)", note: "In footprint orientation E is X, D is Y, and HE is the X lead span. Minimum A is derived from A1(min) + A2(min). Physical toe contact / IPC uses Lp (0.40-1.27 mm); L is the 1.05 mm nominal gauge-plane dimension."}
 symbol:
-  name: "NEXPERIA_74HC14D_653"
+  name: "74HC14D_653_NEXPERIA"
   style: "ic_box"
   pins:
     - {designator: "1", name: "1A", electrical_type: "input", side: "left", group: "inputs", source_page: 3}

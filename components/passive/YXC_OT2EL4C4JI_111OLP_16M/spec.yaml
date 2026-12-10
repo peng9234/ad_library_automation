@@ -28,7 +28,7 @@ sources:
 - {item: Oscillator pins and directions, page: 2, table_or_figure: Pin Dimension and Pin Assignments, note: 'Visual CAD at 280 DPI. Pin 1 is an
     active-high or floating enable. Pulling it low tri-states the output. Pins 2, 3, and 4 are GND, OUTPUT and VDD.'}
 symbol:
-  name: YXC_OT2EL4C4JI_111OLP_16M
+  name: OT2EL4C4JI-111OLP-16M_YXC
   style: ic_box
   pins:
   - {designator: '1', name: Tri-state, electrical_type: input, side: left, group: enable, source_page: 2}

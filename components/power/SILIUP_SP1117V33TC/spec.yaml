@@ -35,7 +35,7 @@ sources:
     VOUT tab only, targeting 60% of its copper area. Native pad 2 repeats for the separate VOUT lead and tab, so tab
     coverage is verified separately from the regular lead.'}
 symbol:
-  name: SILIUP_SP1117V33TC
+  name: SP1117V33TC_SILIUP
   style: ic_box
   pins:
   - {designator: '1', name: GND, electrical_type: power, side: bottom, group: return, source_page: 1}

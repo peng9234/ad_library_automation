@@ -23,7 +23,7 @@ sources:
   note: 'Recommended row centers 5.56 mm apart, 1.91 × 0.61 mm lands at 1.27 mm pitch. The exposed land is 2.33 ×
     3.22 mm in the page 3 PCB orientation. CadQuery includes the exposed paddle and bent leads.'}
 symbol:
-  name: SGMICRO_SGM61720YPS8G_TR
+  name: SGM61720YPS8G_TR_SGMICRO
   style: ic_box
   pins:
   - {designator: '1', name: BS, electrical_type: power, side: top, group: bootstrap, source_page: 3}

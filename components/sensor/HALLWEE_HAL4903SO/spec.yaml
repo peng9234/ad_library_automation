@@ -38,7 +38,7 @@ sources:
     is 1.4636 × 0.5892 mm, centered at ±1.1033 mm. Terminal foot in the 3D model is a representative 0.52 mm
     within the drawing range, and the body index is a CAD orientation aid. The production body carries the 493XX text.
 symbol:
-  name: HALLWEE_HAL4903SO
+  name: HAL4903SO_HALLWEE
   style: ic_box
   pins:
   - {designator: '1', name: VDD, electrical_type: power, side: top, group: supply, source_page: 1}

@@ -41,7 +41,7 @@ sources:
   note: A1=0.30 mm seating clearance, A2=0.80 mm package thickness. Substrate thickness, corner chamfer and
     marking recess are engineering approximations.
 symbol:
-  name: GIGADEVICE_GD25Q32EZIG
+  name: GD25Q32EZIG_GIGADEVICE
   style: ic_box
   pins:
   - {designator: A1, name: NC, electrical_type: nc, side: right, group: no connect, source_page: 6}

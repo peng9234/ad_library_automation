@@ -37,7 +37,7 @@ sources:
       land selection. The unnumbered drawing is represented with Pin 1 on the left, indicated
       by a library-added Pin 1 top recess and a square first land.
 symbol:
-  name: AUGO_B01M_R1_10P
+  name: AUGO-B01M-R1-10P_AUGO
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

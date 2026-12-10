@@ -23,7 +23,7 @@ sources:
     table_or_figure: Outline Dimensions and Pin Definition, three views and both tables
     note: PCB top view mirrors the bottom view horizontally. Pin 1 is lower right. X runs along package W and Y along L. The STEP uses the nominal substrate and cap envelopes with flush circular port and Pin 1 indicators. Revision date is the PDF modDate 2026-07-23.
 symbol:
-  name: INGHAI_GSA4030H10_F26_4P
+  name: GSA4030H10-F26-4P_INGHAI
   style: ic_box
   pins:
     - {designator: '1', name: VDD, electrical_type: power, side: top, group: supply, source_page: 7}

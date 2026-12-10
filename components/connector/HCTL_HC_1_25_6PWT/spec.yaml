@@ -30,7 +30,7 @@ sources:
     table_or_figure: HC-1.25-NPWT PCB layout
     note: Signal lands are 0.80 × 1.86. Fittings are 2.35 × 2.50, centered at X=±5.505.
 symbol:
-  name: HCTL_HC_1_25_6PWT
+  name: HC-1.25-6PWT_HCTL
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 20}

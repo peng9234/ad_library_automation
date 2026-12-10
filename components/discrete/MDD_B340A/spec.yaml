@@ -31,7 +31,7 @@ sources:
   note: B=1.52 mm along X, A=1.68 mm along Y, C=3.93 mm center-to-center. D=2.41 mm inner gap and E=5.45 mm overall
     agree with C and B.
 symbol:
-  name: MDD_B340A
+  name: B340A_MDD
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

@@ -39,7 +39,7 @@ sources:
     native paste regions reproduce the existing stencil union at about 60.9% coverage, including the continuous
     upper windows where the old square and finger apertures met.
 symbol:
-  name: XNRUSEMI_XRS100N06LD
+  name: XRS100N06LD_XNRUSEMI
   style: discrete
   graphic_template: mosfet_n
   pins:

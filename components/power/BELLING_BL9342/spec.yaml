@@ -24,7 +24,7 @@ sources:
     standoff.}
 - {item: packaging, page: 10, table_or_figure: 编带信息, note: 'SOT23-6L, 3000 units per reel.'}
 symbol:
-  name: BELLING_BL9342
+  name: BL9342_BELLING
   style: ic_box
   pins:
   - {designator: '1', name: BST, electrical_type: power, side: top, group: bootstrap, source_page: 4}

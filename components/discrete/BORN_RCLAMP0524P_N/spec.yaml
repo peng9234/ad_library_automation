@@ -28,7 +28,7 @@ sources:
     length 0.775; widths 0.22 and 0.42. At pitch 0.50, same-row minimum gap is 0.18 mm. Mask expansion 0.025 gives a
     minimum 0.10 mm mask web. Contacts sit centered on the separate registration geometry at +/-0.30 mm.'}
 symbol:
-  name: BORN_RCLAMP0524P_N
+  name: RCLAMP0524P-N_BORN
   style: ic_box
   pins:
   - {designator: '1', name: IO1, electrical_type: passive, side: left, group: protected lines, source_page: 1}

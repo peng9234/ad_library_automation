@@ -35,7 +35,7 @@ sources:
   note: Two 4.10 by 4.30 mm lands with 3.80 mm inner gap, 7.90 mm pitch and 12.00 mm outer span. The FreeCAD seating-contact
     centers are at X approximately ±3.257 mm.
 symbol:
-  name: MDD_SMCJ43A
+  name: SMCJ43A_MDD
   style: two_pin_passive
   graphic_template: tvs_uni
   pins:

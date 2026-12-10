@@ -44,7 +44,7 @@ sources:
     note: 9.70 mm outer span, 7.30 mm inner gap, 0.50 mm pitch, 1.20 x 0.30 mm per perimeter land. Use 0.025 mm mask
       expansion per edge. Rotate the footprint drawing clockwise to match the upper-left pin-one orientation of the pinout.
 symbol:
-  name: ST_STM32G473CET6
+  name: STM32G473CET6_ST
   style: ic_box
   pins:
     - {designator: '1', name: VBAT, electrical_type: power, side: top, group: power, source_page: 56}

@@ -28,7 +28,7 @@ sources:
     C=0.525, D=0.20, D1=0.40 mm. Mask opens 0.05 mm per edge. Package contacts seat at y=+/-0.31; copper lands center
     at y=+/-0.3875.'}
 symbol:
-  name: NEXPERIA_IP4283CZ10_TBA_115
+  name: IP4283CZ10-TBA_115_NEXPERIA
   style: ic_box
   pins:
   - {designator: '1', name: TMDS_CH1-, electrical_type: passive, side: left, group: TMDS channel 1, source_page: 2}

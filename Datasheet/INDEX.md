@@ -34,7 +34,7 @@
 | [Datasheet/Analog_Logic/](./Analog_Logic/) | 模拟与逻辑器件 / Analog and Logic | 模拟信号调理、数据转换、逻辑与电压基准。运放、Op-Amp、比较器、ADC、DAC、电平转换、逻辑门、模拟开关、电压基准 | 5 |
 | [Datasheet/Memory_Clock/](./Memory_Clock/) | 存储与时钟 / Memory and Clocks | 易失与非易失存储器、振荡源、时钟分配及实时时钟。NOR Flash、NAND Flash、EEPROM、FRAM、SRAM、晶振、振荡器、时钟缓冲、时钟发生器、RTC | 14 |
 | [Datasheet/Protection_ESD/](./Protection_ESD/) | 保护器件 / Protection and ESD | 浪涌、静电、反接、过压和过流保护器件。TVS、ESD、eFuse、保险丝、热敏电阻、NTC、PTC、防反接、过压保护、过流保护 | 34 |
-| [Datasheet/Discrete_Passive/](./Discrete_Passive/) | 分立与无源器件 / Discrete and Passive Components | 分立半导体和需要单独归档资料的无源元件。二极管、肖特基、稳压管、三极管、BJT、电感、电容、磁珠、电阻 | 44 |
+| [Datasheet/Discrete_Passive/](./Discrete_Passive/) | 分立与无源器件 / Discrete and Passive Components | 分立半导体和需要单独归档资料的无源元件。二极管、肖特基、稳压管、三极管、BJT、电感、电容、磁珠、电阻 | 47 |
 | [Datasheet/Connector_Electromechanical/](./Connector_Electromechanical/) | 连接器与机电元件 / Connectors and Electromechanical Components | 互连、机电开关、光电元件及声光提示器件。板对板、线对板、连接器、接插件、继电器、开关、光耦、LED、蜂鸣器 | 88 |
 | [Datasheet/Other/](./Other/) | 其他器件与通用资料 / Other Components and General References | 通用技术文档、模块资料和未归入其他分类的器件资料。模块、参考设计、应用笔记、App Note | 18 |
 
@@ -205,14 +205,17 @@
 | Discrete_Passive | B340A | MDD | [B340A_MDD.pdf](./Discrete_Passive/B340A_MDD.pdf) | MOSFET/晶体管/二极管 | B340A、SMA_L4.3-W2.6-LS5.1-RD、LCSC:C64982 |
 | Discrete_Passive | B5819W | RO | [B5819W_RO.pdf](./Discrete_Passive/B5819W_RO.pdf) | MOSFET/晶体管/二极管 | B5819W、SOD-123、local |
 | Discrete_Passive | BAS316,115 | Nexperia | [BAS316-115_Nexperia.pdf](./Discrete_Passive/BAS316-115_Nexperia.pdf) | MOSFET/晶体管/二极管 | BAS316,115、SOD-323、local |
+| Discrete_Passive | BAT54S | JSCJ | [BAT54S_JSCJ.pdf](./Discrete_Passive/BAT54S_JSCJ.pdf) | - | - |
 | Discrete_Passive | BSC030N08NS5 | Infineon | [BSC030N08NS5_Infineon.pdf](./Discrete_Passive/BSC030N08NS5_Infineon.pdf) | MOSFET/晶体管/二极管 | BSC030N08NS5、DFN-8、local |
 | Discrete_Passive | BZT52C15 | RO | [BZT52C15_RO.pdf](./Discrete_Passive/BZT52C15_RO.pdf) | MOSFET/晶体管/二极管 | BZT52C15、SOD-123、local |
 | Discrete_Passive | BZT52C16-7-F | Diodes | [BZT52C16-7-F_Diodes.pdf](./Discrete_Passive/BZT52C16-7-F_Diodes.pdf) | MOSFET/晶体管/二极管 | BZT52C16-7-F、SOD-123、local |
 | Discrete_Passive | BZT52C16-E8-08 | Vishay | [BZT52C16-E8-08_Vishay.pdf](./Discrete_Passive/BZT52C16-E8-08_Vishay.pdf) | MOSFET/晶体管/二极管 · Vishay official BZT52 series Zener diode datasheet | BZT52C16-E8-08、SOD-123、official |
 | Discrete_Passive | BZT52C3V3S | BORN | [BZT52C3V3S_BORN.pdf](./Discrete_Passive/BZT52C3V3S_BORN.pdf) | MOSFET/晶体管/二极管 | BZT52C3V3S、SOD-323、LCSC:C266576 |
 | Discrete_Passive | BZT52C4V7SQ-7-F | Diodes | [BZT52C4V7SQ-7-F_Diodes.pdf](./Discrete_Passive/BZT52C4V7SQ-7-F_Diodes.pdf) | MOSFET/晶体管/二极管 · Diodes BZT52C2V0S-BZT52C39S series datasheet | BZT52C4V7SQ-7-F、SOD-323、LCSC:C507915 |
+| Discrete_Passive | BZT52C5V6-7-F | Diodes | [BZT52C5V6-7-F_Diodes.pdf](./Discrete_Passive/BZT52C5V6-7-F_Diodes.pdf) | - | - |
 | Discrete_Passive | CJAC70P06 | JSCJ | [CJAC70P06_JSCJ.pdf](./Discrete_Passive/CJAC70P06_JSCJ.pdf) | MOSFET/晶体管/二极管 | CJAC70P06、DFN-8、LCSC:C2898279 |
 | Discrete_Passive | DSK110 | RO | [DSK110_RO.pdf](./Discrete_Passive/DSK110_RO.pdf) | MOSFET/晶体管/二极管 | DSK110、SOD-123FL、LCSC:C22466354 |
+| Discrete_Passive | ES2DF | JSCJ | [ES2DF_JSCJ.pdf](./Discrete_Passive/ES2DF_JSCJ.pdf) | - | - |
 | Discrete_Passive | INN100EBD035DAD | Innoscience | [INN100EBD035DAD_Innoscience.pdf](./Discrete_Passive/INN100EBD035DAD_Innoscience.pdf) | 分立/功率器件 · 100V 增强型 GaN 功率晶体管（RDS(on) max 3.5mΩ，En-FCLGA 5.0×6.0mm，Product Code J52），Datasheet Rev.1.1（17 页，含封装与焊盘图） | INN100EBD035DAD、GaN、HEMT、100V、3.5mOhm、En-FCLGA-8、EN-FCLGA-8_L6.0-W5.0-P1.27-BL-EP、J52、英诺赛科、local、Rev1.1 |
 | Discrete_Passive | IRFR3607TRPBF | VBsemi | [IRFR3607TRPBF_VBsemi.pdf](./Discrete_Passive/IRFR3607TRPBF_VBsemi.pdf) | MOSFET/晶体管/二极管 | IRFR3607TRPBF、TO-252、LCSC:C5137441 |
 | Discrete_Passive | IRFR5410TRPBF | VBsemi | [IRFR5410TRPBF_VBsemi.pdf](./Discrete_Passive/IRFR5410TRPBF_VBsemi.pdf) | MOSFET/晶体管/二极管 | IRFR5410TRPBF、TO-252、LCSC:C6705282 |

@@ -34,7 +34,7 @@ sources:
     Pin 1 copper is rectangular within the guide envelope; the STEP contact has the 0.15 mm chamfer. Modeled package stack uses the 0.26 mm substrate
     and 1.21 mm total height range midpoints.
 symbol:
-  name: MPS_MPM4710GPA_P
+  name: MPM4710GPA-P_MPS
   style: ic_box
   pins:
   - {designator: '1', name: VIN, electrical_type: power, side: top, group: supply, source_page: 3}

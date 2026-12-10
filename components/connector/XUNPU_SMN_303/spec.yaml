@@ -35,7 +35,7 @@ sources:
     table_or_figure: "SMN-303 tape and reel DETAIL A"
     note: "The 16.00 dimension is the carrier pocket pitch. The view corroborates the full push-push shell width and terminal orientation."
 symbol:
-  name: XUNPU_SMN_303
+  name: SMN-303_XUNPU
   style: connector
   pins:
     - {designator: "C3", name: "CLK", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}

@@ -34,7 +34,7 @@ sources:
       and Y=±(2.90−0.92)/2=±0.99. Use conservative bounding rectangles for C0.30 outer corner chamfers. Mask expansion
       0.045 preserves 0.080 mask web.
 symbol:
-  name: YXT_YXT_BB10_24S_02
+  name: YXT-BB10-24S-02_YXT
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 4}

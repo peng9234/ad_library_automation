@@ -34,7 +34,7 @@ sources:
   note: 'Use the published limits as nominal CAD dimensions: J=2.10 minimum, M=1.70 minimum, K=2.30 maximum. Pitch
     is 4.40 mm. R2 and R3 on this page are reel codes for the same outline.'
 symbol:
-  name: RO_SS210
+  name: SS210_RO
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

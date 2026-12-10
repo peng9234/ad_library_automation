@@ -32,7 +32,7 @@ sources:
     table_or_figure: IPC-7351B Density B (gull-wing short-heel derivation from p1 mechanical outline)
     note: Datasheet provides no recommended PCB land pattern. From L=3.90 +/-0.15, body heel S=3.30 +/-0.15, lead foot 0.30, lead width 0.35 +/-0.10, and F=P=0.05 mm (RSS=0.308 mm in X, 0.212 mm in Y), IPC-7351B nominal yields pad width 0.52-0.60 mm and length 0.96 mm. Selected 0.96 x 0.60 mm rounded-rect pads centered at X=+/-1.84, Y=+/-1.10 mm (Z=4.64 mm, G=2.72 mm) to maintain symmetric toe/heel solder fillets (0.37 mm toe / 0.29 mm heel) and 0.04 mm alignment to the 0.30 mm lead centers.
 symbol:
-  name: SHOUHAN_TS3315A
+  name: TS3315A_SHOUHAN
   style: ic_box
   graphic_template: switch_tact_4p
   pins:

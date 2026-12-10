@@ -24,7 +24,7 @@ sources:
   note: Rotate drawings clockwise 90 degrees. The mechanical table gives MIN and NOM columns; the model uses the printed NOM values. The EP land
     is 2.55 x 3.40 mm.
 symbol:
-  name: MERAKI_MK9019GAD
+  name: MK9019GAD_MERAKI
   style: ic_box
   pins:
   - {designator: '2', name: VIN, electrical_type: power, side: top, group: supply, source_page: 2}

@@ -23,7 +23,7 @@ sources:
 - {item: mechanical dimensions for IPC lands, page: 7, table_or_figure: 'Package Outline, SOT23-5', note: 'Orient Pin 1 at the
     upper left. E is body X, E1 is overall lead span X and D is body Y. Use dimensional range midpoints where nominal is absent.'}
 symbol:
-  name: ETA_ETA6280S2F
+  name: ETA6280S2F_ETA
   style: ic_box
   pins:
   - {designator: '1', name: OUT, electrical_type: output, side: right, group: output, source_page: 3}

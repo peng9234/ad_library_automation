@@ -25,7 +25,7 @@ sources:
   note: Use IPC-7351B Table 3-2 density B with fabrication 0.10 mm and placement 0.05 mm. Inputs are E1 = 2.65–2.95,
     L = 0.30–0.60 and b = 0.30–0.50 mm.
 symbol:
-  name: SHININGIC_YX59012ST26R
+  name: YX59012ST26R_SHININGIC
   style: ic_box
   pins:
   - {designator: '1', name: BST, electrical_type: passive, side: right, group: switch, source_page: 2}

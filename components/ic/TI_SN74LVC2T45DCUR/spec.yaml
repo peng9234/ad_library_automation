@@ -19,7 +19,7 @@ sources:
   - {item: "DCU package outline and mechanical dimensions", page: 23, table_or_figure: "MECHANICAL DATA, DCU (R-PDSO-G8), 4200503/F", note: "The drawing specifies 0.13 mm nominal lead thickness."}
   - {item: "DCU land, mask and stencil geometry", page: 24, table_or_figure: "LAND PATTERN DATA, Example Board Layout and Example Stencil Design, 4210064/C"}
 symbol:
-  name: "TI_SN74LVC2T45DCUR"
+  name: "SN74LVC2T45DCUR_TI"
   style: "ic_box"
   pins:
     - {designator: "1", name: "VCCA", electrical_type: "power", side: "top", group: "supply", source_page: 1}

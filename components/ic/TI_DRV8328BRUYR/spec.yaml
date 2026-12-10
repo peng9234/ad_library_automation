@@ -44,7 +44,7 @@ sources:
   note: The 78% reference exceeds the workspace limit. Retain window centers at ±0.675 mm and use 1.01 mm square windows
     for approximately 60%.
 symbol:
-  name: TI_DRV8328BRUYR
+  name: DRV8328BRUYR_TI
   style: ic_box
   pins:
   - {designator: '1', name: PVDD, electrical_type: power, side: top, group: supply, source_page: 5}

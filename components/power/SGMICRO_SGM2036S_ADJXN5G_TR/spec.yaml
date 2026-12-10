@@ -24,7 +24,7 @@ sources:
     / Recommended Land Pattern, note: 'Recommended 0.99 × 0.69 mm lands, centers on 2.59 mm row spacing and 0.95 mm
     pitch. Rotate to the top-view pin assignment. Model height uses midpoint body thickness plus midpoint standoff.'}
 symbol:
-  name: SGMICRO_SGM2036S_ADJXN5G_TR
+  name: SGM2036S-ADJXN5G_TR_SGMICRO
   style: ic_box
   pins:
   - {designator: '1', name: IN, electrical_type: power, side: top, group: supply, source_page: 6}

@@ -26,7 +26,7 @@ sources:
   table_or_figure: SOT23-6 Package Outline
   note: E1 is body X, D is body Y, and E is lead span X. Lead thickness uses the range midpoint.
 symbol:
-  name: JOULWATT_JW5026SOTB_TRPBF
+  name: JW5026SOTB_TRPBF_JOULWATT
   style: ic_box
   pins:
   - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 5}

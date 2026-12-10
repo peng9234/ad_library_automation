@@ -32,7 +32,7 @@ sources:
     note: Signal copper 0.23 × 0.50 at 0.40 pitch, with centers at Y=±1.20. Corner fitting lands preserve the 0.90 × 0.92 nominal rectangles. The CAD pad shape uses full rectangles for the drawing’s C0.30
       corners. The manufacturer supplies a separate 120 µm stencil recommendation.
 symbol:
-  name: PANASONIC_AXE530127D
+  name: AXE530127D_PANASONIC
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 8}

@@ -23,7 +23,7 @@ sources:
   - {item: "FCQFN package outline and contact dimensions", page: 45, table_or_figure: "PACKAGE DESCRIPTION, Top View, Side View and Bottom View", note: "Board top view mirrors the bottom view in Y. The 0.05 mm maximum standoff is used for the compact STEP contact and body split."}
   - {item: "22 copper lands and solder mask", page: 46, table_or_figure: "LAND PATTERN DATA, NON SOLDER MASK DEFINED", note: "Use 0.04 mm radial mask expansion within the 0.05 mm maximum."}
 symbol:
-  name: "AWINIC_AW88166FCR"
+  name: "AW88166FCR_AWINIC"
   style: "ic_box"
   pins:
     - {designator: "A1", name: "SCL", electrical_type: "input", side: "left", group: "control", source_page: 2}

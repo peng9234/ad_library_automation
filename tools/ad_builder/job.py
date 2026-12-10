@@ -20,6 +20,7 @@ _FORMATS = {
     "META": "ssssb",
     "META_SCH_BATCH": "isssb",
     "META_PCB_BATCH": "issb",
+    "SCH_DELETE": "s",
     "SCH_COMP": "sssssiiiibii",
     "SCH_PART": "iiiii",
     "SCH_PARAM": "ssbii",
@@ -150,6 +151,8 @@ def parse_build_job(payload: str) -> BuildJob:
             raise ValueError(f"job requires exactly one {key} record")
     if job.fields_for("META_SCH_BATCH") or job.fields_for("META_PCB_BATCH"):
         raise ValueError("unexpected batch header in single-component job")
+    if job.fields_for("SCH_DELETE"):
+        raise ValueError("SCH_DELETE requires a schematic batch")
     _validate_symbol_records(job)
     _validate_footprint_records(job)
     return job
@@ -197,13 +200,14 @@ def parse_pcb_batch_job(payload: str) -> BuildJob:
 
 
 def parse_sch_batch_job(payload: str) -> BuildJob:
-    """Validate the batch header and each ordered SCH_COMP record group."""
+    """Validate the batch header, leading deletions, and ordered SCH_COMP groups."""
     records = _parse_records(payload)
     header, *body = records
     if header.key != "META_SCH_BATCH":
         raise ValueError("META_SCH_BATCH must be the first job record")
     starts = []
     names = set()
+    deletions = []
     for index, record in enumerate(body):
         if record.key == "SCH_COMP":
             name = record.fields[0].casefold()
@@ -211,13 +215,35 @@ def parse_sch_batch_job(payload: str) -> BuildJob:
                 raise ValueError(f"duplicate batch symbol: {record.fields[0]}")
             names.add(name)
             starts.append(index)
+        elif record.key == "SCH_DELETE":
+            if starts:
+                raise ValueError("SCH_DELETE records must precede the first SCH_COMP")
+            deletions.append(record.fields[0])
         elif not starts or not record.key.startswith("SCH_"):
             raise ValueError(f"unexpected {record.key} record in schematic batch")
     if not starts or len(starts) != header.fields[0]:
         raise ValueError("META_SCH_BATCH count differs from the number of SCH_COMP records")
+    if _normalize_sch_deletions(deletions, names) != tuple(deletions):
+        raise ValueError("SCH_DELETE names must be stripped")
     for start, end in zip(starts, [*starts[1:], len(body)], strict=True):
         _validate_symbol_records(BuildJob(tuple(body[start:end])))
     return BuildJob(records)
+
+
+def _normalize_sch_deletions(delete_symbols: Sequence[str], folded_symbol_names: set[str]) -> tuple[str, ...]:
+    names = []
+    seen = set()
+    for raw_name in delete_symbols:
+        if not isinstance(raw_name, str) or not (name := raw_name.strip()):
+            raise ValueError("SCH_DELETE requires a non-empty symbol name")
+        folded = name.casefold()
+        if folded in seen:
+            raise ValueError(f"duplicate SCH_DELETE symbol: {name}")
+        if folded in folded_symbol_names:
+            raise ValueError(f"SCH_DELETE symbol overlaps with SCH_COMP: {name}")
+        names.append(name)
+        seen.add(folded)
+    return tuple(names)
 
 
 def _validate_symbol_records(job: BuildJob) -> None:
@@ -312,10 +338,13 @@ def _symbol_records(
 def serialize_sch_batch_job(
     entries: Sequence[tuple[ComponentSpec, ResolvedSymbol]], *, standards: DesignStandards,
     schlib_path: Path, pcblib_name: str, result_path: Path, close_docs_after_save: bool = True,
+    delete_symbols: Sequence[str] = (),
 ) -> str:
     """Serialize a schematic-only job linked to the existing PCB library by name."""
+    deletions = _normalize_sch_deletions(delete_symbols, {symbol.name.casefold() for _, symbol in entries})
     records = [JobRecord("META_SCH_BATCH", (len(entries), str(schlib_path.absolute()), pcblib_name,
                                            str(result_path.absolute()), close_docs_after_save))]
+    records.extend(JobRecord("SCH_DELETE", (name,)) for name in deletions)
     for spec, symbol in entries:
         records.extend(_symbol_records(spec, symbol, spec.package.footprint_name, standards))
     return BuildJob(tuple(records)).to_text()

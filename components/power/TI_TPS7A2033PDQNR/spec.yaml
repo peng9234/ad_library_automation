@@ -37,7 +37,7 @@ sources:
   table_or_figure: DQN0004A Solder Paste Example, 4215302/E
   note: Two explicit paste openings replace the single 88% example to meet the 50–70% project rule.
 symbol:
-  name: TI_TPS7A2033PDQNR
+  name: TPS7A2033PDQNR_TI
   style: ic_box
   pins:
   - {designator: '1', name: OUT, electrical_type: output, side: right, group: outputs, source_page: 4}

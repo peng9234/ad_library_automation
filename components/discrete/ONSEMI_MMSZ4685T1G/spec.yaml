@@ -37,7 +37,7 @@ sources:
   note: Controlling inch values 0.036 × 0.048, span 0.165. Convert at 25.4 mm/in to 0.9144 × 1.2192 on centers ±1.6383.
     Rounded metric labels would differ by up to 0.0044 mm.
 symbol:
-  name: ONSEMI_MMSZ4685T1G
+  name: MMSZ4685T1G_ONSEMI
   style: two_pin_passive
   graphic_template: diode_zener
   pins:

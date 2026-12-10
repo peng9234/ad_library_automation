@@ -24,7 +24,7 @@ sources:
     The CAD seating faces represent the PCB-side wetted portion of the terminations within those outlines. Plating height, lid edge breaks and
     added library index geometry are visual details where the manufacturer does not dimension them.'}
 symbol:
-  name: SCTF_SX1M32_768KM10F30TNN
+  name: SX1M32.768KM10F30TNN_SCTF
   style: ic_box
   pins:
   - {designator: '1', name: Tri-state, electrical_type: input, side: left, group: enable, source_page: 3}

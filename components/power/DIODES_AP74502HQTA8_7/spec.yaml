@@ -25,7 +25,7 @@ sources:
     the outline to match the page 1 top view. Pad transverse pitch C=0.650 mm, individual pads X=0.450 by Y=0.900 mm, outer row
     span Y1=3.100 mm. Mold draft and bent gull-wing contacts follow View C. The manufacturer STEP is listed at https://www.diodes.com/package/view/1191.info.'}
 symbol:
-  name: DIODES_AP74502HQTA8_7
+  name: AP74502HQTA8-7_DIODES
   style: ic_box
   pins:
   - {designator: '1', name: EN/UVLO, electrical_type: input, side: left, group: control, source_page: 2}

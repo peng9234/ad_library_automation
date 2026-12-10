@@ -21,7 +21,7 @@ sources:
   - {item: "mechanical dimensions and pinout", page: 11, table_or_figure: "Outline Dimension and pin function table", note: "Outline 1.00 x 1.00 x 0.80 mm with +/-0.10 mm tolerance; substrate is 0.28 mm. Compact STEP seating contacts fit the nominal outline and use the PCB land centers."}
   - {item: "recommended copper", page: 11, table_or_figure: "Recommended Soldering Pattern", note: "Four 0.45 mm square pads with 0.40 mm inner gaps on both axes give centers at +/-0.425 mm."}
 symbol:
-  name: "XINGLIGHT_XL_1010RGBC_WS2812B"
+  name: "XL-1010RGBC-WS2812B_XINGLIGHT"
   style: "discrete"
   pins:
     - {designator: "1", name: "DO", electrical_type: "output", side: "right", group: "data", source_page: 11}

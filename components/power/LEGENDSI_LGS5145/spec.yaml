@@ -32,7 +32,7 @@ sources:
   table_or_figure: Example of Layout of Device Packaging Pads
   note: 0.05 mm NSMD expansion uses the preferred positive opening allowance within the 0.07 mm maximum.
 symbol:
-  name: LEGENDSI_LGS5145
+  name: LGS5145_LEGENDSI
   style: ic_box
   pins:
   - {designator: '5', name: VIN, electrical_type: power, side: top, group: supply, source_page: 2}

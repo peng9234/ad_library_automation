@@ -35,7 +35,7 @@ sources:
     table_or_figure: Manufacture DWG FPC-05FB-NPH20 / PCB layout detail
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: XUNPU_FPC_05FB_60PH20
+  name: FPC-05FB-60PH20_XUNPU
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

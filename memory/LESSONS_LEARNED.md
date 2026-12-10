@@ -38,6 +38,7 @@
 | LL-0029 | 2026-12-08 | #159 FCCSP698L | 跨页信号名、字母数字 Pin 1、密集阵列检查性能 | R3-PCB-002/005/007/013，R4-3D-001–005 | [RK3576 Spec](../components/ic/ROCKCHIP_RK3576/spec.yaml) |
 | LL-0030 | 2026-12-09 | Wave 4 BTB 与开关 | STEP 着座切片中心、双脚连体固定件及侧拨 DIP 外形 | R4-3D-002/003/004/005 | [16 件离线预检](../components/connector/HRS_DF12NB_20DS_0_5V_51/audit/wave4_adr014_preflight.json) |
 | LL-0031 | 2026-12-09 | ADR-018 五件原生图形试发布 | DelphiScript 图元接口、线宽枚举及 Windows 原子替换重试 | R2-SCH-007、R6-REG-003–006 | [图形作业回归](../tests/test_adr018_symbol_graphics.py) · [发布与回滚回归](../tests/test_batch_sch_publish.py) |
+| LL-0033 | 2026-12-09 | BAT54S、BZT52C5V6-7-F、ES2DF | 系列表头与变体列、串联中点、机械接触与推荐焊盘中心 | R1-SPEC-002、R2-SCH-007、R4-3D-004 | [ADR-021](DECISIONS.md#adr-021-分组料号表头与串联肖特基符号) |
 
 ### LL-0001 Windows FreeCAD 无头导入
 
@@ -291,3 +292,11 @@
 - 使用物理端子声明提供 STEP 对位基准。单矩形恢复为一个 Pad。异形焊盘以 ADR-019 的原生铜、阻焊和钢网区域保存真实多边形。新增永久门禁 R3-PCB-014，对同层同编号重叠及相接的原生 Pad 阻断发布，并核对自定义焊盘的定位 Pad 开窗标记及区域覆盖。旧版环形铜继续按圆弧规则审查。[ADR-019](DECISIONS.md#adr-019-ad23-原生多边形焊盘与批量封装发布) · [审查实现](../tools/auditor/pcb_rules.py)
 - AD23 实机探针确认 `eRegionObject`、`PCBContourFactory` 和保存重开的图元计数，并解码 type 11 的 V7 层名和双精度坐标。自动回归以该格式构造区域记录，复现重叠、相接、合法分离端子、倒角、开窗、R4 接触、R6 未声明图元修改及批量回滚。[ADR-019 回归](../tests/test_adr019_custom_pad_regions.py)
 - `MPS_MP4582GQVE_Z` 实机保存后，AD23 的 SMD 定位 Pad 需要通过手动阻焊扩展缓存禁用开窗。`solder_mask_enabled=false` 时，`ad23_builder.pas` 设置 `PadCache.SolderMaskExpansion := MilsToCoord(-99999)`。`pcblib_parser.py` 将原始扩展值 `<= -990_000_000` 识别为 `mask_disabled`，按 `tenting_top = bool(data[1] & 32) or mask_disabled` 回读，并将 `solder_mask_exp_mm` 归零。由此 R3-PCB-014 可核对定位 Pad，仅保留原生阻焊 Region 作为开窗。实机发布结果为 17 个 Pad、18 个 Region，Pin 1 的 0.15 × 45° 倒角最大匹配偏差为 0.0000015 mm，44 条 R1–R6 通过。现有 R3-PCB-014 已核对定位 Pad 的开窗标记，无需修改规则阈值。回归涵盖实际哨兵值、阈值及阈值上方的普通扩展。[AD23 构建脚本](../tools/ad_builder/scripts/ad23_builder.pas) · [PcbLib 解析](../tools/auditor/pcblib_parser.py) · [边界值回归](../tests/test_adr019_custom_pad_regions.py)
+
+### LL-0033 二极管系列表头、串联中点与端子定位
+
+- 2026-12-09。ES2DF 的全码在 JSCJ Rev. 1.1 第 1 页由 ES2 合并表头与 DF 列共同给出。PDF 正文没有完整的独立 ES2DF 字串。R1-SPEC-002 增加按页检验分组表头和所属后缀列的证据，继续核对完整 MPN、厂家、封装和版次。回归覆盖正确变体、标记占位符、额定值误作后缀、错页及无关表头。[手册](../Datasheet/Discrete_Passive/ES2DF_JSCJ.pdf#page=1) · [审查回归](../tests/test_phase3_auditor.py)
+- BAT54S 的第 1 页串联图显示 1=A1、2=K2、3=K1/A2。新增原生模板，现有 R2-SCH-007 可核对两颗二极管、连接线和中点圆点。首轮 STEP 预检因把第 3 页的 e=0.95 mm 填入 `pitch`，将两颗同排端子的中心错置在 Y=±0.475 mm。更正为 e1=1.90 mm 后回读通过。三脚 SOT-23 的标准解算以同排两脚距离为 `pitch`。[手册](../Datasheet/Discrete_Passive/BAT54S_JSCJ.pdf#page=3) · [图形回归](../tests/test_adr018_symbol_graphics.py)
+- Diodes SOD123 的原厂典型几何把金属接触中心放在 X=±1.675 mm，推荐铜中心是 X=±1.575 mm。JSCJ SMAF 对应 X=±1.800 mm 与 X=±1.825 mm。分别声明物理端子和推荐焊盘，使独立回读以接触中心对位并核验其所在铜区。现有 R4-3D-004 和铜图规则已覆盖，几何阈值沿用现行值。三件 STEP 预检均通过。[SOD123 Spec](../components/discrete/DIODES_BZT52C5V6_7_F/spec.yaml) · [SMAF Spec](../components/discrete/JSCJ_ES2DF/spec.yaml)
+- Windows 上候选库全量门禁通过后，正式 `Common.PcbLib` 的 `ReadOnly` 属性仍会使原子替换报 `WinError 5`。检查了该属性及 Git LFS 的 `lockable` 状态，并通过写前备份的 SHA-256 核对双库回滚。针对本次获授权的本机写库，在重试期间临时赋予该文件写属性，结束时恢复原属性。R6 仍核对候选库结构与双库基线，发布后校验实际写入字节。重试无需放宽门禁或延长瞬时占用重试时间。[BAT54S 首次事务结果](../components/discrete/JSCJ_BAT54S/audit/publish-20261209-204044-w15yg8mj/publish_failure.json)
+- 三件最终发布均通过 44 条 R1–R6 门禁，结果均为 0 BLOCKER、0 WARNING，且正式库内嵌 STEP 与各自归档 STEP 一致。全量 pytest 通过 696 项。[BAT54S](../components/discrete/JSCJ_BAT54S/audit/publish-20261209-204450-te4s4snc/audit_report.md) · [BZT52C5V6-7-F](../components/discrete/DIODES_BZT52C5V6_7_F/audit/publish-20261209-204548-891hf5o5/audit_report.md) · [ES2DF](../components/discrete/JSCJ_ES2DF/audit/publish-20261209-204651-s7x0dmu0/audit_report.md)

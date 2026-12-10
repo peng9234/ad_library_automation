@@ -41,7 +41,7 @@ sources:
     for 0.09 mm nominal web. The optional via is omitted. The retained 0.25 × 0.80 mm split stencil windows give
     62.5% coverage on Pin 9.
 symbol:
-  name: TI_TUSB501DRFR
+  name: TUSB501DRFR_TI
   style: ic_box
   pins:
   - {designator: '1', name: VCC, electrical_type: power, side: top, group: supply, source_page: 2}

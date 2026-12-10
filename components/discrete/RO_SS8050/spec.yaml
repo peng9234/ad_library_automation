@@ -33,7 +33,7 @@ sources:
   table_or_figure: Suggested Pad Layout
   note: K x J = 0.90 x 0.80 mm; M=2.00 mm and N=1.90 mm.
 symbol:
-  name: RO_SS8050
+  name: SS8050_RO
   style: discrete
   graphic_template: bjt_npn
   pins:

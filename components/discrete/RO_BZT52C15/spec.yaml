@@ -33,7 +33,7 @@ sources:
   note: J and M copper minima 0.91 and 1.22 mm and K maximum inner gap 2.36 mm are the drawing targets, giving
     offsets (K+J)/2=1.635 mm.
 symbol:
-  name: RO_BZT52C15
+  name: BZT52C15_RO
   style: two_pin_passive
   graphic_template: diode_zener
   pins:

@@ -35,7 +35,7 @@ sources:
   note: 'Use the reflow figure: 0.60 mm square copper, 0.50 mm square stencil, and 2.20 mm centers. Figure 9 is
     the wave-solder pattern.'
 symbol:
-  name: NEXPERIA_BAS316_115
+  name: BAS316_115_NEXPERIA
   style: two_pin_passive
   graphic_template: diode
   pins:

@@ -183,9 +183,16 @@ def _publish_library_batch(args: argparse.Namespace) -> int:
     if args.spec_list is not None:
         listed = (line.strip() for line in args.spec_list.read_text(encoding="utf-8-sig").splitlines())
         specs = specs + [args.spec_list.parent / line for line in listed if line and not line.startswith("#")]
-    publish, entity = ((publish_pcb_batch, "PCB footprints") if args.command == "publish-pcb"
-                       else (publish_sch_batch, "schematic symbols"))
-    backup, reports = publish(specs, timeout_sec=args.timeout)
+    if args.command == "publish-pcb":
+        backup, reports = publish_pcb_batch(specs, timeout_sec=args.timeout)
+        entity = "PCB footprints"
+    else:
+        deletions = []
+        if args.delete_symbols_file is not None:
+            listed = (line.strip() for line in args.delete_symbols_file.read_text(encoding="utf-8-sig").splitlines())
+            deletions = [line for line in listed if line and not line.startswith("#")]
+        backup, reports = publish_sch_batch(specs, timeout_sec=args.timeout, delete_symbols=deletions)
+        entity = "schematic symbols"
     print(f"Published {len(reports)} {entity} | Backup: {backup.batch_dir}")
     for report in reports:
         print(f"Audit: {report}")
@@ -271,6 +278,9 @@ def main(argv: list[str] | None = None) -> int:
         batch = commands.add_parser(command, help=f"publish a batch of {entity} after full R1-R6 audits")
         batch.add_argument("spec", type=Path, nargs="*")
         batch.add_argument("--spec-list", type=Path, help="UTF-8 file, one Spec path per line relative to the list")
+        if command == "publish-sch":
+            batch.add_argument("--delete-symbols-file", type=Path,
+                               help="UTF-8 file, one obsolete symbol name per line")
         batch.add_argument("--timeout", type=float, default=300, help="seconds to wait for AD23 (default: 300)")
     inspect = commands.add_parser("inspect-step", help="measure and tessellate a STEP with FreeCAD")
     inspect.add_argument("step", type=Path)

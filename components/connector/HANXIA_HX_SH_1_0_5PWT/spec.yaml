@@ -31,7 +31,7 @@ sources:
       inner edge 0.700 mm outside the outer signal center. STEP housing is shifted 0.40 mm away from the signal row and the fitting solids
       use the PCB land centers.
 symbol:
-  name: HANXIA_HX_SH_1_0_5PWT
+  name: HX-SH-1.0-5PWT_HANXIA
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

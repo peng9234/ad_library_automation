@@ -28,7 +28,7 @@ sources:
     0.100 mm nominal toe extensions, respectively, and a 0.160 mm inner gap. The nominal physical contact centers from
     L, L1, L2 and L3 are K = -0.335 and A = 0.270 mm, consistent with the 0.605 mm terminal pitch.
 symbol:
-  name: JSCJ_ESD36VF1
+  name: ESD36VF1_JSCJ
   style: two_pin_passive
   graphic_template: tvs_uni
   pins:

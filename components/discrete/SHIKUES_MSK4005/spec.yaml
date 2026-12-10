@@ -35,7 +35,7 @@ sources:
     G=1.45-0.30-RSS(0.50,F,P)=0.6377; X=0.25+0.06+RSS(0.15,F,P)=0.4971 mm. Land length=(Z-G)/2 and centers=±(Z+G)/4.
     Courtyard excess 0.25 mm.
 symbol:
-  name: SHIKUES_MSK4005
+  name: MSK4005_SHIKUES
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

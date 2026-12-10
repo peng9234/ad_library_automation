@@ -32,7 +32,7 @@ sources:
     table_or_figure: Drawing 20279, Recommended Footprint Pattern
     note: Visual review of the embedded scanned drawing on p2 confirms 20279 revision 7. The ground lands are centered at ±1.475 in X. Signal land inner edge is 1.00 from the ground-land centerline. All Y coordinates include the +0.25 datum shift. Copper exclusion around the feed is shown as hatched in the source.
 symbol:
-  name: BATWIRELESS_BWIPX_1_001E
+  name: BWIPX-1-001E_BATWIRELESS
   style: connector
   pins:
     - {designator: '1', name: RF_SIG, electrical_type: passive, side: left, group: contacts, source_page: 2}

@@ -31,7 +31,7 @@ sources:
     lands within the dimensioned envelopes. Vendor corner reliefs are omitted; orthogonal copper gaps are at least
     0.25 mm.'}
 symbol:
-  name: SOUTHCHIP_SC8808QDGR
+  name: SC8808QDGR_SOUTHCHIP
   style: ic_box
   pins:
   - {designator: '1', name: SDA, electrical_type: bidirectional, side: left, group: i2c, source_page: 3}

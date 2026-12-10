@@ -32,7 +32,7 @@ sources:
   note: Use the 8.13 mm reference overall span and 4.69 mm maximum gap, giving 1.72 mm pad length. Use the 3.20 mm minimum
     pad width.
 symbol:
-  name: VISHAY_VS_30BQ060_M3_9AT
+  name: VS-30BQ060-M3_9AT_VISHAY
   style: two_pin_passive
   graphic_template: diode_schottky
   pins:

@@ -38,7 +38,7 @@ sources:
     the lands on the nominal flat contacts and retains copper beyond the maximum part span. The SMA PDF lists these symbols
     without the land sketch. The same vendor's SMBJ54A PDF page 2 supplies the J/M/K diagram key.
 symbol:
-  name: RO_SMAJ33CA
+  name: SMAJ33CA_RO
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

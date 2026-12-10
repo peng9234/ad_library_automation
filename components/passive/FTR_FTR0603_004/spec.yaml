@@ -22,7 +22,7 @@ sources:
     and D give body and end termination. Nominals are midpoints of specified ranges. Two 1.00 mm square lands separated
     by 0.80 mm. The unquantified part identification relief is outside the stock chip model.}
 symbol:
-  name: FTR_FTR0603_004
+  name: FTR0603-004_FTR
   style: two_pin_passive
   graphic_template: fuse_ptc
   pins:

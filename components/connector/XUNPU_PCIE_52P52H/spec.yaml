@@ -27,7 +27,7 @@ sources:
     table_or_figure: "RECOMMENDED P.C.BOARD PATTERN LAYOUT"
     note: "PCB X=0 is the midpoint of the two locating holes at drawing X=0.00 and 25.00, also the midpoint of the two hold-down tabs. Drawn signal lands are 0.60 x 2.00 on 0.80 pitch with a break at the card key, and rows are at Y=+/-3.10. Tabs are 2.30 x 3.20 and locating holes are 1.60 and 1.10, both +/-0.05. The distant card-retention keepout is a board-level provision."
 symbol:
-  name: XUNPU_PCIE_52P52H
+  name: PCIE-52P52H_XUNPU
   style: connector
   pins:
     - {designator: "1", name: "P1", electrical_type: "passive", side: "left", group: "contacts", source_page: 1}

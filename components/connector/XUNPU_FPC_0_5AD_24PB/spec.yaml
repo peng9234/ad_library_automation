@@ -29,7 +29,7 @@ sources:
     table_or_figure: Manufacture DWG FPC-0.5AD-NPB / PCB Layout
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: XUNPU_FPC_0_5AD_24PB
+  name: FPC-0.5AD-24PB_XUNPU
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

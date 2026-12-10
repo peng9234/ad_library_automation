@@ -21,7 +21,7 @@ sources:
   - {item: "peripheral lands and solder mask", page: 97, table_or_figure: "RUC0014A LAND PATTERN EXAMPLE, 4220584/A", note: "Use 0.04 mm expansion within TI's 0.05 mm maximum and R0.05 corners."}
   - {item: "peripheral pad paste apertures", page: 98, table_or_figure: "RUC0014A SOLDER PASTE EXAMPLE, 4220584/A"}
 symbol:
-  name: "TI_TLV9064IRUCR"
+  name: "TLV9064IRUCR_TI"
   style: "ic_box"
   pins:
     - {designator: "1", name: "IN1-", electrical_type: "input", side: "left", group: "inputs", source_page: 8}

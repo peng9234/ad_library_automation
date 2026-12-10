@@ -31,7 +31,7 @@ sources:
   note: Printed p109. Overall 5.70 mm, opposed inner edges 4.20 mm, land 0.75 x 0.23 mm, end radius 0.115 mm, pitch 0.35 mm, 4.08 mm tangential
     outer span and 3.65 mm square EP. Mask expansion 0.02 mm gives 0.080 mm nominal same-side web. The EP uses four paste windows at 60%.
 symbol:
-  name: GIGADEVICE_GD32E513CCO6
+  name: GD32E513CCO6_GIGADEVICE
   style: ic_box
   pins:
   - {designator: '8', name: VSSA, electrical_type: ground, side: bottom, group: ground, source_page: 14}

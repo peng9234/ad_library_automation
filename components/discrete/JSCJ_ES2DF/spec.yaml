@@ -1,0 +1,77 @@
+schema_version: 1
+part_id: JSCJ_ES2DF
+category: discrete
+metadata:
+  designator_prefix: D
+  component_type: D:二极管
+  part_code: ''
+  parameter_detail: 200 V VRRM, 2 A IF(AV), 35 ns max
+  do_not_populate: 否
+  comment: ES2DF
+  description: 200 V 2 A super-fast recovery rectifier diode, SMAF
+  manufacturer: Jiangsu Changjing Electronics Technology Co., Ltd.
+  mpn: ES2DF
+  datasheet_file: Datasheet/Discrete_Passive/ES2DF_JSCJ.pdf
+  datasheet_revision: Rev. - 1.1
+  package_variant: SMAF
+  datasheet_series_table: {page: 1, prefix: ES2, suffix: DF}
+sources:
+  - item: base type, polarity and electrical ratings
+    page: 1
+    table_or_figure: ES2 series header, Limiting Values, Electrical Characteristics and Marking
+    note: "ES2 + DF column gives ES2DF (LCSC C2923931). VRRM=200 V, VRMS=140 V, IF(AV)=2 A at TA=110 °C, VF=0.95 V at IF=2 A and trr=35 ns max under the stated test conditions. The printed ES2X marking key yields ES2D. The colored band denotes the cathode."
+  - item: package dimensions and terminal placement
+    page: 3
+    table_or_figure: SMAF Package Outline Dimensions
+    note: "Use the mm values in parentheses. Midpoints of published limits give body X/Y 3.50/2.55, seated height 1.05, span 4.65, terminal width 1.45, contact length 1.05 and gauge 0.15. Flat metal contact centers are ±(4.65−1.05)/2 = ±1.80 mm. The drawing provides no numeric mold standoff. CAD uses 0.025 mm clearance and approximates the local draft and band width."
+  - item: recommended copper
+    page: 3
+    table_or_figure: SMAF Suggested Pad Layout
+    note: "Visual review gives X=1.55 mm, Y=1.90 mm and 3.65 mm center spacing, giving centers at ±1.825 mm. General tolerance ±0.05 mm."
+symbol:
+  name: ES2DF_JSCJ
+  style: two_pin_passive
+  graphic_template: diode
+  pins:
+    - {designator: '1', name: K, electrical_type: passive, side: left, group: terminals, source_page: 1}
+    - {designator: '2', name: A, electrical_type: passive, side: right, group: terminals, source_page: 1}
+package:
+  footprint_name: SMAF_JSCJ_ES2DF
+  family: custom
+  mount_type: smd
+  units: mm
+  origin_convention: geometric_center
+  mounting_plane_z_mm: 0.0
+  pin1_quadrant: left
+  pin1_reference:
+    item: cathode and pin 1
+    page: 1
+    table_or_figure: SMAF illustration and Features
+    note: Orient the band to the left in PCB top view. Library symbol pin 1 and pad 1 are the banded cathode K, and pin 2 and pad 2 are the anode A.
+  polarity_mark_required: true
+  dimensions:
+    body_length: {min: 3.30, nom: 3.50, max: 3.70}
+    body_width: {min: 2.40, nom: 2.55, max: 2.70}
+    body_height: {min: 0.90, nom: 1.05, max: 1.20}
+    standoff: {nom: 0.025}
+    lead_span_x: {min: 4.40, nom: 4.65, max: 4.90}
+    lead_width: {min: 1.30, nom: 1.45, max: 1.60}
+    lead_length: {min: 0.80, nom: 1.05, max: 1.30}
+    lead_thickness: {min: 0.12, nom: 0.15, max: 0.18}
+    pin_count: 2
+    physical_terminals:
+      '1': {x_mm: -1.80, y_mm: 0.0, width_mm: 1.05, height_mm: 1.45}
+      '2': {x_mm: 1.80, y_mm: 0.0, width_mm: 1.05, height_mm: 1.45}
+  land_pattern:
+    source: datasheet_recommended
+    source_page: 3
+    include_reference_outline: false
+    pads:
+      - {designator: '1', x_mm: -1.825, y_mm: 0.0, width_mm: 1.55, height_mm: 1.90, shape: rect}
+      - {designator: '2', x_mm: 1.825, y_mm: 0.0, width_mm: 1.55, height_mm: 1.90, shape: rect}
+  model3d:
+    generator: cadquery_script
+    script: model3d.py
+    polarity_band:
+      origin_mm: [-1.45, -1.10, 1.035]
+      size_mm: [0.22, 2.20, 0.015]

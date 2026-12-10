@@ -39,7 +39,7 @@ sources:
     and X=0.220 mm. EP 3.70 mm maintains 0.20 mm copper setback. Use a 3×3 stencil at 60%. The nominal STEP uses rectangular
     terminal ends and EP within the drawn envelope.
 symbol:
-  name: MOTORCOMM_YT8531C_CA
+  name: YT8531C-CA_MOTORCOMM
   style: ic_box
   pins:
   - {designator: '3', name: AVDDL, electrical_type: power, side: top, group: analog_supply, source_page: 15}

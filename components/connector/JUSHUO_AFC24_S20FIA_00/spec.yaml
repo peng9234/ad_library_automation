@@ -33,7 +33,7 @@ sources:
     table_or_figure: Customer Drawing AFC24-S**F**-**
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: JUSHUO_AFC24_S20FIA_00
+  name: AFC24-S20FIA-00_JUSHUO
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

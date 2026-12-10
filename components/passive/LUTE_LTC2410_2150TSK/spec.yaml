@@ -27,7 +27,7 @@ sources:
     gap, 2.5 x 3.0 mm lands at x=+/-2.75. Physical cap center is x=+/-2.25; cap centers are registered within the larger
     manufacturer lands.'}
 symbol:
-  name: LUTE_LTC2410_2150TSK
+  name: LTC2410-2150TSK_LUTE
   style: two_pin_passive
   graphic_template: fuse
   pins:

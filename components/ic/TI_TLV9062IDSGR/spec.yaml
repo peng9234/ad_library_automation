@@ -21,7 +21,7 @@ sources:
   - {item: "copper land pattern and solder mask", page: 87, table_or_figure: "DSG0008A LAND PATTERN EXAMPLE, 4218900/E", note: "The example shows optional thermal vias. The pads use 0.05 mm NSMD expansion."}
   - {item: "two-window exposed pad stencil", page: 88, table_or_figure: "DSG0008A SOLDER PASTE EXAMPLE, 4218900/E", note: "TI labels the example 87% coverage with 0.90 x 0.70 mm windows at Y = +/-0.45 mm. Keep TI's centers; use 0.90 x 0.54 mm windows for about 67.6% coverage under the project 50-70% limit."}
 symbol:
-  name: "TI_TLV9062IDSGR"
+  name: "TLV9062IDSGR_TI"
   style: "ic_box"
   pins:
     - {designator: "1", name: "OUT1", electrical_type: "output", side: "right", group: "outputs", source_page: 6}

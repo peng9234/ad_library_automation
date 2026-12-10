@@ -1,5 +1,6 @@
 """Build, audit and publish native AD23 library releases."""
 
+from collections.abc import Sequence
 from datetime import datetime
 import json
 from pathlib import Path
@@ -108,9 +109,11 @@ def _batch_audit_failure(report):
     ) + f" | {report.json_path}"
 
 
-def publish_sch_batch(spec_paths: list[Path], *, timeout_sec: float = 300) -> tuple[BackupBatch, list[Path]]:
+def publish_sch_batch(
+    spec_paths: list[Path], *, timeout_sec: float = 300, delete_symbols: Sequence[str] = (),
+) -> tuple[BackupBatch, list[Path]]:
     """Publish a schematic-only update against the full existing library pair."""
-    return _publish_batch(spec_paths, timeout_sec=timeout_sec, pcb=False)
+    return _publish_batch(spec_paths, timeout_sec=timeout_sec, pcb=False, delete_symbols=delete_symbols)
 
 
 def publish_pcb_batch(spec_paths: list[Path], *, timeout_sec: float = 300) -> tuple[BackupBatch, list[Path]]:
@@ -118,13 +121,17 @@ def publish_pcb_batch(spec_paths: list[Path], *, timeout_sec: float = 300) -> tu
     return _publish_batch(spec_paths, timeout_sec=timeout_sec, pcb=True)
 
 
-def _publish_batch(spec_paths: list[Path], *, timeout_sec: float, pcb: bool) -> tuple[BackupBatch, list[Path]]:
+def _publish_batch(
+    spec_paths: list[Path], *, timeout_sec: float, pcb: bool, delete_symbols: Sequence[str] = (),
+) -> tuple[BackupBatch, list[Path]]:
     job = backup = None
     part_id = "batch_pcb_update" if pcb else "batch_sch_update"
     changed_kind, retained_kind = ("pcb", "schematic") if pcb else ("schematic", "pcb")
     try:
         if not 0 < timeout_sec < float("inf"):
             raise PublishError("timeout must be a finite positive number")
+        if pcb and delete_symbols:
+            raise PublishError("SCH_DELETE is only available for publish-sch")
         standards = load_design_standards()
         entries = _load_batch(spec_paths, standards, pcb=pcb)
         targets = library_paths(standards)
@@ -134,6 +141,7 @@ def _publish_batch(spec_paths: list[Path], *, timeout_sec: float, pcb: bool) -> 
             raise PublishError(f"AD23 executable not found: {executable}")
         catalog = WORKSPACE_ROOT / "memory" / "CATALOG.yaml"
         job = runner._paths_for_job(part_id, targets)
+        removed_symbols = set()
         if pcb:
             payload = serialize_pcb_batch_job(
                 [(spec, footprint, archive) for _, spec, footprint, archive, _, _ in entries], standards=standards,
@@ -149,9 +157,13 @@ def _publish_batch(spec_paths: list[Path], *, timeout_sec: float, pcb: bool) -> 
             payload = serialize_sch_batch_job(
                 [(spec, symbol) for _, spec, symbol, _, _, _ in entries], standards=standards,
                 schlib_path=job.schlib_path, pcblib_name=pcblib.name, result_path=job.result_path,
+                delete_symbols=delete_symbols,
             )
-            parse_sch_batch_job(payload)
+            parsed_job = parse_sch_batch_job(payload)
+            removed_symbols = {name for (name,) in parsed_job.fields_for("SCH_DELETE")}
             native_counts = {"SCH_BATCH_COUNT": str(len(entries))}
+            if removed_symbols:
+                native_counts["SCH_DELETE_COUNT"] = str(len(removed_symbols))
             allowed_symbols = {spec.symbol.name for _, spec, *_ in entries}
             allowed_footprints = set()
         runner._prepare_script(job, payload)
@@ -166,8 +178,11 @@ def _publish_batch(spec_paths: list[Path], *, timeout_sec: float, pcb: bool) -> 
             baseline_digests = {path: manifest[kind]["sha256"] for kind, path in targets.items()}
             shutil.copyfile(files[changed_kind], candidate)
             native = runner._run_ad23(executable, job, timeout_sec)
-            if any(native.get(key) != value for key, value in native_counts.items()) or not olefile.isOleFile(candidate):
-                raise PublishError(f"AD23 did not save and verify the complete {changed_kind} batch")
+            mismatches = [f"{key}: expected {value}, got {native.get(key)!r}"
+                          for key, value in native_counts.items() if native.get(key) != value]
+            if mismatches or not olefile.isOleFile(candidate):
+                detail = ", ".join(mismatches) or "candidate is not an OLE library"
+                raise PublishError(f"AD23 did not save and verify the complete {changed_kind} batch: {detail}")
 
             inputs = {candidate: _current_digest(candidate), retained_target: baseline_digests[retained_target]}
             if _current_digest(retained_target) != inputs[retained_target]:
@@ -184,6 +199,7 @@ def _publish_batch(spec_paths: list[Path], *, timeout_sec: float, pcb: bool) -> 
                     path, schlib=audited_sch, pcblib=audited_pcb, backup_dir=backup.batch_dir,
                     output_dir=output, standards=standards, archive_step=archive,
                     allowed_changed_symbols=allowed_symbols, allowed_changed_footprints=allowed_footprints,
+                    allowed_removed_symbols=removed_symbols,
                     parsed_schlib=parsed_sch, parsed_pcblib=parsed_pcb, parsed_baseline_pair=parsed_baseline,
                 )
                 if not report.passed or report.blocker_count or report.warning_count:

@@ -17,6 +17,8 @@ from pydantic import (
 
 from tools.config import DesignStandards, DnpValue, _load_yaml, load_design_standards
 
+from .naming import symbol_name_errors
+
 Text = Annotated[str, Field(min_length=1)]
 Positive = Annotated[float, Field(gt=0, strict=True)]
 Count = Annotated[int, Field(gt=0, strict=True)]
@@ -27,7 +29,7 @@ Side = Literal["left", "right", "top", "bottom"]
 GraphicTemplate = Literal[
     "inductor", "ferrite_bead", "capacitor", "capacitor_polarized",
     "resistor", "resistor_ntc", "fuse", "fuse_ptc", "crystal_2p", "crystal_4p",
-    "diode", "diode_schottky", "diode_zener", "tvs_uni", "tvs_bi", "diode_led",
+    "diode", "diode_schottky", "diode_schottky_series", "diode_zener", "tvs_uni", "tvs_bi", "diode_led",
     "tvs_uni_3p", "tvs_dual_ca", "bjt_npn", "bjt_pnp", "mosfet_n", "mosfet_p",
     "switch_spst_2p", "switch_tact_4p", "switch_dip_2p", "switch_dip_4p", "switch_dpdt_6p",
 ]
@@ -79,6 +81,12 @@ class DatasheetManufacturerLogo(SpecModel):
     sha256: Annotated[str, StringConstraints(pattern=r"^[a-f0-9]{64}$")]
 
 
+class DatasheetSeriesTable(SpecModel):
+    page: Count
+    prefix: Annotated[str, StringConstraints(pattern=r"^[A-Za-z0-9]{3,}$")]
+    suffix: Annotated[str, StringConstraints(pattern=r"^[A-Za-z0-9]+$")]
+
+
 class Metadata(SpecModel):
     designator_prefix: Annotated[str, StringConstraints(pattern=r"^[A-Z]$", strip_whitespace=False)]
     component_type: Annotated[str, StringConstraints(min_length=1, strip_whitespace=False)]
@@ -95,6 +103,7 @@ class Metadata(SpecModel):
     datasheet_mpn_match: Text | None = None
     datasheet_order_code_template: Annotated[str, Field(pattern=r"^\(Type Number\)[A-Z0-9-]+$")] | None = None
     datasheet_mpn_tokens: list[Text] | None = None
+    datasheet_series_table: DatasheetSeriesTable | None = None
     datasheet_manufacturer_match: Text | None = None
     datasheet_manufacturer_logo: DatasheetManufacturerLogo | None = None
     datasheet_url: Text | None = None
@@ -102,6 +111,12 @@ class Metadata(SpecModel):
 
     @model_validator(mode="after")
     def check_bom_metadata(self, info: ValidationInfo) -> Metadata:
+        if table := self.datasheet_series_table:
+            if (self.datasheet_text_mode != "text" or self.datasheet_mpn_match is not None
+                    or self.datasheet_order_code_template is not None or self.datasheet_mpn_tokens is not None):
+                raise ValueError("datasheet_series_table requires a text datasheet and an exclusive MPN source")
+            if (table.prefix + table.suffix).casefold() != self.mpn.casefold():
+                raise ValueError("datasheet_series_table prefix and suffix must form the declared mpn")
         if (tokens := self.datasheet_mpn_tokens) is not None:
             if len(tokens) < 2:
                 raise ValueError("datasheet_mpn_tokens requires at least two tokens")
@@ -591,6 +606,8 @@ class ComponentSpec(SpecModel):
     @model_validator(mode="after")
     def check_standards(self, info: ValidationInfo) -> ComponentSpec:
         standards: DesignStandards = (info.context or {}).get("standards") or load_design_standards()
+        if errors := symbol_name_errors(self, standards):
+            raise ValueError(" ".join(errors))
         pcb = standards.pcb
         package = self.package
         if package.origin_convention not in pcb.coordinates.allowed_origins:

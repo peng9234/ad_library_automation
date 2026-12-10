@@ -37,7 +37,7 @@ sources:
   note: Use minimum land X 2.1 and Y 2.26 mm. The published maximum inner gap is 2.74 mm. Chosen gap 1.81 mm centers
     the lands on the nominal flat contacts and retains copper beyond the maximum part span.
 symbol:
-  name: RO_SMBJ54A
+  name: SMBJ54A_RO
   style: two_pin_passive
   graphic_template: tvs_uni
   pins:

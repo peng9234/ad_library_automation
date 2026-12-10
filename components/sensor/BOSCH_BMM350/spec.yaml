@@ -33,7 +33,7 @@ sources:
   note: Nine bumps at 0.400 mm pitch, Ø0.269±0.030 mm, bump height 0.194 mm REF, body thickness 0.306±0.025 mm. Outer
     marking layer is included in body thickness.
 symbol:
-  name: BOSCH_BMM350
+  name: 0273.017.027_BOSCH
   style: ic_box
   pins:
   - {designator: A1, name: INT, electrical_type: output, side: right, group: interrupt, source_page: 23}

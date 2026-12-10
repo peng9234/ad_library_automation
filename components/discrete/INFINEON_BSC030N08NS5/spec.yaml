@@ -37,7 +37,7 @@ sources:
     finger seats lie on this copper. Paste follows the right-hand drawing with four 1.50 mm squares, four 0.50
     x 0.75 mm upper windows and 0.40 x 0.825 mm lower apertures. Drain paste on copper is 10.50/19.602=53.566%.
 symbol:
-  name: INFINEON_BSC030N08NS5
+  name: BSC030N08NS5_INFINEON
   style: discrete
   graphic_template: mosfet_n
   pins:

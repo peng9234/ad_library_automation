@@ -35,7 +35,7 @@ sources:
     table_or_figure: A001 / 0.5K-A-nPBF
     note: Closed envelope with simplified pad-centered contact solids. Top dot is a library Pin 1 indicator.
 symbol:
-  name: HDGC_0_5K_A_60PBF
+  name: 0.5K-A-60PBF_HDGC
   style: connector
   pins:
     - {designator: '1', name: '1', electrical_type: passive, side: left, group: contacts, source_page: 1}

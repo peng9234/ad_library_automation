@@ -23,7 +23,7 @@ sources:
     Land Pattern, note: 'E and D are body X and Y; E1 total span, A/A1 package height/standoff and L/b/c lead geometry.
     Use midpoints where the table lacks nominal. Copper 0.60 x 0.70 mm and pitch 1.42 mm.'}
 symbol:
-  name: KUU_PESD5V0S1BB
+  name: PESD5V0S1BB_KUU
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

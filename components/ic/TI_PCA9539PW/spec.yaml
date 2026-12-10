@@ -31,7 +31,7 @@ sources:
     note: Native 22% rounded-rectangle setting gives R0.0495 mm for the drawing R0.05 mm.}
 - {item: peripheral paste, page: 38, table_or_figure: 'PW0024A Example Stencil Design, 4220208/A'}
 symbol:
-  name: TI_PCA9539PW
+  name: PCA9539PW_TI
   style: ic_box
   pins:
   - {designator: '24', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

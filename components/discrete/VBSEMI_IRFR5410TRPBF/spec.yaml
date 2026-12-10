@@ -36,7 +36,7 @@ sources:
     × 2.286 on 4.572 pitch. PCB midpoint is the footprint origin. Drain stencil uses a 2 × 2 grid at 60% because
     the figure specifies copper only.
 symbol:
-  name: VBSEMI_IRFR5410TRPBF
+  name: IRFR5410TRPBF_VBSEMI
   style: discrete
   graphic_template: mosfet_p
   pins:

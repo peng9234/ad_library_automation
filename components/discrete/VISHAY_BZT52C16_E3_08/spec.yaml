@@ -26,7 +26,7 @@ sources:
   - {item: 'package outline and model band', page: 5, table_or_figure: 'S8-V-3910.01-003 (4), drawing Rev. 01', note: 'Rotate the top-view drawing 180 degrees to match the numbered page 1 diagram. Adopt 0.05 mm nominal standoff from the 0.10 mm maximum. The flush band depth, exact band width and mold draft are CAD details.'}
   - {item: 'recommended copper', page: 5, table_or_figure: 'Footprint recommendation', note: 'Two 0.85 mm square lands with 2.50 mm inner gap give 3.35 mm center separation.'}
 symbol:
-  name: VISHAY_BZT52C16_E3_08
+  name: BZT52C16-E3-08_VISHAY
   style: two_pin_passive
   graphic_template: diode_zener
   pins:

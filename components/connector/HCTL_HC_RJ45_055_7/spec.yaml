@@ -64,7 +64,7 @@ sources:
       bent signal tails centered on their lands, mating springs, shield stakes and rear locating posts.
       The Pin 1 recess is a library orientation mark located from the PCB top-view numbering.
 symbol:
-  name: HCTL_HC_RJ45_055_7
+  name: HC-RJ45-055-7_HCTL
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

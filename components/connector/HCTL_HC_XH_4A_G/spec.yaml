@@ -30,7 +30,7 @@ sources:
       with the maximum pin. Copper 1.65 is a library selection with 0.325 radial ring. The package and solder row use
       the centered planner datum for the simplified seating envelope.
 symbol:
-  name: HCTL_HC_XH_4A_G
+  name: HC-XH-4A-G_HCTL
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

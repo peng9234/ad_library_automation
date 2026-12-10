@@ -34,7 +34,7 @@ sources:
     table_or_figure: HC-1.25-NPLT-X external dimensions and circuit table
     note: The -X drawing leaves the color or locating option unspecified. The target base component ID remains HC-1.25-5PLT.
 symbol:
-  name: HCTL_HC_1_25_5PLT
+  name: HC-1.25-5PLT-X_HCTL
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}

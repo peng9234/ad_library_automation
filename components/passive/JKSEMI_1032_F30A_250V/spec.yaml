@@ -43,7 +43,7 @@ sources:
   table_or_figure: Section 11.1 Installation Recommendations
   note: L=12.60 mm, H=3.43 mm, G=6.10 mm and L′=3.25 mm. Use one 3.25 × 3.43 mm land per terminal at X=±4.675 mm from the package center.
 symbol:
-  name: JKSEMI_1032_F30A_250V
+  name: 1032-F30A-250V_JKSEMI
   style: two_pin_passive
   graphic_template: fuse
   pins:

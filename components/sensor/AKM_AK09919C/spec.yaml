@@ -29,7 +29,7 @@ sources:
   note: Figure 13.3 supersedes the rounded cover-page envelope. Die thickness 0.400 mm, bump height 0.147 mm, total 0.547
     mm nominal and 0.583 mm max. Ø0.210 mm lands on 0.400 mm pitch in the top view. Mask expands 0.025 mm per side.
 symbol:
-  name: AKM_AK09919C
+  name: AK09919C_AKM
   style: ic_box
   pins:
   - {designator: A1, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 5}

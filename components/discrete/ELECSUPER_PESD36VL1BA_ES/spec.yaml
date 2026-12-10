@@ -23,7 +23,7 @@ sources:
 - {item: recommended copper, page: 6, table_or_figure: Recommended Soldering Footprint, note: 'Use hatched 0.60 mm square
     copper, center distance 2.20 mm. The outer dashed outline is the occupied footprint marker.'}
 symbol:
-  name: ELECSUPER_PESD36VL1BA_ES
+  name: PESD36VL1BA-ES_ELECSUPER
   style: two_pin_passive
   graphic_template: tvs_bi
   pins:

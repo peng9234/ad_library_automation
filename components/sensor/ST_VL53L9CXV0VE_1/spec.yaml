@@ -41,7 +41,7 @@ sources:
   table_or_figure: Table 39
   note: VL53L9CXV0VE/1 is the tape-and-reel part number, with a slash in the ordering table.
 symbol:
-  name: ST_VL53L9CXV0VE_1
+  name: VL53L9CXV0VE_1_ST
   style: ic_box
   pins:
   - {designator: A1, name: VSS, electrical_type: ground, side: bottom, group: ground, source_page: 8}

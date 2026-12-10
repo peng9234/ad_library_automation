@@ -71,13 +71,23 @@ def entry_sets(ctx):
     baseline = ctx.baseline_pair
     old_sch, old_pcb = (x["names"] for x in baseline) if baseline else (set(), set())
     new_sch, new_pcb = ctx.sch_lib["names"], ctx.pcb_lib["names"]
-    allowed_sch, allowed_pcb = ctx.declared_symbols, ctx.declared_footprints
+    removed_sch = ctx.removed_symbols
+    declared_sch, allowed_pcb = ctx.declared_symbols, ctx.declared_footprints
+    errors = []
+    for names, detail in (
+        (removed_sch & declared_sch, "declared as both updated and removed"),
+        (removed_sch - old_sch, "absent from baseline"),
+        (removed_sch & new_sch, "still present in saved SchLib"),
+    ):
+        if names:
+            errors.append(f"removed symbols {detail}: {sorted(names)}")
+    allowed_sch = declared_sch | removed_sch
     unexpected = [(name, kind) for old, new, allowed, kind in (
         (old_sch, new_sch, allowed_sch, "symbol"), (old_pcb, new_pcb, allowed_pcb, "footprint"))
                   for name in sorted((old ^ new) - allowed)]
-    missing = (allowed_sch - new_sch) | (allowed_pcb - new_pcb)
-    return check(not unexpected and not missing,
-                 f"unexpected entry changes {unexpected}; missing declared targets {sorted(missing)}")
+    missing = (declared_sch - new_sch) | (allowed_pcb - new_pcb)
+    detail = f"unexpected entry changes {unexpected}; missing declared targets {sorted(missing)}"
+    return check(not unexpected and not missing and not errors, "; ".join([detail, *errors]))
 
 
 def symbols(ctx):
@@ -85,7 +95,7 @@ def symbols(ctx):
     if baseline is None:
         return na("explicit empty baseline has no existing symbols")
     old, new = baseline[0]["symbols"], ctx.sch_lib["symbols"]
-    names = old.keys() - ctx.declared_symbols
+    names = old.keys() - ctx.declared_symbols - ctx.removed_symbols
     changed = [name for name in sorted(names) if name not in new or
                normalize_symbol(old[name]) != normalize_symbol(new[name])]
     return check(not changed, f"{len(names)} undeclared symbols compared; changed or missing {changed}")
@@ -125,7 +135,7 @@ def existing_links(ctx):
         return na("explicit empty baseline has no existing links")
     current = ctx.sch_lib["symbols"]
     fp = ctx.pcb_lib["footprints"]
-    names = baseline[0]["symbols"].keys()
+    names = baseline[0]["symbols"].keys() - ctx.removed_symbols
     if ctx.allowed_changed_symbols is not None:
         names = names | current.keys()
     declared_symbols = ctx.declared_symbols

@@ -33,7 +33,7 @@ sources:
     note: Rotate the outline so the opposite lead rows run along Y. Use E for X lead span, E1 for body X, D
       for body Y, A for height, A1 for standoff, and b, c, e and L for contacts.
 symbol:
-  name: 3PEAK_TPT75176H_VS1R
+  name: TPT75176H-VS1R_3PEAK
   style: ic_box
   pins:
     - {designator: '8', name: VCC, electrical_type: power, side: top, group: supply, source_page: 4}

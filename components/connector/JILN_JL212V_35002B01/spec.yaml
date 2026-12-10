@@ -27,7 +27,7 @@ sources:
     table_or_figure: PCB LAYOUT
     note: Two Ø1.10 mm finished holes per pole at 3.50 mm pitch (X=+/-1.75 mm), row spacing 5.50 mm with the first row 1.60 mm from the housing edge (Y=-2.65 and Y=+2.85 mm relative to the centered 8.50 mm body). Copper pad diameter 1.85 mm matches the library JL212R-35002B01 selection.
 symbol:
-  name: JILN_JL212V_35002B01
+  name: JL212V-35002B01_JILN
   style: connector
   pins:
     - {designator: '1', name: P1, electrical_type: passive, side: left, group: contacts, source_page: 1}
